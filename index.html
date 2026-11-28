@@ -76,6 +76,7 @@ a { color: var(--accent); }
 .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.8rem; color: var(--muted); }
 .level { font-family: var(--font-display); font-weight: 800; font-size: 0.85rem; background: var(--accent-soft); color: var(--accent); padding: 2px 9px; border-radius: 6px; letter-spacing: 0.02em; }
 .card-link { color: inherit; text-decoration: none; }
+.num { display: inline-block; min-width: 1.6em; margin-right: 0.35em; color: var(--accent); font-variant-numeric: tabular-nums; }
 .card-link:hover { color: var(--accent); }
 .lvls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: auto; }
 .lvl { font-family: var(--font-display); font-weight: 800; font-size: 0.95rem; text-decoration: none; border: 1px solid var(--line); background: var(--accent-soft); color: var(--accent); padding: 6px 14px; border-radius: 8px; }
@@ -364,7 +365,8 @@ const byLevel = (a, b) => levelRank(a.level) - levelRank(b.level) || String(a.le
 function groups() {
   const map = new Map();
   LESSONS_.forEach(l => { const k = String(l.title).trim().toLowerCase(); if (!map.has(k)) map.set(k, []); map.get(k).push(l); });
-  return [...map.values()].map(g => g.sort(byLevel));
+  /* Topics are shown in alphabetical order and numbered in that order. */
+  return [...map.values()].map(g => g.sort(byLevel)).sort((a, b) => String(a[0].title).localeCompare(String(b[0].title), "en", { sensitivity: "base" }));
 }
 
 function renderLibrary() {
@@ -372,7 +374,7 @@ function renderLibrary() {
   const progress = loadProgress();
   const levels = ["All", ...[...new Set(LESSONS_.map(l => l.level).filter(Boolean))].sort((a, b) => levelRank(a) - levelRank(b))];
   if (!levels.includes(levelFilter)) levelFilter = "All";
-  const list = groups().filter(g => levelFilter === "All" || g.some(l => l.level === levelFilter));
+  const all = groups(), list = all.filter(g => levelFilter === "All" || g.some(l => l.level === levelFilter));
   app.innerHTML = `
     ${levels.length > 2 ? `<div class="filters" role="group" aria-label="Choose your level">
       <span class="label">My level</span>
@@ -384,7 +386,7 @@ function renderLibrary() {
         const first = shown[0];
         return `<div class="card">
           <div class="meta"><span>${esc(first.topic || "")}</span></div>
-          <h2><a class="card-link" href="#${esc(first.id)}">${esc(first.title)}</a></h2>
+          <h2><a class="card-link" href="#${esc(first.id)}"><span class="num">${all.indexOf(g) + 1}</span>${esc(first.title)}</a></h2>
           ${first.intro ? `<p>${esc(first.intro)}</p>` : ""}
           <div class="lvls">${shown.map(l => {
             const p = progress[l.id] || {};
@@ -434,7 +436,7 @@ function renderLesson(L) {
     <button class="back" id="back">← All lessons</button>
     <div class="lesson-head">
       <div class="meta"><span class="level">${esc(L.level || "")}</span><span>${esc(L.topic || "")}</span><span>· about ${String(Math.max(0.5, mins)).replace(".5", "½")} min of listening</span></div>
-      <h1>${esc(L.title)}</h1>
+      <h1><span class="num">${groups().findIndex(g => g.includes(L)) + 1}</span>${esc(L.title)}</h1>
       ${(() => { const g = groups().find(g => g.includes(L)); return g && g.length > 1 ? `<div class="lvls" aria-label="Other levels"><span class="label">Level</span>${g.map(l => `<a class="lvl${l === L ? " on" : ""}" href="#${esc(l.id)}" ${l === L ? 'aria-current="page"' : ""}>${esc(l.level)}</a>`).join("")}</div>` : ""; })()}
     </div>
     <nav class="jump" aria-label="Lesson steps">${steps.map((s, i) => `<a href="#${esc(L.id)}" data-jump="${s[0]}">${i + 1}. ${s[1]}</a>`).join("")}</nav>
