@@ -716,6 +716,695 @@ What about you? Do you know what you want to be?`,
       "Vets have to study for years, and | I need to get much better at chemistry.",
       "I don't think a computer can | calm down a frightened dog."
     ]
+  },
+
+  /* ================================================================
+     TOPICS FROM THE TEXTBOOK (Culture and Across the Curriculum).
+     The texts are new and written for this site.
+     ================================================================ */
+
+  /* ------------------------------------------------ A YEAR OF FESTIVALS */
+  {
+    id: "festivals-a1",
+    title: "A Year of Festivals",
+    level: "A1",
+    topic: "Culture: Britain",
+    intro: "Ella tells us about her favourite British festivals.",
+    text: `Hi, I'm Ella, and I live in England. There are lots of festivals in my country. Here are my favourites.
+
+In February or March, we have Pancake Day. We eat pancakes with lemon and sugar. In some towns, people run in pancake races!
+
+On the thirty-first of October, it's Halloween. Children wear scary costumes and go trick or treating. They get lots of sweets.
+
+On the fifth of November, it's Bonfire Night. We go to a big bonfire in the park, and we watch fireworks. It's cold, so we wear hats and scarves.
+
+Then it's Christmas. We eat turkey and Christmas pudding, and we pull crackers. There is a paper hat and a joke in every cracker.
+
+What festivals do you have in your country?`,
+    questions: [
+      { q: "Where does Ella live?", options: ["*In England", "In Scotland", "In the USA"] },
+      { q: "When is Pancake Day?", options: ["*In February or March", "In October", "In December"] },
+      { q: "What does Ella eat on her pancakes?", options: ["Chocolate", "*Lemon and sugar", "Jam"] },
+      { q: "What do people do in some towns?", options: ["*They run in pancake races", "They sing songs", "They dance in the street"] },
+      { q: "When is Halloween?", options: ["*On the thirty-first of October", "On the fifth of November", "In March"] },
+      { q: "What do children get at Halloween?", options: ["Presents", "*Sweets", "Money"] },
+      { q: "When is Bonfire Night?", options: ["On the thirty-first of October", "*On the fifth of November", "On Christmas Day"] },
+      { q: "What do they watch on Bonfire Night?", options: ["A film", "*Fireworks", "A football match"] },
+      { q: "Why do they wear hats and scarves?", options: ["*It's cold", "They are costumes", "It's raining"] },
+      { q: "What is in every cracker?", options: ["Sweets", "*A paper hat and a joke", "A small toy and money"] }
+    ],
+    finish: [
+      "We eat pancakes | with lemon and sugar.",
+      "Children wear scary costumes | and go trick or treating.",
+      "We go to a big bonfire in the park, and | we watch fireworks.",
+      "It's cold, so | we wear hats and scarves.",
+      "There is a paper hat and a joke | in every cracker."
+    ]
+  },
+
+  {
+    id: "festivals-a2",
+    title: "A Year of Festivals",
+    level: "A2",
+    topic: "Culture: Britain",
+    intro: "From pancake races to fireworks: Ella's year in England.",
+    text: `Hi, I'm Ella, and I live in a small town in England. Our year is full of festivals.
+
+It starts with Pancake Day, in February or March. Everyone makes pancakes, and in some towns people run races with a frying pan and a pancake in their hands!
+
+In October, there's Halloween. Children dress up as witches and monsters and knock on doors for sweets. My little brother always eats too many.
+
+My favourite festival is Bonfire Night, on the fifth of November. Hundreds of years ago, a man called Guy Fawkes tried to blow up Parliament in London. He didn't succeed, and now we remember it with bonfires and fireworks.
+
+Finally, there's Christmas. On Christmas Day we eat a big lunch, and the next day is Boxing Day, which is also a holiday.
+
+Which festival in your country do you like best?`,
+    questions: [
+      { q: "Where does Ella live?", options: ["*In a small town in England", "In London", "In Scotland"] },
+      { q: "When is Pancake Day?", options: ["*In February or March", "In October", "In November"] },
+      { q: "What do runners hold in pancake races?", options: ["*A frying pan and a pancake", "A plate of food", "A flag"] },
+      { q: "What do children dress up as at Halloween?", options: ["*Witches and monsters", "Kings and queens", "Farm animals"] },
+      { q: "What does Ella's brother always do at Halloween?", options: ["He stays at home", "*He eats too many sweets", "He makes pancakes"] },
+      { q: "What is Ella's favourite festival?", options: ["Halloween", "Christmas", "*Bonfire Night"] },
+      { q: "What did Guy Fawkes try to do?", options: ["*Blow up Parliament", "Build a bonfire", "Become king"] },
+      { q: "Did Guy Fawkes succeed?", options: ["Yes, he did", "*No, he didn't", "The talk doesn't say"] },
+      { q: "How do people remember it now?", options: ["*With bonfires and fireworks", "With a big lunch", "With pancakes"] },
+      { q: "What is Boxing Day?", options: ["*The day after Christmas, and a holiday", "A sports competition", "The first day of school"] }
+    ],
+    finish: [
+      "It starts with Pancake Day, | in February or March.",
+      "Children dress up as witches and monsters | and knock on doors for sweets.",
+      "My little brother | always eats too many.",
+      "Hundreds of years ago, a man called Guy Fawkes | tried to blow up Parliament in London.",
+      "He didn't succeed, and now | we remember it with bonfires and fireworks."
+    ]
+  },
+
+  {
+    id: "festivals-b1",
+    title: "A Year of Festivals",
+    level: "B1",
+    topic: "Culture: Britain",
+    intro: "Ella explains the stories behind Pancake Day, Bonfire Night and Boxing Day.",
+    text: `Hi, I'm Ella. I live in England, and I think the British calendar is a lot more exciting than people expect.
+
+The first big event of the year for me is Pancake Day. It happens on a Tuesday in February or March, just before a period called Lent. Traditionally, people used up their eggs and milk before Lent, which is why we make pancakes. Some towns even hold pancake races, where runners have to flip a pancake in a frying pan as they run.
+
+My favourite, though, is Bonfire Night on the fifth of November. More than four hundred years ago, a group of men, including Guy Fawkes, planned to blow up the Houses of Parliament. The plot failed, and British people have celebrated with bonfires and fireworks ever since.
+
+Christmas is the biggest celebration of all. Families pull crackers, wear silly paper hats and eat far too much. The next day, Boxing Day, is a holiday too, and lots of people go for long walks to recover.
+
+Festivals tell you a lot about a country's history. What do your festivals say about yours?`,
+    questions: [
+      { q: "What does Ella think about the British calendar?", options: ["*It's more exciting than people expect", "It's boring", "It has too many holidays"] },
+      { q: "On which day of the week is Pancake Day?", options: ["Monday", "*Tuesday", "Sunday"] },
+      { q: "What comes just after Pancake Day?", options: ["Christmas", "*A period called Lent", "Bonfire Night"] },
+      { q: "Why do people make pancakes on that day?", options: ["*People traditionally used up their eggs and milk", "Pancakes are cheap", "A king liked pancakes"] },
+      { q: "What do runners do in pancake races?", options: ["They eat pancakes", "*They flip a pancake in a frying pan as they run", "They carry a plate of pancakes"] },
+      { q: "Which festival does Ella like best?", options: ["Halloween", "*Bonfire Night", "Christmas"] },
+      { q: "What did Guy Fawkes and his group plan to do?", options: ["*Blow up the Houses of Parliament", "Steal the king's money", "Start a new festival"] },
+      { q: "When did this happen?", options: ["*More than four hundred years ago", "About one hundred years ago", "Fifty years ago"] },
+      { q: "What do families do at Christmas?", options: ["*Pull crackers and wear paper hats", "Run races", "Light bonfires"] },
+      { q: "Why do people go for long walks on Boxing Day?", options: ["*To recover from eating too much", "To watch fireworks", "To go shopping"] },
+      { q: "What does Ella say festivals tell you about?", options: ["The weather", "*A country's history", "Food"] }
+    ],
+    finish: [
+      "It happens on a Tuesday in February or March, | just before a period called Lent.",
+      "Some towns even hold pancake races, where runners have to flip a pancake | in a frying pan as they run.",
+      "The plot failed, and British people have celebrated | with bonfires and fireworks ever since.",
+      "Christmas is | the biggest celebration of all.",
+      "Festivals tell you a lot | about a country's history."
+    ]
+  },
+
+  /* ------------------------------------------------ ANIMAL GROUPS */
+  {
+    id: "animal-groups-a1",
+    title: "Animal Groups",
+    level: "A1",
+    topic: "Biology",
+    intro: "Tom puts animals into groups. Is a bat a bird?",
+    text: `Hi, I'm Tom. I love animals, and today in biology we put animals in groups.
+
+Mammals have hair or fur. Their babies drink milk. Dogs, cats and people are mammals. A whale is a mammal too!
+
+Birds have feathers and two legs. They lay eggs. Most birds can fly, but a penguin can't. It can swim.
+
+Fish live in water. They have fins, and they can't live on land.
+
+Reptiles have dry skin. Snakes and crocodiles are reptiles.
+
+Frogs are amphibians. They live in water and on land.
+
+My favourite animal is a bat. Is it a bird? No! It's a mammal. Can you guess why?`,
+    questions: [
+      { q: "Which subject is Tom talking about?", options: ["Maths", "*Biology", "History"] },
+      { q: "What do mammals have?", options: ["Feathers", "*Hair or fur", "Fins"] },
+      { q: "What do mammal babies drink?", options: ["Water", "*Milk", "Juice"] },
+      { q: "Which animal is a mammal?", options: ["*A whale", "A snake", "A frog"] },
+      { q: "What do birds have?", options: ["*Feathers and two legs", "Fur and four legs", "Dry skin"] },
+      { q: "What can a penguin do?", options: ["Fly", "*Swim", "Run fast"] },
+      { q: "Where do fish live?", options: ["*In water", "On land", "In trees"] },
+      { q: "What are snakes and crocodiles?", options: ["Mammals", "Amphibians", "*Reptiles"] },
+      { q: "Where do frogs live?", options: ["*In water and on land", "Only in water", "Only in trees"] },
+      { q: "What is a bat?", options: ["A bird", "*A mammal", "A reptile"] }
+    ],
+    finish: [
+      "Dogs, cats and people | are mammals.",
+      "Most birds can fly, | but a penguin can't.",
+      "They have fins, and | they can't live on land.",
+      "Snakes and crocodiles | are reptiles.",
+      "They live in water | and on land."
+    ]
+  },
+
+  {
+    id: "animal-groups-a2",
+    title: "Animal Groups",
+    level: "A2",
+    topic: "Biology",
+    intro: "Tom explains how scientists sort animals into groups.",
+    text: `Hi, I'm Tom. In biology this week, we learned how scientists put animals into groups. It's like a big puzzle!
+
+First, there are animals with a backbone, called vertebrates. There are five main groups of them.
+
+Mammals have hair or fur, and their babies drink milk. Most mammals live on land, but whales and dolphins live in the sea.
+
+Birds have feathers, wings and beaks, and they lay eggs. Not all birds can fly. Penguins use their wings to swim.
+
+Fish breathe through gills and use fins to swim. Reptiles, like snakes and lizards, have dry skin with scales. Amphibians, like frogs, start their lives in water and later live on land too.
+
+Animals without a backbone are called invertebrates. Insects, spiders and worms are all in this group, and there are millions of them.
+
+My favourite surprise was the bat. It flies, but it isn't a bird. It's a mammal!`,
+    questions: [
+      { q: "What did Tom learn about in biology?", options: ["*How scientists put animals into groups", "How to look after pets", "Where animals sleep"] },
+      { q: "What are animals with a backbone called?", options: ["*Vertebrates", "Invertebrates", "Insects"] },
+      { q: "How many main groups of vertebrates are there?", options: ["Three", "*Five", "Seven"] },
+      { q: "Which mammals live in the sea?", options: ["*Whales and dolphins", "Bats and mice", "Snakes and lizards"] },
+      { q: "What do birds have?", options: ["*Feathers, wings and beaks", "Fur and fins", "Scales and gills"] },
+      { q: "What do penguins use their wings for?", options: ["Flying", "*Swimming", "Running"] },
+      { q: "How do fish breathe?", options: ["*Through gills", "Through their skin", "With lungs"] },
+      { q: "What kind of skin do reptiles have?", options: ["Wet and smooth", "*Dry, with scales", "Soft, with fur"] },
+      { q: "Where do amphibians start their lives?", options: ["On land", "*In water", "In trees"] },
+      { q: "Which animals are invertebrates?", options: ["Whales and bats", "*Insects, spiders and worms", "Snakes and frogs"] }
+    ],
+    finish: [
+      "First, there are animals with a backbone, | called vertebrates.",
+      "Mammals have hair or fur, and | their babies drink milk.",
+      "Not all birds can fly. | Penguins use their wings to swim.",
+      "Fish breathe through gills | and use fins to swim.",
+      "It flies, but | it isn't a bird."
+    ]
+  },
+
+  {
+    id: "animal-groups-b1",
+    title: "Animal Groups",
+    level: "B1",
+    topic: "Biology",
+    intro: "Why isn't a whale a fish? Tom explains animal classification.",
+    text: `Hi, I'm Tom. If you've ever wondered why a whale isn't a fish, the answer is classification. It's how scientists sort living things into groups, and we've just studied it in biology.
+
+The first big question is whether an animal has a backbone. Animals with one are vertebrates, and they're divided into five groups. Mammals are warm-blooded, have hair or fur, and feed their babies milk. Birds are warm-blooded too, but they have feathers and lay eggs with hard shells. Fish live in water, breathe through gills and are usually covered in scales. Reptiles, such as snakes and tortoises, have dry, scaly skin. Amphibians, such as frogs and newts, usually begin life in water and later move onto land.
+
+Animals without a backbone are invertebrates, and they make up about ninety-five percent of all animal species. Think of insects, spiders, jellyfish and snails.
+
+So why isn't a whale a fish? It breathes air with lungs, it's warm-blooded and it feeds its young on milk. In other words, it's a mammal that just happens to live in the sea.`,
+    questions: [
+      { q: "What is classification?", options: ["*How scientists sort living things into groups", "A type of fish", "A biology test"] },
+      { q: "What is the first big question?", options: ["*Whether an animal has a backbone", "Where an animal lives", "What an animal eats"] },
+      { q: "How many groups of vertebrates are there?", options: ["Three", "*Five", "Ninety-five"] },
+      { q: "What do mammals feed their babies?", options: ["Insects", "*Milk", "Seeds"] },
+      { q: "What is special about birds' eggs?", options: ["They are soft", "*They have hard shells", "They are laid in water"] },
+      { q: "How do fish breathe?", options: ["With lungs", "*Through gills", "Through their skin"] },
+      { q: "Which animals are reptiles?", options: ["*Snakes and tortoises", "Frogs and newts", "Whales and dolphins"] },
+      { q: "Where do amphibians usually begin life?", options: ["*In water", "On land", "In a nest"] },
+      { q: "What part of all animal species are invertebrates?", options: ["*About ninety-five percent", "About half", "About ten percent"] },
+      { q: "Which of these is an invertebrate?", options: ["A tortoise", "*A jellyfish", "A penguin"] },
+      { q: "Why is a whale a mammal?", options: ["*It breathes air, it's warm-blooded and it feeds its young on milk", "It is very big", "It lives in the sea"] }
+    ],
+    finish: [
+      "Animals with one are vertebrates, and | they're divided into five groups.",
+      "Birds are warm-blooded too, but | they have feathers and lay eggs with hard shells.",
+      "Amphibians, such as frogs and newts, usually begin life in water | and later move onto land.",
+      "Think of insects, | spiders, jellyfish and snails.",
+      "In other words, it's a mammal | that just happens to live in the sea."
+    ]
+  },
+
+  /* ------------------------------------------------ TRAVELLING THROUGH TIME */
+  {
+    id: "transport-a1",
+    title: "Travelling Through Time",
+    level: "A1",
+    topic: "History",
+    intro: "Leo visits a train museum with his grandad.",
+    text: `Hi, I'm Leo. Last weekend, I went to a train museum with my grandad. It was great!
+
+A long time ago, there were no cars and no trains. People walked, or they rode horses. Travelling was slow.
+
+Then people made steam trains. They were big and noisy, and they were very fast. People could go to the sea for a day!
+
+Later, there were cars and buses. My grandad's first car was small and red.
+
+Today we have planes, too. We can fly to another country in two hours.
+
+My grandad likes old trains. I like planes. What do you like?`,
+    questions: [
+      { q: "Where did Leo go last weekend?", options: ["*To a train museum", "To the sea", "To the airport"] },
+      { q: "Who did he go with?", options: ["His dad", "*His grandad", "His friend"] },
+      { q: "How did people travel a long time ago?", options: ["*They walked or rode horses", "By car", "By plane"] },
+      { q: "How was travelling then?", options: ["Fast", "*Slow", "Cheap"] },
+      { q: "What were steam trains like?", options: ["Small and quiet", "*Big and noisy", "Old and slow"] },
+      { q: "Where could people go for a day?", options: ["*To the sea", "To another country", "To the mountains"] },
+      { q: "What colour was grandad's first car?", options: ["Blue", "*Red", "Black"] },
+      { q: "How long does it take to fly to another country?", options: ["*Two hours", "Ten hours", "Two days"] },
+      { q: "What does grandad like?", options: ["Planes", "*Old trains", "Cars"] },
+      { q: "What does Leo like?", options: ["Trains", "Buses", "*Planes"] }
+    ],
+    finish: [
+      "Last weekend, I went to a train museum | with my grandad.",
+      "People walked, | or they rode horses.",
+      "They were big and noisy, and | they were very fast.",
+      "My grandad's first car | was small and red.",
+      "Today we have | planes, too."
+    ]
+  },
+
+  {
+    id: "transport-a2",
+    title: "Travelling Through Time",
+    level: "A2",
+    topic: "History",
+    intro: "At a railway museum, Leo learns how travel changed.",
+    text: `Hi, I'm Leo. Last weekend, my grandad took me to the railway museum in York. I didn't expect to enjoy it, but it was amazing.
+
+Before trains, most people never travelled far from home. They walked, or, if they had money, they rode horses or travelled in coaches. A journey from London to Scotland could take several days!
+
+Then the steam train arrived. The first public steam railway opened in the north of England about two hundred years ago. Suddenly, journeys that took days only took hours.
+
+Cars came later, but at first only rich people had them. When my grandad was a child, most families still didn't have a car.
+
+The first plane flew a little more than a hundred years ago. Now millions of people fly every day.
+
+I asked my grandad which invention was the most important. He said the train. I think it's the bicycle!`,
+    questions: [
+      { q: "Where did Leo go with his grandad?", options: ["*To the railway museum in York", "To London", "To Scotland"] },
+      { q: "Did Leo expect to enjoy it?", options: ["Yes, he did", "*No, he didn't", "He doesn't say"] },
+      { q: "How did people with money travel before trains?", options: ["*They rode horses or travelled in coaches", "They took the bus", "They flew"] },
+      { q: "How long could a journey from London to Scotland take?", options: ["A few hours", "One day", "*Several days"] },
+      { q: "Where did the first public steam railway open?", options: ["In Scotland", "*In the north of England", "In London"] },
+      { q: "What changed with the train?", options: ["*Journeys that took days only took hours", "Travel became more expensive", "People stopped walking"] },
+      { q: "Who had cars at first?", options: ["Everyone", "*Only rich people", "Only farmers"] },
+      { q: "When did the first plane fly?", options: ["*A little more than a hundred years ago", "Two hundred years ago", "Fifty years ago"] },
+      { q: "Which invention does grandad think is the most important?", options: ["The plane", "*The train", "The car"] },
+      { q: "Which invention does Leo think is the most important?", options: ["*The bicycle", "The train", "The plane"] }
+    ],
+    finish: [
+      "I didn't expect to enjoy it, | but it was amazing.",
+      "Suddenly, journeys that took days | only took hours.",
+      "Cars came later, but at first | only rich people had them.",
+      "Now millions of people | fly every day.",
+      "He said the train. | I think it's the bicycle!"
+    ]
+  },
+
+  {
+    id: "transport-b1",
+    title: "Travelling Through Time",
+    level: "B1",
+    topic: "History",
+    intro: "A visit to a railway museum changes how Leo thinks about travel.",
+    text: `Hi, I'm Leo. My grandad is obsessed with trains, so last weekend he took me to the railway museum in York. I expected to be bored, but it completely changed how I think about travel.
+
+Before the railways, most people spent their whole lives close to where they were born. Travelling by horse or coach was slow, uncomfortable and expensive, and a trip from London to Scotland could take several days.
+
+About two hundred years ago, the first public steam railway opened in the north of England. Within a few decades, railway lines covered the country. People could visit the seaside for the day, and fresh food could reach cities quickly.
+
+London even built the world's first underground railway. Then came cars, and a little more than a hundred years ago, the first powered plane flew for just a few seconds.
+
+Today we take fast travel for granted. But standing next to those huge old engines, I realised that every journey I make depends on people who tried something nobody had done before.`,
+    questions: [
+      { q: "Why did Leo's grandad take him to the museum?", options: ["*He is obsessed with trains", "It was Leo's birthday", "It was a school trip"] },
+      { q: "What did Leo expect?", options: ["*To be bored", "To see planes", "To meet friends"] },
+      { q: "Where did most people spend their lives before the railways?", options: ["*Close to where they were born", "In big cities", "By the sea"] },
+      { q: "What was travelling by horse or coach like?", options: ["*Slow, uncomfortable and expensive", "Fast but dangerous", "Cheap and comfortable"] },
+      { q: "Where did the first public steam railway open?", options: ["In London", "*In the north of England", "In Scotland"] },
+      { q: "What could people do thanks to the railways?", options: ["*Visit the seaside for the day", "Fly abroad", "Travel to America"] },
+      { q: "What else could reach cities quickly?", options: ["*Fresh food", "Horses", "Coal from abroad"] },
+      { q: "What did London build first in the world?", options: ["The first airport", "*The first underground railway", "The first motorway"] },
+      { q: "How long did the first powered plane fly?", options: ["A few hours", "*Just a few seconds", "A whole day"] },
+      { q: "What do we do today, according to Leo?", options: ["*We take fast travel for granted", "We travel less than before", "We prefer horses"] },
+      { q: "What did Leo realise?", options: ["*Every journey depends on people who tried something new", "Old trains were better", "Planes are dangerous"] }
+    ],
+    finish: [
+      "Before the railways, most people spent their whole lives | close to where they were born.",
+      "Within a few decades, | railway lines covered the country.",
+      "People could visit the seaside for the day, and | fresh food could reach cities quickly.",
+      "London even built | the world's first underground railway.",
+      "Today we take | fast travel for granted."
+    ]
+  },
+
+  /* ------------------------------------------------ MEALTIMES IN BRITAIN */
+  {
+    id: "mealtimes-a1",
+    title: "Mealtimes in Britain",
+    level: "A1",
+    topic: "Culture: Britain",
+    intro: "Amira tells us what her family eats every day.",
+    text: `Hi, I'm Amira. I'm thirteen, and I live in London. Let me tell you about meals in my house.
+
+On school days, I have cereal or toast for breakfast. At the weekend, my dad cooks a big English breakfast. There are eggs, sausages, beans, tomatoes and toast. It's delicious!
+
+At school, I have lunch at half past twelve. I usually have a sandwich and an apple.
+
+We have dinner at six o'clock. My mum makes pasta or curry.
+
+On Sundays, we have a roast dinner. We eat chicken, potatoes and vegetables with gravy.
+
+And on Fridays, we sometimes get fish and chips. Yum!`,
+    questions: [
+      { q: "Where does Amira live?", options: ["*In London", "In York", "In Scotland"] },
+      { q: "What does she have for breakfast on school days?", options: ["*Cereal or toast", "Eggs and sausages", "Nothing"] },
+      { q: "Who cooks a big breakfast at the weekend?", options: ["Her mum", "*Her dad", "Amira"] },
+      { q: "What time does she have lunch at school?", options: ["At twelve o'clock", "*At half past twelve", "At one o'clock"] },
+      { q: "What does she usually have for lunch?", options: ["*A sandwich and an apple", "Pizza", "Soup"] },
+      { q: "When do they have dinner?", options: ["*At six o'clock", "At eight o'clock", "At five o'clock"] },
+      { q: "What does her mum make?", options: ["*Pasta or curry", "Fish and chips", "Pancakes"] },
+      { q: "When do they have a roast dinner?", options: ["On Fridays", "*On Sundays", "On Mondays"] },
+      { q: "What do they eat with the chicken?", options: ["Rice", "*Potatoes and vegetables with gravy", "Bread"] },
+      { q: "What do they sometimes get on Fridays?", options: ["Pizza", "*Fish and chips", "Burgers"] }
+    ],
+    finish: [
+      "On school days, I have | cereal or toast for breakfast.",
+      "At the weekend, my dad cooks | a big English breakfast.",
+      "I usually have | a sandwich and an apple.",
+      "My mum makes | pasta or curry.",
+      "And on Fridays, we sometimes get | fish and chips."
+    ]
+  },
+
+  {
+    id: "mealtimes-a2",
+    title: "Mealtimes in Britain",
+    level: "A2",
+    topic: "Culture: Britain",
+    intro: "Is British food just fish and chips? Amira says no.",
+    text: `Hi, I'm Amira, and I live in London. People think British food is just fish and chips, but meals here are more interesting than that.
+
+On weekdays, most people have a quick breakfast, like cereal or toast. A full English breakfast, with eggs, bacon, sausages, beans and mushrooms, is usually a weekend treat.
+
+Lunch is often small. Lots of people eat a sandwich at work or at school. My school has a canteen, but I usually take a packed lunch.
+
+The main meal is in the evening. Some people call it dinner, but in the north of England many people call it tea. That confused me when I visited my cousins in Leeds!
+
+On Sundays, lots of families have a roast dinner, with meat, roast potatoes, vegetables and gravy. My favourite part is the Yorkshire pudding.
+
+British people also eat food from all over the world. Curry is one of the most popular dishes in the country.`,
+    questions: [
+      { q: "What do people think British food is?", options: ["*Just fish and chips", "Very healthy", "Very spicy"] },
+      { q: "What do most people have for breakfast on weekdays?", options: ["*Something quick, like cereal or toast", "A full English breakfast", "Nothing"] },
+      { q: "When do people usually have a full English breakfast?", options: ["*At the weekend", "Every day", "Only at Christmas"] },
+      { q: "What do lots of people eat for lunch?", options: ["*A sandwich", "A roast dinner", "Curry"] },
+      { q: "What does Amira usually take to school?", options: ["Money for the canteen", "*A packed lunch", "Only fruit"] },
+      { q: "When is the main meal?", options: ["At lunchtime", "*In the evening", "In the morning"] },
+      { q: "What do many people in the north call the evening meal?", options: ["Supper", "*Tea", "Lunch"] },
+      { q: "Where do Amira's cousins live?", options: ["In London", "*In Leeds", "In Scotland"] },
+      { q: "What is Amira's favourite part of a roast dinner?", options: ["The gravy", "The potatoes", "*The Yorkshire pudding"] },
+      { q: "Which dish is very popular in Britain?", options: ["*Curry", "Sushi", "Tacos"] }
+    ],
+    finish: [
+      "A full English breakfast, with eggs, bacon, sausages, beans and mushrooms, | is usually a weekend treat.",
+      "Lots of people eat a sandwich | at work or at school.",
+      "The main meal is | in the evening.",
+      "That confused me when I visited | my cousins in Leeds!",
+      "British people also eat food | from all over the world."
+    ]
+  },
+
+  {
+    id: "mealtimes-b1",
+    title: "Mealtimes in Britain",
+    level: "B1",
+    topic: "Culture: Britain",
+    intro: "Amira explains how British people really eat, from breakfast to Sunday lunch.",
+    text: `Hi, I'm Amira. I live in London, and I'm a bit tired of hearing that British food is boring. Let me explain how we really eat.
+
+Breakfast on a school day is quick, usually cereal or toast, eaten standing up in the kitchen. The famous full English breakfast, with eggs, bacon, sausages, beans, mushrooms and fried bread, is something most families save for the weekend.
+
+Lunch tends to be light. A sandwich, some crisps and a piece of fruit is a typical packed lunch, although many schools serve hot meals too.
+
+The main meal is in the evening, and even its name depends on where you live. In the south, it's usually dinner, but in the north many people call it tea, which can be confusing if you're expecting a cup of tea!
+
+Sunday lunch is still a tradition in lots of homes, with roast meat, crispy potatoes, Yorkshire puddings and plenty of gravy.
+
+And because Britain is so multicultural, we eat food from everywhere. In my street alone, you can find Indian, Turkish, Chinese and Polish food.`,
+    questions: [
+      { q: "What is Amira tired of hearing?", options: ["*That British food is boring", "That London is expensive", "That she eats too much"] },
+      { q: "How do many people eat breakfast on a school day?", options: ["*Quickly, standing up in the kitchen", "At a café", "In the car"] },
+      { q: "When do most families have a full English breakfast?", options: ["Every morning", "*At the weekend", "Only on holiday"] },
+      { q: "What is a typical packed lunch?", options: ["*A sandwich, crisps and fruit", "Soup and bread", "Pasta and salad"] },
+      { q: "What do many schools serve?", options: ["*Hot meals", "Only sandwiches", "Only breakfast"] },
+      { q: "What does the name of the evening meal depend on?", options: ["Your age", "*Where you live", "The time"] },
+      { q: "What do many people in the north call the evening meal?", options: ["Dinner", "Supper", "*Tea"] },
+      { q: "Why can that be confusing?", options: ["*You might expect a cup of tea", "Tea is in the morning", "Nobody drinks tea"] },
+      { q: "Which meal is still a tradition in lots of homes?", options: ["*Sunday lunch", "Friday breakfast", "Saturday dinner"] },
+      { q: "Why does Britain have food from everywhere?", options: ["*It's very multicultural", "It's an island", "British food is boring"] },
+      { q: "Which food does Amira NOT mention in her street?", options: ["Indian", "Polish", "*Mexican"] }
+    ],
+    finish: [
+      "Breakfast on a school day is quick, | usually cereal or toast, eaten standing up in the kitchen.",
+      "Lunch | tends to be light.",
+      "The main meal is in the evening, and even its name | depends on where you live.",
+      "Sunday lunch is still | a tradition in lots of homes",
+      "In my street alone, you can find | Indian, Turkish, Chinese and Polish food."
+    ]
+  },
+
+  /* ------------------------------------------------ BRITISH WEATHER */
+  {
+    id: "weather-a1",
+    title: "British Weather",
+    level: "A1",
+    topic: "Culture: Britain",
+    intro: "Hannah from Wales talks about the weather. It changes a lot!",
+    text: `Hello! I'm Hannah, and I live in Wales. In Britain, we talk about the weather all the time!
+
+The weather here changes a lot. In the morning, it's sunny. In the afternoon, it rains. Then it's windy!
+
+In summer, it's warm, but it isn't very hot. In winter, it's cold, but it doesn't often snow.
+
+Wales is a rainy place. I always have an umbrella in my bag.
+
+When it rains, I read books, or I watch films with my brother. When it's sunny, we go to the beach.
+
+What's the weather like in your country today?`,
+    questions: [
+      { q: "Where does Hannah live?", options: ["*In Wales", "In London", "In Scotland"] },
+      { q: "What do British people talk about all the time?", options: ["Food", "*The weather", "Football"] },
+      { q: "What is the weather like in the morning?", options: ["*Sunny", "Rainy", "Snowy"] },
+      { q: "What happens in the afternoon?", options: ["*It rains", "It snows", "It's very hot"] },
+      { q: "What is summer like?", options: ["*Warm, but not very hot", "Very hot", "Cold"] },
+      { q: "Does it often snow in winter?", options: ["Yes, it does", "*No, it doesn't", "It snows every day"] },
+      { q: "What is always in Hannah's bag?", options: ["*An umbrella", "A book", "A hat"] },
+      { q: "What does she do when it rains?", options: ["*She reads books or watches films", "She goes to the beach", "She plays football"] },
+      { q: "Who does she watch films with?", options: ["Her sister", "*Her brother", "Her mum"] },
+      { q: "Where do they go when it's sunny?", options: ["To the park", "*To the beach", "To the mountains"] }
+    ],
+    finish: [
+      "In Britain, we talk about the weather | all the time!",
+      "In the afternoon, | it rains.",
+      "In summer, it's warm, but | it isn't very hot.",
+      "I always have an umbrella | in my bag.",
+      "When it's sunny, | we go to the beach."
+    ]
+  },
+
+  {
+    id: "weather-a2",
+    title: "British Weather",
+    level: "A2",
+    topic: "Culture: Britain",
+    intro: "Why do British people always talk about the weather? Hannah explains.",
+    text: `Hello, I'm Hannah, and I live by the sea in Wales. If you want to start a conversation in Britain, talk about the weather. Everybody does it!
+
+That's because our weather changes so quickly. You can have sunshine, rain and strong wind in the same afternoon. My mum says you should always carry sunglasses and an umbrella.
+
+Britain doesn't usually have very hot summers or very cold winters. Snow is quite rare in many places, so when it does snow, schools sometimes close and everyone goes outside to build snowmen.
+
+It rains more in the west, where I live, than in the east. That's because the rain clouds come from the Atlantic Ocean.
+
+Some people say the weather is the worst thing about Britain. I don't agree. The rain makes everything green, and when the sun comes out, the beaches here are beautiful.`,
+    questions: [
+      { q: "Where does Hannah live?", options: ["*By the sea in Wales", "In a city in England", "In the mountains in Scotland"] },
+      { q: "What is a good way to start a conversation in Britain?", options: ["*Talk about the weather", "Talk about food", "Ask about school"] },
+      { q: "Why do British people talk about the weather?", options: ["*It changes so quickly", "It's always sunny", "It never rains"] },
+      { q: "What should you always carry, according to her mum?", options: ["*Sunglasses and an umbrella", "A coat and a hat", "A map"] },
+      { q: "What are British summers usually like?", options: ["Very hot", "*Not very hot", "Very cold"] },
+      { q: "What sometimes happens when it snows?", options: ["*Schools close", "Shops close", "Trains go faster"] },
+      { q: "Where does it rain more?", options: ["In the east", "*In the west", "In the south"] },
+      { q: "Where do the rain clouds come from?", options: ["*The Atlantic Ocean", "The mountains", "The cities"] },
+      { q: "Does Hannah think the weather is the worst thing about Britain?", options: ["Yes, she does", "*No, she doesn't", "She isn't sure"] },
+      { q: "What does the rain do?", options: ["*It makes everything green", "It makes the beaches dirty", "It makes people sad"] }
+    ],
+    finish: [
+      "You can have sunshine, rain and strong wind | in the same afternoon.",
+      "Britain doesn't usually have | very hot summers or very cold winters.",
+      "It rains more in the west, where I live, | than in the east.",
+      "That's because the rain clouds come | from the Atlantic Ocean.",
+      "The rain makes | everything green"
+    ]
+  },
+
+  {
+    id: "weather-b1",
+    title: "British Weather",
+    level: "B1",
+    topic: "Culture: Britain",
+    intro: "Hannah explains what the ocean has to do with British weather.",
+    text: `Hi, I'm Hannah. I live on the coast in Wales, and like most British people, I spend a ridiculous amount of time talking about the weather.
+
+There's a good reason for it, though. Britain is an island, and the weather is shaped by the Atlantic Ocean. Warm, wet air blows in from the west, which is why places like Wales and western Scotland get far more rain than the east of England. It also means the weather can change several times in a single day, so forecasts are never quite certain.
+
+The ocean has another effect. A warm current keeps our winters milder than in many places this far north. Snow does fall, especially in the hills, but in lots of towns a heavy snowfall is rare enough to close schools.
+
+Summers are usually mild rather than hot, although heatwaves have become more common in recent years.
+
+So when British people say, lovely day, isn't it? they aren't really talking about the weather. It's simply the easiest way to start a friendly conversation.`,
+    questions: [
+      { q: "What does Hannah spend a lot of time doing?", options: ["*Talking about the weather", "Swimming in the sea", "Reading forecasts"] },
+      { q: "What shapes Britain's weather?", options: ["*The Atlantic Ocean", "The mountains", "Big cities"] },
+      { q: "Where does the warm, wet air come from?", options: ["*The west", "The east", "The north"] },
+      { q: "Which places get far more rain?", options: ["*Wales and western Scotland", "The east of England", "London"] },
+      { q: "Why are forecasts never quite certain?", options: ["*The weather can change several times a day", "There aren't enough scientists", "It always rains"] },
+      { q: "What keeps British winters milder?", options: ["*A warm ocean current", "Big cities", "Wind from the east"] },
+      { q: "Where does snow fall especially?", options: ["By the sea", "*In the hills", "In London"] },
+      { q: "What can a heavy snowfall do in lots of towns?", options: ["*Close schools", "Stop all trains for a month", "Cause floods"] },
+      { q: "What has become more common in recent years?", options: ["Snow", "*Heatwaves", "Summer storms"] },
+      { q: "What are British summers usually like?", options: ["*Mild rather than hot", "Very hot", "Cold and wet"] },
+      { q: "Why do British people say \"lovely day, isn't it?\"", options: ["*To start a friendly conversation", "To give a weather forecast", "To complain"] }
+    ],
+    finish: [
+      "Britain is an island, and the weather | is shaped by the Atlantic Ocean.",
+      "It also means the weather can change several times in a single day, | so forecasts are never quite certain.",
+      "Snow does fall, | especially in the hills",
+      "Summers are usually mild rather than hot, | although heatwaves have become more common in recent years.",
+      "It's simply the easiest way | to start a friendly conversation."
+    ]
+  },
+
+  /* ------------------------------------------------ MAKING A FILM */
+  {
+    id: "making-a-film-a1",
+    title: "Making a Film",
+    level: "A1",
+    topic: "Media studies",
+    intro: "Sam and his friends make a short film. The star is his dog!",
+    text: `Hi, I'm Sam. For a school project, my friends and I made a short film. It was really fun!
+
+First, we had an idea. Our film is about a dog. The dog finds a lost phone in the park.
+
+Then we wrote the story. We drew pictures of every scene, too.
+
+We used my phone to film. My dog, Max, was the star! But he didn't listen to us. We filmed one scene ten times!
+
+After that, we put the scenes together on the computer. We added music.
+
+Our film is three minutes long. Our class watched it, and everybody laughed. I want to make another film!`,
+    questions: [
+      { q: "Why did Sam make a film?", options: ["*For a school project", "For his birthday", "For a competition"] },
+      { q: "Who made the film with Sam?", options: ["His family", "*His friends", "His teacher"] },
+      { q: "What is the film about?", options: ["A cat", "*A dog", "A phone shop"] },
+      { q: "What does the dog find?", options: ["A ball", "*A lost phone", "A bag"] },
+      { q: "What did they draw?", options: ["*Pictures of every scene", "A poster", "A map"] },
+      { q: "What did they use to film?", options: ["A big camera", "*Sam's phone", "A computer"] },
+      { q: "What is the dog's name?", options: ["Sam", "*Max", "Ben"] },
+      { q: "How many times did they film one scene?", options: ["Two", "Five", "*Ten"] },
+      { q: "What did they add on the computer?", options: ["*Music", "Photos", "Words"] },
+      { q: "How long is the film?", options: ["One minute", "*Three minutes", "Ten minutes"] }
+    ],
+    finish: [
+      "For a school project, my friends and I | made a short film.",
+      "The dog finds a lost phone | in the park.",
+      "My dog, Max, | was the star!",
+      "After that, we put the scenes together | on the computer.",
+      "Our class watched it, and | everybody laughed."
+    ]
+  },
+
+  {
+    id: "making-a-film-a2",
+    title: "Making a Film",
+    level: "A2",
+    topic: "Media studies",
+    intro: "Sam thought making a film would be easy. He was wrong!",
+    text: `Hi, I'm Sam. Last term, our media studies teacher asked us to make a short film in groups. I thought it would be easy. I was wrong!
+
+First, we needed an idea. We chose a comedy about a dog that steals things from people in the park. Then we wrote a script and drew a storyboard. A storyboard is like a comic, with a picture for every scene.
+
+We filmed everything on my phone. My dog, Max, played the main character, but he didn't understand that he was in a film. One scene took us almost an hour!
+
+Editing was the longest part. We cut the boring bits, added music and put the title at the start.
+
+When our class watched the film, everyone laughed at Max. Our teacher said the camera work was great. Next time, though, I think we'll choose an actor who listens to us!`,
+    questions: [
+      { q: "Who asked them to make a film?", options: ["*Their media studies teacher", "Sam's parents", "A friend"] },
+      { q: "What did Sam think at first?", options: ["*It would be easy", "It would be boring", "It would take a year"] },
+      { q: "What kind of film did they make?", options: ["A horror film", "*A comedy", "A film about nature"] },
+      { q: "What does the dog in the film do?", options: ["*It steals things from people", "It finds a lost child", "It wins a race"] },
+      { q: "What is a storyboard like?", options: ["*A comic, with a picture for every scene", "A list of actors", "A short video"] },
+      { q: "What did they film on?", options: ["A school camera", "*Sam's phone", "A laptop"] },
+      { q: "How long did one scene take?", options: ["Five minutes", "*Almost an hour", "Two days"] },
+      { q: "Which part took the longest?", options: ["Writing", "Filming", "*Editing"] },
+      { q: "What did the teacher say?", options: ["*The camera work was great", "The film was too long", "The music was too loud"] },
+      { q: "What will they do next time?", options: ["*Choose an actor who listens", "Make a horror film", "Work alone"] }
+    ],
+    finish: [
+      "Last term, our media studies teacher asked us | to make a short film in groups.",
+      "Then we wrote a script | and drew a storyboard.",
+      "We filmed everything | on my phone.",
+      "Editing was | the longest part.",
+      "When our class watched the film, | everyone laughed at Max."
+    ]
+  },
+
+  {
+    id: "making-a-film-b1",
+    title: "Making a Film",
+    level: "B1",
+    topic: "Media studies",
+    intro: "Sam explains how his group made a short film, step by step.",
+    text: `Hi, I'm Sam. In media studies this term, we had to make a short film in groups, and I learned that making films is a lot harder than watching them.
+
+Every film starts with an idea, and ours was a comedy about a dog who secretly steals people's sandwiches in the park. Once we had the idea, we wrote a short script and made a storyboard, which is a series of simple drawings showing what each shot will look like. It sounds like extra work, but it saved us hours later.
+
+We filmed on a phone. The trick is to keep it steady and to film each scene from a few different angles. My dog, Max, was the star, and he refused to follow the script, so we had to be patient.
+
+Then came editing. We cut out the boring parts, added music and sound effects, and checked that the story still made sense.
+
+The best moment was watching it with the class. Hearing people laugh at the right moments made all the hard work worth it.`,
+    questions: [
+      { q: "What did Sam learn?", options: ["*Making films is harder than watching them", "Films are easy to make", "Dogs are good actors"] },
+      { q: "What was their film about?", options: ["*A dog who secretly steals sandwiches", "A lost phone", "A school trip"] },
+      { q: "What is a storyboard?", options: ["*A series of simple drawings showing each shot", "A list of actors", "The music for the film"] },
+      { q: "Why was the storyboard useful?", options: ["*It saved them hours later", "The teacher wanted it", "It was fun to draw"] },
+      { q: "What did they film on?", options: ["*A phone", "A professional camera", "A tablet"] },
+      { q: "What is the trick when filming?", options: ["*Keep it steady and film from different angles", "Film everything only once", "Film only at night"] },
+      { q: "Why did they have to be patient?", options: ["*Max refused to follow the script", "The phone broke", "It rained"] },
+      { q: "What did they add when editing?", options: ["*Music and sound effects", "New actors", "Photos of the park"] },
+      { q: "What did they check during editing?", options: ["*That the story still made sense", "That the film was long enough", "That Max looked good"] },
+      { q: "What was the best moment for Sam?", options: ["*Watching the film with the class", "Filming with Max", "Writing the script"] },
+      { q: "What made the hard work worth it?", options: ["*Hearing people laugh at the right moments", "Getting a good mark", "Winning a prize"] }
+    ],
+    finish: [
+      "Every film starts with an idea, and ours was a comedy | about a dog who secretly steals people's sandwiches in the park.",
+      "It sounds like extra work, but | it saved us hours later.",
+      "The trick is to keep it steady and | to film each scene from a few different angles.",
+      "We cut out the boring parts, | added music and sound effects",
+      "Hearing people laugh at the right moments | made all the hard work worth it."
+    ]
   }
 
   /* ← To add a lesson, put a comma after the } above and paste a new block here. */
