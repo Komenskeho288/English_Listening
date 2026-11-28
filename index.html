@@ -66,6 +66,9 @@ a { color: var(--accent); }
 .label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
 .chip { border: 1px solid var(--line); background: var(--surface); padding: 6px 14px; border-radius: 999px; font-size: 0.9rem; }
 .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.filters .chip.small { padding: 4px 11px; font-size: 0.82rem; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.gtag { font-size: 0.75rem; border: 1px solid var(--line); color: var(--muted); padding: 1px 8px; border-radius: 999px; white-space: nowrap; }
 
 /* Library */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
@@ -78,6 +81,10 @@ a { color: var(--accent); }
 .card-link { color: inherit; text-decoration: none; }
 .num { display: inline-block; min-width: 1.6em; margin-right: 0.35em; color: var(--accent); font-variant-numeric: tabular-nums; }
 .card-link:hover { color: var(--accent); }
+.pic { margin: 16px 0 0; }
+.pic img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+.pic figcaption { font-size: 0.8rem; color: var(--muted); margin-top: 6px; }
+.pic.small img { max-width: 560px; }
 .lvls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: auto; }
 .lvl { font-family: var(--font-display); font-weight: 800; font-size: 0.95rem; text-decoration: none; border: 1px solid var(--line); background: var(--accent-soft); color: var(--accent); padding: 6px 14px; border-radius: 8px; }
 .lvl:hover { border-color: var(--accent); }
@@ -358,6 +365,13 @@ if (SITE_.name) { $("#brand").textContent = SITE_.name; document.title = SITE_.n
 $("#tagline").textContent = SITE_.tagline || "";
 const LESSONS_ = window.LESSONS || [];
 let levelFilter = getPref("level", "All");
+let grammarFilter = getPref("grammar", "All");
+/* Grammar tags are listed in teaching order; any other tag goes at the end. */
+const GRAMMAR_ORDER = ["Present Simple", "There is / There are", "Present Continuous", "Past Simple", "Past Continuous", "Present Perfect", "Past Perfect", "Used to", "Future", "Conditionals", "Modal Verbs", "Imperatives", "Prepositions", "Countability", "Comparatives & Superlatives", "Passive", "Relative Clauses", "Reported Speech"];
+const gRank = t => { const i = GRAMMAR_ORDER.indexOf(t); return i < 0 ? 99 : i; };
+const tagsOf = l => Array.isArray(l.grammar) ? l.grammar : (l.grammar ? [l.grammar] : []);
+const tagList = ls => [...new Set(ls.flatMap(tagsOf))].sort((a, b) => gRank(a) - gRank(b) || a.localeCompare(b));
+const tagHtml = ts => ts.length ? `<div class="tags" aria-label="Grammar">${ts.map(t => `<span class="gtag">${esc(t)}</span>`).join("")}</div>` : "";
 const LEVEL_ORDER = ["Pre-A1", "A1", "A2", "B1", "B2", "C1", "C2"];
 const levelRank = lv => { const i = LEVEL_ORDER.indexOf(lv); return i < 0 ? 99 : i; };
 const byLevel = (a, b) => levelRank(a.level) - levelRank(b.level) || String(a.level).localeCompare(String(b.level));
@@ -374,29 +388,38 @@ function renderLibrary() {
   const progress = loadProgress();
   const levels = ["All", ...[...new Set(LESSONS_.map(l => l.level).filter(Boolean))].sort((a, b) => levelRank(a) - levelRank(b))];
   if (!levels.includes(levelFilter)) levelFilter = "All";
-  const all = groups(), list = all.filter(g => levelFilter === "All" || g.some(l => l.level === levelFilter));
+  const grammars = ["All", ...tagList(LESSONS_)];
+  if (!grammars.includes(grammarFilter)) grammarFilter = "All";
+  const fits = l => (levelFilter === "All" || l.level === levelFilter) && (grammarFilter === "All" || tagsOf(l).includes(grammarFilter));
+  const all = groups(), list = all.filter(g => g.some(fits));
   app.innerHTML = `
     ${levels.length > 2 ? `<div class="filters" role="group" aria-label="Choose your level">
       <span class="label">My level</span>
       ${levels.map(lv => `<button class="chip" id="lv-${esc(lv)}" data-level="${esc(lv)}" aria-pressed="${lv === levelFilter}">${esc(lv)}</button>`).join("")}
     </div>` : ""}
+    ${grammars.length > 2 ? `<div class="filters" role="group" aria-label="Choose grammar">
+      <span class="label">Grammar</span>
+      ${grammars.map(t => `<button class="chip small" data-grammar="${esc(t)}" aria-pressed="${t === grammarFilter}">${esc(t)}</button>`).join("")}
+    </div>` : ""}
     <div class="grid">
       ${list.map(g => {
-        const shown = levelFilter === "All" ? g : g.filter(l => l.level === levelFilter);
+        const shown = g.filter(fits);
         const first = shown[0];
         return `<div class="card">
           <div class="meta"><span>${esc(first.topic || "")}</span></div>
           <h2><a class="card-link" href="#${esc(first.id)}"><span class="num">${all.indexOf(g) + 1}</span>${esc(first.title)}</a></h2>
           ${first.intro ? `<p>${esc(first.intro)}</p>` : ""}
+          ${tagHtml(tagList(shown))}
           <div class="lvls">${shown.map(l => {
             const p = progress[l.id] || {};
             const done = p.quiz || p.dictation;
             return `<a class="lvl" href="#${esc(l.id)}" title="${done ? "Done: " + esc([p.quiz && "quiz " + p.quiz, p.dictation && "dictation " + p.dictation].filter(Boolean).join(", ")) : ""}">${esc(l.level || "Start")}${done ? " ✓" : ""}</a>`;
           }).join("")}</div>
         </div>`;
-      }).join("") || `<p class="empty">No lessons at this level yet.</p>`}
+      }).join("") || `<p class="empty">No lessons match these choices yet.</p>`}
     </div>`;
-  app.querySelectorAll(".chip").forEach(b => b.onclick = () => { levelFilter = b.dataset.level; setPref("level", levelFilter); renderLibrary(); });
+  app.querySelectorAll(".chip[data-level]").forEach(b => b.onclick = () => { levelFilter = b.dataset.level; setPref("level", levelFilter); renderLibrary(); });
+  app.querySelectorAll(".chip[data-grammar]").forEach(b => b.onclick = () => { grammarFilter = b.dataset.grammar; setPref("grammar", grammarFilter); renderLibrary(); });
   window.scrollTo(0, 0);
 }
 
@@ -437,6 +460,7 @@ function renderLesson(L) {
     <div class="lesson-head">
       <div class="meta"><span class="level">${esc(L.level || "")}</span><span>${esc(L.topic || "")}</span><span>· about ${String(Math.max(0.5, mins)).replace(".5", "½")} min of listening</span></div>
       <h1><span class="num">${groups().findIndex(g => g.includes(L)) + 1}</span>${esc(L.title)}</h1>
+      ${tagHtml(tagList([L]))}
       ${(() => { const g = groups().find(g => g.includes(L)); return g && g.length > 1 ? `<div class="lvls" aria-label="Other levels"><span class="label">Level</span>${g.map(l => `<a class="lvl${l === L ? " on" : ""}" href="#${esc(l.id)}" ${l === L ? 'aria-current="page"' : ""}>${esc(l.level)}</a>`).join("")}</div>` : ""; })()}
     </div>
     <nav class="jump" aria-label="Lesson steps">${steps.map((s, i) => `<a href="#${esc(L.id)}" data-jump="${s[0]}">${i + 1}. ${s[1]}</a>`).join("")}</nav>
@@ -475,11 +499,13 @@ function renderLesson(L) {
           <div class="bar" aria-hidden="true"><i id="bar"></i></div>
           <p class="status" id="status" aria-live="polite"></p>
         </div>` : `<p class="warn">This browser can't play the audio. Please open this page in Chrome, Edge or Safari.</p>`}
+        ${L.image ? `<figure class="pic"><a href="${esc(L.image)}" target="_blank" rel="noopener"><img src="${esc(L.image)}" alt="${esc(L.imageAlt || "")}" loading="lazy"></a><figcaption>${esc(L.imageCaption || "Tap the picture to make it bigger.")}</figcaption></figure>` : ""}
       </section>
 
       ${D.questions.length ? `
       <section class="step" id="s-quiz" aria-labelledby="h-quiz">
         ${stepHead(num("quiz"), "quiz", "Quiz")}
+        ${L.image ? `<figure class="pic small"><img src="${esc(L.image)}" alt="${esc(L.imageAlt || "")}" loading="lazy"></figure>` : ""}
         <p class="hint">Choose the right answer. If you're wrong, try again. Only your first tries count for the score.</p>
         <div id="quiz">${D.questions.map((q, qi) => `
           <fieldset class="q" data-q="${qi}"><legend>${qi + 1}. ${esc(q.q)}</legend>

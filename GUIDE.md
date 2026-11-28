@@ -28,7 +28,7 @@ The website belongs to whichever GitHub account holds it. To make it the school'
    This special name makes the website appear at that address.
 3. Choose **Public**. Click **Create repository**.
 4. On the next page, click the link **uploading an existing file**.
-5. Unzip the zip file first. Then drag **index.html**, **lessons.js** and the whole **audio** folder from your computer into the box. (Dragging the folder keeps the recordings inside an `audio` folder, which the website needs.)
+5. Unzip the zip file first. Then drag **index.html**, **lessons.js**, the whole **audio** folder and the whole **images** folder from your computer into the box. (Dragging the folders keeps the recordings inside `audio` and the town map inside `images`, which the website needs.)
 6. Scroll down and click the green **Commit changes** button. ("Commit" just means "save".)
 7. Wait 1 to 2 minutes, then open `https://yourschool-english.github.io/` in your browser. Your website is live.
 
@@ -53,7 +53,7 @@ If the page doesn't appear: open the repository, click **Settings** → **Pages*
 
 Every lesson has these steps for students: **Listen**, **Quiz**, **Finish the sentence** and **Full dictation**. At the end there is a **transcript**, hidden until students open it to check their work. You only write the parts below. The full dictation and the transcript are made from your text automatically.
 
-**One talk at several levels:** give each version exactly the same `title` and a different `level`. The website shows them on one card with A1, A2 and B1 buttons, always in that order.
+**One talk at several levels:** give each version exactly the same `title` and a different `level` (A1, A2, B1 or B2). The website shows them on one card with level buttons, always in that order.
 
 ```js
 {
@@ -61,10 +61,11 @@ Every lesson has these steps for students: **Listen**, **Quiz**, **Finish the se
   title: "My Summer Holiday",     // same title for the A1, A2 and B1 versions
   level: "A1",
   topic: "Travel",
+  grammar: ["Past Simple", "Comparatives & Superlatives"],   // the grammar tags shown on the card and used by the Grammar filter
   intro: "Eva tells us about her best holiday.",   // one line on the lesson card
   text: `First paragraph here.
 
-Second paragraph here.`,          // the talk. 180-200 words = about 1.5 minutes. Empty line = new paragraph.
+Second paragraph here.`,          // the talk. Empty line = new paragraph. See the lengths below.
   questions: [
     { q: "Where did she go?", options: ["*To Spain", "To Italy", "To France"] }
   ],                              // the quiz: put * in front of the correct answer
@@ -74,6 +75,30 @@ Second paragraph here.`,          // the talk. 180-200 words = about 1.5 minutes
                                   // and type the rest.
 },
 ```
+
+### Lengths that work well
+
+| Level | Words in the talk | Listening time | Quiz questions | Finish-the-sentence items |
+|---|---|---|---|---|
+| A1 | 90 to 140 | under 1 minute | 10 | 5 |
+| A2 | 140 to 190 | about 1 minute | 10 to 12 | 5 |
+| B1 | 220 to 240 | up to 1.5 minutes | 10 to 13 | 5 |
+| B2 | 400 to 500 | about 2.5 to 3 minutes | 12 | 6 |
+
+### Grammar tags
+
+Use these names exactly, so the Grammar filter groups lessons correctly: Present Simple, There is / There are, Present Continuous, Past Simple, Past Continuous, Present Perfect, Past Perfect, Used to, Future, Conditionals, Modal Verbs, Imperatives, Prepositions, Countability, Comparatives & Superlatives, Passive, Relative Clauses, Reported Speech. A new name also works; it simply appears at the end of the filter list. Leave out the `grammar` line and the lesson has no tags.
+
+### Adding a picture (optional)
+
+Put the picture in the `images` folder (in GitHub: open the folder, then **Add file → Upload files**). Then add two lines to the lesson, under `intro`:
+
+```js
+  image: "images/town-map.svg",
+  imageAlt: "A map of Millbrook with streets and buildings",   // describes the picture for screen readers
+```
+
+The picture appears in the Listen and Quiz steps, and students can tap it to open it full size. Getting Around Town uses this for its map.
 
 ### Small rules that prevent problems
 
