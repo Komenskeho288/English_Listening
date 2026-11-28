@@ -170,6 +170,28 @@ textarea.full { width: 100%; min-height: 220px; border: 1px solid var(--line); b
 
 footer { margin-top: 40px; color: var(--muted); font-size: 0.8rem; }
 
+/* Topics A to Z: a sticky list on the left on wide screens, a fold-out menu above the page on phones. */
+.shell { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 32px; }
+.shell .wrap { margin: 0; width: 100%; }
+.toc-side { position: sticky; top: 0; align-self: start; max-height: 100vh; overflow-y: auto; padding-block: 28px 24px; }
+.toc summary { font-family: var(--font-display); font-weight: 800; font-size: 1.05rem; list-style: none; cursor: pointer; padding: 8px 0; }
+.toc summary::-webkit-details-marker { display: none; }
+.toc summary::after { content: " ▾"; color: var(--muted); }
+.toc[open] summary::after { content: " ▴"; }
+.toc ol { list-style: none; margin: 4px 0 0; padding: 0; font-size: 0.9rem; }
+.toc a { display: flex; gap: 6px; padding: 5px 8px; border-radius: 6px; color: var(--ink); text-decoration: none; line-height: 1.3; }
+.toc a:hover { background: var(--accent-soft); }
+.toc a[aria-current="page"] { background: var(--accent); color: var(--surface); }
+.toc a[aria-current="page"] .tnum { color: inherit; }
+.tnum { min-width: 1.7em; color: var(--accent); font-variant-numeric: tabular-nums; font-weight: 600; }
+@media (min-width: 1000px) { .toc summary { pointer-events: none; } .toc summary::after, .toc[open] summary::after { content: ""; } }
+@media (max-width: 999px) {
+  .shell { display: block; }
+  .toc-side { position: static; max-height: none; overflow: visible; padding: 12px 0 0; }
+  .toc { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 14px; }
+  .toc ol { max-height: 60vh; overflow-y: auto; padding-bottom: 8px; }
+}
+
 @media (max-width: 520px) {
   .step { padding: 16px; }
   .dinput { flex-direction: column; }
@@ -178,6 +200,8 @@ footer { margin-top: 40px; color: var(--muted); font-size: 0.8rem; }
 </style>
 </head>
 <body>
+<div class="shell">
+<aside class="toc-side"><details class="toc" id="toc"><summary>Topics A–Z</summary><ol id="toc-list"></ol></details></aside>
 <div class="wrap">
   <header class="site-head">
     <h1 class="brand" id="brand">Listen · Read · Write</h1>
@@ -185,6 +209,7 @@ footer { margin-top: 40px; color: var(--muted); font-size: 0.8rem; }
   </header>
   <main id="app"></main>
   <footer>The audio uses your device's built-in English voice. If you hear nothing, check your volume, or try Chrome, Edge or Safari.</footer>
+</div>
 </div>
 
 <!-- Lessons live in lessons.js. Edit that file to add or change lessons. -->
@@ -418,7 +443,7 @@ function renderLibrary() {
         </div>`;
       }).join("") || `<p class="empty">No lessons match these choices yet.</p>`}
     </div>`;
-  app.querySelectorAll(".chip[data-level]").forEach(b => b.onclick = () => { levelFilter = b.dataset.level; setPref("level", levelFilter); renderLibrary(); });
+  app.querySelectorAll(".chip[data-level]").forEach(b => b.onclick = () => { levelFilter = b.dataset.level; setPref("level", levelFilter); renderLibrary(); renderToc(); });
   app.querySelectorAll(".chip[data-grammar]").forEach(b => b.onclick = () => { grammarFilter = b.dataset.grammar; setPref("grammar", grammarFilter); renderLibrary(); });
   window.scrollTo(0, 0);
 }
@@ -719,10 +744,28 @@ function renderLesson(L) {
   window.scrollTo(0, 0);
 }
 
+/* The A to Z list links each topic at the level the student is using now. */
+const wideToc = window.matchMedia("(min-width: 1000px)");
+function renderToc(current) {
+  const list = document.getElementById("toc-list"), box = document.getElementById("toc");
+  if (!list) return;
+  const want = current ? current.level : levelFilter;
+  list.innerHTML = groups().map((g, i) => {
+    const L = g.find(l => l.level === want) || g[0];
+    const here = current && g.includes(current);
+    return `<li><a href="#${esc(L.id)}"${here ? ' aria-current="page"' : ""}><span class="tnum">${i + 1}</span><span>${esc(L.title)}</span></a></li>`;
+  }).join("");
+  if (wideToc.matches) box.open = true;
+  list.querySelectorAll("a").forEach(a => a.addEventListener("click", () => { if (!wideToc.matches) box.open = false; }));
+  const cur = list.querySelector('[aria-current="page"]');
+  if (cur && wideToc.matches) cur.scrollIntoView({ block: "nearest" });
+}
+(wideToc.addEventListener ? wideToc.addEventListener("change", e => { document.getElementById("toc").open = e.matches; }) : 0);
 function renderRoute() {
   const id = decodeURIComponent(location.hash.slice(1));
   const L = LESSONS_.find(l => l.id === id);
   L ? renderLesson(L) : renderLibrary();
+  renderToc(L);
 }
 window.addEventListener("hashchange", renderRoute);
 renderRoute();
