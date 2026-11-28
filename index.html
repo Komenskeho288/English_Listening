@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Listen Read Spell</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Lexend:wght@300;400;500;600&display=swap">
+<style>
+/* Layout: a cool "exercise book" page; library grid of lesson cards, then one lesson as five numbered steps. */
+:root {
+  --bg: #f3f6fb;
+  --surface: #ffffff;
+  --ink: #15203a;
+  --muted: #56627c;
+  --line: #dbe2ee;
+  --accent: #2346c4;
+  --accent-soft: #e4eafc;
+  --good: #1d7f47;
+  --good-soft: #def3e6;
+  --bad: #b8332b;
+  --bad-soft: #fbe3e1;
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Lexend", "Segoe UI", system-ui, sans-serif;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1321; --surface: #171f33; --ink: #e7ecf6; --muted: #9ba7c0; --line: #2a3552;
+    --accent: #93abff; --accent-soft: #1f2b4f;
+    --good: #5fd08e; --good-soft: #143524; --bad: #ff867c; --bad-soft: #3d1a18;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1321; --surface: #171f33; --ink: #e7ecf6; --muted: #9ba7c0; --line: #2a3552;
+  --accent: #93abff; --accent-soft: #1f2b4f;
+  --good: #5fd08e; --good-soft: #143524; --bad: #ff867c; --bad-soft: #3d1a18;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+[hidden] { display: none !important; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 920px; margin: 0 auto; padding-block: 28px 64px; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; line-height: 1.15; margin: 0; }
+button, select, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; opacity: 0.55; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+a { color: var(--accent); }
+
+/* Header */
+.site-head { margin-bottom: 28px; }
+.brand { font-size: clamp(2rem, 6vw, 3rem); font-weight: 800; letter-spacing: -0.02em; }
+.tagline { color: var(--muted); margin: 6px 0 0; max-width: 56ch; }
+
+/* Filters */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; align-items: center; }
+.label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.chip { border: 1px solid var(--line); background: var(--surface); padding: 6px 14px; border-radius: 999px; font-size: 0.9rem; }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+
+/* Library */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.card { display: flex; flex-direction: column; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; text-decoration: none; color: inherit; transition: border-color .15s, transform .15s; }
+.card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.card h2 { font-size: 1.3rem; }
+.card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.8rem; color: var(--muted); }
+.level { font-family: var(--font-display); font-weight: 800; font-size: 0.85rem; background: var(--accent-soft); color: var(--accent); padding: 2px 9px; border-radius: 6px; letter-spacing: 0.02em; }
+.progress { margin-top: auto; font-size: 0.8rem; color: var(--good); font-weight: 500; min-height: 1.2em; }
+.empty { color: var(--muted); }
+
+/* Lesson */
+.back { display: inline-flex; gap: 6px; align-items: center; background: none; border: 0; padding: 4px 0; color: var(--accent); font-weight: 500; margin-bottom: 14px; }
+.lesson-head { margin-bottom: 16px; display: grid; gap: 10px; }
+.lesson-head h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); font-weight: 800; letter-spacing: -0.01em; }
+.jump { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+.jump a { font-size: 0.82rem; text-decoration: none; border: 1px solid var(--line); background: var(--surface); padding: 4px 10px; border-radius: 999px; color: var(--ink); }
+.jump a:hover { border-color: var(--accent); }
+.steps { display: grid; gap: 18px; }
+.step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; min-width: 0; scroll-margin-top: 12px; }
+.step-title { display: flex; align-items: baseline; gap: 12px; margin-bottom: 6px; }
+.step-num { font-family: var(--font-display); font-weight: 800; font-size: 1.6rem; color: var(--accent); line-height: 1; }
+.step-title h2 { font-size: 1.35rem; }
+.hint { color: var(--muted); font-size: 0.92rem; margin: 0 0 16px; max-width: 65ch; }
+
+/* Player */
+.player { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.btn { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--surface); padding: 9px 16px; border-radius: 8px; font-weight: 500; font-size: 0.95rem; text-decoration: none; color: var(--ink); }
+.btn:hover:not(:disabled) { border-color: var(--accent); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.btn.big { padding: 12px 22px; font-size: 1.05rem; }
+.btn svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
+.field { display: flex; align-items: center; gap: 6px; font-size: 0.85rem; color: var(--muted); }
+.field select { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 7px 8px; }
+.bar { width: 100%; height: 8px; background: var(--accent-soft); border-radius: 99px; overflow: hidden; }
+.bar i { display: block; height: 100%; width: 0; background: var(--accent); border-radius: 99px; transition: width .3s; }
+.status { font-size: 0.85rem; color: var(--muted); margin: 0; min-height: 1.4em; font-variant-numeric: tabular-nums; }
+.player .status { width: 100%; }
+.warn { background: var(--bad-soft); color: var(--bad); padding: 10px 14px; border-radius: 8px; font-size: 0.9rem; }
+
+/* Questions */
+.q { margin: 0 0 18px; border: 0; padding: 0; min-width: 0; }
+.q legend { font-weight: 500; margin-bottom: 8px; padding: 0; }
+.opts { display: grid; gap: 8px; }
+.opt { text-align: left; border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 9px 14px; }
+.opt:hover:not(:disabled) { border-color: var(--accent); }
+.opt.right { background: var(--good-soft); border-color: var(--good); color: var(--good); font-weight: 500; opacity: 1; }
+.opt.wrong { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); text-decoration: line-through; opacity: 1; }
+.score { font-family: var(--font-display); font-weight: 600; font-size: 1.1rem; margin: 6px 0 0; min-height: 1.4em; }
+
+/* Typing exercises */
+.dict { display: grid; gap: 12px; }
+.ditem { display: grid; grid-template-columns: auto 1fr; gap: 10px 12px; align-items: center; padding: 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); min-width: 0; }
+.ditem.ok { border-color: var(--good); background: var(--good-soft); }
+.say { width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--accent); color: var(--surface); display: grid; place-items: center; flex: none; }
+.say svg { width: 20px; height: 20px; fill: currentColor; }
+.dbody { display: grid; gap: 6px; min-width: 0; }
+.prompt { font-weight: 500; }
+.prompt span { color: var(--muted); letter-spacing: 0.1em; }
+.dinput { display: flex; gap: 8px; min-width: 0; }
+.dinput input { flex: 1; min-width: 0; border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 9px 12px; font-size: 1rem; }
+.dinput input:disabled { color: var(--good); font-weight: 500; }
+.plays { font-size: 0.75rem; color: var(--muted); min-height: 1em; }
+.feedback { grid-column: 1 / -1; font-size: 0.95rem; min-width: 0; overflow-wrap: anywhere; }
+.feedback:empty { display: none; }
+.feedback .row { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.small { font-size: 0.8rem; color: var(--muted); }
+.d-ok { color: var(--good); }
+.d-bad { color: var(--bad); background: var(--bad-soft); border-radius: 3px; padding: 0 2px; font-weight: 600; }
+.d-miss { color: var(--bad); text-decoration: underline wavy; }
+.d-gap { color: var(--bad); font-weight: 600; }
+.linkish { background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; font-size: 0.85rem; }
+
+/* Full dictation */
+.dictbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+textarea.full { width: 100%; min-height: 220px; border: 1px solid var(--line); background: var(--bg); border-radius: 8px; padding: 12px 14px; font-size: 1.05rem; line-height: 1.7; resize: vertical; }
+.result { margin-top: 14px; display: grid; gap: 12px; }
+.result .box { border: 1px solid var(--line); border-radius: 8px; padding: 14px; line-height: 1.9; font-size: 1.02rem; max-height: 420px; overflow: auto; overflow-wrap: anywhere; }
+.big-score { font-family: var(--font-display); font-weight: 800; font-size: 2rem; color: var(--accent); }
+
+/* Transcript */
+.transcript { margin-top: 14px; font-size: 1.08rem; line-height: 1.85; max-width: 65ch; }
+.transcript p { margin: 0 0 1em; }
+.sent { border-radius: 4px; cursor: pointer; transition: background .2s; }
+.sent:hover { background: var(--accent-soft); }
+.sent.now { background: var(--accent-soft); color: var(--accent); }
+
+footer { margin-top: 40px; color: var(--muted); font-size: 0.8rem; }
+
+@media (max-width: 520px) {
+  .step { padding: 16px; }
+  .dinput { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-head">
+    <h1 class="brand" id="brand">Listen · Read · Spell</h1>
+    <p class="tagline" id="tagline"></p>
+  </header>
+  <main id="app"></main>
+  <footer>The audio uses your device's built-in English voice. If you hear nothing, check your volume, or try Chrome, Edge or Safari.</footer>
+</div>
+
+<!-- Lessons live in lessons.js. Edit that file to add or change lessons. -->
+<script src="lessons.js"></script>
+<script>
+/* You don't need to change anything in this file. Lessons are in lessons.js. */
+
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const ICON = {
+  play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
+  pause: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>',
+  restart: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V1L7 6l5 5V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/></svg>',
+  prev: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>',
+  next: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg>',
+  speak: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>'
+};
+
+/* ---------- saved progress (only on this device) ---------- */
+const STORE_KEY = "lrs-progress-v2";
+function loadProgress() { try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch (e) { return {}; } }
+function saveProgress(id, part, value) {
+  try { const p = loadProgress(); p[id] = Object.assign(p[id] || {}, { [part]: value }); localStorage.setItem(STORE_KEY, JSON.stringify(p)); } catch (e) {}
+}
+function getPref(k, d) { try { return localStorage.getItem("lrs-" + k) || d; } catch (e) { return d; } }
+function setPref(k, v) { try { localStorage.setItem("lrs-" + k, v); } catch (e) {} }
+
+/* ---------- speech ---------- */
+const synth = window.speechSynthesis;
+const canSpeak = !!(synth && window.SpeechSynthesisUtterance);
+let voices = [];
+function refreshVoices() { if (canSpeak) voices = synth.getVoices().filter(v => /^en([-_]|$)/i.test(v.lang)); }
+if (canSpeak) { refreshVoices(); if (synth.addEventListener) synth.addEventListener("voiceschanged", refreshVoices); }
+function pickVoice() {
+  const accent = getPref("accent", "en-GB").toLowerCase();
+  const want = voices.filter(v => v.lang.replace("_", "-").toLowerCase().startsWith(accent));
+  const pool = want.length ? want : voices;
+  return pool.find(v => /natural|neural|google|samantha|daniel|serena/i.test(v.name)) || pool[0] || null;
+}
+let speakGen = 0;
+const rateNow = () => parseFloat(getPref("rate", "0.9"));
+function speak(text, { rate, onend } = {}) {
+  if (!canSpeak) return;
+  const gen = ++speakGen;
+  synth.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  const v = pickVoice();
+  if (v) { u.voice = v; u.lang = v.lang; } else { u.lang = getPref("accent", "en-GB"); }
+  u.rate = rate || rateNow();
+  u.onend = () => { if (gen === speakGen && onend) onend(); };
+  u.onerror = () => { if (gen === speakGen && onend) onend(true); };
+  synth.speak(u);
+}
+function stopSpeaking() { speakGen++; if (canSpeak) synth.cancel(); }
+
+/* ---------- reading the lesson data ---------- */
+function splitSentences(par) {
+  const m = par.match(/[^.!?]+[.!?]+["'”’)]*\s*|[^.!?]+$/g);
+  return (m || [par]).map(s => s.trim()).filter(Boolean);
+}
+function parseLesson(L) {
+  const paras = String(L.text || "").trim().split(/\n\s*\n/).map(p => p.replace(/\s+/g, " ").trim()).filter(Boolean);
+  const sentences = paras.flatMap(splitSentences);
+  const questions = (L.questions || []).map(q => {
+    let correct = -1;
+    const options = (q.options || []).map((o, i) => { const s = String(o).trim(); if (s.startsWith("*")) { correct = i; return s.slice(1).trim(); } return s; });
+    return { q: q.q, options, correct };
+  });
+  const finish = (L.finish || []).map(f => {
+    const s = String(f); const k = s.indexOf("|");
+    return k < 0 ? null : { start: s.slice(0, k).trim(), end: s.slice(k + 1).trim(), full: s.replace("|", " ").replace(/\s+/g, " ").trim() };
+  }).filter(Boolean);
+  return { paras, sentences, fullText: paras.join("\n\n"), questions, finish, excerpts: (L.excerpts || []).map(String) };
+}
+const norm = s => String(s).toLowerCase().replace(/[‘’`´]/g, "'").replace(/[^a-z0-9'\s-]/g, " ").replace(/(^|\s)-+|-+(\s|$)/g, " ").replace(/\s+/g, " ").trim();
+const words = s => norm(s).split(" ").filter(Boolean);
+
+/* Compare a student's answer with the right one, word by word (or letter by letter for one word). */
+function lcs(a, b) {
+  const n = a.length, m = b.length, dp = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+  const pairs = []; let i = 0, j = 0;
+  while (i < n && j < m) { if (a[i] === b[j]) { pairs.push([i, j]); i++; j++; } else if (dp[i + 1][j] >= dp[i][j + 1]) i++; else j++; }
+  return pairs;
+}
+function markDiff(answer, typed) {
+  const single = !/\s/.test(answer.trim());
+  const A = single ? [...norm(answer)] : words(answer);
+  const T = single ? [...norm(typed)] : words(typed);
+  const matched = lcs(T, A);
+  const pairs = matched.concat([[T.length, A.length]]);
+  const sep = single ? "" : " ", gap = single ? "_" : "___";
+  const yours = [], right = [];
+  let i = 0, j = 0;
+  for (const [pi, pj] of pairs) {
+    for (; i < pi; i++) yours.push(`<span class="d-bad">${esc(T[i])}</span>`);
+    for (; j < pj; j++) { yours.push(`<span class="d-gap">${gap}</span>`); right.push(`<span class="d-miss">${esc(A[j])}</span>`); }
+    if (pi < T.length) { yours.push(`<span class="d-ok">${esc(T[pi])}</span>`); right.push(`<span class="d-ok">${esc(A[pj])}</span>`); i = pi + 1; j = pj + 1; }
+  }
+  return { yours: yours.join(sep), right: right.join(sep), correct: matched.length, total: A.length, extra: T.length - matched.length };
+}
+
+/* ---------- views ---------- */
+const app = $("#app");
+const SITE_ = window.SITE || {};
+if (SITE_.name) { $("#brand").textContent = SITE_.name; document.title = SITE_.name.replace(/·/g, "").replace(/\s+/g, " ").trim(); }
+$("#tagline").textContent = SITE_.tagline || "";
+const LESSONS_ = window.LESSONS || [];
+let levelFilter = getPref("level", "All");
+
+function renderLibrary() {
+  stopSpeaking();
+  const progress = loadProgress();
+  const levels = ["All", ...[...new Set(LESSONS_.map(l => l.level).filter(Boolean))].sort()];
+  if (!levels.includes(levelFilter)) levelFilter = "All";
+  const list = LESSONS_.filter(l => levelFilter === "All" || l.level === levelFilter);
+  app.innerHTML = `
+    ${levels.length > 2 ? `<div class="filters" role="group" aria-label="Filter by level">
+      <span class="label">Level</span>
+      ${levels.map(lv => `<button class="chip" id="lv-${esc(lv)}" data-level="${esc(lv)}" aria-pressed="${lv === levelFilter}">${esc(lv)}</button>`).join("")}
+    </div>` : ""}
+    <div class="grid">
+      ${list.map(l => {
+        const p = progress[l.id] || {};
+        const done = [p.quiz && "Quiz " + p.quiz, p.dictation && "Dictation " + p.dictation].filter(Boolean).join(" · ");
+        return `<a class="card" href="#${esc(l.id)}">
+          <div class="meta"><span class="level">${esc(l.level || "")}</span><span>${esc(l.topic || "")}</span></div>
+          <h2>${esc(l.title)}</h2>
+          ${l.intro ? `<p>${esc(l.intro)}</p>` : ""}
+          <div class="progress">${done ? "✓ " + esc(done) : ""}</div>
+        </a>`;
+      }).join("") || `<p class="empty">No lessons at this level yet.</p>`}
+    </div>`;
+  app.querySelectorAll(".chip").forEach(b => b.onclick = () => { levelFilter = b.dataset.level; setPref("level", levelFilter); renderLibrary(); });
+  window.scrollTo(0, 0);
+}
+
+function stepHead(n, id, title) { return `<div class="step-title"><span class="step-num">${n}</span><h2 id="h-${id}">${title}</h2></div>`; }
+
+function renderLesson(L) {
+  stopSpeaking();
+  const D = parseLesson(L);
+  const rate = getPref("rate", "0.9"), accent = getPref("accent", "en-GB");
+  const steps = [["listen", "Listen"]];
+  if (D.questions.length) steps.push(["quiz", "Quiz"]);
+  if (D.finish.length) steps.push(["finish", "Finish the sentence"]);
+  if (D.excerpts.length) steps.push(["excerpts", "Short dictation"]);
+  if (L.fullDictation !== false && D.sentences.length) steps.push(["full", "Full dictation"]);
+  if (D.sentences.length) steps.push(["transcript", "Transcript"]);
+  const num = id => steps.findIndex(s => s[0] === id) + 1;
+  const mins = Math.round(words(D.fullText).length / 130 * 2) / 2;
+
+  app.innerHTML = `
+    <button class="back" id="back">← All lessons</button>
+    <div class="lesson-head">
+      <div class="meta"><span class="level">${esc(L.level || "")}</span><span>${esc(L.topic || "")}</span><span>· about ${String(Math.max(0.5, mins)).replace(".5", "½")} min of listening</span></div>
+      <h1>${esc(L.title)}</h1>
+    </div>
+    <nav class="jump" aria-label="Lesson steps">${steps.map((s, i) => `<a href="#${esc(L.id)}" data-jump="${s[0]}">${i + 1}. ${s[1]}</a>`).join("")}</nav>
+    <div class="steps">
+      <section class="step" id="s-listen" aria-labelledby="h-listen">
+        ${stepHead(1, "listen", "Listen")}
+        <p class="hint">Listen to the whole talk. You can listen as many times as you like. ${D.questions.length ? "Then do the quiz." : ""}</p>
+        ${canSpeak ? `
+        <div class="player">
+          <button class="btn primary big" id="play">${ICON.play}<span>Play</span></button>
+          <button class="btn" id="restart">${ICON.restart}<span>Start again</span></button>
+          <label class="field" for="rate">Speed
+            <select id="rate">
+              <option value="0.7" ${rate === "0.7" ? "selected" : ""}>Slow</option>
+              <option value="0.9" ${rate === "0.9" ? "selected" : ""}>Normal</option>
+              <option value="1.05" ${rate === "1.05" ? "selected" : ""}>Fast</option>
+            </select>
+          </label>
+          <label class="field" for="accent">Voice
+            <select id="accent">
+              <option value="en-GB" ${accent === "en-GB" ? "selected" : ""}>British</option>
+              <option value="en-US" ${accent === "en-US" ? "selected" : ""}>American</option>
+            </select>
+          </label>
+          <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+          <p class="status" id="status" aria-live="polite"></p>
+        </div>` : `<p class="warn">This browser can't play the audio. Please open this page in Chrome, Edge or Safari.</p>`}
+      </section>
+
+      ${D.questions.length ? `
+      <section class="step" id="s-quiz" aria-labelledby="h-quiz">
+        ${stepHead(num("quiz"), "quiz", "Quiz")}
+        <p class="hint">Choose the right answer. If you're wrong, try again. Only your first tries count for the score.</p>
+        <div id="quiz">${D.questions.map((q, qi) => `
+          <fieldset class="q" data-q="${qi}"><legend>${qi + 1}. ${esc(q.q)}</legend>
+            <div class="opts">${q.options.map((o, oi) => `<button class="opt" data-o="${oi}">${esc(o)}</button>`).join("")}</div>
+          </fieldset>`).join("")}</div>
+        <p class="score" id="qscore" aria-live="polite"></p>
+      </section>` : ""}
+
+      ${D.finish.length ? `
+      <section class="step" id="s-finish" aria-labelledby="h-finish">
+        ${stepHead(num("finish"), "finish", "Finish the sentence")}
+        <p class="hint">These sentences are from the talk. Type how each one ends. Stuck? Press the speaker to hear the whole sentence.</p>
+        <div class="dict">${D.finish.map((f, i) => `
+          <div class="ditem" data-kind="finish" data-i="${i}">
+            <button class="say" aria-label="Listen to sentence ${i + 1}">${ICON.speak}</button>
+            <div class="dbody">
+              <div class="prompt">${esc(f.start)} <span>…</span></div>
+              <div class="dinput">
+                <input id="fin-${esc(L.id)}-${i}" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Finish sentence ${i + 1}" placeholder="Type the end of the sentence">
+                <button class="btn" data-check>Check</button>
+              </div>
+            </div>
+            <div class="feedback" aria-live="polite"></div>
+          </div>`).join("")}</div>
+        <p class="score" id="fscore" aria-live="polite"></p>
+      </section>` : ""}
+
+      ${D.excerpts.length ? `
+      <section class="step" id="s-excerpts" aria-labelledby="h-excerpts">
+        ${stepHead(num("excerpts"), "excerpts", "Short dictation")}
+        <p class="hint">Press the speaker and type exactly what you hear. You can play each part as many times as you need.</p>
+        <div class="dict">${D.excerpts.map((s, i) => `
+          <div class="ditem" data-kind="excerpt" data-i="${i}">
+            <button class="say" aria-label="Listen to part ${i + 1}">${ICON.speak}</button>
+            <div class="dbody">
+              <div class="dinput">
+                <input id="ex-${esc(L.id)}-${i}" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Type part ${i + 1}" placeholder="Type what you hear">
+                <button class="btn" data-check>Check</button>
+              </div>
+              <span class="plays" aria-live="polite"></span>
+            </div>
+            <div class="feedback" aria-live="polite"></div>
+          </div>`).join("")}</div>
+        <p class="score" id="escore" aria-live="polite"></p>
+      </section>` : ""}
+
+      ${steps.some(s => s[0] === "full") ? `
+      <section class="step" id="s-full" aria-labelledby="h-full">
+        ${stepHead(num("full"), "full", "Full dictation")}
+        <p class="hint">Write the whole talk. Play one sentence, type it, then go to the next one. Repeat a sentence as often as you need. Capital letters and punctuation don't count.</p>
+        ${canSpeak ? `<div class="dictbar">
+          <button class="btn" id="fd-prev" aria-label="Previous sentence">${ICON.prev}</button>
+          <button class="btn primary" id="fd-play">${ICON.play}<span>Play sentence</span></button>
+          <button class="btn" id="fd-next">${ICON.next}<span>Next sentence</span></button>
+          <span class="status" id="fd-status"></span>
+        </div>` : ""}
+        <textarea class="full" id="full-${esc(L.id)}" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Type the whole talk here" placeholder="Start typing here…"></textarea>
+        <div class="dictbar" style="margin-top:12px"><button class="btn primary" id="fd-check">Check my dictation</button></div>
+        <div class="result" id="fd-result" aria-live="polite"></div>
+      </section>` : ""}
+
+      ${D.sentences.length ? `
+      <section class="step" id="s-transcript" aria-labelledby="h-transcript">
+        ${stepHead(num("transcript"), "transcript", "Check with the transcript")}
+        <p class="hint">Finished? Open the transcript to check your work. Tap any sentence to hear it again.</p>
+        <button class="btn" id="tr-show">Show the transcript</button>
+        <div class="transcript" id="tr-text" hidden>${(() => { let k = 0; return D.paras.map(p => `<p>${splitSentences(p).map(() => { const i = k++; return `<span class="sent" data-s="${i}">${esc(D.sentences[i])}</span>`; }).join(" ")}</p>`).join(""); })()}</div>
+      </section>` : ""}
+    </div>`;
+
+  $("#tr-show") && ($("#tr-show").onclick = () => { const t = $("#tr-text"); t.hidden = !t.hidden; $("#tr-show").textContent = t.hidden ? "Show the transcript" : "Hide the transcript"; });
+  app.querySelectorAll(".sent").forEach(el => el.onclick = () => {
+    app.querySelectorAll(".sent.now").forEach(x => x.classList.remove("now"));
+    el.classList.add("now");
+    speak(D.sentences[+el.dataset.s], { onend: () => el.classList.remove("now") });
+  });
+  $("#back").onclick = () => { history.replaceState(null, "", location.pathname + location.search); renderRoute(); };
+  app.querySelectorAll("[data-jump]").forEach(a => a.onclick = e => { e.preventDefault(); const el = $("#s-" + a.dataset.jump); if (el) el.scrollIntoView({ behavior: "smooth" }); });
+
+  /* 5. Full dictation player (defined first because the other players stop it) */
+  let fd = 0, fdPlaying = false;
+  const fdBtn = $("#fd-play"), fdStatus = $("#fd-status");
+  function fdShow() {
+    if (!fdBtn) return;
+    fdStatus.textContent = `Sentence ${fd + 1} of ${D.sentences.length}`;
+    $("#fd-prev").disabled = fd === 0; $("#fd-next").disabled = fd >= D.sentences.length - 1;
+    fdBtn.innerHTML = fdPlaying ? `${ICON.pause}<span>Stop</span>` : `${ICON.play}<span>Play sentence</span>`;
+  }
+  function fdStop() { if (fdPlaying) { stopSpeaking(); fdPlaying = false; fdShow(); } }
+
+  /* 1. Listening player: plays sentence after sentence. No text is shown. */
+  let pos = 0, playing = false;
+  const playBtn = $("#play"), status = $("#status"), bar = $("#bar");
+  const showPos = p => { if (bar) bar.style.width = (p / D.sentences.length * 100) + "%"; };
+  const setPlayBtn = () => { if (playBtn) playBtn.innerHTML = playing ? `${ICON.pause}<span>Pause</span>` : `${ICON.play}<span>${pos > 0 ? "Continue" : "Play"}</span>`; };
+  function playFrom(i) {
+    fdStop();
+    if (i >= D.sentences.length) { playing = false; showPos(D.sentences.length); pos = 0; setPlayBtn(); status.textContent = "Finished. Listen again, or go to the next step."; return; }
+    pos = i; playing = true; setPlayBtn(); showPos(i);
+    status.textContent = "Playing…";
+    speak(D.sentences[i], { onend: () => playFrom(i + 1) });
+  }
+  function listenStop() { if (playing) { stopSpeaking(); playing = false; setPlayBtn(); if (status) status.textContent = "Paused"; } }
+  if (playBtn) {
+    playBtn.onclick = () => { if (playing) listenStop(); else playFrom(pos); };
+    $("#restart").onclick = () => { stopSpeaking(); playing = false; playFrom(0); };
+    $("#rate").onchange = e => { setPref("rate", e.target.value); if (playing) playFrom(pos); };
+    $("#accent").onchange = e => { setPref("accent", e.target.value); if (playing) playFrom(pos); };
+  }
+
+  function fdPlay() {
+    listenStop();
+    fdPlaying = true; fdShow();
+    speak(D.sentences[fd], { rate: Math.min(rateNow(), 0.85), onend: () => { fdPlaying = false; fdShow(); } });
+  }
+  if (fdBtn) {
+    fdBtn.onclick = () => fdPlaying ? fdStop() : fdPlay();
+    $("#fd-prev").onclick = () => { if (fd > 0) { fd--; fdPlay(); } };
+    $("#fd-next").onclick = () => { if (fd < D.sentences.length - 1) { fd++; fdPlay(); } };
+    fdShow();
+  }
+  const fdCheck = $("#fd-check");
+  if (fdCheck) fdCheck.onclick = () => {
+    const ta = $("textarea.full"), out = $("#fd-result");
+    if (!ta.value.trim()) { out.innerHTML = `<p class="small">Type the talk in the box first.</p>`; return; }
+    const d = markDiff(D.fullText, ta.value);
+    const pct = Math.round(d.correct / d.total * 100);
+    saveProgress(L.id, "dictation", pct + "%");
+    out.innerHTML = `
+      <div><span class="big-score">${pct}%</span> <span class="small">${d.correct} of ${d.total} words right${d.extra ? `, plus ${d.extra} wrong or extra` : ""}.</span></div>
+      <div><span class="label">Your dictation</span><div class="box">${d.yours}</div></div>
+      <p class="small">Red words are wrong, and ___ shows a missing word. You can correct your text and check again.</p>
+      <p class="small">To see the correct text, open the transcript below.</p>`;
+  };
+
+  /* 2. Quiz */
+  const answered = {};
+  app.querySelectorAll(".q").forEach(fs => {
+    const qi = +fs.dataset.q, q = D.questions[qi];
+    fs.querySelectorAll(".opt").forEach(b => b.onclick = () => {
+      const oi = +b.dataset.o;
+      if (oi === q.correct || q.correct < 0) {
+        b.classList.add("right");
+        fs.querySelectorAll(".opt").forEach(x => x.disabled = true);
+        if (!(qi in answered)) answered[qi] = true;
+      } else {
+        b.classList.add("wrong"); b.disabled = true;
+        if (!(qi in answered)) answered[qi] = false;
+      }
+      const allDone = [...app.querySelectorAll(".q")].every(f => f.querySelector(".opt.right"));
+      if (allDone) {
+        const firstTry = Object.values(answered).filter(Boolean).length;
+        $("#qscore").textContent = `Quiz score: ${firstTry} out of ${D.questions.length} right first time.`;
+        saveProgress(L.id, "quiz", `${firstTry}/${D.questions.length}`);
+      }
+    });
+  });
+
+  /* 3 & 4. Finish the sentence, and short dictation */
+  const results = { finish: {}, excerpt: {} };
+  function updateScore(kind) {
+    const total = kind === "finish" ? D.finish.length : D.excerpts.length;
+    const r = results[kind];
+    if (Object.keys(r).length === total) {
+      const right = Object.values(r).filter(Boolean).length;
+      $(kind === "finish" ? "#fscore" : "#escore").textContent = `${right} out of ${total} right first time.`;
+      saveProgress(L.id, kind, `${right}/${total}`);
+    }
+  }
+  app.querySelectorAll(".ditem").forEach(row => {
+    const kind = row.dataset.kind, i = +row.dataset.i;
+    const answer = kind === "finish" ? D.finish[i].end : D.excerpts[i];
+    const audio = kind === "finish" ? D.finish[i].full : D.excerpts[i];
+    const input = $("input", row), fb = $(".feedback", row), plays = $(".plays", row);
+    let count = 0;
+    $(".say", row).onclick = () => {
+      listenStop(); fdStop();
+      speak(audio, { rate: Math.min(rateNow(), 0.85) });
+      count++; if (plays) plays.textContent = `Played ${count} ${count === 1 ? "time" : "times"}`;
+      input.focus({ preventScroll: true });
+    };
+    const check = () => {
+      const typed = input.value;
+      if (!typed.trim()) { fb.innerHTML = `<span class="small">Type your answer first.</span>`; return; }
+      if (norm(typed) === norm(answer)) {
+        if (!(i in results[kind])) results[kind][i] = true;
+        row.classList.add("ok"); input.disabled = true; $("[data-check]", row).disabled = true;
+        fb.innerHTML = `<span class="d-ok">✓ Correct!</span>`;
+      } else {
+        if (!(i in results[kind])) results[kind][i] = false;
+        const d = markDiff(answer, typed);
+        fb.innerHTML = `<div class="row"><span class="small">Your answer:</span><span>${d.yours}</span></div>
+          <div class="row"><span class="small">Red is wrong, and _ shows something missing. Try again, or</span><button class="linkish" data-show>show the answer</button></div>`;
+        $("[data-show]", fb).onclick = () => { fb.innerHTML = `<div class="row"><span class="small">Your answer:</span><span>${d.yours}</span></div><div class="row"><span class="small">Correct:</span><span>${d.right}</span></div>`; };
+      }
+      updateScore(kind);
+    };
+    $("[data-check]", row).onclick = check;
+    input.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); check(); } };
+  });
+
+  window.scrollTo(0, 0);
+}
+
+function renderRoute() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const L = LESSONS_.find(l => l.id === id);
+  L ? renderLesson(L) : renderLibrary();
+}
+window.addEventListener("hashchange", renderRoute);
+renderRoute();
+</script>
+</body>
+</html>
