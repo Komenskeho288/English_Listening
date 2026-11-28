@@ -238,6 +238,8 @@ I still love my phone, but now I decide when I use it. Why don't you check your 
     level: "B1",
     topic: "Technology",
     intro: "Lucy finds out how much time she really spends on her phone.",
+    audio: "audio/my-phone-and-me-b1.mp3",
+    audioCredit: "Voice made with ElevenLabs (elevenlabs.io)",
     text: `Hi, I'm Lucy, and I'm fourteen. Last month, my phone showed me a weekly report of my screen time. I was shocked. I was spending almost five hours a day on my phone, and most of that time was on short videos.
 
 At first, I didn't believe it. But the videos never stop. One finishes and another one starts, and suddenly it's eleven o'clock at night.
@@ -426,6 +428,8 @@ What about you? What do you want to do with one extra hour?`,
     level: "A2",
     topic: "What would you do?",
     intro: "If every day had one more hour, how would Sofia use it?",
+    audio: "audio/one-extra-hour-a2.mp3",
+    audioCredit: "Voice made with ElevenLabs (elevenlabs.io)",
     text: `Imagine you get one extra hour every day. What would you do with it? I'm Sofia, and I have thought about this question a lot.
 
 My first idea was simple. I would sleep! I always feel tired in the morning, and I hate my alarm clock. But then I thought that sleeping is a bit boring.
