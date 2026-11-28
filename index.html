@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Listen Read Spell</title>
+<title>Listen Read Write</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Lexend:wght@300;400;500;600&display=swap">
@@ -75,6 +75,12 @@ a { color: var(--accent); }
 .card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
 .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.8rem; color: var(--muted); }
 .level { font-family: var(--font-display); font-weight: 800; font-size: 0.85rem; background: var(--accent-soft); color: var(--accent); padding: 2px 9px; border-radius: 6px; letter-spacing: 0.02em; }
+.card-link { color: inherit; text-decoration: none; }
+.card-link:hover { color: var(--accent); }
+.lvls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: auto; }
+.lvl { font-family: var(--font-display); font-weight: 800; font-size: 0.95rem; text-decoration: none; border: 1px solid var(--line); background: var(--accent-soft); color: var(--accent); padding: 6px 14px; border-radius: 8px; }
+.lvl:hover { border-color: var(--accent); }
+.lvl.on { background: var(--accent); color: var(--surface); border-color: var(--accent); }
 .progress { margin-top: auto; font-size: 0.8rem; color: var(--good); font-weight: 500; min-height: 1.2em; }
 .empty { color: var(--muted); }
 
@@ -166,7 +172,7 @@ footer { margin-top: 40px; color: var(--muted); font-size: 0.8rem; }
 <body>
 <div class="wrap">
   <header class="site-head">
-    <h1 class="brand" id="brand">Listen · Read · Spell</h1>
+    <h1 class="brand" id="brand">Listen · Read · Write</h1>
     <p class="tagline" id="tagline"></p>
   </header>
   <main id="app"></main>
@@ -204,9 +210,15 @@ const canSpeak = !!(synth && window.SpeechSynthesisUtterance);
 let voices = [];
 function refreshVoices() { if (canSpeak) voices = synth.getVoices().filter(v => /^en([-_]|$)/i.test(v.lang)); }
 if (canSpeak) { refreshVoices(); if (synth.addEventListener) synth.addEventListener("voiceschanged", refreshVoices); }
+const CHILD_VOICE = /\bana\b|child|kid|junior/i;
+const YOUNGISH = /aria|jenny|libby|sonia|maisie|emma|serena|samantha|zira|female/i;
 function pickVoice() {
-  const accent = getPref("accent", "en-GB").toLowerCase();
-  const want = voices.filter(v => v.lang.replace("_", "-").toLowerCase().startsWith(accent));
+  const choice = getPref("voice", "en-GB");
+  if (choice === "young") {
+    return voices.find(v => CHILD_VOICE.test(v.name)) ||
+      voices.find(v => /^en[-_](gb|us)/i.test(v.lang) && YOUNGISH.test(v.name)) || voices[0] || null;
+  }
+  const want = voices.filter(v => v.lang.replace("_", "-").toLowerCase().startsWith(choice.toLowerCase()));
   const pool = want.length ? want : voices;
   return pool.find(v => /natural|neural|google|samantha|daniel|serena/i.test(v.name)) || pool[0] || null;
 }
@@ -218,13 +230,78 @@ function speak(text, { rate, onend } = {}) {
   synth.cancel();
   const u = new SpeechSynthesisUtterance(text);
   const v = pickVoice();
-  if (v) { u.voice = v; u.lang = v.lang; } else { u.lang = getPref("accent", "en-GB"); }
+  if (v) { u.voice = v; u.lang = v.lang; } else { u.lang = "en-GB"; }
+  /* A slightly higher pitch sounds younger, unless the device already has a child's voice. */
+  u.pitch = getPref("voice", "en-GB") === "young" && !(v && CHILD_VOICE.test(v.name)) ? 1.25 : 1;
   u.rate = rate || rateNow();
   u.onend = () => { if (gen === speakGen && onend) onend(); };
   u.onerror = () => { if (gen === speakGen && onend) onend(true); };
   synth.speak(u);
 }
-function stopSpeaking() { speakGen++; if (canSpeak) synth.cancel(); }
+let clip = null, clipTimer = null;
+function stopClip() { if (clipTimer) { clearInterval(clipTimer); clipTimer = null; } if (clip && !clip.paused) clip.pause(); }
+function stopSpeaking() { speakGen++; if (canSpeak) synth.cancel(); stopClip(); }
+
+/* ---------- recordings (MP3) ----------
+   The website finds where each sentence starts and ends by looking for the
+   short pauses in the recording, so dictation can replay one sentence at a time. */
+const TIMINGS = {};
+function findTimings(url, sentences) {
+  const key = url + "#" + sentences.length;
+  if (!TIMINGS[key]) TIMINGS[key] = (async () => {
+    const buf = await (await fetch(url)).arrayBuffer();
+    const Ctx = window.AudioContext || window.webkitAudioContext;
+    const ctx = new Ctx();
+    const audio = await new Promise((res, rej) => { const r = ctx.decodeAudioData(buf, res, rej); if (r && r.then) r.then(res, rej); });
+    if (ctx.close) ctx.close();
+    const data = audio.getChannelData(0), hop = Math.round(audio.sampleRate * 0.02), frames = Math.floor(data.length / hop);
+    const loud = new Uint8Array(frames);
+    for (let f = 0; f < frames; f++) { let sum = 0; for (let i = f * hop; i < (f + 1) * hop; i++) sum += data[i] * data[i]; loud[f] = Math.sqrt(sum / hop) >= 0.0178 ? 1 : 0; }
+    const first = loud.indexOf(1), last = loud.lastIndexOf(1);
+    if (first < 0) return null;
+    const pauses = []; let st = -1;
+    for (let f = first; f <= last; f++) {
+      if (!loud[f] && st < 0) st = f;
+      if (loud[f] && st >= 0) { const d = (f - st) * 0.02; if (d >= 0.25) pauses.push({ t: (st + f) * 0.01, d }); st = -1; }
+    }
+    const n = sentences.length, need = n - 1;
+    if (pauses.length < need) return null;
+    /* Match sentence ends to pauses: expected time grows with the sentence length. */
+    const t0 = first * 0.02, t1 = (last + 1) * 0.02, lens = sentences.map(x => x.length + 8);
+    const total = lens.reduce((a, b) => a + b, 0), target = []; let acc = 0;
+    for (let k = 0; k < need; k++) { acc += lens[k]; target.push(t0 + (t1 - t0) * acc / total); }
+    const P = pauses.length, INF = 1e18;
+    let prev = new Float64Array(P).fill(INF); const back = [];
+    for (let k = 0; k < need; k++) {
+      const cur = new Float64Array(P).fill(INF), from = new Int32Array(P).fill(-1);
+      let best = INF, bestJ = -1;
+      for (let j = 0; j < P; j++) {
+        if (k > 0 && j > 0 && prev[j - 1] < best) { best = prev[j - 1]; bestJ = j - 1; }
+        const base = k === 0 ? 0 : best;
+        if (base >= INF) continue;
+        const dt = pauses[j].t - target[k];
+        cur[j] = base + dt * dt - 6 * pauses[j].d; from[j] = k === 0 ? -1 : bestJ;
+      }
+      back.push(from); prev = cur;
+    }
+    let j = -1, bestCost = INF;
+    for (let x = 0; x < P; x++) if (prev[x] < bestCost) { bestCost = prev[x]; j = x; }
+    if (j < 0) return null;
+    const cuts = [];
+    for (let k = need - 1; k >= 0; k--) { cuts.unshift(pauses[j].t); j = back[k][j]; }
+    const pts = [Math.max(0, t0 - 0.15), ...cuts, audio.duration];
+    return sentences.map((_, i) => [pts[i], pts[i + 1]]);
+  })().catch(() => null);
+  return TIMINGS[key];
+}
+function playClip(url, from, to, rate, onend) {
+  stopSpeaking();
+  if (!clip || clip.dataset.src !== url) { clip = new Audio(url); clip.dataset.src = url; clip.preload = "auto"; }
+  clip.playbackRate = rate; clip.defaultPlaybackRate = rate;
+  clip.currentTime = from;
+  const done = () => { stopClip(); if (onend) onend(); };
+  clip.play().then(() => { clipTimer = setInterval(() => { if (clip.currentTime >= to - 0.03 || clip.ended) done(); }, 30); }).catch(() => { if (onend) onend(true); });
+}
 
 /* ---------- reading the lesson data ---------- */
 function splitSentences(par) {
@@ -243,7 +320,7 @@ function parseLesson(L) {
     const s = String(f); const k = s.indexOf("|");
     return k < 0 ? null : { start: s.slice(0, k).trim(), end: s.slice(k + 1).trim(), full: s.replace("|", " ").replace(/\s+/g, " ").trim() };
   }).filter(Boolean);
-  return { paras, sentences, fullText: paras.join("\n\n"), questions, finish, excerpts: (L.excerpts || []).map(String) };
+  return { paras, sentences, fullText: paras.join("\n\n"), questions, finish, excerpts: [] };
 }
 const norm = s => String(s).toLowerCase().replace(/[‘’`´]/g, "'").replace(/[^a-z0-9'\s-]/g, " ").replace(/(^|\s)-+|-+(\s|$)/g, " ").replace(/\s+/g, " ").trim();
 const words = s => norm(s).split(" ").filter(Boolean);
@@ -280,28 +357,41 @@ if (SITE_.name) { $("#brand").textContent = SITE_.name; document.title = SITE_.n
 $("#tagline").textContent = SITE_.tagline || "";
 const LESSONS_ = window.LESSONS || [];
 let levelFilter = getPref("level", "All");
+const LEVEL_ORDER = ["Pre-A1", "A1", "A2", "B1", "B2", "C1", "C2"];
+const levelRank = lv => { const i = LEVEL_ORDER.indexOf(lv); return i < 0 ? 99 : i; };
+const byLevel = (a, b) => levelRank(a.level) - levelRank(b.level) || String(a.level).localeCompare(String(b.level));
+/* Versions of the same talk share the same title. */
+function groups() {
+  const map = new Map();
+  LESSONS_.forEach(l => { const k = String(l.title).trim().toLowerCase(); if (!map.has(k)) map.set(k, []); map.get(k).push(l); });
+  return [...map.values()].map(g => g.sort(byLevel));
+}
 
 function renderLibrary() {
   stopSpeaking();
   const progress = loadProgress();
-  const levels = ["All", ...[...new Set(LESSONS_.map(l => l.level).filter(Boolean))].sort()];
+  const levels = ["All", ...[...new Set(LESSONS_.map(l => l.level).filter(Boolean))].sort((a, b) => levelRank(a) - levelRank(b))];
   if (!levels.includes(levelFilter)) levelFilter = "All";
-  const list = LESSONS_.filter(l => levelFilter === "All" || l.level === levelFilter);
+  const list = groups().filter(g => levelFilter === "All" || g.some(l => l.level === levelFilter));
   app.innerHTML = `
-    ${levels.length > 2 ? `<div class="filters" role="group" aria-label="Filter by level">
-      <span class="label">Level</span>
+    ${levels.length > 2 ? `<div class="filters" role="group" aria-label="Choose your level">
+      <span class="label">My level</span>
       ${levels.map(lv => `<button class="chip" id="lv-${esc(lv)}" data-level="${esc(lv)}" aria-pressed="${lv === levelFilter}">${esc(lv)}</button>`).join("")}
     </div>` : ""}
     <div class="grid">
-      ${list.map(l => {
-        const p = progress[l.id] || {};
-        const done = [p.quiz && "Quiz " + p.quiz, p.dictation && "Dictation " + p.dictation].filter(Boolean).join(" · ");
-        return `<a class="card" href="#${esc(l.id)}">
-          <div class="meta"><span class="level">${esc(l.level || "")}</span><span>${esc(l.topic || "")}</span></div>
-          <h2>${esc(l.title)}</h2>
-          ${l.intro ? `<p>${esc(l.intro)}</p>` : ""}
-          <div class="progress">${done ? "✓ " + esc(done) : ""}</div>
-        </a>`;
+      ${list.map(g => {
+        const shown = levelFilter === "All" ? g : g.filter(l => l.level === levelFilter);
+        const first = shown[0];
+        return `<div class="card">
+          <div class="meta"><span>${esc(first.topic || "")}</span></div>
+          <h2><a class="card-link" href="#${esc(first.id)}">${esc(first.title)}</a></h2>
+          ${first.intro ? `<p>${esc(first.intro)}</p>` : ""}
+          <div class="lvls">${shown.map(l => {
+            const p = progress[l.id] || {};
+            const done = p.quiz || p.dictation;
+            return `<a class="lvl" href="#${esc(l.id)}" title="${done ? "Done: " + esc([p.quiz && "quiz " + p.quiz, p.dictation && "dictation " + p.dictation].filter(Boolean).join(", ")) : ""}">${esc(l.level || "Start")}${done ? " ✓" : ""}</a>`;
+          }).join("")}</div>
+        </div>`;
       }).join("") || `<p class="empty">No lessons at this level yet.</p>`}
     </div>`;
   app.querySelectorAll(".chip").forEach(b => b.onclick = () => { levelFilter = b.dataset.level; setPref("level", levelFilter); renderLibrary(); });
@@ -313,11 +403,28 @@ function stepHead(n, id, title) { return `<div class="step-title"><span class="s
 function renderLesson(L) {
   stopSpeaking();
   const D = parseLesson(L);
-  const rate = getPref("rate", "0.9"), accent = getPref("accent", "en-GB");
+  /* Recordings for A1 play a little slower, unless the lesson says audioSpeed. */
+  const recBase = parseFloat(L.audioSpeed) || (String(L.level).toUpperCase() === "A1" ? 0.9 : 1);
+  const recRate = () => recBase * parseFloat(getPref("mp3rate", "1"));
+  let times = null;
+  if (L.audio) findTimings(L.audio, D.sentences).then(t => { times = t; });
+  /* Say sentences i..j: from the recording if we can, otherwise with the device voice. */
+  function sayRange(i, j, onend) {
+    if (times && times[i] && times[j]) playClip(L.audio, times[i][0], times[j][1], recRate() * 0.95, onend);
+    else speak(D.sentences.slice(i, j + 1).join(" "), { rate: Math.min(rateNow(), 0.85), onend });
+  }
+  function findSentences(text) {
+    const t = norm(text);
+    for (let i = 0; i < D.sentences.length; i++) {
+      if (norm(D.sentences[i]).includes(t)) return [i, i];
+      if (i + 1 < D.sentences.length && norm(D.sentences[i] + " " + D.sentences[i + 1]).includes(t)) return [i, i + 1];
+    }
+    return null;
+  }
+  const rate = getPref("rate", "0.9"), voiceChoice = getPref("voice", "en-GB");
   const steps = [["listen", "Listen"]];
   if (D.questions.length) steps.push(["quiz", "Quiz"]);
   if (D.finish.length) steps.push(["finish", "Finish the sentence"]);
-  if (D.excerpts.length) steps.push(["excerpts", "Short dictation"]);
   if (L.fullDictation !== false && D.sentences.length) steps.push(["full", "Full dictation"]);
   if (D.sentences.length) steps.push(["transcript", "Transcript"]);
   const num = id => steps.findIndex(s => s[0] === id) + 1;
@@ -328,13 +435,24 @@ function renderLesson(L) {
     <div class="lesson-head">
       <div class="meta"><span class="level">${esc(L.level || "")}</span><span>${esc(L.topic || "")}</span><span>· about ${String(Math.max(0.5, mins)).replace(".5", "½")} min of listening</span></div>
       <h1>${esc(L.title)}</h1>
+      ${(() => { const g = groups().find(g => g.includes(L)); return g && g.length > 1 ? `<div class="lvls" aria-label="Other levels"><span class="label">Level</span>${g.map(l => `<a class="lvl${l === L ? " on" : ""}" href="#${esc(l.id)}" ${l === L ? 'aria-current="page"' : ""}>${esc(l.level)}</a>`).join("")}</div>` : ""; })()}
     </div>
     <nav class="jump" aria-label="Lesson steps">${steps.map((s, i) => `<a href="#${esc(L.id)}" data-jump="${s[0]}">${i + 1}. ${s[1]}</a>`).join("")}</nav>
     <div class="steps">
       <section class="step" id="s-listen" aria-labelledby="h-listen">
         ${stepHead(1, "listen", "Listen")}
         <p class="hint">Listen to the whole talk. You can listen as many times as you like. ${D.questions.length ? "Then do the quiz." : ""}</p>
-        ${canSpeak ? `
+        ${L.audio ? `
+        <div class="player">
+          <audio id="mp3" controls preload="metadata" src="${esc(L.audio)}" style="width:100%"></audio>
+          <label class="field" for="mp3rate">Speed
+            <select id="mp3rate">
+              <option value="0.8" ${getPref("mp3rate", "1") === "0.8" ? "selected" : ""}>Slow</option>
+              <option value="1" ${getPref("mp3rate", "1") === "1" ? "selected" : ""}>Normal</option>
+            </select>
+          </label>
+          ${L.audioCredit ? `<p class="status">${esc(L.audioCredit)}</p>` : ""}
+        </div>` : canSpeak ? `
         <div class="player">
           <button class="btn primary big" id="play">${ICON.play}<span>Play</span></button>
           <button class="btn" id="restart">${ICON.restart}<span>Start again</span></button>
@@ -345,10 +463,11 @@ function renderLesson(L) {
               <option value="1.05" ${rate === "1.05" ? "selected" : ""}>Fast</option>
             </select>
           </label>
-          <label class="field" for="accent">Voice
-            <select id="accent">
-              <option value="en-GB" ${accent === "en-GB" ? "selected" : ""}>British</option>
-              <option value="en-US" ${accent === "en-US" ? "selected" : ""}>American</option>
+          <label class="field" for="voice">Voice
+            <select id="voice">
+              <option value="en-GB" ${voiceChoice === "en-GB" ? "selected" : ""}>British</option>
+              <option value="en-US" ${voiceChoice === "en-US" ? "selected" : ""}>American</option>
+              <option value="young" ${voiceChoice === "young" ? "selected" : ""}>Younger (higher)</option>
             </select>
           </label>
           <div class="bar" aria-hidden="true"><i id="bar"></i></div>
@@ -433,7 +552,8 @@ function renderLesson(L) {
   app.querySelectorAll(".sent").forEach(el => el.onclick = () => {
     app.querySelectorAll(".sent.now").forEach(x => x.classList.remove("now"));
     el.classList.add("now");
-    speak(D.sentences[+el.dataset.s], { onend: () => el.classList.remove("now") });
+    listenStop(); fdStop();
+    const i = +el.dataset.s; sayRange(i, i, () => el.classList.remove("now"));
   });
   $("#back").onclick = () => { history.replaceState(null, "", location.pathname + location.search); renderRoute(); };
   app.querySelectorAll("[data-jump]").forEach(a => a.onclick = e => { e.preventDefault(); const el = $("#s-" + a.dataset.jump); if (el) el.scrollIntoView({ behavior: "smooth" }); });
@@ -461,18 +581,25 @@ function renderLesson(L) {
     status.textContent = "Playing…";
     speak(D.sentences[i], { onend: () => playFrom(i + 1) });
   }
-  function listenStop() { if (playing) { stopSpeaking(); playing = false; setPlayBtn(); if (status) status.textContent = "Paused"; } }
+  function listenStop() { if (mp3 && !mp3.paused) mp3.pause(); if (playing) { stopSpeaking(); playing = false; setPlayBtn(); if (status) status.textContent = "Paused"; } }
+  const mp3 = $("#mp3");
+  if (mp3) {
+    const setRate = () => { mp3.defaultPlaybackRate = recRate(); mp3.playbackRate = recRate(); };
+    setRate(); mp3.addEventListener("loadedmetadata", setRate);
+    $("#mp3rate").onchange = e => { setPref("mp3rate", e.target.value); setRate(); };
+    mp3.onplay = () => { stopSpeaking(); fdPlaying = false; if (fdBtn) fdShow(); };
+  }
   if (playBtn) {
     playBtn.onclick = () => { if (playing) listenStop(); else playFrom(pos); };
     $("#restart").onclick = () => { stopSpeaking(); playing = false; playFrom(0); };
     $("#rate").onchange = e => { setPref("rate", e.target.value); if (playing) playFrom(pos); };
-    $("#accent").onchange = e => { setPref("accent", e.target.value); if (playing) playFrom(pos); };
+    $("#voice").onchange = e => { setPref("voice", e.target.value); if (playing) playFrom(pos); };
   }
 
   function fdPlay() {
     listenStop();
     fdPlaying = true; fdShow();
-    speak(D.sentences[fd], { rate: Math.min(rateNow(), 0.85), onend: () => { fdPlaying = false; fdShow(); } });
+    sayRange(fd, fd, () => { fdPlaying = false; fdShow(); });
   }
   if (fdBtn) {
     fdBtn.onclick = () => fdPlaying ? fdStop() : fdPlay();
@@ -536,7 +663,8 @@ function renderLesson(L) {
     let count = 0;
     $(".say", row).onclick = () => {
       listenStop(); fdStop();
-      speak(audio, { rate: Math.min(rateNow(), 0.85) });
+      const where = L.audio ? findSentences(audio) : null;
+      if (where) sayRange(where[0], where[1]); else speak(audio, { rate: Math.min(rateNow(), 0.85) });
       count++; if (plays) plays.textContent = `Played ${count} ${count === 1 ? "time" : "times"}`;
       input.focus({ preventScroll: true });
     };

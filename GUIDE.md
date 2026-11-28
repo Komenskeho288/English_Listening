@@ -1,4 +1,4 @@
-# Listen · Read · Spell: how to put it online and add lessons
+# Listen · Read · Write: how to put it online and add lessons
 
 Your website is just two files:
 
@@ -28,7 +28,7 @@ The website belongs to whichever GitHub account holds it. To make it the school'
    This special name makes the website appear at that address.
 3. Choose **Public**. Click **Create repository**.
 4. On the next page, click the link **uploading an existing file**.
-5. Drag **index.html** and **lessons.js** from your computer into the box. (If you downloaded the zip file, open it first so you have the two separate files.)
+5. Unzip the zip file first. Then drag **index.html**, **lessons.js** and the whole **audio** folder from your computer into the box. (Dragging the folder keeps the recordings inside an `audio` folder, which the website needs.)
 6. Scroll down and click the green **Commit changes** button. ("Commit" just means "save".)
 7. Wait 1 to 2 minutes, then open `https://yourschool-english.github.io/` in your browser. Your website is live.
 
@@ -51,13 +51,15 @@ If the page doesn't appear: open the repository, click **Settings** → **Pages*
 
 ### What each part of a lesson means
 
-Every lesson has five steps for students: **Listen**, **Quiz**, **Finish the sentence**, **Short dictation** and **Full dictation**. At the end there is a **transcript**, hidden until students open it to check their work. You only write the parts below. The full dictation and the transcript are made from your text automatically.
+Every lesson has these steps for students: **Listen**, **Quiz**, **Finish the sentence** and **Full dictation**. At the end there is a **transcript**, hidden until students open it to check their work. You only write the parts below. The full dictation and the transcript are made from your text automatically.
+
+**One talk at several levels:** give each version exactly the same `title` and a different `level`. The website shows them on one card with A1, A2 and B1 buttons, always in that order.
 
 ```js
 {
-  id: "my-holiday",               // short name, no spaces, different for each lesson
-  title: "My Summer Holiday",     // what students see
-  level: "A2",                    // students can filter by level
+  id: "my-holiday-a1",            // short name, no spaces, different for every lesson
+  title: "My Summer Holiday",     // same title for the A1, A2 and B1 versions
+  level: "A1",
   topic: "Travel",
   intro: "Eva tells us about her best holiday.",   // one line on the lesson card
   text: `First paragraph here.
@@ -68,11 +70,8 @@ Second paragraph here.`,          // the talk. 180-200 words = about 1.5 minutes
   ],                              // the quiz: put * in front of the correct answer
   finish: [
     "Every morning we swam | in the warm sea."
-  ],                              // a sentence from the talk. Students see the part before |
+  ]                               // a sentence from the talk. Students see the part before |
                                   // and type the rest.
-  excerpts: [
-    "We swam every day."          // short parts of the talk for dictation
-  ]
 },
 ```
 
@@ -81,7 +80,7 @@ Second paragraph here.`,          // the talk. 180-200 words = about 1.5 minutes
 - Keep the quote marks `"` around each piece of text. If your text contains a `"` itself, use `'` instead, or write `\"`.
 - The **text** uses backticks `` ` `` (top-left key on most keyboards) instead of quotes, so you can write several paragraphs.
 - Every item in a list is followed by a comma, except the last one is allowed to have one or not.
-- If you leave `questions`, `finish` or `excerpts` empty, like `finish: []`, that step simply doesn't show.
+- If you leave `questions` or `finish` empty, like `finish: []`, that step simply doesn't show.
 - Write numbers as words ("fourteen", not "14"), so the dictation is fair.
 
 ### If the website goes blank after an edit
@@ -90,5 +89,12 @@ That almost always means a missing comma or quote. In the repository, click **le
 
 ## Good to know
 
-- **The audio** is read by the student's own device (phone, tablet or computer), so it costs nothing and needs no audio files. Voices sound different on different devices. Chrome, Edge and Safari work best. Students can choose a British or American voice and slow, normal or fast speed.
+- **The audio** is read aloud by the student's own device (phone, tablet or computer), so it costs nothing and needs no audio files. The "Young" voice raises the pitch so it sounds younger, and it uses a child's voice where the device has one (for example "Ana" in Microsoft Edge). Voices sound different on different devices, and none of them sounds exactly like a teenager.
+- **Real recordings (like your ElevenLabs voices):** in GitHub, click **Add file → Upload files**, and drag the MP3 in. To put it in the `audio` folder, first open that folder in your repository, then upload. Then add two lines to that lesson in `lessons.js`, under `intro`:
+  ```js
+  audio: "audio/my-best-friend-a2.mp3",
+  audioCredit: "Voice made with ElevenLabs (elevenlabs.io)",
+  ```
+  The recording must read **exactly** the lesson text, with a short pause after each sentence (ElevenLabs does this naturally). The website finds the pauses by itself, so the dictation and "finish the sentence" replay single sentences from your recording. A1 recordings automatically play a little slower. If the recording doesn't match the text, the website uses the computer voice for the dictation instead.
+- **ElevenLabs free plan:** the free plan asks you to credit ElevenLabs, so keep the `audioCredit` line. Check ElevenLabs' current terms for school use.
 - **Students don't need accounts.** Their scores are remembered only on their own device. You don't see their results. (If you want results later, the simplest add-on is a Google Form link per lesson.)
