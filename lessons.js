@@ -148,11 +148,12 @@ My little sister says it's better than a restaurant!`,
     topic: "Food",
     grammar: ["Imperatives", "Past Simple", "Countability"],
     intro: "Marco's quesadillas, with tips he learned the hard way.",
+    dictation: "1, 3, 5-8, 10-16, 18-21",
     audio: "audio/uk/dish-i-can-cook-b1.mp3",
     audioUS: "audio/us/dish-i-can-cook-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.25 8.9 15.49 24.67 29.25 34.44 39.87 44.8 51.73 55.52 60.29 65.96 72.31 78.17",
-    audioCutsUS: "1.68 8.12 14.62 24.48 28.52 33.23 38.48 43.02 50.12 53.15 57.38 62.92 68.89 74.59",
+    audioCuts: "2.25 8.9 15.49 24.67 29.25 34.44 39.87 44.8 51.73 55.52 60.29 65.96 72.31 76.7 82.56 87.88 93.7 98.23 103.61 109.47",
+    audioCutsUS: "1.68 8.12 14.62 24.48 28.52 33.23 38.48 43.02 50.12 53.15 57.38 62.92 68.89 72.71 78.42 83.64 89.5 93.77 98.74 104.42",
     text: `Hi, I'm Marco. Last year, my parents started working late on Wednesdays, so we made a deal: I'd cook dinner once a week. My first attempts were a disaster, but now I've got a dish everyone loves: crispy quesadillas.
 
 You'll need flour tortillas, a tin of black beans, a red pepper, an onion, some sweetcorn, grated cheese, a pinch of cumin and a little oil.
@@ -162,6 +163,8 @@ Start by chopping the pepper and onion into small pieces. Heat a spoonful of oil
 Next, place a tortilla in a dry pan, spread the filling over one half and cover it with plenty of cheese. Fold the other half over and press it down.
 
 Here's my most important tip: don't turn the heat up too high. The first time I made them, the outside burned while the cheese inside was still cold. Medium heat and a little patience give you a crispy, golden outside and a melted middle.
+
+You can also change the filling to suit what's in the fridge. My sister doesn't like beans, so I make hers with leftover chicken and a few mushrooms. If you want something spicy, add some chopped chilli or a spoonful of hot sauce. Just don't put too much filling in, or it will escape from the sides when you fold the tortilla. And always let the quesadillas rest for a minute before you cut them. Melted cheese is extremely hot, and I've burned my tongue more than once.
 
 Finally, cut each one into wedges and serve with salsa, guacamole or yoghurt. It takes about twenty minutes, and my family actually looks forward to Wednesdays now.`,
     questions: [
@@ -194,7 +197,7 @@ Finally, cut each one into wedges and serve with salsa, guacamole or yoghurt. It
     topic: "Food",
     grammar: ["Imperatives", "Past Simple", "Present Perfect", "Conditionals"],
     intro: "Marco on learning to cook, from smoke alarms to his signature quesadillas.",
-    dictation: "1-7, 9-13, 15, 17-23",
+    dictation: "1-5, 7, 9-13, 15, 17-23",
     audio: "audio/uk/dish-i-can-cook-b2.mp3",
     audioUS: "audio/us/dish-i-can-cook-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -332,11 +335,12 @@ It was a disaster, but it's still our favourite holiday story.`,
     topic: "Holidays",
     grammar: ["Past Simple", "Past Continuous", "Past Perfect"],
     intro: "Emily tells the story of the worst, and funniest, holiday of her life.",
+    dictation: "1-10, 12, 16-20, 22",
     audio: "audio/uk/holiday-from-hell-b1.mp3",
     audioUS: "audio/us/holiday-from-hell-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.86 5.56 10.51 12.74 16.73 21.38 25.39 29.27 35 38.95 48.09 50.4 57.81 61.15 70.08",
-    audioCutsUS: "1.67 5.48 10.38 12.29 16.46 20.79 24.77 28.82 34.55 38.61 48.33 50.34 58.09 61.31 70.78",
+    audioCuts: "1.86 5.56 10.51 12.74 16.73 21.38 25.39 29.27 35 38.95 48.09 50.4 57.81 64.14 70.54 74.83 79.35 84.45 88.56 91.96 100.88",
+    audioCutsUS: "1.67 5.48 10.38 12.29 16.46 20.79 24.77 28.82 34.55 38.61 48.33 50.34 58.1 64.92 71.92 76.64 80.92 86.13 90.15 93.38 102.84",
     text: `Hi, I'm Emily. My parents had promised us a relaxing week by the sea. What we got was the holiday from hell, and I've never laughed so much in my life.
 
 It started badly. We had only been on the motorway for an hour when the car broke down. By the time a mechanic arrived, we had eaten every snack in the car.
@@ -346,6 +350,8 @@ When we finally reached the campsite, it was pouring with rain. Dad insisted he 
 The next morning, we tried to cheer ourselves up with a boat trip. Unfortunately, the sea was so rough that half the passengers were sick, including Dad, who had spent breakfast telling us he'd never been seasick in his life.
 
 Things didn't improve. My brother slipped into a rock pool, I was stung by a jellyfish, and Mum discovered she had left her phone charger at home.
+
+That evening, we decided to eat at a restaurant, because nobody wanted to cook on a wet camping stove again. We had been waiting for over an hour when the waiter came back and told us the kitchen had run out of almost everything. In the end, we ate crisps in the car while the rain was hammering on the roof. Mum started laughing first, and soon we were all crying with laughter. Even Dad admitted that ignoring the tent instructions had been a terrible idea. It was the first moment of the week when nobody was complaining.
 
 On the final day, the sun finally appeared. We were sitting on the beach with fish and chips, feeling peaceful at last, when an enormous seagull dived down and snatched Dad's lunch right out of his hands.
 
@@ -379,7 +385,7 @@ Nothing went to plan, but it's the holiday we talk about most.`,
     topic: "Holidays",
     grammar: ["Past Simple", "Past Continuous", "Past Perfect", "Relative Clauses"],
     intro: "Emily tells the full story of a camping trip where everything that could go wrong did.",
-    dictation: "1-3, 6-11, 13-16, 19-26",
+    dictation: "1-3, 6-11, 13-15, 19-21, 23-26",
     audio: "audio/uk/holiday-from-hell-b2.mp3",
     audioUS: "audio/us/holiday-from-hell-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -517,11 +523,12 @@ Which festival in your country do you like best?`,
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Comparatives & Superlatives"],
     intro: "Ella explains the stories behind Pancake Day, Bonfire Night and Boxing Day.",
+    dictation: "1-7, 9-13, 15, 17, 20-22",
     audio: "audio/uk/festivals-b1.mp3",
     audioUS: "audio/us/festivals-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.76 7.65 11.46 16.71 22.36 29.11 33.23 39.89 45.69 49.01 53.61 59.45 63.77 75.31 78.88",
-    audioCutsUS: "1.54 7.75 11.47 16.8 22.61 29.91 34.02 41.16 47.09 50.2 54.77 61.27 65.6 78.27 81.78",
+    audioCuts: "1.76 7.65 11.46 16.71 22.36 29.11 33.23 39.89 45.69 49.01 53.61 59.45 63.77 75.31 78.18 87.52 91.19 99.91 107.34 112.87 116.42",
+    audioCutsUS: "1.54 7.75 11.47 16.8 22.61 29.91 34.02 41.16 47.09 50.2 54.77 61.27 65.6 78.25 80.98 90.66 94.34 103.81 111.7 117.23 120.73",
     text: `Hi, I'm Ella. I live in England, and I think the British calendar is a lot more exciting than people expect.
 
 The first big event of the year for me is Pancake Day. It happens on a Tuesday in February or March, just before a period called Lent. Traditionally, people used up their eggs and milk before Lent, which is why we make pancakes. Some towns even hold pancake races, where runners have to flip a pancake in a frying pan as they run.
@@ -531,6 +538,8 @@ My favourite, though, is Bonfire Night on the fifth of November. More than four 
 Christmas is the biggest celebration of all. Families pull crackers, wear silly paper hats and eat far too much. The next day, Boxing Day, is a holiday too, and lots of people go for long walks to recover.
 
 In spring and summer, there are smaller but stranger traditions too. In some villages, people dance around a maypole on the first of May, and in Gloucestershire, competitors chase a huge, round cheese down a steep hill, often falling over spectacularly on the way.
+
+Scotland has its own big night too. Hogmanay, the Scottish New Year, is celebrated with street parties, fireworks and the song Auld Lang Syne, which people sing holding hands in a circle. In some places, there's a tradition called first-footing. The first person to enter your home after midnight is supposed to bring luck for the year, especially if they're carrying a gift like coal or shortbread. Then, in late summer, the Notting Hill Carnival fills the streets of west London with music, costumes and Caribbean food. It's one of the largest street festivals in Europe, and it's much louder than Pancake Day.
 
 Festivals tell you a lot about a country's history. What do your festivals say about yours?`,
     questions: [
@@ -564,7 +573,7 @@ Festivals tell you a lot about a country's history. What do your festivals say a
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Past Simple", "Passive", "Relative Clauses"],
     intro: "Ella takes us through Britain's calendar of festivals and explains the history behind them.",
-    dictation: "1-8, 10-13, 15-18, 20-23",
+    dictation: "1-3, 5-8, 10-13, 15-18, 20-23",
     audio: "audio/uk/festivals-b2.mp3",
     audioUS: "audio/us/festivals-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -700,11 +709,12 @@ Renewable energy isn't perfect. The sun doesn't shine at night, and the wind doe
     topic: "The environment",
     grammar: ["Passive", "Present Perfect", "Comparatives & Superlatives"],
     intro: "Ben compares renewable energy sources, their advantages and their challenges.",
+    dictation: "1-5, 7, 9-13, 16, 18-20, 22-23",
     audio: "audio/uk/alternative-energy-b1.mp3",
     audioUS: "audio/us/alternative-energy-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.2 9.61 17.21 22.42 26.25 34.59 38.31 47.45 50.72 55.17 62.37 67.88 70.78 79.55 87.11 90.57",
-    audioCutsUS: "1.54 9.43 17.46 22.36 25.5 34.26 37.18 47.82 50.33 54.11 61.42 66.58 68.68 78 85.89 88.38",
+    audioCuts: "2.2 9.61 17.21 22.42 26.25 34.59 38.31 47.45 50.72 55.17 62.37 67.88 70.78 79.55 87.11 89.9 97.9 103.6 109.23 116.03 123.38 126.84",
+    audioCutsUS: "1.54 9.43 17.46 22.36 25.5 34.26 37.18 47.82 50.33 54.11 61.42 66.58 68.68 78 85.89 87.97 96.43 101.58 107.01 113.88 121.42 123.9",
     text: `Hi, I'm Ben. Our whole way of life runs on energy, and for the last two centuries, most of it has been supplied by fossil fuels. Burning coal, oil and gas releases carbon dioxide, the main cause of climate change, and their supplies are limited. So the race is on to switch to renewable sources, which won't run out.
 
 Solar power is probably the most familiar. Photovoltaic panels convert sunlight directly into electricity, and their price has dropped dramatically over the last decade. Wind power is another big success story. Offshore wind farms, built out at sea where the wind is stronger and steadier, now supply a significant share of electricity in countries like the UK.
@@ -712,6 +722,8 @@ Solar power is probably the most familiar. Photovoltaic panels convert sunlight 
 Then there are less obvious options. Hydroelectric dams have been used for over a century. Geothermal energy uses heat from deep underground; in Iceland, almost all homes are heated this way. Engineers are also testing ways to capture the power of tides and waves.
 
 Each source has drawbacks. Solar and wind depend on the weather, dams can flood valleys and affect wildlife, and some people object to turbines spoiling the landscape. The biggest challenge is storage, which is why huge batteries are being built to save energy for calm, dark evenings.
+
+So how far have we come? In the UK, coal once produced most of the country's electricity, but the last coal power station closed in twenty twenty-four. On some windy days, more than half of Britain's electricity now comes from wind. Solar panels on house roofs have become a common sight, even in cloudy Britain. Heat pumps, which work a bit like a fridge in reverse, are being fitted in new homes instead of gas boilers. There's still a long way to go, especially for planes and ships, which are much harder to power without fossil fuels.
 
 No single solution is perfect. But combining them gives us a realistic route to a cleaner future.`,
     questions: [
@@ -744,7 +756,7 @@ No single solution is perfect. But combining them gives us a realistic route to 
     topic: "The environment",
     grammar: ["Passive", "Present Perfect", "Comparatives & Superlatives", "Relative Clauses"],
     intro: "Ben weighs up the main renewable technologies and the obstacles to a clean energy system.",
-    dictation: "1-5, 7-9, 11-12, 14-16, 18-21, 24-26, 28",
+    dictation: "1, 3-5, 7-8, 11-12, 14-16, 18-21, 24-26, 28",
     audio: "audio/uk/alternative-energy-b2.mp3",
     audioUS: "audio/us/alternative-energy-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -886,16 +898,19 @@ My favourite surprise was the bat. It flies, but it isn't a bird. It's a mammal!
     topic: "Biology",
     grammar: ["Present Simple", "Modal Verbs"],
     intro: "Why isn't a whale a fish? Tom explains animal classification.",
+    dictation: "1-2, 4-6, 8-9, 12-13, 15-16, 18-19, 21-24",
     audio: "audio/uk/animal-groups-b1.mp3",
     audioUS: "audio/us/animal-groups-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.39 7.69 13.76 18.46 23.39 28.3 33.53 38.63 43.7 50.41 57.91 62.18 66.62 74.78 79.21 82.3 87.18",
-    audioCutsUS: "1.57 6.68 12.71 16.83 21.46 26.08 31.07 35.8 40.2 46.86 54.5 57.86 61.95 70.55 74.46 76.75 81.36",
+    audioCuts: "2.39 7.69 13.76 18.46 23.39 28.3 33.53 38.63 43.7 50.41 57.91 62.17 66.18 74.38 79.51 84.48 90.23 94.67 99.12 107.28 111.7 114.79 119.67",
+    audioCutsUS: "1.57 6.68 12.71 16.83 21.46 26.08 31.07 35.8 40.2 46.86 54.5 57.87 61.29 69.85 74.67 79.24 84.95 89.03 93.11 101.72 105.64 107.92 112.53",
     text: `Hi, I'm Tom. If you've ever wondered why a whale isn't a fish, the answer is classification. It's how scientists sort living things into groups, and we've just studied it in biology.
 
 The first big question is whether an animal has a backbone. Animals with one are vertebrates, and they're divided into five groups. Mammals are warm-blooded, have hair or fur, and feed their babies milk. Birds are warm-blooded too, but they have feathers and lay eggs with hard shells. Fish live in water, breathe through gills and are usually covered in scales. Reptiles, such as snakes and tortoises, have dry, scaly skin. Amphibians, such as frogs and newts, usually begin life in water and later move onto land.
 
 Animals without a backbone are invertebrates, and they make up about ninety-five percent of all animal species. Think of insects, spiders, jellyfish and snails.
+
+Invertebrates are divided into groups as well. Insects, for example, always have six legs and three parts to their body, while spiders have eight legs and only two body parts. That's why a spider isn't an insect, even though many people call it one. Some invertebrates, like octopuses, are surprisingly intelligent. They can solve puzzles, open jars and even escape from their tanks in aquariums. Not bad for an animal without a single bone in its body.
 
 Of course, nature doesn't always fit neatly into boxes. The platypus, for example, has fur and feeds its babies milk like other mammals, but it also lays eggs and has a beak like a duck. When scientists first saw one, some thought it was a joke.
 
@@ -931,7 +946,7 @@ So why isn't a whale a fish? It breathes air with lungs, it's warm-blooded and i
     topic: "Biology",
     grammar: ["Present Simple", "Passive", "Relative Clauses", "Present Perfect"],
     intro: "Tom explains how scientists classify animals, and why some creatures break the rules.",
-    dictation: "1-5, 7, 10-12, 14-19, 21-25, 27-28",
+    dictation: "1-5, 10-12, 14-19, 22-24, 27-28",
     audio: "audio/uk/animal-groups-b2.mp3",
     audioUS: "audio/us/animal-groups-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -1069,11 +1084,12 @@ Some people say the weather is the worst thing about Britain. I don't agree. The
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Comparatives & Superlatives"],
     intro: "Hannah explains what the ocean has to do with British weather.",
+    dictation: "1-4, 6-11, 13-16, 18-20",
     audio: "audio/uk/weather-b1.mp3",
     audioUS: "audio/us/weather-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.78 9.05 11.61 16.16 24.23 30.73 33.36 38.4 45.18 51.4 54.75 64.29 68.7 74.23",
-    audioCutsUS: "1.61 9.08 11.47 16 24.98 31.84 34.38 39.26 46.43 53.31 56.84 67.18 71.48 77.01",
+    audioCuts: "1.78 9.05 11.61 16.16 24.23 30.73 33.36 38.4 45.18 51.4 54.74 64.17 70.23 76.42 80.83 84.26 93.8 98.2 103.75",
+    audioCutsUS: "1.61 9.08 11.47 16 24.98 31.84 34.38 39.26 46.43 53.31 56.52 66.5 72.94 79.14 83.99 87.53 97.87 102.16 107.7",
     text: `Hi, I'm Hannah. I live on the coast in Wales, and like most British people, I spend a ridiculous amount of time talking about the weather.
 
 There's a good reason for it, though. Britain is an island, and the weather is shaped by the Atlantic Ocean. Warm, wet air blows in from the west, which is why places like Wales and western Scotland get far more rain than the east of England. It also means the weather can change several times in a single day, so forecasts are never quite certain.
@@ -1081,6 +1097,8 @@ There's a good reason for it, though. Britain is an island, and the weather is s
 The ocean has another effect. A warm current keeps our winters milder than in many places this far north. Snow does fall, especially in the hills, but in lots of towns a heavy snowfall is rare enough to close schools.
 
 Summers are usually mild rather than hot, although heatwaves have become more common in recent years.
+
+Some parts of Britain have their own extremes. The Scottish mountains can have snow on the ground well into spring, and Ben Nevis, the highest mountain in the UK, is hidden in cloud on most days of the year. On the other hand, the south and east of England are usually the warmest and driest parts of the country. In twenty twenty-two, the temperature in England went above forty degrees for the first time on record. Here in Wales, though, the most reliable thing about the weather is the wind.
 
 British weather also has its own vocabulary. People complain about "drizzle", a light, annoying rain that doesn't seem to fall so much as hang in the air, and on cold, grey days they'll tell you it's "a bit nippy". Saying it's "freezing" when it's five degrees is perfectly normal.
 
@@ -1114,7 +1132,7 @@ So when British people say, lovely day, isn't it? they aren't really talking abo
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Present Perfect", "Comparatives & Superlatives", "Passive"],
     intro: "Hannah explains why the British talk about the weather so much, and what's changing.",
-    dictation: "1-2, 4-6, 8, 10-11, 13-15, 17-18, 21-29",
+    dictation: "1-2, 4-6, 8, 10, 13-14, 17-18, 21-22, 24-29",
     audio: "audio/uk/weather-b2.mp3",
     audioUS: "audio/us/weather-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -1248,11 +1266,12 @@ The most unusual tradition I know is in Japan, where lots of families eat fried 
     topic: "Holidays",
     grammar: ["Present Simple", "Relative Clauses", "Conditionals"],
     intro: "Ondra and his Icelandic friend Elín swap Christmas traditions, from carp in the bath to the Yule Cat.",
+    dictation: "1-9, 11-13, 15, 17, 19-21",
     audio: "audio/uk/christmas-world-b1.mp3",
     audioUS: "audio/us/christmas-world-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.92 11.83 17.5 21.93 28.04 34.38 39.74 43.7 48.83 56.26 60.65 67.61 73.68 80.41",
-    audioCutsUS: "4.36 11.18 16.57 20.36 26.29 32.61 37.66 40.9 45.6 53.48 57.13 64.28 70.11 76.97",
+    audioCuts: "4.92 11.83 17.5 21.93 28.04 34.38 39.74 43.7 48.83 56.26 60.65 67.61 73.68 80.42 85.61 93.22 96.89 106.09 112.02 116.34",
+    audioCutsUS: "4.36 11.18 16.57 20.36 26.29 32.61 37.66 40.9 45.6 53.48 57.13 64.28 70.11 76.97 81.74 89.65 92.45 102.43 108.44 112.31",
     text: `Hi, I'm Ondra, and I live in a small town in the Czech Republic. Last year, I met Elín, a girl from Iceland, on a school exchange, and we still video call every week. In December, we compared our Christmas traditions, and we both ended up laughing.
 
 In my family, the most important day is Christmas Eve. A few days before, Dad buys a live carp, which swims in our bath until it's time to cook it. During the day, some people don't eat at all, hoping to see a golden pig on the wall in the evening. After dinner, my sister and I wait in another room until we hear a little bell. That means Baby Jesus has brought the presents.
@@ -1260,6 +1279,8 @@ In my family, the most important day is Christmas Eve. A few days before, Dad bu
 Elín was shocked about the fish, but her traditions are just as strange. In Iceland, thirteen troublemakers called the Yule Lads come down from the mountains, one each night before Christmas. They have names like Sausage Swiper and Window Peeper. There's also a giant Yule Cat, who, according to the legend, eats anyone who hasn't received new clothes.
 
 The most unusual tradition we found online is in Caracas, in Venezuela. Traditionally, some roads are closed so that people can roller-skate to church early on Christmas morning.
+
+We also discovered some traditions we'd love to borrow from each other. In Iceland, people give each other books on Christmas Eve and then spend the evening reading, often in bed with chocolate. Elín says it's called the Christmas book flood. She, on the other hand, would love to try our Christmas biscuits, which my grandma starts baking weeks before Christmas, often ten or more different kinds. Some Czech girls also throw a shoe over their shoulder towards the door on Christmas Eve. If the toe points at the door, they'll get married within a year.
 
 If I could see one tradition with my own eyes, it would be the Giant Lantern Festival in the Philippines, where huge lanterns flash with thousands of lights.`,
     questions: [
@@ -1291,7 +1312,7 @@ If I could see one tradition with my own eyes, it would be the Giant Lantern Fes
     topic: "Holidays",
     grammar: ["Present Simple", "Passive", "Conditionals", "Relative Clauses"],
     intro: "Ondra and his Icelandic friend Elín compare Christmas customs and go hunting for the world's strangest traditions.",
-    dictation: "1-4, 6-8, 10-14, 16-17, 19-23, 25, 27",
+    dictation: "1-4, 6-8, 11-14, 16-17, 19-20, 22-23, 25, 27",
     audio: "audio/uk/christmas-world-b2.mp3",
     audioUS: "audio/us/christmas-world-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -1425,16 +1446,19 @@ One person can't stop climate change, but millions of people can.`,
     topic: "The environment",
     grammar: ["Present Continuous", "Present Simple", "Modal Verbs"],
     intro: "Isla explains the greenhouse effect and what teenagers can do.",
+    dictation: "1, 3-5, 7-12, 14, 16-17, 19-22",
     audio: "audio/uk/climate-change-b1.mp3",
     audioUS: "audio/us/climate-change-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.85 9.9 15.74 19.94 24.11 30.87 37.6 40.62 46.02 51.39 55.06 57.44 66.61 72.11 74.64 81.09",
-    audioCutsUS: "1.58 9.9 15.58 20.07 24.28 31.31 38.66 41.43 46.77 52.42 55.96 58.09 68.08 73.78 76.06 82.73",
+    audioCuts: "1.85 9.9 15.74 19.94 24.11 30.87 37.6 40.62 46.02 51.39 55.05 58.5 70.01 75.45 81.52 87.12 89.42 98.6 104.1 106.62 113.08",
+    audioCutsUS: "1.58 9.9 15.58 20.07 24.28 31.31 38.66 41.43 46.77 52.42 55.94 59.45 71.5 77.31 83.67 89.48 91.61 101.61 107.31 109.59 116.25",
     text: `Hi, I'm Isla. When people hear the words climate change, they often imagine something far away, like a melting glacier or a hungry polar bear. But it affects all of us, and understanding it is the first step towards doing something about it.
 
 Our planet is surrounded by gases that trap some of the sun's heat. This natural greenhouse effect keeps Earth warm enough for life. The problem is that, for around two hundred years, humans have been burning huge amounts of coal, oil and gas. This releases extra carbon dioxide, which traps more heat and slowly raises the global temperature.
 
 Even a small rise has big effects. Ice is melting faster, so sea levels are rising and threatening coastal cities. Extreme weather, such as heatwaves, floods and wildfires, is becoming more frequent. Many plants and animals can't adapt quickly enough.
+
+Climate change doesn't affect everyone equally. Some of the countries that have produced the least carbon dioxide, such as small island nations in the Pacific, are facing the worst effects, because rising seas could cover parts of their land. Droughts are also making it harder for farmers in many parts of Africa to grow enough food. Even in Europe, summers are getting hotter, and some rivers have become so low that ships couldn't use them. That's why many people describe climate change as a question of fairness, not just science.
 
 There's also good news. Electricity from wind and solar power has become much cheaper, and many countries have set targets to stop adding extra greenhouse gases to the atmosphere. Scientists say that every fraction of a degree we prevent really does make a difference.
 
@@ -1469,7 +1493,7 @@ So what can a teenager do? We can choose to walk or cycle, eat less meat, waste 
     topic: "The environment",
     grammar: ["Present Perfect", "Present Continuous", "Passive", "Modal Verbs"],
     intro: "Isla explains the science of climate change, its effects and the reasons for hope.",
-    dictation: "1-4, 6-11, 13, 15-16, 18-21, 23-25, 28-29",
+    dictation: "1-4, 6-9, 13, 15, 18-21, 23-25, 28-29",
     audio: "audio/uk/climate-change-b2.mp3",
     audioUS: "audio/us/climate-change-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -1603,11 +1627,12 @@ My favourite part is the Easter egg hunt in our garden. My grandparents hide the
     topic: "Holidays",
     grammar: ["Present Simple", "Past Simple", "Comparatives & Superlatives"],
     intro: "Olivia looks at where Easter traditions come from.",
+    dictation: "1-8, 10-14, 16-19",
     audio: "audio/uk/easter-b1.mp3",
     audioUS: "audio/us/easter-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2 11.51 15.5 21.63 29.78 38.98 44.18 48.15 60.73 66.73 71.67 79.51 85.4",
-    audioCutsUS: "1.83 11.78 15.76 22.24 31.18 41.06 46.54 50.73 64.09 70.52 75.54 83.75 89.98",
+    audioCuts: "2 11.51 15.5 21.63 29.78 38.98 44.18 48.15 60.73 66.73 71.67 79.51 85.39 89.34 99.2 105.33 114.12 118",
+    audioCutsUS: "1.83 11.78 15.76 22.24 31.18 41.06 46.54 50.73 64.09 70.52 75.54 83.75 89.98 94.11 104.59 111.11 120.37 124.39",
     text: `Hi, I'm Olivia. Most people know Easter as a holiday full of chocolate, but when I started looking into it, I discovered it's much older and more interesting than I'd expected.
 
 For Christians, it's the most important festival of the year. The week before Easter is a serious time, as people remember the death of Jesus on Good Friday. Then the mood changes completely on Easter Sunday, which celebrates his resurrection with church services, singing and a big family meal. Traditionally, many people also gave up certain foods, like eggs and meat, for forty days beforehand, so the Easter feast was a real celebration.
@@ -1617,6 +1642,8 @@ Easter is also known as a moveable feast, because its date depends on the moon. 
 In Britain, many families also enjoy Easter egg hunts, and some villages hold egg-rolling races, where children roll decorated hard-boiled eggs down a hill to see whose goes furthest without breaking. Hot cross buns, sweet spiced buns marked with a cross, are traditionally eaten on Good Friday.
 
 What surprised me is that some symbols are probably older than Christianity. Long before chocolate existed, people in Europe celebrated the arrival of spring, and eggs and rabbits were symbols of new life. Some historians even think the word Easter comes from the name of an ancient spring goddess.
+
+Easter traditions around Europe can be wonderfully different. In the Czech Republic, boys go from house to house on Easter Monday with a plaited willow stick and playfully whip girls, who give them painted eggs or sweets in return. In Florence, in Italy, a cart full of fireworks is set off in front of the cathedral on Easter Sunday. And in Finland, children dress up as little witches at Easter time and go door to door with decorated willow branches, a bit like Halloween. Compared with those, a chocolate egg seems quite ordinary.
 
 So when you're eating your chocolate egg, remember you're part of a very old tradition.`,
     questions: [
@@ -1649,7 +1676,7 @@ So when you're eating your chocolate egg, remember you're part of a very old tra
     topic: "Holidays",
     grammar: ["Present Simple", "Passive", "Past Simple", "Relative Clauses"],
     intro: "Olivia explores the religious meaning, ancient roots and quirky customs of Easter.",
-    dictation: "1-5, 7-11, 13-17, 19-23",
+    dictation: "1-5, 7-11, 13-16, 19-23",
     audio: "audio/uk/easter-b2.mp3",
     audioUS: "audio/us/easter-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -1786,11 +1813,12 @@ But not every family is like mine. In Britain, many children live with one paren
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Past Simple", "Conditionals"],
     intro: "Harry on family life in Britain, from suburbs to scattered relatives.",
+    dictation: "1, 3-9, 11, 13-20",
     audio: "audio/uk/british-families-b1.mp3",
     audioUS: "audio/us/british-families-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.68 14.91 18.84 24.01 31.73 36.97 42.19 46.76 52.12 61.69 64.88 73.67 77.93",
-    audioCutsUS: "4.11 15.27 18.62 23.17 31.16 36.01 40.82 44.98 49.98 60.17 62.57 72.25 75.75",
+    audioCuts: "4.68 14.91 18.84 24.01 31.73 36.97 42.19 46.76 52.12 61.69 64.88 73.67 77.03 82.55 88.42 94.62 100.75 104.94 109.18",
+    audioCutsUS: "4.11 15.27 18.62 23.17 31.16 36.01 40.82 44.98 49.98 60.17 62.57 72.25 74.73 80.09 85.78 92.23 98.28 102.02 105.52",
     text: `Hi, I'm Harry, and I live in a suburb in south-east London. If you asked someone to describe a typical British family, they'd probably describe mine: two parents, two children, a dog and a semi-detached house with a small garden. But I'm not sure that picture is accurate anymore.
 
 What is true is that families in Britain often live far apart. My parents both moved to London after university to find jobs, my dad from Scotland and my mum from Liverpool. As a result, I only see my cousins at weddings, funerals and Christmas. That's very common here, because people often move to wherever the work is.
@@ -1798,6 +1826,8 @@ What is true is that families in Britain often live far apart. My parents both m
 It's also normal for young people to leave home quite early. My brother moved out at twenty-one and shares a flat with friends across the city. In some countries, that would seem young, but here, living with your parents until thirty is often seen as unusual, although rising rents are changing that.
 
 Older people often move too. My mum's parents retired to Cornwall to be near the sea, while my other grandma lives in a care home nearby, which is fairly common in Britain.
+
+Family meals are changing too. When my grandparents were young, families ate dinner together at the table every evening. In our house, that only happens at weekends, because everyone gets home at different times. On weekdays, we usually eat in front of the television or in a hurry before my football practice. My mum says that if we had more time, she'd love to bring back the Sunday roast every week. For now, we save it for birthdays and special visits.
 
 And of course, many families look nothing like mine. Single-parent families and stepfamilies are very common, so there really isn't one typical British family anymore.`,
     questions: [
@@ -1829,7 +1859,7 @@ And of course, many families look nothing like mine. Single-parent families and 
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Past Perfect", "Present Continuous", "Passive"],
     intro: "Harry questions the idea of a \"typical\" British family and looks at how family life is changing.",
-    dictation: "1-8, 10-12, 14-18, 20-24",
+    dictation: "1-2, 4-8, 10-12, 14-18, 20-21, 23-24",
     audio: "audio/uk/british-families-b2.mp3",
     audioUS: "audio/us/british-families-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -1963,11 +1993,12 @@ Nature is stranger than any film. Which animal would you add to my list?`,
     topic: "Amazing animals",
     grammar: ["Present Simple", "Relative Clauses"],
     intro: "Finn on the axolotl, the aye-aye and the anglerfish: creepy or misunderstood?",
+    dictation: "1, 3-4, 6-11, 13-15, 17-21",
     audio: "audio/uk/fantastic-beasts-b1.mp3",
     audioUS: "audio/us/fantastic-beasts-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.31 10.43 12.95 19.25 28.1 35.18 39.37 46.62 53.26 58.2 63.52 71.25 74.86 78.82 86.2",
-    audioCutsUS: "1.52 10.04 11.89 18.12 27.54 34.79 38.23 45.88 52.51 56.83 61.72 69.85 72.56 75.89 83.3",
+    audioCuts: "2.31 10.43 12.95 19.25 28.1 35.18 39.37 46.62 53.26 58.2 63.52 71.25 77.03 82.78 85.91 93.58 100.44 104.03 107.99 115.37",
+    audioCutsUS: "1.52 10.04 11.89 18.12 27.54 34.79 38.23 45.88 52.51 56.83 61.72 69.84 75.39 80.84 83.13 91.07 98.02 100.7 104.03 111.45",
     text: `Hi, I'm Finn. I spend far too much time reading about animals, and the ones that fascinate me most are the creatures most people find creepy.
 
 Take the axolotl. This Mexican salamander keeps its feathery gills for its whole life, so it looks permanently young. Even more incredibly, it can regrow lost legs, parts of its spine and even parts of its heart, which is why scientists study it so closely. Sadly, in the wild it survives only in a few canals near Mexico City, and it's critically endangered.
@@ -1975,6 +2006,8 @@ Take the axolotl. This Mexican salamander keeps its feathery gills for its whole
 Then there's the aye-aye, a lemur from Madagascar. It hunts at night by tapping on branches with a long, bony middle finger and listening for insect larvae inside. Some local people traditionally believed it brought bad luck, which has made life even harder for it.
 
 I also love the vampire bat of Central and South America. It really does drink blood, usually from cattle, but it's surprisingly caring. If a bat fails to find food, others in its colony will share some of theirs, especially with bats that have helped them before.
+
+Another creature people find creepy is the naked mole-rat from East Africa. It's almost hairless, its skin is wrinkled and its huge front teeth stick out of its face. But scientists are amazed by it. Naked mole-rats can live for more than thirty years, which is extremely long for a rodent, and they hardly ever get cancer. They live underground in large colonies, a bit like bees, with a single queen who has all the babies.
 
 My favourite, though, is the anglerfish. It lives in the deep sea, where there's almost no light. A glowing lure hangs in front of its mouth, and when small fish swim closer to investigate, it swallows them whole.
 
@@ -2009,7 +2042,7 @@ The more I learn, the more I realise that creepy usually just means misunderstoo
     topic: "Amazing animals",
     grammar: ["Present Simple", "Relative Clauses", "Passive", "Comparatives & Superlatives"],
     intro: "Finn argues that the world's \"creepiest\" animals are its most remarkable.",
-    dictation: "1-5, 7-9, 11-13, 15-19, 21, 23-24, 26-28",
+    dictation: "1-3, 5, 7-9, 11-13, 16-18, 21, 23-24, 26-28",
     audio: "audio/uk/fantastic-beasts-b2.mp3",
     audioUS: "audio/us/fantastic-beasts-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -2141,11 +2174,12 @@ I'm not saying we should never eat fast food. But I think one slow meal a week w
     topic: "Food",
     grammar: ["Present Simple", "Passive", "Present Perfect"],
     intro: "Luca weighs up fast food against the Slow Food philosophy.",
+    dictation: "1-5, 7-8, 10-12, 15, 17-22",
     audio: "audio/uk/fast-slow-food-b1.mp3",
     audioUS: "audio/us/fast-slow-food-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.27 8.77 13.6 19.52 22.91 30.12 35.09 38.41 45.81 51.19 57.61 61.55 69.56 77.06 78.9 82.76",
-    audioCutsUS: "1.61 8.07 12.48 18.24 20.78 28.09 32.59 35.25 42.69 48.09 54.8 58.04 66.55 74.14 75.67 78.95",
+    audioCuts: "2.27 8.77 13.6 19.52 22.91 30.12 35.09 38.41 45.81 51.19 57.61 61.55 69.56 77.05 82.73 91.42 96.59 101.47 107.5 109.33 113.19",
+    audioCutsUS: "1.61 8.07 12.48 18.24 20.78 28.09 32.59 35.25 42.69 48.09 54.8 58.04 66.55 74.13 79.36 88.31 93.06 97.78 103.77 105.31 108.59",
     text: `Hi, I'm Luca. With an English mum and an Italian dad, I've grown up between two completely different food cultures. In London, dinner is often something quick between after-school clubs. At my grandparents' house near Bologna, Sunday lunch can easily last three hours.
 
 Let's be fair to fast food first. It's convenient, affordable and consistent, and for busy families or people working long hours, that matters. A burger with friends after a match is one of life's simple pleasures.
@@ -2153,6 +2187,8 @@ Let's be fair to fast food first. It's convenient, affordable and consistent, an
 However, the problems are well known. Most fast food is highly processed and high in salt, sugar and saturated fat, while being low in fibre. It's also designed to be eaten quickly, which makes it easy to eat more than we need. And the industry relies on cheap ingredients, often produced in ways that harm the environment.
 
 The Slow Food movement was a reaction to this. It began in Italy in the late nineteen eighties, partly in protest at a fast-food chain opening near the Spanish Steps in Rome. Its motto is "good, clean and fair": tasty food, produced sustainably, by farmers who earn a fair income.
+
+At my grandparents' house, slow food isn't a movement; it's just normal life. My grandma buys vegetables at the local market, where she knows every farmer by name, and she makes fresh pasta by hand every Sunday. Nothing is eaten in front of a screen, and nobody leaves the table early. When I first visited as a little boy, I was bored by the long lunches. Now I've realised they're the best part of the trip, because that's when my family really talks.
 
 My view? Fast food isn't evil, but it shouldn't be the default. Cooking fresh food and sharing it slowly is better for our health, the planet and, honestly, our relationships.`,
     questions: [
@@ -2184,7 +2220,7 @@ My view? Fast food isn't evil, but it shouldn't be the default. Cooking fresh fo
     topic: "Food",
     grammar: ["Present Simple", "Passive", "Present Perfect", "Relative Clauses"],
     intro: "Luca examines both sides of the debate and argues for a middle way.",
-    dictation: "1-7, 11-12, 14, 17-22, 24, 26-30",
+    dictation: "1-2, 5-7, 11-12, 14, 17, 19-22, 24, 26-30",
     audio: "audio/uk/fast-slow-food-b2.mp3",
     audioUS: "audio/us/fast-slow-food-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -2315,11 +2351,12 @@ I'm still not a fan of spiders, but they don't control my life anymore.`,
     topic: "Feelings",
     grammar: ["Present Simple", "Passive", "Past Simple"],
     intro: "Why we feel fear, what phobias are, and how to face them.",
+    dictation: "1-3, 5-14, 16, 18-20",
     audio: "audio/uk/fear-b1.mp3",
     audioUS: "audio/us/fear-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.16 7.9 12.42 22.79 29.51 36.49 41.52 46.31 52.13 56.62 61.05 69 76.62 79.66",
-    audioCutsUS: "1.67 6.96 11.17 22.38 28.97 35.76 40.46 44.77 50.22 54.29 58.3 66.7 74.44 76.55",
+    audioCuts: "2.16 7.9 12.42 22.79 29.51 36.49 41.52 46.31 52.13 56.62 61.05 69 76.63 82.11 91.42 98.22 105.99 112.98 116.02",
+    audioCutsUS: "1.67 6.96 11.17 22.38 28.97 35.76 40.46 44.77 50.22 54.29 58.3 66.7 74.43 79.6 89.2 96.31 104.39 111.37 113.46",
     text: `Hi, I'm Oscar. Fear has a bad reputation, but without it, humans probably wouldn't have survived. It's the body's alarm system, and it's very good at its job.
 
 When your brain senses danger, a small area deep inside it, called the amygdala, reacts in a fraction of a second, even before you've consciously realised what's happening. It triggers the release of adrenaline, which makes your heart race, your breathing speed up and your muscles tense. This is known as the "fight or flight" response, and it prepared our ancestors to escape from predators.
@@ -2327,6 +2364,8 @@ When your brain senses danger, a small area deep inside it, called the amygdala,
 The trouble is that the same alarm can go off when there's no real threat. When the fear is extreme and out of proportion, it's called a phobia. Common ones include fear of heights, of enclosed spaces and, in my case, spiders. I used to check my bedroom every night before I could sleep.
 
 The good news is that phobias can usually be overcome. Psychologists often recommend facing the fear gradually, in small steps, so the brain learns that the situation is safe. That's exactly what I did, starting with cartoons of spiders and ending, months later, with one sitting on my hand.
+
+Scientists have also discovered that some fears are easier to learn than others. In one famous experiment, young monkeys that had never seen a snake quickly became afraid of snakes after watching another monkey react with fear. However, when they were shown videos of monkeys reacting with fear to flowers, they didn't learn to fear the flowers. This suggests that our brains are prepared to fear things that were dangerous for our ancestors, like snakes, spiders and heights. Modern dangers, such as cars, rarely cause phobias, even though they're far more likely to hurt us.
 
 So fear isn't the enemy. It just sometimes needs retraining.`,
     questions: [
@@ -2358,7 +2397,7 @@ So fear isn't the enemy. It just sometimes needs retraining.`,
     topic: "Feelings",
     grammar: ["Present Simple", "Passive", "Present Perfect", "Conditionals"],
     intro: "Oscar explores the science of fear, the difference between fear and anxiety, and how phobias are treated.",
-    dictation: "1-2, 5-8, 10, 12-16, 18-25, 27-28",
+    dictation: "1-2, 5-6, 8, 10, 12-16, 18, 20-22, 24-25, 27-28",
     audio: "audio/uk/fear-b2.mp3",
     audioUS: "audio/us/fear-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -2498,18 +2537,21 @@ At the end of the park, cross Station Road. The library is on the corner, on you
     topic: "Directions",
     grammar: ["Imperatives", "Prepositions", "Future", "Relative Clauses"],
     intro: "Ellie compares two routes from the school to the post office: the short cut and the safe way.",
+    dictation: "1, 3-7, 9-12, 14-17, 21-23",
     image: "images/town-map.svg",
     imageAlt: "Map of the town of Millbrook, with streets, shops and other buildings.",
     audio: "audio/uk/around-town-b1.mp3",
     audioUS: "audio/us/around-town-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.79 8.2 12.38 15.04 17.91 21.21 25.53 33.46 36.02 39.8 42.34 47.13 55.28 58.48 63.26 67.04 70.45",
-    audioCutsUS: "1.53 8.06 12.14 14.53 17.28 20.39 24.69 33.31 35.59 39.24 41.54 46.44 55.09 58.37 63.05 66.75 70.03",
+    audioCuts: "1.79 8.2 12.38 15.04 17.91 21.21 25.53 33.46 36.02 39.8 42.34 47.13 55.28 58.48 63.26 67.04 70.24 77.68 84.36 91.73 97.91 101.23",
+    audioCutsUS: "1.53 8.06 12.14 14.53 17.28 20.39 24.69 33.31 35.59 39.24 41.54 46.44 55.09 58.37 63.05 66.77 69.76 77.64 85.17 92.78 99.02 102.29",
     text: `Hi, I'm Ellie. A new student has just joined our class, and she asked me how to get from school to the post office in Millbrook. There are two good ways, so look at the map while I explain both.
 
 The quickest way is through the park. When you leave school, you'll be in Park Road. Turn right and walk to the corner of Church Street. Cross over to the park gate, which is right in front of you on the corner. Follow the path that goes diagonally across the park, all the way to the gate at the opposite corner, next to Station Road and High Street. Then cross High Street carefully. The post office is directly in front of you, on the corner. It takes about four minutes.
 
 However, the park closes at sunset, so in winter you'll need the other route. Turn right out of school, as before, but this time turn left into Church Street and walk along the side of the park, with the museum on your left. At the traffic lights, turn right into High Street. Walk past the bakery, and the post office is the next building on your left. This way takes about two minutes longer, but it's well lit.
+
+While you're there, it's worth exploring a bit. The bakery on High Street, right next to the post office, sells the best doughnuts in town, so it's dangerous if you're hungry. The museum on Church Street is free on Saturdays, and it has a great room about the history of the old mill by the river. If you need to send a parcel, remember that the post office closes at half past five, and there's usually a queue after school. Next week, I'll show you the way to the sports centre, which is where most of us go on Friday evenings.
 
 Either way, if you get lost, just ask someone. People here are really friendly.`,
     questions: [
@@ -2542,7 +2584,7 @@ Either way, if you get lost, just ask someone. People here are really friendly.`
     topic: "Directions",
     grammar: ["Imperatives", "Prepositions", "Relative Clauses", "Comparatives & Superlatives"],
     intro: "Ellie gives a visitor three routes from the station to the hospital and explains the pros and cons of each.",
-    dictation: "1-3, 5-7, 9-10, 12-16, 18-20, 22-26",
+    dictation: "1-3, 5-7, 9-10, 12, 14, 16, 18-20, 22-26",
     image: "images/town-map.svg",
     imageAlt: "Map of the town of Millbrook, with streets, shops and other buildings.",
     audio: "audio/uk/around-town-b2.mp3",
@@ -2676,11 +2718,12 @@ Other countries have their own celebrations. In Mexico, for example, families re
     topic: "Holidays",
     grammar: ["Past Simple", "Passive"],
     intro: "Freya traces Halloween from an ancient Celtic festival to a global celebration.",
+    dictation: "1-4, 6-9, 11-19",
     audio: "audio/uk/halloween-b1.mp3",
     audioUS: "audio/us/halloween-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.93 8.29 13.18 21.59 29.32 36.29 42.87 48.34 54.43 64.18 68.75 73.67",
-    audioCutsUS: "2.97 8.58 13.8 22.54 31.12 38.48 45.12 50.8 57.09 68.01 72.66 77.26",
+    audioCuts: "2.93 8.29 13.18 21.59 29.32 36.29 42.87 48.34 54.43 64.18 67.67 76.39 80.47 83.72 89.75 94.34 98.91 103.84",
+    audioCutsUS: "2.97 8.58 13.8 22.54 31.12 38.48 45.12 50.8 57.09 68.01 71.61 80.7 84.89 88.08 94.13 98.44 103.08 107.69",
     text: `Hi, I'm Freya, and I'm from Scotland. Every October, I hear people complain that Halloween is just an American import. As a Scot, I find that quite funny, because its roots are much closer to home.
 
 Over two thousand years ago, the Celts in Scotland, Ireland and other parts of northern Europe celebrated a festival called Samhain. It marked the end of the harvest and the beginning of winter, which they saw as a time when the boundary between the living and the dead became thin. To protect themselves from wandering spirits, people lit bonfires and wore disguises so they wouldn't be recognised.
@@ -2688,6 +2731,8 @@ Over two thousand years ago, the Celts in Scotland, Ireland and other parts of n
 Later, the Christian church set the first of November as All Saints' Day, also called All Hallows' Day. The evening before became All Hallows' Eve, which was gradually shortened to Halloween.
 
 Many traditions were carried to America in the nineteenth century by Scottish and Irish emigrants. There, turnip lanterns became pumpkin lanterns, and guising, where children perform a song or a joke in exchange for treats, slowly turned into trick-or-treating.
+
+In Scotland, the old customs didn't disappear. When my grandad was a boy, children went guising in homemade costumes, and the lantern they carried was a turnip with a scary face carved into it. They didn't get sweets just for knocking on the door; they had to earn them. Another traditional game is dooking for apples. You try to pick an apple out of a bowl of water using only your teeth, with your hands behind your back. My little brother always ends up soaking wet, but he never gives up.
 
 Today, Halloween is celebrated around the world in very different ways. In some American cities, children trick-or-treat at shops instead of houses. Halloween has travelled a long way, but it started right here.`,
     questions: [
@@ -2719,6 +2764,7 @@ Today, Halloween is celebrated around the world in very different ways. In some 
     topic: "Holidays",
     grammar: ["Past Simple", "Passive", "Past Perfect", "Relative Clauses"],
     intro: "Freya on the ancient roots, the journey and the many faces of Halloween around the world.",
+    dictation: "1-9, 11-15, 17-19, 21-22",
     audio: "audio/uk/halloween-b2.mp3",
     audioUS: "audio/us/halloween-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -2854,11 +2900,12 @@ I still have pizza with my friends. But now I know what my body needs.`,
     topic: "Food",
     grammar: ["Modal Verbs", "Countability", "Present Simple"],
     intro: "Hannah separates food myths from facts.",
+    dictation: "1-5, 7-9, 12-20",
     audio: "audio/uk/healthy-diet-b1.mp3",
     audioUS: "audio/us/healthy-diet-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.78 7.28 11.71 17.27 20.7 29 37.17 44.44 48.98 56.6 66.5 68.53 74.74 77.3",
-    audioCutsUS: "1.61 7.24 11.76 17.44 20.82 29.55 38.09 46.04 50.77 58.94 69.44 71.14 77.47 79.78",
+    audioCuts: "1.78 7.28 11.71 17.27 20.7 29 37.17 44.44 48.98 56.6 66.5 70.81 79.41 85.18 89.12 94.68 96.73 102.93 105.49",
+    audioCutsUS: "1.61 7.24 11.76 17.44 20.82 29.55 38.09 46.04 50.77 58.94 69.44 73.68 83.15 89.2 93.11 98.57 100.29 106.62 108.94",
     text: `Hi, I'm Hannah. There's so much confusing advice about food online that it's hard to know what to believe. One video says carbs are evil, another says eggs are dangerous. So for a school project, I looked at what doctors and nutritionists actually recommend.
 
 The main message is balance, not banning things. Official guidelines suggest that fruit and vegetables should make up over a third of what we eat, ideally at least five different portions a day. Another third or so should be starchy foods like wholegrain bread, rice, pasta or potatoes, which provide slow-release energy. The rest should come from protein, such as beans, fish, eggs and meat, plus some dairy or alternatives for calcium.
@@ -2866,6 +2913,8 @@ The main message is balance, not banning things. Official guidelines suggest tha
 Teenagers have particular needs, because our bodies are growing quickly. We need plenty of calcium for our bones and iron for our blood, and skipping breakfast can make it much harder to concentrate in the morning.
 
 The biggest problem for most people isn't one food, but how much sugar and salt we get without noticing, especially from fizzy drinks, ready meals and snacks.
+
+Labels on food packaging can help, if you know how to read them. In the UK, many products use a traffic light system: green means low, amber means medium and red means high in fat, sugar or salt. You don't have to avoid everything with a red light, but it's a good idea to eat those foods less often. Be careful with words like "natural" on the front of the packet. They don't always mean the food is healthy, so you should always check the information on the back.
 
 My conclusion? Eat a variety of real food, drink water, and enjoy treats occasionally without feeling guilty. A doughnut won't ruin your health. A diet of doughnuts might.`,
     questions: [
@@ -2897,7 +2946,7 @@ My conclusion? Eat a variety of real food, drink water, and enjoy treats occasio
     topic: "Food",
     grammar: ["Modal Verbs", "Countability", "Present Perfect", "Comparatives & Superlatives"],
     intro: "Hannah cuts through diet trends and explains what a healthy teenage diet really involves.",
-    dictation: "1-3, 5-6, 8-15, 17-21, 23-25",
+    dictation: "1-3, 5-6, 8-9, 11-15, 17-20, 23-25",
     audio: "audio/uk/healthy-diet-b2.mp3",
     audioUS: "audio/us/healthy-diet-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -3029,11 +3078,12 @@ And look out for blue plaques on houses. They show where famous writers, scienti
     topic: "Culture: Britain",
     grammar: ["Passive", "Past Simple", "Relative Clauses"],
     intro: "Grace on how Britain remembers its heroes, and who gets left out.",
+    dictation: "1-3, 5-6, 8-9, 11-20",
     audio: "audio/uk/heroes-b1.mp3",
     audioUS: "audio/us/heroes-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.89 7.64 12.35 26.04 34.55 37.71 49.33 57.58 59.95 69.2 72.6 76.82 79.03",
-    audioCutsUS: "1.68 7.61 12.62 27.26 36.56 39.77 52.44 61.12 63.31 73 76.31 80.39 82.22",
+    audioCuts: "1.89 7.64 12.35 26.04 34.55 37.71 49.33 57.58 59.95 69.2 72.7 80.23 85.25 91.94 97.42 100.88 104.37 108.59 110.8",
+    audioCutsUS: "1.68 7.61 12.62 27.26 36.56 39.77 52.44 61.12 63.31 73 76.67 84.6 89.61 96.6 102.36 105.8 109.12 113.2 115.03",
     text: `Hi, I'm Grace. Walk around any British town, and you'll be surrounded by heroes, even if you don't notice them. They're on columns, on banknotes and on the walls of ordinary houses.
 
 The most famous example is Nelson's Column in London's Trafalgar Square, built to honour Admiral Horatio Nelson, who defeated the French and Spanish fleets in eighteen oh five but was killed by a sniper's bullet during the battle. Not far away stands a dramatic statue of Boudica, the warrior queen who led a rebellion against Roman rule nearly two thousand years ago.
@@ -3041,6 +3091,8 @@ The most famous example is Nelson's Column in London's Trafalgar Square, built t
 Heroes also give their names to places. Liverpool's airport is named after John Lennon, and a university in London carries the name of Isambard Kingdom Brunel, the engineer behind some of Britain's most famous railways and bridges. Queen Victoria, who reigned for over sixty years, probably has more statues, streets and stations named after her than anyone else.
 
 Then there are the blue plaques. Since the eighteen sixties, these round signs have been placed on buildings where notable people lived or worked, from Charles Dickens to Jimi Hendrix.
+
+Some heroes are remembered in more unusual ways. In Edinburgh, there's a statue of a little dog called Greyfriars Bobby, who is said to have guarded his owner's grave for fourteen years. So many visitors have rubbed his nose for luck that it's become shiny and golden. In London, a statue of Paddington Bear was put up at Paddington Station, the place where he was found in the books. And every year, ordinary people who have helped their communities are given awards by the King. Not every hero, it seems, needs to win a battle.
 
 However, people have started asking who's missing. Most statues show men, often soldiers or politicians. That's slowly changing. In twenty eighteen, a statue of the campaigner Millicent Fawcett became the first of a woman in Parliament Square.`,
     questions: [
@@ -3072,7 +3124,7 @@ However, people have started asking who's missing. Most statues show men, often 
     topic: "Culture: Britain",
     grammar: ["Passive", "Past Simple", "Present Perfect", "Relative Clauses"],
     intro: "Grace asks who Britain chooses to celebrate in stone, and why that's changing.",
-    dictation: "1-7, 9-12, 14-19, 21-25",
+    dictation: "1-7, 9-12, 16-17, 19, 21-25",
     audio: "audio/uk/heroes-b2.mp3",
     audioUS: "audio/us/heroes-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -3208,11 +3260,12 @@ My favourites, though, are Wallace and Gromit. Nick Park created them as a stude
     topic: "Films",
     grammar: ["Present Perfect", "Past Simple"],
     intro: "Ben asks why British characters have conquered cinema.",
+    dictation: "1-3, 5-6, 8-10, 12-20",
     audio: "audio/uk/british-film-b1.mp3",
     audioUS: "audio/us/british-film-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.2 10.19 12.69 21.95 29.39 32.66 41.4 47.72 54.8 58.73 67.3 74.73 82.33 86.26",
-    audioCutsUS: "1.54 9.93 11.82 21.93 29.62 32.01 41.51 47.72 54.56 57.72 66.89 74.39 82.71 86.03",
+    audioCuts: "2.2 10.19 12.69 21.95 29.39 32.66 41.4 47.72 54.8 58.2 67.59 75.35 80.75 87.36 91.27 99.84 107.27 114.87 118.8",
+    audioCutsUS: "1.54 9.93 11.82 21.93 29.62 32.01 41.51 47.72 54.56 57.08 67.14 75.14 79.94 86.46 89.62 98.78 106.3 114.61 117.94",
     text: `Hi, I'm Ben. Hollywood might make the most films, but if you look at the most famous characters in cinema, a surprising number of them are British.
 
 Take James Bond. Ian Fleming created the stylish secret agent in a novel in the early nineteen fifties, and the film series has now been running for more than sixty years. Each new actor has given Bond a slightly different personality, which is probably why he's never gone out of fashion.
@@ -3220,6 +3273,8 @@ Take James Bond. Ian Fleming created the stylish secret agent in a novel in the 
 Sherlock Holmes is older still. Arthur Conan Doyle introduced the detective in the eighteen eighties, and Holmes has since appeared in more films than almost any other fictional character. He's been reinvented again and again, including as a modern detective with a smartphone.
 
 Then there's Harry Potter, who went from a children's book to a global film franchise in just a few years.
+
+British actors are everywhere too. Many villains in Hollywood films have been played by British actors, perhaps because a British accent sounds clever and a little cold to American audiences. Some young British stars, like Daniel Radcliffe and Emma Watson, grew up on screen while they were filming the Harry Potter series. Others started on stage, because Britain has a long tradition of theatre. When I watch the credits at the end of a film now, I always count how many British names I can find.
 
 Britain is also famous behind the camera. Many big Hollywood films are actually shot in studios near London, because of the skilled crews and special effects companies based there.
 
@@ -3256,7 +3311,7 @@ What these heroes have in common, I think, is a mix of cleverness and very Briti
     topic: "Films",
     grammar: ["Present Perfect", "Past Simple", "Passive", "Relative Clauses"],
     intro: "Ben explores why British characters have conquered world cinema.",
-    dictation: "1-3, 5-9, 11-13, 15-21, 23-26",
+    dictation: "1-2, 5-8, 11-13, 15-16, 18-21, 23-26",
     audio: "audio/uk/british-film-b2.mp3",
     audioUS: "audio/us/british-film-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -3395,16 +3450,19 @@ I hope people will still meet in real life, not just online. A robot can't give 
     topic: "The future",
     grammar: ["Future", "Modal Verbs"],
     intro: "Kai's balanced predictions about technology, work and the planet.",
+    dictation: "1-5, 7-8, 10, 12-16, 18-20, 22",
     audio: "audio/uk/hundred-years-b1.mp3",
     audioUS: "audio/us/hundred-years-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.42 5.6 12.71 15.48 20.89 30.7 37.56 40.76 48.89 52.01 60.7 63.7 69.79 75.47 83.5",
-    audioCutsUS: "1.54 3.89 11.33 13.33 18.66 29.34 36.37 38.78 47.48 49.77 58.76 60.9 67.14 72.48 81.07",
+    audioCuts: "2.42 5.6 12.71 15.48 20.89 30.7 37.56 40.76 48.89 52.04 60.69 67.53 75.25 80.11 85.59 88.7 97.39 100.39 106.49 112.16 120.19",
+    audioCutsUS: "1.54 3.89 11.33 13.33 18.66 29.34 36.37 38.78 47.48 49.85 59 66.17 74.17 78.98 83.84 86.16 95.14 97.24 103.52 108.86 117.45",
     text: `Hi, I'm Kai. Predicting the future is risky. A hundred years ago, people imagined we'd all have flying cars by now, but nobody predicted smartphones. Still, I'd like to try.
 
 I'm fairly sure that artificial intelligence will be part of almost everything. AI assistants will probably help doctors diagnose diseases earlier, teachers adapt lessons to each student, and scientists discover new materials. Robots will be doing many dangerous or repetitive jobs, from deep-sea repairs to sorting waste.
 
 Our cities will look different, too. I expect they'll be greener and quieter, with electric, self-driving vehicles and buildings covered in plants that help keep them cool.
+
+Medicine could change the most. Scientists are already using tiny changes to people's genes to treat some serious diseases, and in the future that could become normal. Doctors might print new body parts using a patient's own cells, so nobody would have to wait for a transplant. Many people will probably live to over a hundred, which means my generation could still be around to check these predictions. Of course, living longer will only be good if we stay healthy and active. I'd rather be a fit eighty-year-old than a tired hundred-and-ten-year-old.
 
 Space is harder to predict. There might be permanent bases on the moon, and a small number of people might live on Mars, but I don't think ordinary people will be moving to space.
 
@@ -3439,7 +3497,7 @@ But here's my most confident prediction: whatever technology we have, people wil
     topic: "The future",
     grammar: ["Future", "Conditionals", "Passive"],
     intro: "Kai considers how AI, medicine, cities and space might have changed life by the twenty-second century.",
-    dictation: "1-2, 4-5, 7-8, 10-13, 17, 19, 21-22, 24-27, 30-33",
+    dictation: "1-2, 4-5, 7, 11-13, 17, 21-22, 24-27, 30-33",
     audio: "audio/uk/hundred-years-b2.mp3",
     audioUS: "audio/us/hundred-years-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -3577,14 +3635,17 @@ So next time you walk through a forest, remember: it's a lot busier than it look
     topic: "Science",
     grammar: ["Present Simple", "Passive", "Relative Clauses"],
     intro: "Maya on plant communication and the hidden fungal networks beneath forests.",
+    dictation: "1-8, 10, 12-15, 17, 19-21",
     audio: "audio/uk/plants-b1.mp3",
     audioUS: "audio/us/plants-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.88 7.88 13.03 15.87 20.41 28.32 35.87 39.56 42.64 50.29 58.07 61.86 70.3 72.91 78.55",
-    audioCutsUS: "1.6 7.83 12.88 15.6 20.32 28.39 36.42 39.98 42.68 50.52 58.97 62.8 71.56 73.9 79.32",
+    audioCuts: "1.88 7.88 13.03 15.87 20.41 28.32 35.88 39.73 48.82 52.27 62.64 68.83 72.5 75.64 83.23 91.03 94.8 103.25 105.86 111.5",
+    audioCutsUS: "1.6 7.83 12.88 15.6 20.32 28.39 36.42 40.23 49.8 53.12 64.37 70.85 74.39 77.09 84.94 93.39 97.22 105.98 108.32 113.73",
     text: `Hi, I'm Maya. Plants can't run away, shout for help or chase their food, so it's easy to think of them as passive. But the more scientists learn, the more surprisingly active plants turn out to be.
 
 For a start, plants communicate. When a plant is attacked by insects, it can release chemicals into the air. Neighbouring plants detect these signals and begin producing substances that make their leaves taste bad or harder to digest. Some plants even release scents that attract the predators of the insects eating them, which is basically calling for a bodyguard.
+
+Plants also move more than we think, just very slowly. Young sunflowers turn their heads to follow the sun across the sky, and some climbing plants wave their stems around until they touch something they can hold on to. A few plants are fast enough to see with your own eyes. The Venus flytrap, which grows in the wetlands of North and South Carolina, snaps its leaves shut in less than a second when an insect touches the tiny hairs inside it twice. The touch-me-not plant folds up its leaves as soon as it's touched, probably to scare off hungry animals.
 
 But the most fascinating discovery is underground. Most plants live in partnership with fungi. Fungi produce networks of incredibly thin threads, called mycelium, that spread through the soil and connect to plant roots. The fungi help the plants absorb water and nutrients, and in return they receive sugars that the plants make through photosynthesis.
 
@@ -3620,7 +3681,7 @@ These networks can be enormous. One honey fungus in Oregon covers an area bigger
     topic: "Science",
     grammar: ["Present Simple", "Passive", "Present Perfect", "Relative Clauses"],
     intro: "Maya explores how plants sense, signal and cooperate, and what the \"Wood Wide Web\" really is.",
-    dictation: "1-3, 5, 7-8, 10-11, 13-15, 17-20, 22-23, 25-26, 29-31",
+    dictation: "1-3, 7-8, 10, 13-15, 17-20, 22-23, 25-26, 29, 31",
     audio: "audio/uk/plants-b2.mp3",
     audioUS: "audio/us/plants-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -3756,11 +3817,12 @@ Now lots of people like my comics, and we have a comic club after school. Being 
     topic: "Growing up",
     grammar: ["Past Simple", "Reported Speech"],
     intro: "Marek pretends to love football at his new school. Then his secret falls on the floor.",
+    dictation: "1-3, 6-8, 12, 14-15, 19-20, 25-30",
     audio: "audio/uk/just-be-yourself-b1.mp3",
     audioUS: "audio/us/just-be-yourself-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.12 7.46 11.25 16.21 21.68 25.29 29.38 33.74 39.07 43.98 48.44 51.04 55.09 58.91 62.48 67.25 72.06 78.47 81.92 86 90.06 94.86 98.17",
-    audioCutsUS: "3.48 6.21 9.18 13.6 18.73 21.46 24.8 28.57 33.56 38.16 41.94 43.7 47.27 50.3 53.02 57.27 61.79 68.34 71.07 74.63 78.17 82.36 84.7",
+    audioCuts: "4.12 7.46 11.25 16.21 21.68 25.29 29.38 33.74 39.07 43.98 48.44 51.04 55.09 58.91 62.48 67.25 72.06 78.47 81.92 85.83 92.17 97.62 104.59 109.2 111.27 115.36 119.42 124.22 127.53",
+    audioCutsUS: "3.48 6.21 9.18 13.6 18.73 21.46 24.8 28.57 33.56 38.16 41.94 43.7 47.27 50.3 53.02 57.27 61.79 68.34 71.07 74.2 80.55 85.89 92.89 97.09 98.8 102.36 105.9 110.1 112.45",
     text: `People often tell teenagers to just be themselves. It sounds easy, but I don't think it is. My name is Marek, and here is my story.
 
 When I started at a new school last year, I really wanted to fit in. Most of the boys in my class loved football, so I pretended to love it too. I watched matches I didn't care about.
@@ -3770,6 +3832,8 @@ The truth is, I'm much more interested in drawing. I draw comics about strange a
 Then one day, during a boring lesson, my sketchbook fell on the floor. A girl from my class picked it up and started looking through it. I wanted to disappear. But instead of laughing, she said my comics were brilliant. She asked me to draw one for her little brother.
 
 I also noticed something surprising. Two of the football fans in my class secretly loved drawing too. One of them, Tom, had been hiding a notebook full of cars and robots. He told me he'd been too embarrassed to show anyone, because he thought people expected him to be "sporty". So I wasn't the only one pretending.
+
+That evening, I told my mum what had happened. She said she had done the same thing at my age, pretending to like a band just because her friends did. She told me that the people worth having as friends would like me for who I really was. I wasn't sure she was right, but the next morning I took my sketchbook out at lunch and started drawing at the table. A few people looked over my shoulder and asked what I was drawing. Nobody laughed.
 
 Soon, other people wanted to see my drawings too. Now we even have a small comic club after school.
 
@@ -3805,7 +3869,7 @@ I still watch football sometimes, but only when I want to. Being yourself is sca
     topic: "Growing up",
     grammar: ["Past Simple", "Past Perfect", "Past Continuous", "Conditionals"],
     intro: "Marek looks back on a year of pretending, and asks what \"being yourself\" really means.",
-    dictation: "1-3, 5-6, 8, 10-11, 14-16, 18-21, 24, 26-27, 29-30, 32, 34",
+    dictation: "1-3, 5, 8, 10-11, 14, 16, 18-21, 26-27, 29-30, 32, 34",
     audio: "audio/uk/just-be-yourself-b2.mp3",
     audioUS: "audio/us/just-be-yourself-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -3941,11 +4005,12 @@ At the end of the month, our rubbish bin was half as full as before. Recycling i
     topic: "The environment",
     grammar: ["Present Simple", "Past Simple"],
     intro: "Amir argues that buying less matters more than recycling.",
+    dictation: "1, 5-13, 16-17, 22-23, 25-27",
     audio: "audio/uk/less-waste-b1.mp3",
     audioUS: "audio/us/less-waste-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.33 8.76 14.38 20.38 25.88 27.93 31.75 36.7 40.29 45.02 49.46 53.29 56.65 64.15 69.36 74.31 77.84 84.89 88.37 91.33",
-    audioCutsUS: "1.55 7.83 13.28 19.37 24.52 26.09 29.17 33.66 36.42 40.54 44.51 47.74 50.3 58.31 63.2 67.53 70.16 77.31 79.84 82.11",
+    audioCuts: "2.33 8.76 14.38 20.38 25.88 27.93 31.75 36.7 40.29 45.02 49.46 53.29 56.65 64.15 69.36 74.32 78.79 84.62 90.09 97.16 104.45 108.48 111.99 119.03 122.53 125.49",
+    audioCutsUS: "1.55 7.83 13.28 19.37 24.52 26.09 29.17 33.66 36.42 40.54 44.51 47.74 50.3 58.31 63.2 67.53 71.34 76.74 81.98 89.5 96.7 99.85 102.46 109.61 112.14 114.42",
     text: `Hi, I'm Amir. Most of us think we're doing our part for the environment because we put our bottles in the recycling bin. I used to think so too, until I learned how little plastic actually gets recycled. A lot of it ends up in landfill, or is shipped abroad, or finds its way into the ocean.
 
 That's why people talk about the three Rs: reduce, reuse, recycle. The order matters. Recycling is the last option, not the first. The most effective thing is to reduce what we buy in the first place.
@@ -3953,6 +4018,8 @@ That's why people talk about the three Rs: reduce, reuse, recycle. The order mat
 So last year, I tried an experiment. Before buying anything that wasn't food, I waited thirty days. Surprisingly, I forgot about most of the things I'd wanted. I saved money, and my room is less cluttered.
 
 At school, we started a swap shop. Once a month, students bring clothes, books and games they don't use any more and exchange them for something someone else has brought. Nobody pays anything, and whatever is left over goes to a charity shop. It's become surprisingly popular, especially before birthdays.
+
+I've also learned to look after things so they last longer. Last winter, the zip on my favourite jacket broke, and I was about to throw it away. Instead, my grandma showed me how to replace it, and it took us less than an hour. There's also a repair café in our town, where volunteers fix broken toasters, bikes and clothes for free. The first time I went, a retired engineer repaired my headphones while explaining exactly what he was doing. I left with working headphones and a new skill.
 
 My family has made changes too. We buy loose fruit and vegetables, carry refillable bottles and plan meals to avoid throwing food away.
 
@@ -3987,7 +4054,7 @@ None of this is about being perfect. It's about questioning our habits. Next tim
     topic: "The environment",
     grammar: ["Present Perfect", "Passive", "Present Simple", "Conditionals"],
     intro: "Amir questions the myth of recycling and explains why reducing matters most.",
-    dictation: "1-2, 4, 6-7, 10-12, 14-21, 23-24, 27, 31-33",
+    dictation: "1-2, 6, 10-12, 14-21, 23, 27, 31-33",
     audio: "audio/uk/less-waste-b2.mp3",
     audioUS: "audio/us/less-waste-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -4125,11 +4192,12 @@ When our class watched the film, everyone laughed at Max. Our teacher said the c
     topic: "Media studies",
     grammar: ["Past Simple", "Comparatives & Superlatives"],
     intro: "Sam explains how his group made a short film, step by step.",
+    dictation: "1, 5-10, 12-21",
     audio: "audio/uk/making-a-film-b1.mp3",
     audioUS: "audio/us/making-a-film-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.35 10.56 18.57 26.78 31.28 33.9 39.19 45.3 49.84 55.45 63.29 65.8 72.57 76.41",
-    audioCutsUS: "1.54 10.19 18.37 27.34 31.35 33.27 38.44 44.41 48.36 53.95 61.93 63.73 70.26 73.25",
+    audioCuts: "2.35 10.56 18.57 26.78 31.28 33.9 39.19 45.3 49.84 55.45 63.29 65.8 72.56 78.12 81.31 86.89 93.08 98.2 103.15 107",
+    audioCutsUS: "1.54 10.19 18.37 27.34 31.35 33.27 38.44 44.41 48.36 53.95 61.93 63.73 70.27 75.48 77.95 83.17 89.33 94.06 98.5 101.47",
     text: `Hi, I'm Sam. In media studies this term, we had to make a short film in groups, and I learned that making films is a lot harder than watching them.
 
 Every film starts with an idea, and ours was a comedy about a dog who secretly steals people's sandwiches in the park. Once we had the idea, we wrote a short script and made a storyboard, which is a series of simple drawings showing what each shot will look like. It sounds like extra work, but it saved us hours later.
@@ -4139,6 +4207,8 @@ We filmed on a phone. The trick is to keep it steady and to film each scene from
 Sound turned out to be just as important as the pictures. In our first version, you could hardly hear the actors because of the wind and the traffic. So we filmed some scenes again indoors, and we recorded the dialogue separately with the phone held close to the speaker's mouth.
 
 Then came editing. We cut out the boring parts, added music and sound effects, and checked that the story still made sense.
+
+Before the final version, we showed it to a group of younger students as a test. That was the most useful thing we did. They laughed at the dog, but they got bored during the longest scene, so we cut it in half. They also said the music was louder than the actors in some places, which we hadn't noticed at all. After a few more changes, the film was shorter, faster and much funnier. Sometimes the best way to improve something is to make it simpler.
 
 The best moment was watching it with the class. Hearing people laugh at the right moments made all the hard work worth it.`,
     questions: [
@@ -4171,7 +4241,7 @@ The best moment was watching it with the class. Hearing people laugh at the righ
     topic: "Media studies",
     grammar: ["Past Simple", "Passive", "Modal Verbs", "Relative Clauses"],
     intro: "Sam takes us behind the scenes of a school film project, from script to screening.",
-    dictation: "1-3, 6-8, 11-14, 18-19, 21-24, 26-28, 31-33",
+    dictation: "1, 3, 6-8, 12-14, 19, 21-24, 26-28, 31-33",
     audio: "audio/uk/making-a-film-b2.mp3",
     audioUS: "audio/us/making-a-film-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -4311,11 +4381,12 @@ British people also eat food from all over the world. Curry is one of the most p
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Present Continuous", "Relative Clauses"],
     intro: "Amira explains how British people really eat, from breakfast to Sunday lunch.",
+    dictation: "1-4, 6-8, 10-14, 16-20",
     audio: "audio/uk/mealtimes-b1.mp3",
     audioUS: "audio/us/mealtimes-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.02 6.8 9.65 15.88 24.77 27.19 34.01 38.93 46.52 53 60.55 65.22 73.19 77.84",
-    audioCutsUS: "1.71 6.43 8.96 15.21 24.97 27.07 33.95 38.89 46.88 53.8 61.89 66.85 75.31 80",
+    audioCuts: "2.02 6.8 9.65 15.88 24.77 27.19 34.01 38.93 46.52 53 60.55 65.22 73.2 76.42 85.14 90.31 97.95 103.39 108.03",
+    audioCutsUS: "1.71 6.43 8.96 15.21 24.97 27.07 33.95 38.89 46.88 53.8 61.89 66.85 75.31 78.36 88 93.31 101.23 106.58 111.28",
     text: `Hi, I'm Amira. I live in London, and I'm a bit tired of hearing that British food is boring. Let me explain how we really eat.
 
 Breakfast on a school day is quick, usually cereal or toast, eaten standing up in the kitchen. The famous full English breakfast, with eggs, bacon, sausages, beans, mushrooms and fried bread, is something most families save for the weekend.
@@ -4327,6 +4398,8 @@ The main meal is in the evening, and even its name depends on where you live. In
 Then there's afternoon tea, which sounds very traditional but is now mostly a treat for special occasions. It usually means small sandwiches without crusts, scones with jam and cream, and little cakes, all served with a pot of tea. People still argue about whether you should put the jam or the cream on first.
 
 Sunday lunch is still a tradition in lots of homes, with roast meat, crispy potatoes, Yorkshire puddings and plenty of gravy.
+
+Snacks are a big part of British eating too. Biscuits are so popular that a cup of tea and a biscuit is almost a national ritual, and people argue about which biscuits are best for dipping into tea. Crisps come in some very strange flavours, such as prawn cocktail and roast chicken. On Friday evenings, lots of families get a takeaway, and fish and chips from the local chip shop is still one of the favourites. Many people eat it straight from the paper, sitting on a wall by the sea if they're lucky.
 
 And because Britain is so multicultural, we eat food from everywhere. In my street alone, you can find Indian, Turkish, Chinese and Polish food.`,
     questions: [
@@ -4360,7 +4433,7 @@ And because Britain is so multicultural, we eat food from everywhere. In my stre
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Passive", "Comparatives & Superlatives", "Relative Clauses"],
     intro: "Amira explains how Britain really eats, and why the word \"tea\" can cause confusion.",
-    dictation: "1-10, 12-15, 17-24",
+    dictation: "1-5, 7-9, 12-15, 17-18, 20-24",
     audio: "audio/uk/mealtimes-b2.mp3",
     audioUS: "audio/us/mealtimes-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -4496,11 +4569,12 @@ She follows me everywhere, like a dog. She's the best present I've ever had.`,
     topic: "Pets",
     grammar: ["Past Simple", "Present Simple"],
     intro: "Amelia on her hairless cat and the research behind the surprise.",
+    dictation: "1-3, 5, 7-8, 10-15, 17-21",
     audio: "audio/uk/birthday-present-b1.mp3",
     audioUS: "audio/us/birthday-present-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.01 5.97 10.33 17.54 21.81 29.15 33.02 36.83 45.87 51.56 57.2 59.94 65.11 69.39 74.09",
-    audioCutsUS: "1.82 5.47 9.81 17.46 21.59 29.14 32.9 36.69 46.41 52.2 58.09 60.65 65.95 70.37 75.15",
+    audioCuts: "2.01 5.97 10.33 17.54 21.81 29.15 33.02 36.83 45.87 51.56 57.2 59.94 65.11 69.39 72.88 81.12 85.84 91.62 98.73 103.42",
+    audioCutsUS: "1.82 5.47 9.81 17.46 21.59 29.14 32.9 36.69 46.41 52.2 58.09 60.65 65.95 70.37 73.72 82.43 87.45 93.74 101.27 106.05",
     text: `Hi, I'm Amelia. Ever since I was little, I've begged my parents for a cat. The answer was always no, and not because they didn't like animals. I'm allergic, and one afternoon at a friend's house with a long-haired cat once left me with swollen eyes for two days.
 
 So when I turned twelve, a pet was the last thing I expected. Instead, my parents handed me an envelope with a photo of a strange, wrinkly creature and the words "She's waiting for you." It was a sphynx kitten, a breed with almost no fur.
@@ -4508,6 +4582,8 @@ So when I turned twelve, a pet was the last thing I expected. Instead, my parent
 What I didn't know was how much research my parents had done. Sphynx cats aren't truly hypoallergenic, because the thing people react to is actually a protein in cats' saliva and skin, not the fur itself. But fur spreads it around the house, so many allergic people cope much better with a hairless cat. Before buying her, I even spent a few hours with a sphynx at a breeder's to test my reaction.
 
 Owning Noodle is a lot of work. She needs a weekly bath, warm jumpers in winter and protection from strong sun. But she's incredibly affectionate and follows me from room to room.
+
+Noodle also has a very strong personality. She meows loudly every morning at six until somebody gets up and feeds her, and she has learned to open the kitchen cupboard where her treats are kept. Because she has no fur, her skin feels warm and soft, a bit like a peach. Visitors usually look shocked when they first see her, but within ten minutes most of them want to hold her. My allergy hasn't disappeared, but as long as I wash my hands and keep her out of my bedroom at night, I feel fine.
 
 Every time she curls up on my lap, I realise it wasn't just a present. It was a lot of love and planning.`,
     questions: [
@@ -4538,7 +4614,7 @@ Every time she curls up on my lap, I realise it wasn't just a present. It was a 
     topic: "Pets",
     grammar: ["Past Perfect", "Past Simple", "Present Perfect"],
     intro: "Amelia tells the story of a carefully planned surprise and the realities of owning a hairless cat.",
-    dictation: "1-4, 6, 8-16, 18-19, 21, 24, 26-29",
+    dictation: "1-4, 6, 8-10, 12-16, 21, 24, 26-29",
     audio: "audio/uk/birthday-present-b2.mp3",
     audioUS: "audio/us/birthday-present-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -4676,11 +4752,12 @@ What about you? Who is your best friend?`,
     topic: "Friends",
     grammar: ["Present Simple", "Past Simple", "Relative Clauses"],
     intro: "Tereza explains what makes Lily such a good friend.",
+    dictation: "1-3, 5-8, 10-11, 13, 15, 17, 21-25",
     audio: "audio/uk/my-best-friend-b1.mp3",
     audioUS: "audio/us/my-best-friend-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.02 5.91 9.06 14.55 17.47 20.94 25.16 29.14 34.35 38.8 43.43 49.72 52.16 61.27 64.14 68.86 72.13 75.35",
-    audioCutsUS: "1.8 5.75 8.64 14.26 16.96 20.41 24.69 28.39 33.65 38.31 42.91 49.26 51.51 60.95 63.72 68.48 71.57 74.57",
+    audioCuts: "2.02 5.91 9.06 14.55 17.47 20.94 25.16 29.14 34.35 38.8 43.43 49.72 52.16 61.26 64.56 69.67 72.31 77.36 82.32 86.99 89.91 94.64 97.9 101.12",
+    audioCutsUS: "1.8 5.75 8.64 14.26 16.96 20.41 24.69 28.39 33.65 38.31 42.91 49.26 51.51 60.95 64.11 69.33 71.69 76.84 81.98 86.94 89.7 94.47 97.56 100.56",
     text: `Hi, I'm Tereza. I'm twelve, and I want to tell you about my best friend, Lily.
 
 We met in a slightly embarrassing way. On our first day at secondary school, we both got lost and ended up in the teachers' kitchen. A teacher found us eating biscuits there! We laughed so much that we've been friends ever since.
@@ -4690,6 +4767,8 @@ Lily is the kind of person who makes everyone feel comfortable. She's incredibly
 After school, we usually head to the park and sit on our favourite bench. We can talk for hours about anything, from music to our weird dreams.
 
 Last year, Lily's family moved to the other side of town, and I was terrified that our friendship would end. But we found ways to stay close. We video call while doing homework, and every Saturday we take the bus to meet halfway, at a little café that serves the best hot chocolate in town.
+
+Lily also helped me through a difficult time. When my grandad was in hospital last spring, I didn't feel like talking to anyone. Lily didn't push me to explain. She just came round with my favourite snacks and sat with me while we watched silly films. Later, when I was ready to talk, she listened for a long time without interrupting. That's when I understood that friendship isn't only about having fun together.
 
 Of course, we don't agree on everything. She thinks chocolate ice cream is the best, and I'm sure strawberry is better. We once argued about it for a whole afternoon.
 
@@ -4724,7 +4803,7 @@ A good friend isn't someone who's perfect. It's someone who makes ordinary days 
     topic: "Friends",
     grammar: ["Past Simple", "Present Perfect", "Present Simple", "Comparatives & Superlatives"],
     intro: "Tereza reflects on her friendship with Lily and what makes a friendship last.",
-    dictation: "1-5, 8-16, 18, 20, 24-25, 27-28, 31-32",
+    dictation: "1-5, 9, 11-16, 18, 20, 24-25, 27, 31-32",
     audio: "audio/uk/my-best-friend-b2.mp3",
     audioUS: "audio/us/my-best-friend-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -4854,11 +4933,12 @@ I don't know if the soup made me better, but I felt happier immediately. Now, wh
     topic: "Food",
     grammar: ["Countability", "Present Simple", "Past Simple"],
     intro: "For Grace, comfort food is about memories, not taste.",
+    dictation: "1-4, 7-10, 12-13, 15-16, 19-21, 23-24",
     audio: "audio/uk/comfort-food-b1.mp3",
     audioUS: "audio/us/comfort-food-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.89 4.94 9.05 11.93 20.3 25.89 31.13 34.91 39.59 42.65 49.72 54.85 59.26 65.08 69.61 75.75 78.05",
-    audioCutsUS: "1.68 4.44 8.48 11.19 20.23 26.36 31.64 35.37 40.25 43.06 50.09 54.98 59.58 65.49 69.97 76.57 78.47",
+    audioCuts: "1.89 4.94 9.05 11.93 20.3 25.89 31.13 34.91 39.59 42.65 49.72 54.85 59.26 65.08 69.6 73.2 79.52 86.3 90.77 94.63 97.91 104.08 106.38",
+    audioCutsUS: "1.68 4.44 8.48 11.19 20.23 26.36 31.64 35.37 40.25 43.06 50.09 54.98 59.58 65.49 69.97 73.39 80.2 87.54 92.09 95.8 98.81 105.4 107.3",
     text: `Hi, I'm Grace. Comfort food isn't really about taste. It's about memories, and mine is my grandma's chicken soup.
 
 Grandma has never owned a cookbook. She simply throws some chicken, a handful of carrots, some celery and a few potatoes into an enormous pot and lets it simmer all afternoon. She refuses to add any spices, because, in her opinion, a good soup shouldn't need any help. And if anyone dares to serve it without some fresh bread, she's genuinely offended.
@@ -4866,6 +4946,8 @@ Grandma has never owned a cookbook. She simply throws some chicken, a handful of
 Last winter, I finally asked Grandma to teach me. Standing next to her in the kitchen, I realised there were no measurements at all. She just added things until it "looked right". I wrote everything down anyway, and when my little brother was ill a few months later, I made it for him myself.
 
 The soup became important to me two winters ago, when I caught a nasty flu. I was stuck in bed for over a week, bored and feeling sorry for myself. On the second evening, Grandma turned up with a pot so heavy that Dad had to carry it upstairs. While I ate, she told me stories I'd never heard about her own childhood.
+
+Everyone in my class has a different comfort food. My friend Priya's is her dad's dal, a thick lentil curry that he makes with lots of garlic and ginger. For Tom, it's a plate of beans on toast with too much butter, which is what his mum always made after football matches. Ours have one thing in common: none of them are fancy or expensive. They're simple meals that somebody cooked for us when we needed it. Maybe that's why we never get tired of them.
 
 Some people believe hot soup helps you recover from a cold, but I'm not sure that's why I got better. I think it was the company. That's what comfort food really is.`,
     questions: [
@@ -4898,7 +4980,7 @@ Some people believe hot soup helps you recover from a cold, but I'm not sure tha
     topic: "Food",
     grammar: ["Present Simple", "Past Simple", "Modal Verbs", "Comparatives & Superlatives"],
     intro: "Grace explores why some foods make us feel better, through her grandma's soup.",
-    dictation: "1-2, 4-8, 10-12, 14-19, 23-24, 26-29",
+    dictation: "1-2, 4-7, 10-12, 14, 16-17, 19, 23-24, 26-29",
     audio: "audio/uk/comfort-food-b2.mp3",
     audioUS: "audio/us/comfort-food-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -5030,11 +5112,12 @@ I know it isn't easy to become a vet. You have to study for a long time, and I n
     topic: "The future",
     grammar: ["Past Simple", "Future"],
     intro: "Nina has always wanted to be a vet. Will computers do that job one day?",
+    dictation: "1-2, 4-5, 7-8, 10-12, 19-26",
     audio: "audio/uk/my-dream-job-b1.mp3",
     audioUS: "audio/us/my-dream-job-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.7 6.71 12.2 16.5 19.71 24.84 28.53 31.46 36.86 39.99 42.63 46.67 54.51 60.88 63.14 67.73 71.84 76.69 78.64",
-    audioCutsUS: "4.71 6.45 12.42 16.66 19.55 24.93 28.51 31.02 36.62 39.67 41.94 46.11 54.26 60.94 63 67.57 71.8 76.72 78.41",
+    audioCuts: "4.7 6.71 12.2 16.5 19.71 24.84 28.53 31.46 36.86 39.99 42.63 46.67 54.51 60.88 66.28 73.16 78.41 83.77 87.13 89.74 92.09 96.69 100.78 105.64 107.59",
+    audioCutsUS: "4.71 6.45 12.42 16.66 19.55 24.93 28.51 31.02 36.62 39.67 41.94 46.11 54.26 60.91 66.47 73.78 78.98 84.51 87.95 90.31 92.38 96.95 101.17 106.1 107.79",
     text: `Every time an adult asks me what I want to be, I give the same answer. I want to be a vet. My name is Nina, I'm thirteen, and I've loved animals for as long as I can remember.
 
 Last summer, I volunteered at an animal shelter near my home. I thought I'd spend all day playing with puppies. In fact, I mostly cleaned cages, washed bowls and carried heavy bags of food. It was hard work, and some days it was really sad.
@@ -5042,6 +5125,8 @@ Last summer, I volunteered at an animal shelter near my home. I thought I'd spen
 But one moment changed everything. A tiny cat arrived with an injured leg, and I helped the vet hold her while he checked it. A few weeks later, she was running around again. I'll never forget that feeling.
 
 I've also discovered that there are lots of different kinds of vets. Some look after pets in towns, some work with farm animals, and some travel to wildlife parks to treat elephants or rhinos. My dream is to work with wild animals one day, perhaps helping to protect endangered species.
+
+To find out more, I interviewed our family vet, Dr Novak, for a school project. She told me that the hardest part of her job isn't the surgery, but talking to worried owners and giving them bad news. She also said she works long hours, and sometimes she's called out in the middle of the night. When I asked if she ever regretted her choice, she laughed and said never, not even once. She's going to let me spend a day at her clinic next summer. I'm already counting the days.
 
 I know it won't be easy. Vets have to study for years, and I need to get much better at chemistry. Some people say that computers will do lots of jobs in the future. Maybe they will, but I don't think a computer can calm down a frightened dog.
 
@@ -5075,7 +5160,7 @@ What about you? Do you know what you want to be?`,
     topic: "The future",
     grammar: ["Present Perfect", "Past Simple", "Modal Verbs", "Future"],
     intro: "Nina describes the reality behind her dream of becoming a vet.",
-    dictation: "1, 3-7, 12-18, 20-22, 25-27, 29, 31-32",
+    dictation: "1, 4-7, 12-18, 20, 22, 26-27, 29, 31-32",
     audio: "audio/uk/my-dream-job-b2.mp3",
     audioUS: "audio/us/my-dream-job-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -5212,11 +5297,12 @@ I think a family isn't about being normal. It's about people who care about you.
     topic: "Family",
     grammar: ["Present Simple", "Past Simple", "Present Perfect"],
     intro: "Jakub describes his patchwork family and why it works.",
+    dictation: "1-4, 7-13, 15, 17-21",
     audio: "audio/uk/my-family-b1.mp3",
     audioUS: "audio/us/my-family-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.35 8.01 11.96 15.53 22.25 29.19 34.01 38.47 43.43 47.79 53.74 59.12 63.33 71.46",
-    audioCutsUS: "1.71 7.23 10.63 13.37 20.02 27.2 31.42 35.44 40.02 43.77 49.58 54.82 58.59 66.94",
+    audioCuts: "2.35 8.01 11.96 15.53 22.25 29.19 34.01 38.47 43.43 47.79 53.74 59.12 63.33 71.45 75.53 83.59 90.12 95.65 100.81 106.31",
+    audioCutsUS: "1.71 7.23 10.63 13.37 20.02 27.2 31.42 35.44 40.02 43.77 49.58 54.82 58.59 66.94 70.41 78.73 85.3 90.64 95.44 100.76",
     text: `Hi, I'm Jakub. When teachers ask us to draw a family tree, mine always needs extra paper. It isn't a simple tree; it's more like a forest.
 
 My parents divorced when I was seven. I was upset at the time, of course, but they made sure I knew it wasn't my fault and that they both still loved me. Now I live with my mum during the week and spend weekends with my dad, who lives about twenty minutes away.
@@ -5224,6 +5310,8 @@ My parents divorced when I was seven. I was upset at the time, of course, but th
 Two years ago, my mum remarried, so I have a stepdad, Pavel. He isn't trying to replace my dad, which I really appreciate. He's just another adult on my side, and he makes amazing pancakes. Pavel has a daughter, Ema, so I also have a stepsister. We argued a lot at first, but now we're a team, especially when we want to stay up late.
 
 Then there's my grandma, who's a widow; my grandad died before I was born. She lives nearby and collects me from school on Wednesdays. And I have a godmother, Lucie, my mum's best friend, who always remembers my birthday and sends me postcards from her travels.
+
+Family occasions are an adventure in our house. At Christmas, I have two celebrations, one with Mum, Pavel and Ema on Christmas Eve and another with Dad on Christmas Day. Last year, Mum and Dad both came to my school concert and sat together, which made me really happy. My birthday parties have become huge, because there are so many people to invite. Sometimes I forget who's related to whom, but Grandma always knows. She says our family isn't complicated; it just has a lot of love to share.
 
 It's complicated, but I've realised that more family means more people who've got your back.`,
     questions: [
@@ -5257,7 +5345,7 @@ It's complicated, but I've realised that more family means more people who've go
     topic: "Family",
     grammar: ["Past Simple", "Present Perfect", "Past Perfect", "Reported Speech"],
     intro: "Jakub reflects on growing up in a blended family and what he's learned about belonging.",
-    dictation: "1-2, 4-8, 11-12, 14-17, 19-20, 22, 24, 26-28, 30-31",
+    dictation: "1, 4-5, 8, 11-12, 14-17, 19-20, 22, 24, 26-28, 30-31",
     audio: "audio/uk/my-family-b2.mp3",
     audioUS: "audio/us/my-family-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -5391,11 +5479,12 @@ The message of the book is simple. If you can choose between being right and bei
     topic: "Books",
     grammar: ["Present Simple", "Past Simple"],
     intro: "Chloe explains why Wonder is the book she recommends to everyone.",
+    dictation: "1-2, 5-7, 9-17, 19-21",
     audio: "audio/uk/favourite-book-b1.mp3",
     audioUS: "audio/us/favourite-book-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.94 6.53 15.17 23.1 26.46 29.85 35.52 43.92 46.99 52.45 56.98 62.77 67.18 72.08 76.85",
-    audioCutsUS: "1.63 6.21 15.59 23.79 27.07 30.14 36.23 44.8 47.88 53.34 57.98 63.76 68.17 73.02 77.65",
+    audioCuts: "1.94 6.53 15.17 23.1 26.46 29.85 35.52 43.92 46.99 52.45 56.98 62.77 67.18 72.08 78.49 84.39 87.84 96.66 100.59 105.45",
+    audioCutsUS: "1.63 6.21 15.59 23.79 27.07 30.14 36.23 44.8 47.88 53.34 57.98 63.76 68.17 73.02 79.78 85.85 89.23 98.25 102.14 106.78",
     text: `Hi, I'm Chloe. I've read a lot of books, but the one I recommend to everyone is Wonder.
 
 It tells the story of Auggie Pullman, a ten-year-old boy from New York who was born with a rare condition that affects the way his face looks. After years of surgery and home-schooling, he starts fifth grade at a real school, where everyone notices him for the wrong reasons.
@@ -5405,6 +5494,8 @@ What makes the book special is the way it's written. It doesn't stay inside Augg
 My favourite character, though, isn't Auggie. It's Jack, a boy who becomes his friend but then says something cruel behind his back. Jack's mistake, and the way he tries to fix it, felt very real to me. It shows that good people sometimes do the wrong thing, and what matters is what they do next.
 
 The book could easily have been depressing, but it's actually full of humour. Auggie is clever and sarcastic, and some scenes made me laugh out loud.
+
+There's also a film version, which came out in twenty seventeen, with Julia Roberts as Auggie's mum. I watched it after reading the book, and I thought it was good, but some of my favourite parts were missing. The book has also inspired a lot of real schools. Many teachers read it with their classes, and some schools even started a "choose kind" campaign, based on one of the most famous lines in the story. My English teacher put those two words on our classroom wall.
 
 I finished it in one weekend, and it changed the way I behave at school. Now, when I see someone sitting alone, I think about Auggie and go and talk to them.`,
     questions: [
@@ -5437,7 +5528,7 @@ I finished it in one weekend, and it changed the way I behave at school. Now, wh
     topic: "Books",
     grammar: ["Present Simple", "Present Perfect", "Conditionals", "Relative Clauses"],
     intro: "Chloe explains why Wonder changed the way she treats other people.",
-    dictation: "1-5, 7-11, 13, 16-19, 21-22, 26-30",
+    dictation: "1-5, 7, 9-11, 13, 16, 18-19, 21-22, 27-30",
     audio: "audio/uk/favourite-book-b2.mp3",
     audioUS: "audio/us/favourite-book-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -5569,11 +5660,12 @@ I love this film because Miles is a normal teenager with normal problems. He mak
     topic: "Films",
     grammar: ["Present Simple", "Relative Clauses"],
     intro: "Daniel explains why one animated film changed his mind about cartoons.",
+    dictation: "1, 3-13, 15-19",
     audio: "audio/uk/favourite-film-b1.mp3",
     audioUS: "audio/us/favourite-film-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.52 11.77 16.09 23.16 31.71 37.38 43.27 48.76 56.59 59.89 65.15 71.84 79.31",
-    audioCutsUS: "1.65 11.55 15.21 22.29 30.96 36.44 42.12 47.4 55.69 58.16 63.04 69.98 77.83",
+    audioCuts: "2.52 11.77 16.09 23.16 31.71 37.38 43.27 48.76 56.59 59.89 65.15 71.84 77.67 86.82 91.28 98.94 103.95 111.42",
+    audioCutsUS: "1.65 11.55 15.21 22.29 30.96 36.44 42.12 47.4 55.69 58.16 63.04 69.98 75.53 85.14 89.09 97.11 101.49 109.34",
     text: `Hi, I'm Daniel. People are often surprised when I say that my favourite film is an animated one, but Spider-Man: Into the Spider-Verse isn't a typical cartoon. It even won an Oscar for the best animated film.
 
 The story follows Miles Morales, a teenager from Brooklyn who is bitten by a radioactive spider. Just as he starts to understand his new powers, he discovers that Spider-People from several other universes have been pulled into his world. Each one looks completely different, and each one has a different style of animation.
@@ -5581,6 +5673,8 @@ The story follows Miles Morales, a teenager from Brooklyn who is bitten by a rad
 I also love the relationship between Miles and his dad, who is a police officer. They don't always understand each other, and his dad is a bit embarrassing at times. But in one scene, he speaks to Miles through a closed door, without knowing that Miles can hear him, and tells him how proud he is.
 
 What I love most is the message. Miles keeps doubting himself, because he thinks a real hero should be perfect. By the end, he realises that anyone can be a hero, as long as they keep getting up after they fall.
+
+There's also a sequel, Across the Spider-Verse, which came out in twenty twenty-three. In it, Miles travels to even more universes and meets hundreds of different Spider-People, including a Spider-Punk from London who plays the guitar. It ends on a cliffhanger, so I'm desperate to see the next part. My friends and I have watched both films together several times, and we always argue about which Spider-Person is the coolest. My choice is Gwen, who is brave, funny and an amazing drummer.
 
 The soundtrack is brilliant too, and the visuals are so detailed that I notice something new every time I watch it. If you think animated films are only for kids, this one will change your mind.`,
     questions: [
@@ -5613,7 +5707,7 @@ The soundtrack is brilliant too, and the visuals are so detailed that I notice s
     topic: "Films",
     grammar: ["Present Simple", "Present Perfect", "Passive", "Relative Clauses"],
     intro: "Daniel explains why an animated superhero film is, in his view, a masterpiece.",
-    dictation: "1-3, 5-10, 12-14, 16-25",
+    dictation: "1-3, 5-7, 10, 12-14, 16-17, 19-25",
     audio: "audio/uk/favourite-film-b2.mp3",
     audioUS: "audio/us/favourite-film-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -5747,11 +5841,12 @@ My parents worried that I played too much, so now we have a rule. I can play for
     topic: "Games",
     grammar: ["Present Simple", "Past Simple"],
     intro: "Lukas argues that Minecraft is one of the most impressive games ever made.",
+    dictation: "1, 3-5, 7-8, 11-15, 17, 19-23",
     audio: "audio/uk/favourite-game-b1.mp3",
     audioUS: "audio/us/favourite-game-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.31 11.14 14.26 19.02 23.57 30.44 35.77 39.44 47.63 53.91 59.58 64.15 69.73 74.75 81.56 87.47",
-    audioCutsUS: "1.65 10.94 13.12 17.59 21.64 28.59 33.38 36.33 44.98 51.05 56.36 60.4 65.85 70.33 77.05 82.56",
+    audioCuts: "2.31 11.14 14.26 19.02 23.57 30.44 35.77 39.44 47.63 53.91 59.58 64.15 69.73 74.75 79.2 86.86 93.11 100.78 105.77 109.78 116.59 122.5",
+    audioCutsUS: "1.65 10.94 13.12 17.59 21.64 28.59 33.38 36.33 44.98 51.05 56.36 60.4 65.85 70.33 74.25 82.5 88.65 96.32 100.84 104.27 111.02 116.51",
     text: `Hi, I'm Lukas. My favourite game is Minecraft, and before you say it's for little kids, let me explain why I think it's one of the most impressive games ever made.
 
 On the surface, it's simple. The world is made of blocks, and you can dig, collect and build with them. But that simplicity is exactly what makes it so creative. Players have built entire cities, working computers and huge copies of real places, block by block. I spent three weekends recreating my school, and I'm still proud of it.
@@ -5759,6 +5854,8 @@ On the surface, it's simple. The world is made of blocks, and you can dig, colle
 Survival mode adds a different challenge. You start with nothing and have to find food, gather materials and build a shelter before night falls, when creepers and zombies come out. It teaches you to plan ahead and to manage resources, even if you don't notice you're learning.
 
 My favourite thing, though, is playing with my cousin, who lives in another country. We share a world online and build things together at weekends. Last month, we designed a castle with a secret library behind a moving bookcase. It took us about two weeks, and we had to plan every room carefully.
+
+Minecraft is also hugely popular around the world. It's one of the best-selling video games ever, and millions of people still play it every month, many years after it first came out. A Swedish programmer created the first version in two thousand and nine, mostly on his own. Today, some people even make careers from it, filming themselves building or exploring and posting the videos online. I once watched a player build a working calculator, which took him months. I'm not that patient, but it shows what's possible.
 
 Some schools even use a special education version to teach subjects like history and coding.
 
@@ -5793,7 +5890,7 @@ Of course, it's easy to lose track of time, so my parents and I agreed on a limi
     topic: "Games",
     grammar: ["Present Simple", "Passive", "Modal Verbs", "Comparatives & Superlatives"],
     intro: "Lukas argues that Minecraft is a game about creativity, planning and cooperation.",
-    dictation: "1-2, 4-6, 8, 11-14, 17-19, 21, 23-24, 26-29, 31-32",
+    dictation: "1, 4, 6, 8, 11-12, 14, 17-19, 21, 23-24, 26-29, 31-32",
     audio: "audio/uk/favourite-game-b2.mp3",
     audioUS: "audio/us/favourite-game-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -5929,11 +6026,12 @@ The next day is called Black Friday, when shops have big sales. My mum loves it.
     topic: "Culture: the USA",
     grammar: ["Present Simple", "Past Simple"],
     intro: "Ethan explains what Thanksgiving means to his family, and its history.",
+    dictation: "1-3, 6-8, 10, 13-22",
     audio: "audio/uk/favourite-holiday-b1.mp3",
     audioUS: "audio/us/favourite-holiday-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.62 10.53 15.18 22.7 33.79 37.84 43.62 50.15 57.26 61.52 68.89 77.19 82.03 86.45 91.03",
-    audioCutsUS: "2.83 9.92 14.03 22.07 33.58 37.09 42.64 49.16 56.33 60.12 67.8 76.27 80.7 84.78 88.95",
+    audioCuts: "3.62 10.53 15.18 22.7 33.79 37.84 43.62 50.15 57.26 61.52 68.89 77.19 81.11 88 91.81 98.62 105.78 112.23 117.06 121.48 126.06",
+    audioCutsUS: "2.83 9.92 14.03 22.07 33.58 37.09 42.64 49.16 56.33 60.12 67.8 76.28 79.63 86.79 89.94 96.84 104.09 110.79 115.23 119.3 123.48",
     text: `Hi, I'm Ethan, and I live in Ohio. If you ask Americans about their favourite holiday, a lot of them will say Thanksgiving, and I'm one of them.
 
 The holiday is celebrated on the fourth Thursday in November. Its story usually begins more than four hundred years ago, when English settlers and Native Americans shared a harvest meal. Today, historians point out that the real history is more complicated and painful, especially for Native American communities, and we talked about that a lot in class this year.
@@ -5941,6 +6039,8 @@ The holiday is celebrated on the fourth Thursday in November. Its story usually 
 For my family, though, the day is about being together. Relatives drive for hours to reach us, and by lunchtime the house is full of noise. In the morning, we watch the parade from New York, with its giant balloons floating between skyscrapers. Then the cooking begins, with turkey, stuffing, sweet potatoes, cranberry sauce and at least three kinds of pie.
 
 After dinner, most families are far too full to move. Lots of people watch American football on television, and my uncle always falls asleep on the sofa halfway through. The next day, Black Friday, many shops start their Christmas sales, but my family prefers to stay at home and eat the leftovers.
+
+Thanksgiving isn't only an American holiday. Canada celebrates its own Thanksgiving on the second Monday in October, because the harvest there comes earlier. There's also a funny tradition at the White House. Every year, the President pardons a turkey, which means it won't be eaten and gets to live on a farm instead. Many families also volunteer at food banks or serve meals to people who are homeless on Thanksgiving Day. My mom and I helped at our local church last year, and it felt like the right way to start the day.
 
 Before we eat, each person says what they're grateful for this year. It sounds simple, but it's the moment I look forward to most.
 
@@ -5975,7 +6075,7 @@ What I love about Thanksgiving is that it isn't about presents. It's about slowi
     topic: "Culture: the USA",
     grammar: ["Present Simple", "Past Simple", "Past Perfect", "Passive"],
     intro: "Ethan describes Thanksgiving in Ohio, from its complicated history to his family's traditions.",
-    dictation: "1-2, 4-7, 9-12, 14-15, 17-19, 21, 23-28",
+    dictation: "1-2, 4-5, 7, 9-12, 14, 17-18, 21, 23-28",
     audio: "audio/uk/favourite-holiday-b2.mp3",
     audioUS: "audio/us/favourite-holiday-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -6112,16 +6212,19 @@ My mum says it's always messy. She's right, but it's my mess!`,
     topic: "Home",
     grammar: ["There is / There are", "Prepositions", "Past Simple"],
     intro: "Ava explains how she turned a dusty attic into her favourite place.",
+    dictation: "1-8, 10-12, 14-19",
     audio: "audio/uk/favourite-room-b1.mp3",
     audioUS: "audio/us/favourite-room-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.87 7.17 14.12 21.27 23.91 27.46 34.4 39.3 47.39 53.98 56.98 61.22 63.95",
-    audioCutsUS: "1.64 7.21 14.43 21.8 24.39 27.77 35.48 40.55 49.09 55.9 58.73 63.08 65.47",
+    audioCuts: "1.87 7.17 14.12 21.27 23.91 27.46 34.4 39.3 47.39 53.98 59.91 66.31 74.89 79.84 84.56 87.62 91.86 94.59",
+    audioCutsUS: "1.64 7.21 14.43 21.8 24.39 27.77 35.48 40.55 49.09 55.88 61.8 68.59 77.61 82.84 87.72 90.57 94.92 97.31",
     text: `Hi, I'm Ava. When we moved house last year, the attic was full of dusty boxes and broken furniture. Everyone else saw a storage room, but I saw a bedroom, and after weeks of persuading, my parents finally agreed.
 
 The room is quite narrow, and the ceiling slopes down steeply on one side, so you can only stand up straight in the middle. At first, that seemed like a problem. Then I realised it meant every corner felt cosy. I put my bed right under the skylight, which means I can watch the clouds in the morning and, on clear nights, the stars.
 
 My dad and I painted the walls a pale green that makes the room feel calm. Under the lowest part of the ceiling, where nobody could stand anyway, there's a long, low desk he built from old floorboards we found up there. There's a beanbag by the radiator, where I spend most weekends reading, and a string of lights along the beams.
+
+There's also a small window at the far end of the room, which looks over the rooftops towards the park. In autumn, I can see the trees change colour, and in winter, there's sometimes frost on the glass in the morning. On the walls, there are photos of my friends, a map of the world with pins in all the places I want to visit, and a poster of my favourite band. Next to the door, there's a little bookshelf that my grandad made for me when I was born. It's full of books, plus a few stones and shells I collected on holidays.
 
 What I love most isn't how it looks, though. It's the feeling of having my own space at the top of a busy house. With two younger brothers, that's rare. When I climb the stairs and close the door, the noise fades away, and I can finally think.`,
     questions: [
@@ -6153,7 +6256,7 @@ What I love most isn't how it looks, though. It's the feeling of having my own s
     topic: "Home",
     grammar: ["Relative Clauses", "Prepositions", "Past Simple", "Present Perfect"],
     intro: "Ava describes the attic room she designed and why having your own space matters.",
-    dictation: "1-8, 10-17, 19-20, 22-25",
+    dictation: "1-2, 4-8, 10-12, 14-16, 19-20, 22-25",
     audio: "audio/uk/favourite-room-b2.mp3",
     audioUS: "audio/us/favourite-room-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -6285,11 +6388,12 @@ His story shows that if you work hard and don't give up, your dreams can come tr
     topic: "Music",
     grammar: ["Past Simple"],
     intro: "Dan explains why Ed Sheeran's success wasn't luck.",
+    dictation: "1-12, 14, 16-19",
     audio: "audio/uk/favourite-singer-b1.mp3",
     audioUS: "audio/us/favourite-singer-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.18 5.47 12.79 17.24 22.52 28.3 33.77 38.62 45.92 49.98 54.37 58.55 68.45",
-    audioCutsUS: "1.53 3.91 12.01 15.98 21.07 26.71 31.69 36.06 43.47 46.96 50.6 54.09 64.45",
+    audioCuts: "2.18 5.47 12.79 17.24 22.52 28.3 33.77 38.62 45.92 49.98 54.37 58.55 68.45 74.8 82.98 86.43 94.47 102.53",
+    audioCutsUS: "1.53 3.91 12.01 15.98 21.07 26.71 31.69 36.06 43.47 46.96 50.6 54.09 64.45 70.81 79.47 82.13 90.3 98.73",
     text: `Hi, I'm Dan. My favourite singer is Ed Sheeran. Some people say he's just an ordinary guy with a guitar who got lucky, but I think his story proves the opposite.
 
 Ed grew up in Suffolk, a quiet part of eastern England. As a child, he had a stammer, which made speaking in front of others really hard. He's said that rapping along to a famous album, word for word, helped him control it. Meanwhile, he was teaching himself guitar and writing songs constantly.
@@ -6297,6 +6401,8 @@ Ed grew up in Suffolk, a quiet part of eastern England. As a child, he had a sta
 As a teenager, he moved to London with a backpack and a guitar. For years, he played hundreds of tiny gigs, sometimes several in one night, and often slept on friends' sofas. He recorded his own music and sold it at concerts. It was hard work, not luck, that built his first fans.
 
 What makes him special on stage is the loop pedal. He records a beat, a guitar part and some backing vocals live, layers them on top of each other and then sings over them, so one person sounds like a whole band.
+
+His big break came in two thousand and eleven, when his first single, The A Team, became a hit. The song is about a homeless woman, and he wrote it after volunteering at a homeless shelter, so it's much sadder than most pop songs. After that, things moved very quickly. He toured with Taylor Swift in America, wrote songs for other artists and released albums that went to number one around the world. A few years later, his Divide tour became one of the most successful concert tours in history, with millions of tickets sold.
 
 I play guitar too, and when practice feels pointless, I remember how many empty cafés Ed played in before anyone knew his name.`,
     questions: [
@@ -6328,7 +6434,7 @@ I play guitar too, and when practice feels pointless, I remember how many empty 
     topic: "Music",
     grammar: ["Past Simple", "Relative Clauses"],
     intro: "Dan on Ed Sheeran's long road to success and what it teaches young musicians.",
-    dictation: "1-11, 13-23",
+    dictation: "1-10, 13-16, 18-21, 23",
     audio: "audio/uk/favourite-singer-b2.mp3",
     audioUS: "audio/us/favourite-singer-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -6458,16 +6564,19 @@ What I love is that it isn't a competition. Nobody wins or loses. You just try t
     topic: "Sport",
     grammar: ["Present Simple"],
     intro: "Ruby on the history, the moves and the mindset of parkour.",
+    dictation: "1-4, 7-9, 11-12, 15-22",
     audio: "audio/uk/favourite-sport-b1.mp3",
     audioUS: "audio/us/favourite-sport-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.91 7.36 12.52 15.31 24.73 30.09 34.06 37.27 39.95 49.87 54.34 57.38 61.61 66.2 70",
-    audioCutsUS: "1.63 7.02 12.59 15.13 25.36 31.12 35.08 38.04 40.4 50.69 55.36 58.18 62.31 67.1 70.61",
+    audioCuts: "1.91 7.36 12.52 15.31 24.73 30.09 34.06 37.27 39.95 49.87 54.34 57.27 64.61 71.72 77.36 81.09 84.83 87.92 92.14 96.73 100.53",
+    audioCutsUS: "1.63 7.02 12.59 15.13 25.36 31.12 35.08 38.04 40.4 50.69 55.34 58.04 65.69 73.22 78.9 82.49 86.13 88.97 93.09 97.89 101.4",
     text: `Hi, I'm Ruby. Whenever I tell people my favourite sport is parkour, they look at me as if I'm crazy. They imagine people leaping across rooftops, and to be fair, that's what you see online. But the reality is very different.
 
 Parkour began in the late nineteen eighties in the suburbs of Paris, where a group of teenagers started using walls, railings and stairs as an obstacle course. The aim is simple: get from A to B in the most efficient way, using nothing but your body. There's no ball, no equipment and no expensive membership. You just need trainers and somewhere to move.
 
 I've been training for two years. In my class, we spend most of the time on basics: landing quietly, rolling to protect our joints, and precision jumps, where you land exactly on a narrow spot. We always start low and only go higher when the movement is perfect.
+
+Safety is a big part of training. Before we try any jump, our coach makes us check the surface, because a wet wall or a loose stone can be very dangerous. We also practise falling, which sounds strange, but knowing how to land safely is the most important skill in parkour. Most injuries happen when people copy videos online without learning the basics first. That's why I always tell my friends to find a proper class. It's also a lot more fun when you train with other people.
 
 The thing I love most is the mindset. There are no winners or losers, so you only compete with yourself. Every time you manage something that scared you last week, you feel amazing.
 
@@ -6501,7 +6610,7 @@ Parkour has also made me fitter and more confident. And honestly, I'll never wal
     topic: "Sport",
     grammar: ["Present Simple", "Past Simple"],
     intro: "Ruby argues that parkour is less about danger and more about discipline.",
-    dictation: "1-10, 12-23",
+    dictation: "1-4, 6, 8-10, 12-19, 21-23",
     audio: "audio/uk/favourite-sport-b2.mp3",
     audioUS: "audio/us/favourite-sport-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -6633,11 +6742,12 @@ I love this camera because it makes me slow down. With my phone, I take a hundre
     topic: "Things I love",
     grammar: ["Present Simple", "Past Simple", "Conditionals"],
     intro: "Mia's grandad's camera taught her how to look.",
+    dictation: "1, 3, 5-9, 11, 13-15, 17, 19-21, 23-24",
     audio: "audio/uk/favourite-thing-b1.mp3",
     audioUS: "audio/us/favourite-thing-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.77 7.53 12.29 19.8 24.87 27.36 30.24 36.35 39.69 46.54 50.15 57.2 59.81 64.41 67.45 73.2 76.99",
-    audioCutsUS: "1.54 7.33 12.52 20.16 25.24 27.39 29.96 36.29 39.44 46.27 49.85 57.12 59.48 64.3 67.17 72.93 76.77",
+    audioCuts: "1.77 7.53 12.29 19.8 24.87 27.36 30.24 36.35 39.69 46.54 50.15 57.2 59.81 64.39 69.2 79.8 83.06 90.56 93.59 97.31 100.44 106.14 109.93",
+    audioCutsUS: "1.54 7.33 12.52 20.16 25.24 27.39 29.96 36.29 39.44 46.27 49.85 57.12 59.48 64.28 69.2 80.29 83.7 91.45 94.21 98.04 100.92 106.69 110.52",
     text: `Hi, I'm Mia. If you asked my classmates about their favourite possession, most of them would hold up their phones. Mine is a heavy, slightly scratched film camera that belonged to my grandad.
 
 He bought it about fifty years ago and used it to photograph everything from family holidays to my mum's first steps. When he gave it to me last year, he told me that a camera doesn't just record what you see. It teaches you how to look.
@@ -6645,6 +6755,8 @@ He bought it about fifty years ago and used it to photograph everything from fam
 At first, I found it frustrating. There's no screen, each film has only thirty-six shots, and developing the photos costs money. But those limits are exactly what I've come to love. I wait for the light to be right, I think about what's in the frame, and then I take one picture instead of twenty.
 
 Some of my favourite pictures are actually mistakes. Once, I forgot to wind the film on, so two photos were taken on top of each other: my cat and a tree in the park. It looks like a cat made of leaves. Grandad says that the best photos sometimes happen when you lose control.
+
+Using an old camera has made me curious about how photography began. The first photographs, taken almost two hundred years ago, needed people to stay completely still for a long time, which is one reason why people in old portraits rarely smile. If they had moved, their faces would have been blurry. For most of the twentieth century, everyone used film, and you didn't know if your photos were good until they came back from the shop. Grandad says that waiting was half the fun. If I had grown up then, I think I would have agreed with him.
 
 The best moment is collecting the prints. Grandad and I spread them across the kitchen table, and he tells me what he would have done differently.
 
@@ -6678,7 +6790,7 @@ My phone holds thousands of photos I never look at. The camera holds a few that 
     topic: "Things I love",
     grammar: ["Past Simple", "Present Perfect", "Modal Verbs", "Conditionals"],
     intro: "Mia explains how her grandad's old film camera taught her to see the world differently.",
-    dictation: "1-5, 7-12, 15-17, 20-23, 25-26, 29-30",
+    dictation: "1-4, 8-12, 15-17, 20-22, 25-26, 29-30",
     audio: "audio/uk/favourite-thing-b2.mp3",
     audioUS: "audio/us/favourite-thing-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -6816,14 +6928,17 @@ After the film, we walked to a café and talked about everything. Now we see eac
     topic: "Friends",
     grammar: ["Past Simple", "Past Continuous", "Past Perfect"],
     intro: "Leon on the most embarrassing evening of his life, and why he's glad it happened.",
+    dictation: "1, 3, 5-6, 8-10, 12-13, 15-16, 18-21, 23-24",
     audio: "audio/uk/first-date-b1.mp3",
     audioUS: "audio/us/first-date-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.46 8.24 11.5 18.87 22.59 25.66 32.16 36.27 42.49 47.98 52.5 59.4 63.2 67 72.23 75.81 82.1 85.47",
-    audioCutsUS: "1.64 7.46 9.89 17.39 20.37 22.5 28.98 32.44 38.66 43.86 47.84 54.84 57.91 61.05 66.05 68.82 75.17 77.86",
+    audioCuts: "2.46 8.24 11.5 18.87 22.59 25.66 32.16 36.28 40.93 47.06 53.98 59.37 64.31 70.52 76.03 80.53 87.43 91.25 95.03 100.27 103.85 110.14 113.5",
+    audioCutsUS: "1.64 7.46 9.89 17.39 20.37 22.5 28.98 32.44 36.67 42.55 49.88 54.88 59.38 65.59 70.81 74.8 81.79 84.86 88 93 95.77 102.15 104.81",
     text: `Hi, I'm Leon. People say first dates are always awkward, but mine was on a completely different level. Luckily, it has a happy ending.
 
 I'd liked Mia from my English class for most of the year, but whenever I tried to talk to her, my brain stopped working. Once I told her I liked her pencil case. That was the whole conversation. Eventually, my best friend got tired of hearing about it and practically forced me to send her a message. To my amazement, she agreed to go to the cinema.
+
+The days before the date were almost worse than the date itself. I had changed my outfit about five times, and my little sister had laughed at every one. My mum had offered to drive me there, but I was worried that she would wave at Mia through the car window, so I took the bus. On the way, I was rehearsing jokes in my head and checking my hair in the window. By the time I got off, I had completely forgotten every one of them.
 
 I was so nervous that I arrived half an hour early and spent the time practising things to say. I bought the largest popcorn they had and two drinks, thinking it would look generous. While we were climbing the dark stairs to our seats, I missed a step. The popcorn exploded into the air, and one of the drinks landed directly on Mia's brand-new white trainers. A whole row of people turned around to stare.
 
@@ -6860,7 +6975,7 @@ We've been together for three months now. She still calls me "Popcorn", and hone
     topic: "Friends",
     grammar: ["Past Simple", "Past Continuous", "Past Perfect", "Conditionals"],
     intro: "Leon tells the story of a disastrous cinema date and what it taught him about being yourself.",
-    dictation: "1-7, 9, 11-14, 16-17, 19-22, 24, 26-28",
+    dictation: "1, 3-7, 11, 13-14, 16-17, 19-22, 24, 26-28",
     audio: "audio/uk/first-date-b2.mp3",
     audioUS: "audio/us/first-date-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -7000,11 +7115,12 @@ My best friend says I'm too fussy. I say I just know what I want!`,
     topic: "Personality",
     grammar: ["Conditionals", "Relative Clauses"],
     intro: "Nora on deal-breakers, small faults and what really matters.",
+    dictation: "1, 3, 6, 8-10, 12-13, 15-20, 22-24",
     audio: "audio/uk/future-partner-b1.mp3",
     audioUS: "audio/us/future-partner-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.94 9.44 14.27 21 26.75 29.32 34.54 39.29 42.7 45.69 51.13 54.38 59.66 62.54 71.16 73.35 77.69",
-    audioCutsUS: "1.7 9.35 14.41 21.55 27.56 29.86 35.06 39.95 43.02 45.82 51.41 54.51 59.95 62.45 71.62 73.59 77.88",
+    audioCuts: "1.94 9.44 14.27 21 26.75 29.32 34.54 39.29 42.7 45.69 51.12 55.23 59.85 68.78 72.09 75.37 79.06 82.39 87.67 90.55 99.17 101.37 105.7",
+    audioCutsUS: "1.7 9.35 14.41 21.55 27.56 29.86 35.06 39.95 43.02 45.82 51.42 55.5 59.84 69.39 72.85 75.94 79.42 82.53 87.96 90.47 99.64 101.61 105.89",
     text: `Hi, I'm Nora. When my friends and I talk about future partners, the conversation usually starts with looks and quickly gets much more serious. I've realised that I actually have quite clear ideas about what matters to me.
 
 The quality I'd put first is kindness, and I mean real kindness, not just being nice when people are watching. Someone who is polite to me but rude to a waiter isn't kind; they're just good at performing.
@@ -7012,6 +7128,8 @@ The quality I'd put first is kindness, and I mean real kindness, not just being 
 Next would be a sense of humour. I'd want someone who can laugh at themselves and doesn't take every little thing personally. Arguments happen, and being able to laugh afterwards makes a huge difference.
 
 I'd also want someone honest and dependable. If they say they'll be somewhere, they'll be there. That probably sounds boring, but trust is built on boring things done consistently.
+
+I'd also want someone who has their own interests and friends. If we did absolutely everything together, I think we'd both get bored. My parents, who've been together for twenty years, have completely different hobbies: my mum runs marathons, and my dad plays in a terrible rock band. They always have something new to tell each other at dinner. Being a couple shouldn't mean becoming one person. It should mean two people who choose to share their lives.
 
 Then there are the faults I could easily accept. If my partner were messy, a bit forgetful or hopeless at cooking, I'd survive.
 
@@ -7046,7 +7164,7 @@ My friends say I've basically described a golden retriever. Maybe they're right!
     topic: "Personality",
     grammar: ["Conditionals", "Relative Clauses", "Present Perfect"],
     intro: "Nora weighs up positive and negative traits and explains her red flags.",
-    dictation: "1-6, 8-11, 14-18, 20-26",
+    dictation: "1-2, 4-6, 9-11, 14-18, 20, 22-26",
     audio: "audio/uk/future-partner-b2.mp3",
     audioUS: "audio/us/future-partner-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -7182,11 +7300,12 @@ School will start on the third of September. I'll be ready!`,
     topic: "School",
     grammar: ["Future"],
     intro: "Plans, predictions, decisions and resolutions: Zoe gets ready for a new school.",
+    dictation: "1-4, 7, 10, 12-14, 17, 19-25",
     audio: "audio/uk/future-school-b1.mp3",
     audioUS: "audio/us/future-school-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.97 6.04 11.83 14.69 20.73 26.4 29.71 36.47 41.98 44.79 53.75 57.04 61.3 64 69.03 73.2 78.46 81.55",
-    audioCutsUS: "1.66 5.86 11.29 13.85 20.27 26.14 29.5 36.38 41.98 44.61 53.94 57.34 61.62 64.03 69.01 73.44 78.56 81.63",
+    audioCuts: "1.97 6.04 11.83 14.69 20.73 26.4 29.71 36.47 41.98 44.79 53.75 57.04 61.3 63.91 70.66 76.06 79.86 85.3 88.34 91.14 96.17 100.34 105.6 108.69",
+    audioCutsUS: "1.66 5.86 11.29 13.85 20.27 26.14 29.5 36.38 41.98 44.61 53.94 57.34 61.62 63.91 71.16 76.61 80.34 85.84 88.69 91.1 96.08 100.51 105.64 108.71",
     text: `Hi, I'm Zoe. I'm fourteen, and in September I'm going to move to a new school. It's a big school on the other side of town, and I'm feeling both excited and nervous.
 
 I've thought carefully about my plans. I'm going to cycle there every day, partly to keep fit and partly because the bus is always late. I'm also going to audition for the school play, because acting is the thing I enjoy most.
@@ -7194,6 +7313,8 @@ I've thought carefully about my plans. I'm going to cycle there every day, partl
 Nobody knows exactly what the year will bring. I imagine the lessons will be more demanding, and I probably won't recognise a single face on the first morning. My older cousin says it'll feel strange for about two weeks and then completely normal.
 
 I've already visited the school twice. During the open day, I saw the science labs, which are much better equipped than the ones at my current school, and a drama studio with real stage lights. I also met a girl who's going to be in my class. We've been messaging ever since, so at least I'll know one person.
+
+There will be other changes too. My new school doesn't have a uniform, which sounds great, but I suspect I'll spend ages deciding what to wear. Lessons will finish at half past three, so I'm going to join the climbing club on Thursdays. My mum says I'll have more homework, and I'm sure she's right. I'm also going to have to get up twenty minutes earlier, which might be the hardest change of all. At least the cycle ride will wake me up.
 
 Last night, I made a decision. I'll keep my phone downstairs after nine o'clock, so I actually get some sleep. I've also written a few resolutions on a sticky note above my desk. I'll plan my week every Sunday, and I won't leave essays until the night before.
 
@@ -7228,7 +7349,7 @@ The term will begin on the third of September. Whatever happens, I'll be ready.`
     topic: "School",
     grammar: ["Future", "Modal Verbs", "Present Perfect", "Conditionals"],
     intro: "Zoe shares her plans, predictions and worries before starting at a new school.",
-    dictation: "1-8, 11-12, 14-15, 17, 20, 22-23, 25-26, 30-33",
+    dictation: "1, 3, 5-8, 11-12, 14-15, 20, 22-23, 25-26, 30-33",
     audio: "audio/uk/future-school-b2.mp3",
     audioUS: "audio/us/future-school-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -7360,16 +7481,19 @@ In conclusion, being a pilot isn't easy. But I love planes, and I'm ready to wor
     topic: "Work",
     grammar: ["Present Simple", "Modal Verbs", "Present Perfect"],
     intro: "Introduction, arguments for and against, conclusion: should Jonas become a pilot?",
+    dictation: "1-2, 4-5, 7-8, 11-12, 14, 17-18, 20-25",
     audio: "audio/uk/ideal-job-b1.mp3",
     audioUS: "audio/us/ideal-job-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.6 6.75 13.12 16.39 22.04 29.68 35.27 38.91 45 52.56 57.03 61.04 67.85 71.16 76.92 82.11 86.21 91.68",
-    audioCutsUS: "1.7 5.16 11.66 14 19.56 27.5 33.06 35.91 42.02 49.87 53.7 57.04 63.95 66.34 71.56 76.31 79.84 85.17",
+    audioCuts: "2.6 6.75 13.12 16.39 22.04 29.68 35.27 38.91 45 52.56 57.03 60.55 69.28 73 81.22 86.64 91.09 95.11 101.94 105.23 110.98 116.18 120.28 125.76",
+    audioCutsUS: "1.7 5.16 11.66 14 19.56 27.5 33.06 35.91 42.02 49.87 53.7 56.64 66.04 68.98 77.47 82.67 86.59 89.92 96.85 99.22 104.43 109.19 112.72 118.03",
     text: `Hi, I'm Jonas. Ever since my first flight, I've wanted to be a pilot. But before I decide anything, I think it's worth looking honestly at the arguments for and against.
 
 Let's start with the advantages. Pilots get to see the world, often with time to explore a new city between flights. The job is challenging and responsible, so it's never routine, and experienced airline pilots are usually well paid. On top of that, very few people can say their office has a view above the clouds.
 
 There's also a lot of responsibility. A pilot is in charge of hundreds of passengers, and they must stay calm in an emergency. Every pilot has to pass regular medical checks and flight tests throughout their career, so the learning never really ends. Personally, I find that exciting rather than frightening.
+
+So how do you actually become a pilot? Many airline pilots pay for training at a flight school, while others join a cadet programme run by an airline, which sometimes helps with the cost. Some pilots start in the air force instead. Either way, you need good maths and physics, good eyesight, which can be corrected with glasses, and the ability to stay focused for hours. I've already joined an air cadet group, where I've learned the basics of navigation. Last spring, I even flew in a glider with an instructor.
 
 On the other hand, the path to the cockpit is long. Training can take several years and is extremely expensive, and there's no guarantee of a job at the end. The lifestyle is demanding, too. Pilots work early mornings, nights and holidays, so family life can suffer. Jet lag and long periods of sitting aren't great for your health either.
 
@@ -7404,7 +7528,7 @@ In conclusion, it's clearly not an easy career. Still, I'd rather choose a diffi
     topic: "Work",
     grammar: ["Modal Verbs", "Present Simple", "Conditionals", "Comparatives & Superlatives"],
     intro: "Jonas weighs up the advantages and disadvantages of becoming an airline pilot.",
-    dictation: "1-7, 9, 11-12, 14-17, 19, 21, 25-26, 31-34",
+    dictation: "1-3, 5-6, 9, 11-12, 14-16, 19, 21, 25-26, 31-34",
     audio: "audio/uk/ideal-job-b2.mp3",
     audioUS: "audio/us/ideal-job-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -7536,11 +7660,12 @@ I earn some money every week, and I'm saving for a new bike. My parents say the 
     topic: "Work",
     grammar: ["Present Simple", "Present Continuous", "Present Perfect"],
     intro: "What Ollie has learned from six months of Saturday work.",
+    dictation: "1, 3-8, 10, 12-14, 16-19, 21-22",
     audio: "audio/uk/part-time-job-b1.mp3",
     audioUS: "audio/us/part-time-job-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.24 8.9 15.56 18.59 22.93 29.14 33.8 40.19 47.55 51.45 57.98 64.19 67.42 73.99 77.56",
-    audioCutsUS: "1.5 8.24 14.91 17 20.64 26.93 31.11 37.26 44.84 48.11 54.69 60.91 63.34 70.11 72.81",
+    audioCuts: "2.24 8.9 15.56 18.59 22.93 29.14 33.8 40.19 47.55 51.45 57.98 64.19 67.36 72.03 80.8 85.09 90.25 95.72 98.95 105.53 109.09",
+    audioCutsUS: "1.5 8.24 14.91 17 20.64 26.93 31.11 37.26 44.84 48.11 54.69 60.92 63.27 67.56 76.77 80.64 85.64 90.64 93.06 99.83 102.53",
     text: `Hi, I'm Ollie. I'm fifteen, and for the past six months I've worked every Saturday in a small café on our high street. In Britain, teenagers my age can do light work for a few hours, as long as it doesn't affect school.
 
 My shift starts at nine. I set up the tables, take orders and serve customers. I'm not allowed to use the coffee machine on my own yet, but the owner is teaching me how it works.
@@ -7548,6 +7673,8 @@ My shift starts at nine. I set up the tables, take orders and serve customers. I
 What surprised me most is how much I enjoy the customers. Some of them come in at exactly the same time every week and order exactly the same thing. One elderly man insists on telling me a terrible joke every Saturday, and I've started looking forward to it.
 
 Working has also taught me a lot about money. When I spend a whole morning earning enough for a pair of trainers, I think much more carefully before buying them. I've started writing down what I spend each week, and I'm saving about half of everything I earn.
+
+I've also had to learn the rules. In the UK, there are laws about how long young people can work. During term time, fifteen-year-olds can work up to eight hours on a Saturday and only two hours on a school day, and never during school hours. If I work more than four hours, I have to get a proper break. I'm not allowed to use some of the kitchen equipment, either, like the deep fryer. At first, the rules seemed annoying, but I've realised they're there to protect us.
 
 Of course, it isn't always fun. Washing up after the lunch rush is exhausting, and I sometimes wish I could sleep in like my friends.
 
@@ -7582,7 +7709,7 @@ But earning my own money feels great. I'm saving for a bike, and I've learned to
     topic: "Work",
     grammar: ["Present Simple", "Present Perfect", "Modal Verbs", "Passive"],
     intro: "Ollie talks about his Saturday café job, the rules for working teenagers and what he's learned.",
-    dictation: "1-7, 11, 13, 15-17, 19-20, 23, 25, 28-31, 33-34",
+    dictation: "1-6, 11, 13, 15-16, 19-20, 23, 25, 28-31, 34",
     audio: "audio/uk/part-time-job-b2.mp3",
     audioUS: "audio/us/part-time-job-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -7716,6 +7843,7 @@ I still love my phone, but now I decide when I use it. Why don't you check your 
     topic: "Technology",
     grammar: ["Past Simple"],
     intro: "Lucy finds out how much time she really spends on her phone.",
+    dictation: "1-3, 5-8, 10-19",
     audio: "audio/uk/my-phone-and-me-b1.mp3",
     audioUS: "audio/my-phone-and-me-b1.mp3",
     audioCredit: "American voice made with ElevenLabs (elevenlabs.io). British voice made with Kokoro (open source).",
@@ -7758,7 +7886,7 @@ I still love my phone, and I still watch videos. But now I decide when to use it
     topic: "Technology",
     grammar: ["Past Simple", "Past Continuous", "Past Perfect", "Conditionals"],
     intro: "Lucy investigates why phones are so hard to put down, and how she took back control.",
-    dictation: "1-3, 6, 9, 11-12, 14, 17-18, 20-21, 26-28, 30-31, 33-34, 36-38",
+    dictation: "1, 3, 6, 9, 11-12, 14, 17-18, 20, 26, 28, 30-31, 33-34, 36-38",
     audio: "audio/uk/my-phone-and-me-b2.mp3",
     audioUS: "audio/us/my-phone-and-me-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -7894,11 +8022,12 @@ The only problem? In summer, it's very crowded. But in winter, it's ours again.`
     topic: "London",
     grammar: ["Present Simple", "Passive", "Past Simple"],
     intro: "Sophie explains why Greenwich is the place where the world's time begins.",
+    dictation: "1-7, 9-18",
     audio: "audio/uk/my-town-b1.mp3",
     audioUS: "audio/us/my-town-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.96 9.61 12.36 20.64 28.64 35.45 39.21 48.58 53.33 56.36 62.64 67.7",
-    audioCutsUS: "1.71 9.79 12.46 21.46 29.98 37.37 41.05 51.34 56.45 59.4 65.82 71",
+    audioCuts: "1.96 9.61 12.36 20.64 28.64 35.45 39.21 48.58 53.33 56.36 62.64 67.7 70.6 77.64 85.48 91.17 94.56",
+    audioCutsUS: "1.71 9.79 12.46 21.46 29.98 37.37 41.05 51.34 56.45 59.4 65.82 71 73.61 80.6 89.02 94.88 97.89",
     text: `Hi, I'm Sophie. I live in Greenwich, a riverside area in south-east London, and I like to tell people that I live where the world's time begins. It sounds like a boast, but it's true.
 
 At the top of Greenwich Park stands the Royal Observatory, built in the sixteen seventies to help sailors work out their position at sea. In the nineteenth century, countries agreed to use the line through the observatory, the Prime Meridian, as zero degrees longitude. Every place on Earth is measured as east or west of it, and Greenwich Mean Time became the basis for time zones. Tourists queue to take photos standing across the line.
@@ -7906,6 +8035,8 @@ At the top of Greenwich Park stands the Royal Observatory, built in the sixteen 
 Down the hill, by the Thames, is the Cutty Sark, one of the fastest sailing ships of the Victorian age, which carried tea from China and wool from Australia. Nearby, Greenwich Market is full of street food, art and vintage stalls.
 
 My favourite spot, though, is a little odd. It's a pedestrian tunnel built over a hundred years ago under the Thames, so that dock workers could get to work. It's echoey and slightly spooky, but walking under a river never gets boring.
+
+Greenwich has a royal history too. Henry the Eighth was born here, in a palace that once stood by the river, and so were his daughters, Mary and Elizabeth. The palace has gone, but the buildings that replaced it, the Old Royal Naval College, are so grand that they're often used in films. Inside, there's a hall with a famous painted ceiling, which took nearly twenty years to finish. It's sometimes called Britain's Sistine Chapel.
 
 Greenwich gets packed with visitors, but early on a winter morning, with mist over the river, it's magical.`,
     questions: [
@@ -7936,6 +8067,7 @@ Greenwich gets packed with visitors, but early on a winter morning, with mist ov
     topic: "London",
     grammar: ["Past Simple", "Passive", "Present Perfect", "Relative Clauses"],
     intro: "Sophie on Greenwich's history, its contrasts and what it's really like to grow up there.",
+    dictation: "1-5, 7, 10-22",
     audio: "audio/uk/my-town-b2.mp3",
     audioUS: "audio/us/my-town-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -8069,11 +8201,12 @@ In the end, I chose cooking. Food makes people happy, and one day I want to cook
     topic: "What would you do?",
     grammar: ["Conditionals", "Present Perfect", "Past Simple"],
     intro: "Sofia thinks hard about how to use an extra hour, and gets a surprise.",
+    dictation: "1-2, 4-6, 8-9, 11, 13, 15, 18, 20-21, 23-25, 27",
     audio: "audio/uk/one-extra-hour-b1.mp3",
     audioUS: "audio/us/one-extra-hour-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.73 5.79 10.86 13.48 15.14 19.52 24.67 28.13 31.57 38.16 40.96 46.89 49.79 58.3 61.91 66.06 70.31 74.59 76.84 81.17",
-    audioCutsUS: "3.73 5.41 10.66 13.17 14.55 18.98 24.41 27.78 31.04 37.58 40.28 46.41 49.02 58.13 61.75 65.79 70.2 74.59 76.61 81.11",
+    audioCuts: "3.73 5.79 10.86 13.48 15.14 19.52 24.67 28.13 31.57 38.16 40.96 46.89 49.79 58.3 62.41 69.59 74.09 76.78 81.59 85.27 88.97 93.11 97.36 101.64 103.85 108.23",
+    audioCutsUS: "3.73 5.41 10.66 13.17 14.55 18.98 24.41 27.78 31.04 37.58 40.28 46.41 49.02 58.12 62.26 69.75 74.23 76.64 81.83 85.56 89.16 93.2 97.62 102 104.02 108.53",
     text: `Imagine that every day suddenly had one extra hour. How would you spend it? I'm Sofia, and I've spent a surprising amount of time thinking about this question.
 
 My first answer was obvious. I'd sleep! I'm exhausted every morning, and I honestly hate my alarm clock. But I soon realised that an extra hour of sleep wouldn't change my life very much.
@@ -8081,6 +8214,8 @@ My first answer was obvious. I'd sleep! I'm exhausted every morning, and I hones
 My second idea was to learn a real skill. At the moment, I can only make toast and pasta. My grandmother cooks the most amazing vegetable soup, and I've always wanted her to teach me her secrets.
 
 My friends had very different answers. My best friend, Klára, would practise the piano, because she has an important exam next spring. My brother would play video games, of course. And my dad said he'd simply sit in the garden with a cup of coffee and do absolutely nothing, which he says is a skill most people have forgotten.
+
+I also asked my grandmother, and her answer surprised me. She said that when she was young, there wasn't much to do in the evenings, so people visited each other, played cards and talked. She thinks we have more free time than ever, but we've forgotten how to use it. I've noticed that she's probably right. When I'm bored, I pick up my phone instead of doing something I'd actually enjoy. If I had an extra hour, would it really be any different?
 
 My third idea was to spend more time outdoors. In winter, I leave home when it's dark and come back when it's dark. I'd love to take my dog for long walks or cycle through the park.
 
@@ -8114,7 +8249,7 @@ In the end, I chose cooking, because food brings people together. But here's the
     topic: "What would you do?",
     grammar: ["Conditionals", "Present Simple", "Past Simple", "Past Perfect"],
     intro: "Sofia imagines what she'd do with an extra hour every day, and discovers something about time.",
-    dictation: "1-4, 7, 11, 13, 15-18, 20-21, 23-25, 27-30, 32, 34",
+    dictation: "1-3, 7, 11, 13, 16-17, 20-21, 23-25, 27-30, 32, 34",
     audio: "audio/uk/one-extra-hour-b2.mp3",
     audioUS: "audio/us/one-extra-hour-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -8247,14 +8382,17 @@ You must protect your eyes, too. Wear sunglasses in bright sunlight, and wear sa
     topic: "Health",
     grammar: ["Modal Verbs", "Present Simple", "Comparatives & Superlatives"],
     intro: "Zoe explains how vision works and why teenagers' eyes need care.",
+    dictation: "1-4, 6, 8-14, 16-19, 21",
     audio: "audio/uk/eyes-b1.mp3",
     audioUS: "audio/us/eyes-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.96 8.3 14.51 16.95 24.75 30.16 37.63 43.26 48.84 52.33 57.79 65.26 72.48 80.23",
-    audioCutsUS: "1.67 8.12 14.55 16.65 24.82 30.53 38.73 44.7 50.5 53.86 59.36 67.42 74.83 82.86",
+    audioCuts: "1.96 8.3 14.51 16.95 24.75 30.16 37.63 43.26 48.84 51.91 58.29 65.17 71.52 74.37 82.99 86.48 91.95 99.42 106.64 114.39",
+    audioCutsUS: "1.67 8.12 14.55 16.65 24.82 30.53 38.73 44.7 50.49 53.4 59.9 66.98 73.67 76.23 85.12 88.48 93.98 102.05 109.45 117.48",
     text: `Hi, I'm Zoe. My grandmother is an optician, and ever since I was little, she's told me fascinating facts about eyes. So here's my short guide to the organ you're using right now, unless you're listening with your eyes closed.
 
 Vision starts with light. It enters through the cornea, the clear front layer, and passes through the pupil, which gets bigger in the dark and smaller in bright light. Behind it, the lens changes shape to focus the light onto the retina at the back of the eye. The retina contains millions of light-sensitive cells: rods, which help us see in dim light, and cones, which detect colour. These cells turn light into electrical signals that travel along the optic nerve to the brain. Interestingly, the image on the retina is upside down, and it's the brain that flips it.
+
+Our eyes are also surprisingly busy. They make tiny, quick jumps several times every second, even when we think we're looking at one point. Each eye also has a blind spot, where the optic nerve leaves the retina and there are no light-sensitive cells. We don't notice it, because the brain fills in the gap using information from around it and from the other eye. Some animals see much better than we do. Eagles can spot a rabbit from more than a kilometre away, and many birds and insects can see ultraviolet light, which is invisible to us.
 
 Looking after your eyes is easier than you might think. You should have regular eye tests, because many problems develop slowly without any pain. Spending time outdoors is also good, as research suggests daylight may help protect children from becoming short-sighted.
 
@@ -8291,7 +8429,7 @@ And finally, protect your eyes from strong sunlight with proper sunglasses, and 
     topic: "Health",
     grammar: ["Modal Verbs", "Present Simple", "Present Perfect", "Relative Clauses"],
     intro: "Zoe on the science of sight, the brain's role in seeing, and how to protect your vision.",
-    dictation: "1-3, 5-8, 11-12, 14-18, 22-24, 26, 28-31",
+    dictation: "1-2, 5-7, 12, 14-18, 22-24, 26, 28-31",
     audio: "audio/uk/eyes-b2.mp3",
     audioUS: "audio/us/eyes-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -8430,11 +8568,12 @@ But the most important sign in Britain is "Please queue here". British people al
     topic: "Culture: Britain",
     grammar: ["Modal Verbs", "Passive", "Relative Clauses"],
     intro: "Lucia decodes British signs, from the Underground to the countryside.",
+    dictation: "1-2, 4-10, 12, 14, 16-21",
     audio: "audio/uk/signs-b1.mp3",
     audioUS: "audio/us/signs-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.88 8.38 15.81 18.34 24.87 31.64 36.37 38.97 43.7 49.48 60.54 65.03 67.91 72.46",
-    audioCutsUS: "1.64 8.45 16.34 18.64 25.68 32.98 37.84 40.33 45.09 51.01 62.49 67.12 69.55 74.36",
+    audioCuts: "1.88 8.38 15.81 18.34 24.87 31.64 36.37 38.97 43.7 49.48 60.54 63.41 70.79 73.16 85.02 88.7 92.15 96.74 99.61 104.17",
+    audioCutsUS: "1.64 8.45 16.34 18.64 25.68 32.98 37.84 40.33 45.09 51.01 62.48 65.16 73.04 75.13 87.61 91.18 94.47 99.11 101.53 106.34",
     text: `Hi, I'm Lucia. When I spent a month with my cousin in England, I discovered that you can learn a lot about a country from its signs. Some give information, some give warnings, and some give orders, though the British usually manage to make orders sound polite.
 
 Take the London Underground. On many platforms, you'll hear a recorded voice say, "Mind the gap," and the words are painted along the edge, too. It's a warning that there's a space between the platform and the train, which on curved platforms can be surprisingly wide. The phrase has become so famous that it's printed on T-shirts and mugs.
@@ -8442,6 +8581,8 @@ Take the London Underground. On many platforms, you'll hear a recorded voice say
 Other signs are more practical. "Out of order" tells you a machine isn't working, so you shouldn't put your money in. A tap marked "Not drinking water" is fine for washing your hands, but you mustn't drink from it.
 
 In the countryside, "Private property" means the land belongs to someone, and you're not allowed to walk there, although Britain also has thousands of public footpaths you're free to use.
+
+Some signs simply confused me. In a park, I saw one that said "Keep off the grass", and I couldn't understand why, because the grass looked perfect for a picnic. Road signs were tricky too. Speed limits are given in miles per hour, not kilometres, and a white circle with a black diagonal line means the national speed limit applies, although the number isn't written anywhere on the sign. My cousin also laughed when I asked what "Give way" meant. It means you must let other traffic go first.
 
 But the sign that taught me the most about British culture was "Please queue here." Queuing is taken very seriously. On my first day, I accidentally walked to the front of a queue at a bus stop. Nobody said anything, but the silent disapproval was unforgettable.`,
     questions: [
@@ -8473,7 +8614,7 @@ But the sign that taught me the most about British culture was "Please queue her
     topic: "Culture: Britain",
     grammar: ["Modal Verbs", "Passive", "Relative Clauses", "Past Perfect"],
     intro: "Lucia reads British culture through its signs, rules and unwritten rules.",
-    dictation: "1-10, 13-14, 16-23, 25-26",
+    dictation: "1, 3-7, 9, 13-14, 16-23, 25-26",
     audio: "audio/uk/signs-b2.mp3",
     audioUS: "audio/us/signs-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -8612,11 +8753,12 @@ Finally, remember that you can always block people, and you should tell a parent
     topic: "Technology",
     grammar: ["Modal Verbs", "Imperatives", "Passive"],
     intro: "Leo explains the risks online and how to protect yourself without being paranoid.",
+    dictation: "1-2, 4-7, 9-13, 15, 17-18, 22-23, 25",
     audio: "audio/uk/online-safety-b1.mp3",
     audioUS: "audio/us/online-safety-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.46 8.22 14.93 17.89 20.75 26.48 29.25 36.77 39.94 44.81 47.4 52.93 58.85 65.59 68.7 76.92 79.74 89.78",
-    audioCutsUS: "1.63 7.22 14.16 16.12 18.3 23.59 25.5 33.19 35.62 39.77 41.63 46.77 52.52 59.43 61.66 70.5 72.53 83.25",
+    audioCuts: "2.46 8.22 14.93 17.89 20.75 26.48 29.25 36.77 39.94 44.81 47.4 52.93 58.85 65.59 68.7 76.92 79.74 84.31 90.97 96.77 103.44 108.02 112.14 122.17",
+    audioCutsUS: "1.63 7.22 14.16 16.12 18.3 23.59 25.5 33.19 35.62 39.77 41.63 46.77 52.52 59.43 61.66 70.5 72.52 76.72 83.36 89.31 95.87 100.06 103.34 114.08",
     text: `Hi, I'm Leo. Most of my social life happens partly online, and I wouldn't want it any other way. But after a friend's account was hacked last year, I realised how little I actually knew about staying safe. So here's what I've learned.
 
 The first thing is privacy. Everything you post can be copied, shared and saved, even if you delete it later. So think before you post. Use a nickname, keep your accounts private and check your settings regularly, because apps sometimes change them after updates. Be careful about location, too. Photos and posts can reveal where you live or go to school.
@@ -8624,6 +8766,8 @@ The first thing is privacy. Everything you post can be copied, shared and saved,
 Second, passwords. My friend's account was hacked because he used the same simple password everywhere. A strong password should be long, and one easy method is to combine three random words. You should also switch on two-step verification, so a code is sent to your phone when someone logs in.
 
 Third, watch out for scams. Messages that offer free prizes, ask you to "confirm your details" or seem urgent are often attempts to steal your information. If in doubt, don't click.
+
+It's also worth thinking about how much time you spend online. Many apps are designed to keep you scrolling, with endless feeds and notifications that pull you back in. I've switched off most of my notifications, and I keep my phone out of my bedroom at night. Since I made those changes, I've been sleeping better, and I'm much less distracted when I do my homework. Being safe online isn't only about strangers and hackers. It's also about protecting your time and your mood.
 
 Finally, if someone online makes you uncomfortable, whether it's a stranger asking personal questions or a classmate being cruel, you don't have to deal with it alone. Block, report and tell an adult you trust.`,
     questions: [
@@ -8654,7 +8798,7 @@ Finally, if someone online makes you uncomfortable, whether it's a stranger aski
     topic: "Technology",
     grammar: ["Modal Verbs", "Imperatives", "Present Perfect", "Passive"],
     intro: "Leo on digital footprints, scams and looking after yourself and others online.",
-    dictation: "1-5, 7, 9-13, 16-17, 19-21, 24-27, 29, 31",
+    dictation: "1-5, 7, 10-12, 16-17, 20-21, 24-27, 29, 31",
     audio: "audio/uk/online-safety-b2.mp3",
     audioUS: "audio/us/online-safety-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -8790,11 +8934,12 @@ I'd choose her because she shows that you shouldn't let anyone tell you what you
     topic: "Famous people",
     grammar: ["Conditionals", "Past Simple"],
     intro: "Hana's questions for Marie Curie, and why the answers would matter.",
+    dictation: "1-4, 7-8, 10, 12-21",
     audio: "audio/uk/talking-to-history-b1.mp3",
     audioUS: "audio/us/talking-to-history-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.83 6.96 12.71 15.18 24.3 33.4 36.45 41.16 51.02 54.7 65.27 69.73 77.86 81.49",
-    audioCutsUS: "1.66 6.87 12.7 14.95 24.54 34 37.05 41.73 51.95 55.53 66.45 71.05 79.25 82.86",
+    audioCuts: "1.83 6.96 12.71 15.18 24.3 33.4 36.45 41.16 51.02 54.7 65.27 69.74 73.43 80.48 85.45 91.2 94.89 98.56 106.73 110.36",
+    audioCutsUS: "1.66 6.87 12.7 14.95 24.54 34 37.05 41.73 51.95 55.53 66.45 71.05 74.75 82.09 87.44 93.43 97.11 100.7 108.91 112.52",
     text: `Hi, I'm Hana. If I could sit down with anyone from history, I wouldn't choose a king or an emperor. I'd choose Marie Curie, the scientist who changed our understanding of radioactivity.
 
 Her story is remarkable. Women weren't allowed to attend university in Poland, so she studied in secret before moving to Paris, where she lived on bread and tea in a freezing attic. Despite this, she discovered two elements, polonium and radium, and became the first person ever to win Nobel Prizes in two different sciences.
@@ -8802,6 +8947,8 @@ Her story is remarkable. Women weren't allowed to attend university in Poland, s
 If I met her, I'd have so many questions. I'd ask how she coped with the people who refused to take a woman seriously. I'd ask whether she realised how dangerous radiation was, because she often carried radioactive materials in her pockets, and it eventually damaged her health.
 
 I'd also love to ask her about the First World War. During the war, she helped to create small mobile X-ray units, which travelled close to the battlefields so that doctors could find bullets and broken bones in injured soldiers. She even learned to drive so that she could take the equipment there herself.
+
+I'd also love to tell her what happened after her death. Her daughter Irène won a Nobel Prize too, together with her husband, so the family's story of discovery continued. A new element, number ninety-six, was named curium in honour of Marie and Pierre. The institute she founded in Paris is still one of the world's leading centres for cancer research. And today, girls all over the world learn her name at school. If she could see all this, I think she would be very proud.
 
 Most of all, I'd want to know what kept her motivated after her husband died in an accident and she had to continue their work alone.
 
@@ -8835,7 +8982,7 @@ I think her answers would teach me more than any textbook. She proves that curio
     topic: "Famous people",
     grammar: ["Conditionals", "Past Simple", "Passive", "Past Perfect"],
     intro: "Hana imagines an interview with Marie Curie and explains why her story still matters.",
-    dictation: "1-2, 4, 6-7, 9-10, 12-15, 17-19, 21, 23-24, 26-28, 30, 32",
+    dictation: "1-2, 4, 6, 9, 12, 14-15, 17-19, 21, 23-24, 26-28, 30, 32",
     audio: "audio/uk/talking-to-history-b2.mp3",
     audioUS: "audio/us/talking-to-history-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -8972,11 +9119,12 @@ On his birthday, Dad opened the present and went completely quiet. Then he hugge
     topic: "Presents",
     grammar: ["Past Simple", "Past Continuous", "Present Perfect"],
     intro: "Jack's secret list, a lost record and a very quiet dad.",
+    dictation: "1-2, 4-7, 9, 12-17, 20-23",
     audio: "audio/uk/present-i-gave-b1.mp3",
     audioUS: "audio/us/present-i-gave-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.19 8.01 17.09 21.75 24.57 29.79 35.91 42.11 45.56 52.16 59.37 62.87 67.08 70.31 74.23 77.32",
-    audioCutsUS: "1.59 7.02 16.8 21.06 23.18 27.78 33.47 39.41 41.97 48.65 56.08 58.88 62.59 65.06 68.24 70.39",
+    audioCuts: "2.19 8.01 17.09 21.75 24.57 29.79 35.91 42.11 45.56 52.16 59.37 62.87 67.08 70.31 74.23 77.32 80.61 90.18 97.6 100.94 105.23 110.83",
+    audioCutsUS: "1.59 7.02 16.8 21.06 23.18 27.78 33.47 39.41 41.97 48.65 56.08 58.88 62.59 65.06 68.24 70.39 72.98 83.28 90.75 93.25 96.95 102.5",
     text: `Hi, I'm Jack. I've received plenty of great presents, but the one I'm proudest of is one I gave.
 
 Last January, my dad and I were watching a documentary about seventies rock music when he suddenly said, "I had that album when I was fifteen. I played it so often that my parents banned it from the living room. Then it got lost when we moved." He laughed and changed the subject, but I could tell it meant something to him.
@@ -8986,6 +9134,8 @@ That night, I started a secret list on my phone of things my family mention want
 In October, I started searching. The original vinyl was surprisingly hard to find, and the ones online were far too expensive. Eventually, after visiting almost every second-hand shop in our area, I found a copy in perfect condition. It cost me two months of pocket money.
 
 When he unwrapped it on his birthday, he didn't say a word. He just stared at it and then hugged me. Later, he told me it wasn't really about the record. It was that I'd been listening.
+
+The list has grown a lot since then. My mum once said she missed the smell of the lilac tree in her grandparents' garden, so for Mother's Day I planted a small lilac bush outside our kitchen window. My little brother had been complaining that his bike was too small, so I helped Dad find a second-hand one and repaint it. None of these presents were expensive. What made them special was that I had been paying attention. People often tell you what they'd love; you just have to be listening at the right moment.
 
 I've kept my secret list ever since.`,
     questions: [
@@ -9017,7 +9167,7 @@ I've kept my secret list ever since.`,
     topic: "Presents",
     grammar: ["Past Simple", "Past Perfect", "Present Perfect", "Reported Speech"],
     intro: "Jack on why the best presents come from listening, not spending.",
-    dictation: "1-6, 9-12, 14, 16, 18, 20-22, 24-26, 28-30",
+    dictation: "1, 3-4, 6, 9-12, 14, 16, 20-22, 24-26, 28-30",
     audio: "audio/uk/present-i-gave-b2.mp3",
     audioUS: "audio/us/present-i-gave-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -9152,11 +9302,12 @@ And why "the Big Apple"? About a hundred years ago, a sports journalist used the
     topic: "Culture: the USA",
     grammar: ["Past Simple", "Passive", "Past Perfect"],
     intro: "Jade explores New York's history and its most famous landmarks.",
+    dictation: "1-5, 7, 9-17, 19-20",
     audio: "audio/uk/big-apple-b1.mp3",
     audioUS: "audio/us/big-apple-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.83 8.95 12.62 19.99 25 34.81 40.61 50.65 55.3 58.19 65.34 71.74 78.77 83.86",
-    audioCutsUS: "3.84 9.29 13.06 20.58 25.52 36.2 41.99 52.5 57.2 59.84 67 73.75 81.17 86.36",
+    audioCuts: "3.83 8.95 12.62 19.99 25 34.81 40.61 50.65 55.3 58.19 65.34 71.74 78.76 82.55 89.68 94.82 101.45 108.9 114",
+    audioCutsUS: "3.84 9.29 13.06 20.58 25.52 36.2 41.99 52.5 57.2 59.84 67 73.75 81.17 84.77 92.14 97.42 104.4 112.25 117.45",
     text: `Hi, I'm Jade, and I was born and raised in Brooklyn. New York appears in so many films that people feel they know it before they arrive. But its real story is more interesting than any movie.
 
 Long before skyscrapers, Manhattan was home to the Lenape people, whose word "Mannahatta" gave the island its name. In the sixteen twenties, Dutch settlers founded New Amsterdam on its southern tip. According to a famous story, the island was bought for goods worth just a few dollars, although historians point out that the Lenape probably understood the deal very differently. In sixteen sixty-four, the English took control and renamed it after the Duke of York.
@@ -9164,6 +9315,8 @@ Long before skyscrapers, Manhattan was home to the Lenape people, whose word "Ma
 From the late nineteenth century, millions of immigrants were processed at Ellis Island, just next to the Statue of Liberty, which had been given to the United States by France. That wave of arrivals shaped the city's food, neighbourhoods and accents.
 
 Today, the landmarks are endless. The Empire State Building, completed in nineteen thirty-one, was the world's tallest building for about forty years. Central Park, designed as a green escape from the crowded city, is larger than the country of Monaco. And every New Year's Eve, huge crowds gather in Times Square to watch a giant illuminated ball drop at midnight.
+
+New York has also been a city of firsts and records. The first subway line opened in nineteen oh four, and today the system has more stations than any other metro in the world. Many trains run all night, which is one reason it's called the city that never sleeps. The Brooklyn Bridge, which was finished in eighteen eighty-three, was the longest suspension bridge in the world at the time. When it opened, some people didn't trust it, so a famous circus owner walked twenty-one elephants across it to prove it was safe.
 
 As for "the Big Apple", the nickname came from horse racing in the nineteen twenties. A big apple meant a big prize, and New York had the biggest.`,
     questions: [
@@ -9195,7 +9348,7 @@ As for "the Big Apple", the nickname came from horse racing in the nineteen twen
     topic: "Culture: the USA",
     grammar: ["Past Simple", "Passive", "Relative Clauses", "Present Perfect"],
     intro: "Jade on New York's layered history, its landmarks and its nickname.",
-    dictation: "1-14, 17-19, 21-25",
+    dictation: "1-10, 12, 14, 17-19, 21, 23-25",
     audio: "audio/uk/big-apple-b2.mp3",
     audioUS: "audio/us/big-apple-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -9325,11 +9478,12 @@ And here's the positive side of the butterfly effect: small good actions can gro
     topic: "The environment",
     grammar: ["Conditionals", "Past Simple", "Present Continuous"],
     intro: "Noah looks at chain reactions in nature, and why they can work in our favour.",
+    dictation: "1, 4-6, 8, 10-13, 15, 17-23",
     audio: "audio/uk/butterfly-effect-b1.mp3",
     audioUS: "audio/us/butterfly-effect-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.17 12.17 20.77 26.32 30.14 33.4 44.08 46.58 54.12 57.69 64.75 70.7 74.68 82.58 87.98 90.91",
-    audioCutsUS: "1.54 11.94 21.54 26.84 29.73 32.04 43.59 45.51 53.38 55.94 62.66 68.55 71.71 79.97 84.97 86.95",
+    audioCuts: "2.17 12.17 20.77 26.32 30.14 33.4 44.08 46.58 54.12 57.69 64.75 70.7 74.68 82.58 85.92 93.72 100.07 106.59 112.13 116.65 122.05 124.98",
+    audioCutsUS: "1.54 11.94 21.54 26.84 29.73 32.04 43.59 45.51 53.38 55.94 62.66 68.55 71.71 79.97 82.55 90.5 96.48 102.81 108.2 111.75 116.75 118.73",
     text: `Hi, I'm Noah. In the nineteen sixties, a meteorologist called Edward Lorenz noticed that tiny changes in his weather calculations led to completely different forecasts. This became known as the butterfly effect, the idea that a butterfly flapping its wings could, in theory, help set off a storm far away. The lesson is that in complex systems, small causes can have huge effects.
 
 Nature is full of these chain reactions. Consider pollinators like bees. If they declined dramatically, many fruit and vegetable crops would produce far less, food would become more expensive, and the animals that depend on those plants would struggle too.
@@ -9337,6 +9491,8 @@ Nature is full of these chain reactions. Consider pollinators like bees. If they
 Or think about ice. When bright white ice melts, it exposes darker ocean or land, which absorbs more heat and causes more melting. Scientists call this a feedback loop.
 
 That sounds alarming, but here's the part people forget: the butterfly effect works in both directions. In the nineteen eighties, countries agreed to ban the chemicals that were damaging the ozone layer. Today, the ozone layer is slowly recovering. Wildflower verges, bee-friendly gardens and cleaner energy are spreading in the same way, one small decision at a time.
+
+History is full of examples too. In nineteen twenty-eight, a scientist called Alexander Fleming went on holiday and left some dishes of bacteria in his lab. When he came back, he noticed that a mould had grown on one of them and killed the bacteria around it. That accident led to penicillin, the first antibiotic, which has since saved millions of lives. If he had cleaned his lab before leaving, the discovery might have come many years later. Small moments, it seems, really can change the world.
 
 If enough people make small, positive changes, those changes add up. That isn't wishful thinking. It's exactly how complex systems behave.`,
     questions: [
@@ -9368,7 +9524,7 @@ If enough people make small, positive changes, those changes add up. That isn't 
     topic: "The environment",
     grammar: ["Conditionals", "Past Simple", "Present Perfect", "Passive"],
     intro: "Noah explores \"what if\" scenarios, from vanishing bees to melting ice, and the hopeful side of chain reactions.",
-    dictation: "1-3, 5-7, 9, 11, 13, 15-16, 18-20, 22-25, 27-28, 31-32",
+    dictation: "1-3, 5-6, 9, 13, 15-16, 18-20, 22-23, 25, 27-28, 31-32",
     audio: "audio/uk/butterfly-effect-b2.mp3",
     audioUS: "audio/us/butterfly-effect-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -9504,6 +9660,7 @@ Now, before I send a message, I ask myself a question. Would I say this to the p
     topic: "Friends and online life",
     grammar: ["Past Simple", "Present Simple"],
     intro: "Adam has to decide what to do when a class group chat turns unkind.",
+    dictation: "1-4, 6, 8-19",
     audio: "audio/uk/group-chat-b1.mp3",
     audioUS: "audio/group-chat-b1.mp3",
     audioCredit: "American voice made with ElevenLabs (elevenlabs.io). British voice made with Kokoro (open source).",
@@ -9546,7 +9703,7 @@ Now I have a simple rule. Before I send a message, I ask myself one question. Wo
     topic: "Friends and online life",
     grammar: ["Past Simple", "Past Perfect", "Present Perfect", "Comparatives & Superlatives"],
     intro: "Adam explains why staying silent online isn't neutral, and what bystanders can do.",
-    dictation: "1-2, 5-6, 9-11, 13-14, 16-17, 19-21, 23-25, 27, 29, 32, 34-35",
+    dictation: "1-2, 5, 9-11, 13-14, 16, 19-21, 23-25, 27, 29, 34-35",
     audio: "audio/uk/group-chat-b2.mp3",
     audioUS: "audio/us/group-chat-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -9687,11 +9844,12 @@ By the end of the Ice Age, humans lived on every continent except Antarctica.`,
     topic: "History",
     grammar: ["Past Simple", "Past Perfect", "Present Simple"],
     intro: "Arlo traces the great migration of early humans and what scientists have learned recently.",
+    dictation: "1-3, 5-9, 11-12, 14-17, 20-22",
     audio: "audio/uk/human-story-b1.mp3",
     audioUS: "audio/us/human-story-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.41 10.23 14.88 23.16 27.16 33.49 37.35 44.24 49.06 57.22 60.47 64.52 72.78 80.16 86.62 92.07",
-    audioCutsUS: "1.64 9.54 13.29 22.4 25.69 31.83 34.8 41.99 46.3 54.84 57.33 60.59 69.05 76.48 82.8 88.07",
+    audioCuts: "2.41 10.23 14.88 23.16 27.16 33.49 37.35 44.24 49.06 57.22 60.47 64.52 72.78 80.16 86.62 92.07 97.45 105.44 113.42 116.84 124.79",
+    audioCutsUS: "1.64 9.54 13.29 22.4 25.69 31.83 34.8 41.99 46.3 54.84 57.33 60.59 69.05 76.48 82.8 88.07 93.09 101.61 109.98 112.67 121.14",
     text: `Hi, I'm Arlo. Every person alive today shares the same ancient ancestors, and their story is one of the greatest journeys ever made.
 
 Our species, Homo sapiens, evolved in Africa. Fossils found in Morocco suggest we existed around three hundred thousand years ago, which is much earlier than scientists used to think. For most of that time, humans stayed in Africa. Then, roughly sixty to seventy thousand years ago, small groups began moving into Asia.
@@ -9701,6 +9859,8 @@ From there, they spread in several directions. Some reached Australia, which req
 They weren't the first humans in Europe. Neanderthals had lived there for a very long time. They disappeared around forty thousand years ago, but recent genetic research shows that the two groups sometimes had children together. In fact, most people with European or Asian ancestry carry a small amount of Neanderthal DNA.
 
 During the Ice Age, sea levels were lower, and a land bridge connected Siberia and Alaska. People crossed it and gradually spread all the way to the tip of South America.
+
+Life during those journeys was hard, but people were clever and creative. They made clothes from animal skins using needles made of bone, and they built shelters from wood, stone and even mammoth bones. They also traded with each other over long distances, as we know from shells that have been found hundreds of kilometres from the sea. Musical instruments have been found too. One of the oldest is a flute made from a bird's bone, discovered in a cave in Germany, which is around forty thousand years old.
 
 It's a reminder that, despite our differences, we're all part of one human family.`,
     questions: [
@@ -9733,7 +9893,7 @@ It's a reminder that, despite our differences, we're all part of one human famil
     topic: "History",
     grammar: ["Past Simple", "Passive", "Present Perfect", "Past Perfect"],
     intro: "Arlo explores how early humans spread across the planet and how new evidence keeps rewriting the story.",
-    dictation: "1-9, 11-17, 19-21, 23-25",
+    dictation: "1-3, 5-9, 11-12, 14-16, 19-21, 23-25",
     audio: "audio/uk/human-story-b2.mp3",
     audioUS: "audio/us/human-story-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -9871,11 +10031,12 @@ The next year, the Great Fire of London destroyed much of the old city. Today, t
     topic: "History",
     grammar: ["Past Simple", "Passive", "Past Perfect"],
     intro: "Ollie on the Black Death, the Great Plague and a village that sacrificed itself.",
+    dictation: "1, 3-8, 10-11, 13, 15, 17-19, 21, 23-24",
     audio: "audio/uk/plague-b1.mp3",
     audioUS: "audio/us/plague-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.24 9.27 14.23 19.73 25.28 29.64 35.85 40.44 47.21 50.96 55.75 64.39 67.82 74.28 79.12 86.41 90.8",
-    audioCutsUS: "1.5 9.18 13.81 19.09 24.08 28.02 34.02 37.88 44.98 47.8 51.96 61.2 63.7 70.36 74.92 82.39 86.08",
+    audioCuts: "2.24 9.27 14.23 19.73 25.28 29.64 35.85 40.44 47.21 50.96 55.75 64.39 67.82 74.28 79.12 86.41 90.8 94.41 99.45 106.72 111.69 119.2 125.59",
+    audioCutsUS: "1.5 9.18 13.81 19.09 24.08 28.02 34.02 37.88 44.98 47.8 51.96 61.2 63.7 70.36 74.92 82.39 86.08 88.72 93.49 101.03 105.86 113.58 119.87",
     text: `Hi, I'm Ollie. We often think of pandemics as a modern problem, but history shows that diseases have shaped the world for centuries. The most devastating example in European history is the plague.
 
 In thirteen forty-seven, trading ships from the Black Sea arrived in Sicily. They carried rats, and those rats carried fleas infected with plague bacteria. Within four years, the disease had spread across the continent. Known as the Black Death, it killed somewhere between a third and a half of Europe's population.
@@ -9885,6 +10046,8 @@ Medieval people had no idea that germs existed. Many believed the disease was ca
 One lasting idea did come from this period: quarantine. Some Italian ports made ships wait offshore for forty days before anyone could land, and the word comes from the Italian for "forty days".
 
 The plague returned again and again. In sixteen sixty-five, the Great Plague of London killed around a quarter of the city's population. Infected houses were locked, and a red cross was painted on the door. In the village of Eyam, in Derbyshire, villagers bravely chose to isolate themselves to stop the disease spreading. Many of them died, but neighbouring villages were saved.
+
+The plague also changed society. Because so many people had died, there weren't enough workers to farm the land. The survivors realised they could ask for higher wages, and many of them moved to towns in search of a better life. Rulers tried to stop this with new laws, but they couldn't turn back the clock. Some historians believe the Black Death helped to weaken the old system in which peasants had to stay and work for their lords. In a strange way, one of the worst disasters in history also opened the door to change.
 
 Today, thanks to antibiotics, the plague can be treated, but its lessons about isolation and public health still matter.`,
     questions: [
@@ -9916,7 +10079,7 @@ Today, thanks to antibiotics, the plague can be treated, but its lessons about i
     topic: "History",
     grammar: ["Past Simple", "Passive", "Present Perfect", "Relative Clauses"],
     intro: "Ollie examines how the plague spread, how people responded, and what we've learned since.",
-    dictation: "1-9, 11-13, 15-19, 21, 23-24, 27, 29",
+    dictation: "1-2, 4-9, 12-13, 15-19, 21, 24, 27, 29",
     audio: "audio/uk/plague-b2.mp3",
     audioUS: "audio/us/plague-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -10058,11 +10221,12 @@ Of course, my dream school would still have homework. But not too much! I think 
     topic: "School",
     grammar: ["Conditionals"],
     intro: "Leo's ideas for a school that prepares students for real life.",
+    dictation: "1-4, 6, 8-11, 13-15, 18-19, 21-23",
     audio: "audio/uk/dream-school-b1.mp3",
     audioUS: "audio/us/dream-school-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.46 8.4 14.6 18.28 27.35 30.79 40.91 45.8 49.19 56.56 59.62 68.73 75.83 79.19 87.11 90.03 91.86",
-    audioCutsUS: "1.63 7.62 13.86 16.75 26.53 29.14 39.49 44.2 46.84 54.45 56.79 66.2 73.28 75.77 84.12 86.27 87.84",
+    audioCuts: "2.46 8.4 14.6 18.28 27.35 30.79 40.91 45.8 49.19 56.56 59.62 68.73 75.83 80.36 86.41 94.03 101.21 106.28 109.64 117.56 120.48 122.31",
+    audioCutsUS: "1.63 7.62 13.86 16.75 26.53 29.14 39.49 44.2 46.84 54.45 56.79 66.2 73.28 77.41 83.28 91.4 99.06 103.74 106.22 114.58 116.72 118.28",
     text: `Hi, I'm Leo. People often ask what we would change about school, and usually the answer is "no homework". But if I had the chance to design a school from scratch, I'd think a bit more seriously about it.
 
 To begin with, I'd start the day later. Research suggests that teenagers' body clocks are different from adults', so if lessons began at ten, students would probably concentrate much better.
@@ -10072,6 +10236,8 @@ Secondly, I'd change what we learn. Of course, maths and languages matter, but I
 I'd also reduce the number of tests. Instead, students would work on long projects in teams, which is much closer to how people work in real jobs.
 
 The building would be different too. There would be quiet rooms for reading, a garden where students could grow vegetables, and classrooms with comfortable chairs instead of hard plastic ones. And at lunchtime, students would help to cook healthy meals, which would also be good practice for our cooking lessons.
+
+Technology would be part of my school, but it wouldn't take over. Every student would learn to code, and we'd use tablets for research and creative projects. However, phones would stay in lockers during lessons, because it's almost impossible to concentrate when your phone keeps buzzing. I'd also have one day each month without screens at all, when we'd go on trips, do sports or build things with our hands. If we spent more time outdoors, I'm sure we'd be healthier and happier.
 
 Finally, students would have a voice. We'd choose some of our subjects and help to decide the school rules, because people respect rules more when they've helped to create them.
 
@@ -10106,7 +10272,7 @@ Would my school be perfect? Probably not. But I think students would actually lo
     topic: "School",
     grammar: ["Conditionals", "Modal Verbs", "Present Perfect", "Passive"],
     intro: "Leo sets out a detailed, slightly serious plan for redesigning school from scratch.",
-    dictation: "1-2, 4-5, 8, 10, 12-15, 17-19, 21, 23-24, 26, 28-29, 31, 33-34",
+    dictation: "1-2, 4-5, 8, 12-15, 17-19, 21, 24, 28-29, 31, 33-34",
     audio: "audio/uk/dream-school-b2.mp3",
     audioUS: "audio/us/dream-school-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -10243,11 +10409,12 @@ The four outer planets are much bigger. They're giants made mainly of gas and ic
     topic: "Science",
     grammar: ["Comparatives & Superlatives", "Present Simple", "Past Simple"],
     intro: "Mia explains how the planets differ and why only one of them has life.",
+    dictation: "1-6, 8-10, 12-15, 17-20",
     audio: "audio/uk/solar-system-b1.mp3",
     audioUS: "audio/us/solar-system-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.77 8.32 14.88 20.31 26.2 30.05 39.65 46.84 55.27 57.94 67.03 73.09 76.47",
-    audioCutsUS: "1.54 8.39 15.56 21.37 27.67 31.48 41.67 49.23 58.29 60.71 70.62 77 80.13",
+    audioCuts: "1.77 8.32 14.88 20.31 26.2 30.05 39.65 46.84 55.27 57.94 67.03 73.09 76.47 82.14 84.18 92.67 100.06 108.25 111.9",
+    audioCutsUS: "1.54 8.39 15.56 21.37 27.67 31.48 41.67 49.23 58.29 60.71 70.62 77 80.14 85.95 87.69 96.54 104.17 112.76 116.44",
     text: `Hi, I'm Mia. Our solar system formed about four and a half billion years ago from a huge, spinning cloud of gas and dust. Most of the material became the Sun, and the rest formed the planets, moons and countless smaller objects.
 
 The Sun is a fairly ordinary star, one of billions in our galaxy, the Milky Way. But to us, it's enormous: its diameter is about a hundred and nine times bigger than Earth's.
@@ -10255,6 +10422,8 @@ The Sun is a fairly ordinary star, one of billions in our galaxy, the Milky Way.
 The four planets nearest to the Sun are small and rocky. Mercury is the smallest and closest, yet Venus is the hottest, at around four hundred and sixty degrees Celsius, because its thick atmosphere traps heat. Earth is in what scientists call the "Goldilocks zone": not too hot and not too cold, so liquid water can exist. Mars is colder and drier, but scientists believe rivers once flowed there, which is why rovers are searching for signs of ancient life.
 
 Beyond Mars lie the giants. Jupiter is so big that all the other planets could fit inside it, and its Great Red Spot is a storm wider than Earth that has raged for well over a century. Saturn, with its spectacular rings, has no solid surface, so a spacecraft could never land on it. Uranus and Neptune are icy and remote.
+
+Further out, beyond Neptune, there's a huge ring of icy objects called the Kuiper Belt. Pluto lives there. It was called the ninth planet until two thousand and six, when astronomers decided it was too small and reclassified it as a dwarf planet. Even further away, there may be billions of comets, which only come close to the Sun once in hundreds or thousands of years. The most distant spacecraft, Voyager One, was launched in nineteen seventy-seven, and it's still sending messages back to Earth today. Those messages take nearly a whole day to reach us.
 
 The more I learn, the more I realise how lucky we are to live on the one planet that's just right.`,
     questions: [
@@ -10287,7 +10456,7 @@ The more I learn, the more I realise how lucky we are to live on the one planet 
     topic: "Science",
     grammar: ["Past Simple", "Passive", "Comparatives & Superlatives", "Present Perfect"],
     intro: "Mia explores the planets, the dwarf planets and the search for life beyond Earth.",
-    dictation: "1-11, 13-16, 18-24",
+    dictation: "1-11, 13, 16, 18, 20-24",
     audio: "audio/uk/solar-system-b2.mp3",
     audioUS: "audio/us/solar-system-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -10421,11 +10590,12 @@ The story of Ireland is more complicated. In the nineteen twenties, the south be
     topic: "Culture: Britain",
     grammar: ["Past Simple", "Passive", "Comparatives & Superlatives"],
     intro: "Callum explains how four nations ended up in one country, and what makes each one different.",
+    dictation: "1-3, 5-7, 9, 11-14, 16-17, 19-22",
     audio: "audio/uk/united-kingdom-b1.mp3",
     audioUS: "audio/us/united-kingdom-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.46 11.2 15.25 25.38 30.35 36.02 40.03 48.51 55.12 64.22 68.45 75.14 80.89 84.27 90.33",
-    audioCutsUS: "2.33 10.5 13.92 24.95 29.46 34.62 37.94 47.09 53.62 63.32 66.67 73.28 78.8 81.27 87.38",
+    audioCuts: "3.46 11.2 15.25 25.38 30.35 36.02 40.03 48.51 55.12 64.22 68.45 75.14 80.89 84.8 92.69 99.12 104.08 114.09 121.56 124.95 131",
+    audioCutsUS: "2.33 10.5 13.92 24.95 29.46 34.62 37.94 47.09 53.62 63.32 66.67 73.28 78.8 82.12 90.57 96.92 101.28 112.23 120.16 122.59 128.72",
     text: `Hi, I'm Callum, and I'm Scottish. Nothing annoys people from Scotland, Wales or Northern Ireland more than being called English, so let me explain why.
 
 The United Kingdom is made up of four nations. Great Britain is the island containing England, Scotland and Wales, and the official name of the whole country is the United Kingdom of Great Britain and Northern Ireland.
@@ -10433,6 +10603,8 @@ The United Kingdom is made up of four nations. Great Britain is the island conta
 These nations came together gradually, and not always peacefully. Wales was conquered by the English king Edward the First in the thirteenth century. Scotland remained independent for much longer. In sixteen oh three, Queen Elizabeth the First of England died childless, and her cousin, King James of Scotland, inherited her throne. Over a century later, in seventeen oh seven, the two parliaments were joined to create Great Britain. Ireland was added in eighteen oh one, but most of it became independent in the nineteen twenties, leaving only Northern Ireland in the UK.
 
 The four nations still have distinct identities. Scotland has its own legal and education systems, and Scottish banks even print their own banknotes. In Wales, road signs are bilingual, and the Welsh language is taught in schools.
+
+Sport is where the differences are most obvious. In football and rugby, England, Scotland and Wales have their own national teams, and matches between them can be very passionate. In the Olympics, however, most athletes from all four nations compete together as Team GB. Each nation also has its own patron saint and national day. Scotland celebrates Saint Andrew's Day on the thirtieth of November, and the Welsh celebrate Saint David's Day on the first of March, often wearing a daffodil or a leek. Rugby has an even bigger surprise: Ireland's team includes players from both Northern Ireland and the Republic.
 
 Even the flag tells the story. The Union Jack combines the crosses of the patron saints of England, Scotland and Ireland. Wales, with its red dragon, isn't represented at all, which the Welsh sometimes point out.`,
     questions: [
@@ -10464,7 +10636,7 @@ Even the flag tells the story. The Union Jack combines the crosses of the patron
     topic: "Culture: Britain",
     grammar: ["Past Simple", "Passive", "Present Perfect", "Relative Clauses"],
     intro: "Callum unpicks the names, history and identities of the four nations of the UK.",
-    dictation: "1-6, 8-23",
+    dictation: "1-6, 8-9, 11, 13, 15-23",
     audio: "audio/uk/united-kingdom-b2.mp3",
     audioUS: "audio/us/united-kingdom-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -10600,11 +10772,12 @@ The USA is also a country of immigrants. People came here from Europe, Africa, A
     topic: "Geography",
     grammar: ["Present Simple", "Comparatives & Superlatives", "Relative Clauses"],
     intro: "Jake on the size, history and diversity of the United States.",
+    dictation: "1-9, 11-12, 14, 16-20",
     audio: "audio/uk/the-usa-b1.mp3",
     audioUS: "audio/us/the-usa-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "7.92 16.03 20.38 29.26 35.22 39.36 47.48 53.14 56.54 66.42 71.74 75.08 85.34 89.34",
-    audioCutsUS: "8.04 16.84 20.39 30.06 35.83 39.45 48.05 53.33 55.84 66.7 71.77 74.22 85.17 88.67",
+    audioCuts: "7.92 16.03 20.38 29.26 35.22 39.36 47.48 53.14 56.54 66.42 71.74 75.08 85.33 91.27 101.78 106.42 112.48 120.85 124.87",
+    audioCutsUS: "8.04 16.84 20.39 30.06 35.83 39.45 48.05 53.33 55.84 66.7 71.77 74.22 85.17 91.24 102.76 107.04 113.23 121.91 125.42",
     text: `Hi, I'm Jake, and I live in Chicago, the third largest city in the United States after New York and Los Angeles. When people outside the USA think of my country, they usually imagine Hollywood or skyscrapers, but there's a lot more to it.
 
 The first thing that surprises visitors is the size. The USA is larger than the whole of Europe, and it stretches across several time zones, so when it's midday in New York, it's early morning in Hawaii. It also has the third longest river system in the world, the Mississippi and Missouri.
@@ -10614,6 +10787,8 @@ Politically, the country is made up of fifty states. Each one has its own govern
 The landscape is just as varied. There are deserts in Arizona, tropical beaches in Florida, glaciers in Alaska and the enormous Grand Canyon, which was carved by a river over millions of years. The USA also created the world's first national park, Yellowstone.
 
 The flag tells part of the story. Its thirteen stripes stand for the original colonies that declared independence from Britain in seventeen seventy-six, and its fifty stars represent today's states.
+
+Sport is huge in the USA, but the most popular sports aren't the same as in Europe. American football, basketball and baseball attract the biggest crowds, and the Super Bowl, the final of the American football season, is the most watched television event of the year. Many people care just as much about school and college sport. In some towns, thousands of people come to watch high school football games on Friday nights. Soccer is growing quickly, though, especially among young people, and the USA was one of the hosts of the twenty twenty-six World Cup.
 
 But for me, the most interesting thing is the people. Almost everyone's family came from somewhere else, and that mix is what makes the country so varied.`,
     questions: [
@@ -10646,7 +10821,7 @@ But for me, the most interesting thing is the people. Almost everyone's family c
     topic: "Geography",
     grammar: ["Present Simple", "Passive", "Comparatives & Superlatives", "Relative Clauses"],
     intro: "Jake from Chicago gives a tour of the size, system and diversity of the United States.",
-    dictation: "1-2, 4-7, 9-13, 15-17, 19-23, 25-26, 28",
+    dictation: "1-2, 4-5, 7, 9-11, 13, 15-17, 20-23, 25-26, 28",
     audio: "audio/uk/the-usa-b2.mp3",
     audioUS: "audio/us/the-usa-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -10786,11 +10961,12 @@ I try not to get angry. I just tell people calmly how I feel. It usually works.`
     topic: "Feelings",
     grammar: ["Present Simple", "Relative Clauses", "Present Perfect"],
     intro: "Zara on the habits she can't stand and how she deals with them.",
+    dictation: "1, 3-6, 8, 11-14, 16-17, 19-23",
     audio: "audio/uk/make-me-mad-b1.mp3",
     audioUS: "audio/us/make-me-mad-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.98 8.37 10.45 12.93 18.68 22.73 28.6 32.91 42.26 49.06 54.5 58.3 62.98 65.44 69.16 73.09",
-    audioCutsUS: "1.77 8.31 10.09 12.2 18.3 22.41 28.61 33.01 42.77 50.23 55.96 59.87 64.45 66.67 70.39 74.21",
+    audioCuts: "1.98 8.37 10.45 12.93 18.68 22.73 28.6 32.91 42.26 49.06 54.5 58.3 62.98 67.45 73.33 77.63 82.5 87.86 90.71 93.26 96.98 100.91",
+    audioCutsUS: "1.77 8.31 10.09 12.2 18.3 22.41 28.61 33.01 42.77 50.23 55.96 59.87 64.45 69.14 75.19 79.95 84.73 90.42 93.03 95.25 98.98 102.8",
     text: `Hi, I'm Zara. Most people would describe me as easy-going, but there are a few things that drive me absolutely crazy. Here's my list.
 
 Lateness comes first. My friend Kate is never on time, and she always has an excuse: the bus, her mum, her phone. Last weekend, I waited forty-five minutes for her in the rain. Being late now and then is normal, but doing it all the time tells people you don't value their time.
@@ -10800,6 +10976,8 @@ Next, people who borrow money and conveniently forget about it. It's never a lot
 Then there are people who are rude for no reason, especially to waiters or shop assistants who can't answer back. I think you can tell a lot about someone by how they treat people who can't do anything for them.
 
 Finally, liars and people who gossip behind your back. These two often go together, and they destroy trust faster than anything.
+
+I've also noticed a few smaller things that annoy me more than they should. People who talk loudly on their phones on the bus, for example, or who play music without headphones. Then there are friends who look at their phones the whole time you're talking to them. I know these aren't serious problems, and I'm sure I've done some of them myself. But they all have something in common: they show that someone isn't thinking about the people around them. And that's really what bothers me most.
 
 So what do I do about it? I've learned that staying silent just makes me resent people. Now I try to say calmly and directly what bothers me. It isn't easy, but it's usually better than exploding later.`,
     questions: [
@@ -10831,7 +11009,7 @@ So what do I do about it? I've learned that staying silent just makes me resent 
     topic: "Feelings",
     grammar: ["Present Simple", "Relative Clauses", "Present Perfect", "Past Perfect"],
     intro: "Zara analyses the habits that annoy teenagers most and what's really behind her anger.",
-    dictation: "1-2, 4-5, 7-11, 13-18, 20-24, 26-27",
+    dictation: "1-2, 4-5, 7-11, 14, 17-18, 20-24, 26-27",
     audio: "audio/uk/make-me-mad-b2.mp3",
     audioUS: "audio/us/make-me-mad-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -10968,11 +11146,12 @@ On the other side of the world, in the Pacific Ocean, there's the International 
     topic: "Geography",
     grammar: ["Past Simple", "Passive", "Present Simple"],
     intro: "Ruby explains how time zones work, with some surprising exceptions.",
+    dictation: "1-7, 9-10, 12, 14-15, 18-21, 23",
     audio: "audio/uk/time-zones-b1.mp3",
     audioUS: "audio/us/time-zones-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.9 7.87 11.82 14.53 20.8 26.34 29.58 36.1 39.16 44.05 56.63 60.59 67.69 74.2 77.06 85.84",
-    audioCutsUS: "1.63 7.78 11.79 14.17 20.66 26.71 29.88 36.8 39.87 44.84 58.12 62.26 69.91 76.83 79.41 88.41",
+    audioCuts: "1.9 7.87 11.82 14.53 20.8 26.34 29.58 36.1 39.16 44.05 56.63 60.59 67.69 74.2 76.98 85.77 93.26 98.61 102.71 107.75 110.62 119.4",
+    audioCutsUS: "1.63 7.78 11.79 14.17 20.66 26.71 29.88 36.8 39.87 44.84 58.12 62.26 69.91 76.84 79.31 88.7 96.36 102.11 106.19 111.29 113.87 122.87",
     text: `Hi, I'm Ruby. My aunt lives in Sydney, and arranging a video call with her is like solving a maths puzzle. That got me interested in how time zones actually work.
 
 The basic idea is simple. The Earth rotates once every twenty-four hours, turning through fifteen degrees of longitude each hour. So, in theory, the world can be divided into twenty-four zones, each one hour apart.
@@ -10980,6 +11159,8 @@ The basic idea is simple. The Earth rotates once every twenty-four hours, turnin
 For most of history, people didn't need this. Towns simply set their clocks by the sun, so noon in Bristol was about ten minutes later than noon in London. It was the railways that made this impossible. You can't run a reliable timetable when every station has a different time. British railways adopted London time in the eighteen forties, and in eighteen eighty-four, an international conference chose the line through Greenwich as the Prime Meridian, the starting point for the world's time zones.
 
 In practice, though, borders and politics make the map messy. Russia stretches across eleven time zones, while China, which is almost as wide as the USA, uses just one. India is five and a half hours ahead of Greenwich, and Nepal is five hours and forty-five minutes ahead.
+
+Then there's daylight saving time. In spring, many countries move their clocks forward by an hour, and in autumn they move them back again, so that there's more daylight in the evenings during summer. Not every country does this, and they don't all change on the same day, which makes my calls with Sydney even more confusing. Australia's seasons are opposite to ours, so when our clocks go forward, theirs go back. For a few weeks each year, the difference between us is different again. Twice last year, I got the time wrong and woke my aunt up in the middle of the night.
 
 The strangest story is Samoa's. In two thousand and eleven, it moved to the other side of the International Date Line to match its trading partners, Australia and New Zealand. As a result, the thirtieth of December simply never happened there that year.`,
     questions: [
@@ -11012,7 +11193,7 @@ The strangest story is Samoa's. In two thousand and eleven, it moved to the othe
     topic: "Geography",
     grammar: ["Past Simple", "Passive", "Past Perfect", "Relative Clauses"],
     intro: "Ruby explores the history and strange politics of the world's clocks.",
-    dictation: "1-7, 9-10, 12-14, 16, 18, 20, 22-28",
+    dictation: "1-7, 9-10, 12, 14, 18, 22-28",
     audio: "audio/uk/time-zones-b2.mp3",
     audioUS: "audio/us/time-zones-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -11149,11 +11330,12 @@ London's black taxis are famous, but they're expensive. Honestly, my favourite w
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Passive", "Comparatives & Superlatives"],
     intro: "Rosa compares ways of getting around Britain and London.",
+    dictation: "1-5, 8, 10-11, 13-15, 17, 19, 21-24",
     audio: "audio/uk/transport-britain-b1.mp3",
     audioUS: "audio/us/transport-britain-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.03 7.21 11.87 14.6 20.25 27.67 34.2 38.19 44.03 46.77 51.62 57.92 61.59 67.14 72.08 78.98 80.84",
-    audioCutsUS: "1.7 6.78 11.77 14.21 20.13 28.05 35.31 39.32 45.84 48.3 53.27 59.64 63.44 68.94 74.18 81.57 83.21",
+    audioCuts: "2.03 7.21 11.87 14.6 20.25 27.67 34.2 38.19 44.03 46.77 51.62 57.92 61.59 67.14 72.08 78.97 82.13 88.25 93.97 101.45 107.25 111.62 113.5",
+    audioCutsUS: "1.7 6.78 11.77 14.21 20.13 28.05 35.31 39.32 45.84 48.3 53.27 59.64 63.44 68.94 74.18 81.56 84.61 90.84 96.62 104.56 110.33 114.55 116.2",
     text: `Hi, I'm Rosa. When I moved to London from Madrid two years ago, I thought getting around would be easy. Then I nearly got hit by a bus on my first day, because I looked the wrong way. So here's my survival guide.
 
 On the roads, Britain drives on the left, which also means the steering wheel is on the right. Distances are measured in miles and speeds in miles per hour, even though everything else, like petrol, is sold in litres. The busiest motorway is the M25, a huge ring road around London that's famous for traffic jams. Unlike in many countries, most British motorways are free.
@@ -11161,6 +11343,8 @@ On the roads, Britain drives on the left, which also means the steering wheel is
 For longer journeys, trains are usually fastest, but they can be expensive unless you book early. Coaches are much cheaper but slower. One thing that surprised me is that London has no single central station. Historically, different railway companies built their own, so the station you need depends on where you're going.
 
 Within London, the Underground is the quickest option. It opened in the eighteen sixties, making it the oldest underground railway in the world. Buses are slower because of traffic, but the view from the top deck is unbeatable. Black taxis are reliable but pricey; their drivers have to memorise thousands of streets to get their licence.
+
+Cycling is becoming more popular too. London has a bike hire scheme, so you can pick up a bike in one part of the city and leave it in another. Many new cycle lanes have been built, although cycling in heavy traffic still makes me nervous. Outside the cities, the countryside is crossed by old canals, which were built to carry goods during the Industrial Revolution. Today, people rent narrowboats and travel along them very slowly, at about walking speed. It's the most relaxing way to see Britain, if you're not in a hurry.
 
 My advice? Get a travel card, avoid rush hour and, above all, look right.`,
     questions: [
@@ -11191,7 +11375,7 @@ My advice? Get a travel card, avoid rush hour and, above all, look right.`,
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Passive", "Comparatives & Superlatives", "Relative Clauses"],
     intro: "Rosa takes a critical look at how Britain moves, from motorways to the Tube.",
-    dictation: "1-6, 8, 10-15, 17-25",
+    dictation: "1, 3-6, 8, 10-12, 14-15, 17, 19-25",
     audio: "audio/uk/transport-britain-b2.mp3",
     audioUS: "audio/us/transport-britain-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -11327,11 +11511,12 @@ I asked my grandad which invention was the most important. He said the train. I 
     topic: "History",
     grammar: ["Past Simple", "Passive"],
     intro: "A visit to a railway museum changes how Leo thinks about travel.",
+    dictation: "1-4, 6-9, 11-12, 14, 16-21",
     audio: "audio/uk/transport-b1.mp3",
     audioUS: "audio/us/transport-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.46 8.81 14.37 19.8 28.14 34.13 38.54 44.08 49.8 57.66 61.93 66.41 73.53 77.23",
-    audioCutsUS: "1.63 8 13.14 18.41 27.37 33.39 37.02 42.43 48.05 56.61 60.41 64.37 71.59 74.57",
+    audioCuts: "2.46 8.81 14.37 19.8 28.14 34.13 38.54 44.08 49.8 57.66 61.93 66.41 73.54 77.48 85.31 92.39 96.05 101.49 107.86 111.56",
+    audioCutsUS: "1.63 8 13.14 18.41 27.37 33.39 37.02 42.43 48.05 56.61 60.41 64.37 71.59 74.78 82.99 89.98 93 98.27 104.54 107.51",
     text: `Hi, I'm Leo. My grandad is obsessed with trains, so last weekend he took me to the railway museum in York. I expected to be bored, but it completely changed how I think about travel.
 
 Before the railways, most people spent their whole lives close to where they were born. Travelling by horse or coach was slow, uncomfortable and expensive, and a trip from London to Scotland could take several days.
@@ -11341,6 +11526,8 @@ About two hundred years ago, the first public steam railway opened in the north 
 My favourite engine at the museum was a beautiful blue locomotive called Mallard. In the nineteen thirties, it reached a speed of more than two hundred kilometres an hour, and it's still the fastest steam engine in the world. Grandad told me he saw it running when he was a little boy.
 
 London even built the world's first underground railway. Then came cars, and a little more than a hundred years ago, the first powered plane flew for just a few seconds.
+
+Not everyone welcomed the railways at first. Some people worried that travelling so fast would be bad for your health, and farmers complained that the noise would frighten their cows. In the early years, many passengers sat in open carriages with no protection from the rain or the smoke. But the advantages were too great to ignore. By the time my grandad was born, almost every town in Britain had a station. Sadly, many small lines were closed in the nineteen sixties, when more people started driving.
 
 Today we take fast travel for granted. But standing next to those huge old engines, I realised that every journey I make depends on people who tried something nobody had done before.`,
     questions: [
@@ -11373,7 +11560,7 @@ Today we take fast travel for granted. But standing next to those huge old engin
     topic: "History",
     grammar: ["Past Simple", "Passive", "Past Perfect", "Comparatives & Superlatives"],
     intro: "Leo visits a railway museum and traces how transport transformed British life.",
-    dictation: "1-2, 4-7, 9-12, 14-17, 19, 21-23, 25-26, 28, 30",
+    dictation: "1-2, 4-6, 9, 11-12, 14-17, 19, 21-23, 25-26, 30",
     audio: "audio/uk/transport-b2.mp3",
     audioUS: "audio/us/transport-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
@@ -11511,11 +11698,12 @@ Upcycling saves money and keeps things out of the bin. And you get something nob
     topic: "The environment",
     grammar: ["Present Simple", "Present Perfect", "Passive"],
     intro: "Sofia explains why upcycling beats recycling and fast fashion.",
+    dictation: "1, 4, 6-7, 9-11, 14-16, 18-24",
     audio: "audio/uk/upcycling-b1.mp3",
     audioUS: "audio/us/upcycling-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.97 8.54 15.21 17.83 25.05 29.73 32.24 40.3 43.88 50.36 53.84 59.77 66.5 71.83 77.42 80.91 85.48",
-    audioCutsUS: "1.76 8.4 15.54 17.85 25.14 29.63 31.86 40.56 44.16 50.83 54.02 60.12 67.23 72.59 78.3 81.41 85.89",
+    audioCuts: "1.97 8.54 15.21 17.83 25.05 29.73 32.24 40.3 43.88 50.36 53.84 59.77 66.5 71.83 77.42 80.75 88.05 92.45 96.42 101.47 106.89 110.38 114.94",
+    audioCutsUS: "1.76 8.4 15.54 17.85 25.14 29.63 31.86 40.56 44.16 50.83 54.02 60.12 67.23 72.59 78.29 81.49 89.26 93.89 97.82 102.96 108.66 111.77 116.25",
     text: `Hi, I'm Sofia. A couple of years ago, I discovered upcycling, and it's completely changed how I look at the things I own.
 
 Upcycling means giving an unwanted object a new purpose, often making it more valuable than it was before. It isn't the same as recycling. Recycling breaks materials down in a factory, which uses energy and often produces something of lower quality. Upcycling keeps the object as it is and simply transforms it.
@@ -11525,6 +11713,8 @@ Clothes are a good example. The fashion industry produces enormous amounts of wa
 I run a small upcycling club with two friends. Once a month, people bring things that are broken or boring, and we try to give them a new life together. Last time, someone turned an old suitcase into a bed for their cat, and someone else made lamps from glass bottles.
 
 My proudest project was my grandma's old chair, which she was about to throw out. After sanding, painting and reupholstering it, it looks like something from a design shop.
+
+If you want to try it, start with something small. A plain T-shirt can become a shopping bag without any sewing at all: you just cut off the sleeves and tie the bottom together. Glass jars can be cleaned and used to store pens, spices or plants. Old wooden boxes can be painted and turned into shelves. There are thousands of free tutorials online, and the mistakes are part of the fun. My first project, a cushion cover, was so crooked that my brother still laughs at it.
 
 The best part is that upcycling is creative. You don't need expensive tools, just some patience and imagination. And every time you upcycle something, that's one less thing in a landfill.`,
     questions: [
@@ -11557,7 +11747,7 @@ The best part is that upcycling is creative. You don't need expensive tools, jus
     topic: "The environment",
     grammar: ["Present Simple", "Passive", "Present Perfect", "Comparatives & Superlatives"],
     intro: "Sofia explains the difference between recycling and upcycling, and the problem with fast fashion.",
-    dictation: "1-9, 12, 14-16, 18, 20, 22, 24-28, 30",
+    dictation: "1-5, 7, 9, 12, 14-15, 18, 20, 22, 24-28, 30",
     audio: "audio/uk/upcycling-b2.mp3",
     audioUS: "audio/us/upcycling-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
