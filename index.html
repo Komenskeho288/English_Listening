@@ -462,7 +462,9 @@ const GRAMMAR_ORDER = ["Present Simple", "There is / There are", "Present Contin
 const gRank = t => { const i = GRAMMAR_ORDER.indexOf(t); return i < 0 ? 99 : i; };
 const tagsOf = l => Array.isArray(l.grammar) ? l.grammar : (l.grammar ? [l.grammar] : []);
 const tagList = ls => [...new Set(ls.flatMap(tagsOf))].sort((a, b) => gRank(a) - gRank(b) || a.localeCompare(b));
-const tagHtml = ts => ts.length ? `<div class="tags" aria-label="Grammar">${ts.map(t => `<span class="gtag">${esc(t)}</span>`).join("")}</div>` : "";
+/* Grammar tags are for teachers: hidden unless "Show grammar tags" is switched on. The Grammar filter always works. */
+const showTags = () => getPref("showtags", "off") === "on";
+const tagHtml = ts => ts.length && showTags() ? `<div class="tags" aria-label="Grammar">${ts.map(t => `<span class="gtag">${esc(t)}</span>`).join("")}</div>` : "";
 const LEVEL_ORDER = ["Pre-A1", "A1", "A2", "B1", "B2", "C1", "C2"];
 const levelRank = lv => { const i = LEVEL_ORDER.indexOf(lv); return i < 0 ? 99 : i; };
 const byLevel = (a, b) => levelRank(a.level) - levelRank(b.level) || String(a.level).localeCompare(String(b.level));
@@ -501,6 +503,7 @@ function renderLibrary() {
         return `<button class="chip small" data-grammar="${esc(t)}" aria-pressed="${on}"${off ? " disabled" : ""}>${esc(t)}</button>`;
       }).join("")}
       ${grammarPicked.length ? `<button class="btn small" id="g-clear">Clear grammar</button>` : ""}
+      <button class="btn small" id="tags-toggle" type="button" aria-pressed="${showTags()}">${showTags() ? "Hide grammar tags" : "Show grammar tags"}</button>
       <span class="small muted" style="flex-basis:100%">${grammarPicked.length
         ? `Showing lessons that use ${grammarPicked.map(esc).join(" + ")}. Tap more to narrow it down, or tap a tag again to remove it.`
         : "Tap one or more grammar points. With several, you get lessons that use all of them."}</span>
@@ -529,6 +532,7 @@ function renderLibrary() {
     try { localStorage.removeItem(STORE_KEY); } catch (e) {}
     renderLibrary(); renderToc();
   };
+  $("#tags-toggle") && ($("#tags-toggle").onclick = () => { setPref("showtags", showTags() ? "off" : "on"); renderLibrary(); });
   app.querySelectorAll(".chip[data-level]").forEach(b => b.onclick = () => { levelFilter = b.dataset.level; setPref("level", levelFilter); renderLibrary(); renderToc(); });
   const saveGrammar = () => { setPref("grammar2", JSON.stringify(grammarPicked)); renderLibrary(); renderToc(); };
   app.querySelectorAll(".chip[data-grammar]").forEach(b => b.onclick = () => {
