@@ -6118,7 +6118,189 @@ After dinner, almost everyone collapses. The adults watch American football, my 
     ]
   },
 
-  /* ============================== 34  MY FAVOURITE ROOM */
+  /* ============================== 34  MY FAVOURITE POSSESSION */
+  {
+    id: "favourite-thing-a1",
+    title: "My Favourite Possession",
+    level: "A1",
+    topic: "Things I love",
+    grammar: ["Present Simple"],
+    intro: "Mia's favourite thing is very old.",
+    audio: "audio/uk/favourite-thing-a1.mp3",
+    audioUS: "audio/us/favourite-thing-a1.mp3",
+    audioCredit: "Computer voice made with Kokoro (open source)",
+    audioSpeed: "1",
+    audioCuts: "1.9 4.83 8.61 11.42 14.48 16.85 20.02 24.14 27.7 30.9 34.12 37.13",
+    audioCutsUS: "1.66 4.46 8.09 10.69 13.54 15.57 18.27 22.21 25.54 28.45 31.41 33.88",
+    text: `Hi, I'm Mia. My favourite thing is an old camera. It was my grandad's camera, and now it's mine.
+
+The camera is black and silver. It's heavy, and it's older than my mum! It doesn't have a screen. I can't see my photos at once.
+
+I take photos of my friends, my cat and the sky. Then my grandad and I take the film to a shop. After a week, I get my photos.
+
+I love my camera because it's special. Every photo is a surprise.
+
+What is your favourite thing?`,
+    questions: [
+      { q: "What is Mia's favourite thing?", options: ["A phone", "*An old camera", "A watch"] },
+      { q: "Whose camera was it?", options: ["*Her grandad's", "Her mum's", "Her teacher's"] },
+      { q: "What colour is the camera?", options: ["Red and white", "*Black and silver", "Blue"] },
+      { q: "What is the camera like?", options: ["Light and new", "*Heavy and old", "Small and pink"] },
+      { q: "Does the camera have a screen?", options: ["Yes, it does", "*No, it doesn't", "It has two screens"] },
+      { q: "What does Mia take photos of?", options: ["*Her friends, her cat and the sky", "Cars and buses", "Food"] },
+      { q: "Where do they take the film?", options: ["*To a shop", "To school", "To the post office"] },
+      { q: "When does Mia get her photos?", options: ["The same day", "*After a week", "After a month"] },
+      { q: "Why does she love the camera?", options: ["It's expensive", "*It's special", "It's new"] },
+      { q: "What is every photo?", options: ["*A surprise", "Perfect", "Black and white"] }
+    ],
+    finish: [
+      "It was my grandad's camera, | and now it's mine.",
+      "The camera is | black and silver.",
+      "It doesn't have | a screen.",
+      "Then my grandad and I | take the film to a shop.",
+      "Every photo | is a surprise."
+    ]
+  },
+
+  {
+    id: "favourite-thing-a2",
+    title: "My Favourite Possession",
+    level: "A2",
+    topic: "Things I love",
+    grammar: ["Present Simple", "Past Simple"],
+    intro: "Why Mia prefers an old film camera to her phone.",
+    audio: "audio/uk/favourite-thing-a2.mp3",
+    audioUS: "audio/us/favourite-thing-a2.mp3",
+    audioCredit: "Computer voice made with Kokoro (open source)",
+    audioCuts: "1.76 5.44 8.62 12.97 18.68 24.34 33.12 39.57 43.11 47.2",
+    audioCutsUS: "1.55 5.33 8.31 12.52 18.38 23.97 33.55 40.19 43.74 47.75",
+    text: `Hi, I'm Mia. Most of my friends say their favourite thing is their phone. Mine is my grandad's old film camera.
+
+It's black and silver, it's heavy, and it's about fifty years old. It doesn't have a screen, so I never know if my photos are good until they come back from the shop. Each film has only thirty-six photos, so I think carefully before I press the button.
+
+Usually, I take pictures of ordinary things, like my cat sleeping in the sun, my friends laughing at the bus stop, or the sky before a storm. My grandad always comes with me to collect the photos, and we look at them together over a cup of hot chocolate.
+
+I love this camera because it makes me slow down. With my phone, I take a hundred photos and look at none of them. With the camera, every photo matters.`,
+    questions: [
+      { q: "What do most of Mia's friends say?", options: ["*Their favourite thing is their phone", "They don't like cameras", "They want a camera"] },
+      { q: "How old is the camera?", options: ["About ten years old", "*About fifty years old", "About a hundred years old"] },
+      { q: "Why doesn't Mia know if her photos are good?", options: ["*The camera doesn't have a screen", "She doesn't look at them", "Her grandad keeps them"] },
+      { q: "How many photos does each film have?", options: ["Twelve", "*Thirty-six", "A hundred"] },
+      { q: "What does Mia do before she presses the button?", options: ["*She thinks carefully", "She asks her grandad", "She checks the screen"] },
+      { q: "What does she usually take pictures of?", options: ["Famous places", "*Ordinary things", "Only her family"] },
+      { q: "What is her cat doing in the photos?", options: ["Eating", "*Sleeping in the sun", "Playing"] },
+      { q: "Who goes with her to collect the photos?", options: ["Her mum", "*Her grandad", "Her friends"] },
+      { q: "What do they drink?", options: ["Tea", "*Hot chocolate", "Lemonade"] },
+      { q: "Why does Mia love the camera?", options: ["It's expensive", "*It makes her slow down", "It takes perfect photos"] }
+    ],
+    finish: [
+      "Most of my friends say | their favourite thing is their phone.",
+      "It doesn't have a screen, so | I never know if my photos are good until they come back from the shop.",
+      "Each film has only thirty-six photos, so | I think carefully before I press the button.",
+      "My grandad always comes with me | to collect the photos",
+      "With the camera, | every photo matters."
+    ]
+  },
+
+  {
+    id: "favourite-thing-b1",
+    title: "My Favourite Possession",
+    level: "B1",
+    topic: "Things I love",
+    grammar: ["Present Simple", "Past Simple", "Conditionals"],
+    intro: "Mia's grandad's camera taught her how to look.",
+    dictation: "1, 3, 5-9, 11, 13-15, 17, 19-21, 23-24",
+    audio: "audio/uk/favourite-thing-b1.mp3",
+    audioUS: "audio/us/favourite-thing-b1.mp3",
+    audioCredit: "Computer voice made with Kokoro (open source)",
+    audioCuts: "1.77 7.53 12.29 19.8 24.87 27.36 30.24 36.35 39.69 46.54 50.15 57.2 59.81 64.39 69.2 79.8 83.06 90.56 93.59 97.31 100.44 106.14 109.93",
+    audioCutsUS: "1.54 7.33 12.52 20.16 25.24 27.39 29.96 36.29 39.44 46.27 49.85 57.12 59.48 64.28 69.2 80.29 83.7 91.45 94.21 98.04 100.92 106.69 110.52",
+    text: `Hi, I'm Mia. If you asked my classmates about their favourite possession, most of them would hold up their phones. Mine is a heavy, slightly scratched film camera that belonged to my grandad.
+
+He bought it about fifty years ago and used it to photograph everything from family holidays to my mum's first steps. When he gave it to me last year, he told me that a camera doesn't just record what you see. It teaches you how to look.
+
+At first, I found it frustrating. There's no screen, each film has only thirty-six shots, and developing the photos costs money. But those limits are exactly what I've come to love. I wait for the light to be right, I think about what's in the frame, and then I take one picture instead of twenty.
+
+Some of my favourite pictures are actually mistakes. Once, I forgot to wind the film on, so two photos were taken on top of each other: my cat and a tree in the park. It looks like a cat made of leaves. Grandad says that the best photos sometimes happen when you lose control.
+
+Using an old camera has made me curious about how photography began. The first photographs, taken almost two hundred years ago, needed people to stay completely still for a long time, which is one reason why people in old portraits rarely smile. If they had moved, their faces would have been blurry. For most of the twentieth century, everyone used film, and you didn't know if your photos were good until they came back from the shop. Grandad says that waiting was half the fun. If I had grown up then, I think I would have agreed with him.
+
+The best moment is collecting the prints. Grandad and I spread them across the kitchen table, and he tells me what he would have done differently.
+
+My phone holds thousands of photos I never look at. The camera holds a few that I'll keep forever.`,
+    questions: [
+      { q: "How is Mia's favourite possession different from her classmates'?", options: ["*It's old and not a phone", "It's very expensive", "It's a book"] },
+      { q: "What did Mia's grandad use the camera for?", options: ["*Taking pictures of family moments", "His work", "Taking pictures of birds"] },
+      { q: "What did Grandad tell Mia about cameras?", options: ["*They help you learn to see things", "They're very expensive", "They break easily"] },
+      { q: "Why was the camera annoying at first?", options: ["*There was no screen and only a few shots", "It was too heavy", "It was broken"] },
+      { q: "How many photos can Mia take on one film?", options: ["Twelve", "*Thirty-six", "A hundred"] },
+      { q: "What does Mia like about the camera's limits?", options: ["*They make her think before she takes a photo", "They save her time", "They make the photos look old"] },
+      { q: "What happened when Mia forgot to wind the film on?", options: ["*Two pictures ended up on one photo", "The film was ruined", "The camera broke"] },
+      { q: "What did that photo look like?", options: ["*A cat made of leaves", "A tree with eyes", "A blurred cat"] },
+      { q: "What does Grandad say about mistakes?", options: ["*They can make great photos", "You should avoid them", "They waste money"] },
+      { q: "What do Mia and Grandad do with the prints?", options: ["*Look at them together and talk about them", "Put them in an album", "Hang them on the wall"] },
+      { q: "What does Mia say about the photos on her phone?", options: ["*She never looks at them", "They're better", "She deletes them"] }
+    ],
+    finish: [
+      "Mine is a heavy, slightly scratched film camera | that belonged to my grandad.",
+      "At first, | I found it frustrating.",
+      "But those limits are | exactly what I've come to love.",
+      "The best moment is | collecting the prints.",
+      "My phone holds thousands of photos | I never look at."
+    ]
+  },
+
+  {
+    id: "favourite-thing-b2",
+    title: "My Favourite Possession",
+    level: "B2",
+    topic: "Things I love",
+    grammar: ["Past Simple", "Present Perfect", "Modal Verbs", "Conditionals"],
+    intro: "Mia explains how her grandad's old film camera taught her to see the world differently.",
+    dictation: "1-4, 8-12, 15-17, 20-22, 25-26, 29-30",
+    audio: "audio/uk/favourite-thing-b2.mp3",
+    audioUS: "audio/us/favourite-thing-b2.mp3",
+    audioCredit: "Computer voice made with Kokoro (open source)",
+    audioCuts: "1.76 8.47 12.86 18.21 25.88 28.66 36.74 41.97 48.87 51.33 55.95 60.06 66.61 72.24 78 81.7 87.23 95.74 100.38 104.09 107.81 111.85 120.2 123.14 128.53 133.71 140.05 146.5 151.51",
+    audioCutsUS: "1.54 8.54 13.17 18.41 26.41 29.08 37.83 43.2 50.46 52.65 57.42 61.55 68.49 74.08 80.09 84.02 89.58 98.47 103.12 106.55 109.94 113.96 123.06 125.88 131.74 137.09 143.62 150.22 155.22",
+    text: `Hi, I'm Mia. If you asked my classmates to name their most precious possession, I'm fairly sure most of them would hold up their phones. Mine is a heavy, slightly battered film camera with a scratched leather strap. It belonged to my grandad, and I wouldn't swap it for the newest phone on the market.
+
+Grandad bought the camera about fifty years ago, when he was a young man, saving up for months from his wages at a printing factory. For decades, it went everywhere with him. It recorded his wedding, countless family holidays by the sea, my mum's first wobbly steps and, much later, my own first birthday. Last year, when his eyesight started to deteriorate, he decided to pass it on to me. As he put it into my hands, he said something I've thought about ever since: "A camera doesn't just record what you see. It teaches you how to look."
+
+To be honest, my first few weeks with it were incredibly frustrating. There's no screen, so you can't check a picture after you've taken it. You have to set the focus and the exposure yourself, which means thinking about how much light is reaching the film. Each roll of film holds only thirty-six exposures, and getting it developed isn't cheap. My first roll came back mostly blurry, dark or accidentally featuring my own thumb.
+
+Gradually, though, I began to appreciate those limits. Because every shot costs money and you can't delete anything, you become much more deliberate. Before pressing the shutter, I now notice things I would once have ignored: the direction of the light, the shapes of shadows, what's at the edge of the frame. I'll often wait several minutes for someone to walk into exactly the right spot. With my phone, I'd take twenty photos without thinking. With the camera, I take one, and I care about it.
+
+Some of my favourite images are actually happy accidents. Once, I forgot to wind the film on, and two pictures were exposed on top of each other: my cat curled up on the windowsill and a tree in the park. The result looks like a cat made of leaves. Grandad laughed and said that some of the best photographs happen when you lose a bit of control.
+
+The best part of the whole process is collecting the prints from a small shop in town. Grandad and I spread them across the kitchen table, and he examines each one through a magnifying glass. He tells me what works, what he would have done differently, and stories about the places in his own old photos.
+
+My phone contains thousands of images I've never looked at a second time. This camera has given me a few dozen that I'll treasure forever, along with hours of conversations with my grandad that I'll treasure even more.`,
+    questions: [
+      { q: "What does Grandad do when he looks at Mia's prints?", options: ["*Studies them closely and gives advice", "Puts them in albums", "Shows them to his friends"] },
+      { q: "Why didn't Mia like the camera at first?", options: ["*It was hard to use and her photos came out badly", "It was too heavy", "She preferred her phone"] },
+      { q: "What did Grandad do for a living when he was young?", options: ["*He worked in a printing factory", "He was a photographer", "He sold cameras"] },
+      { q: "What has the camera changed about the way Mia takes photos?", options: ["*She thinks carefully and is patient", "She takes more photos", "She only photographs people"] },
+      { q: "Which of these did Grandad NOT photograph, according to Mia?", options: ["His wedding", "Mia's mum learning to walk", "*His first car"] },
+      { q: "What does Grandad think about mistakes in photography?", options: ["*Some of the best pictures come from losing control", "They waste money", "You should avoid them"] },
+      { q: "Why does Mia often wait several minutes before taking a picture?", options: ["*For someone to be in exactly the right place", "For the camera to warm up", "For better weather"] },
+      { q: "Where does Mia get her photos developed?", options: ["*At a small local shop", "Online", "At home"] },
+      { q: "What does Mia say about the pictures on her phone?", options: ["*She never looks at most of them again", "They're better than film", "She prints them all"] },
+      { q: "Why did Grandad give Mia the camera?", options: ["*His eyes were getting worse", "He was bored with it", "It was her birthday"] },
+      { q: "What did Mia's double-exposure photo look like?", options: ["*A cat that seemed to be made of leaves", "A tree with a cat's face", "A blurred garden"] },
+      { q: "What does Mia value most about the camera?", options: ["*The time it gives her with her grandad", "That it's old", "The money it's worth"] }
+    ],
+    finish: [
+      "Mine is a heavy, slightly battered film camera | with a scratched leather strap.",
+      "\"A camera doesn't just record what you see. | It teaches you how to look.\"",
+      "My first roll came back mostly blurry, dark | or accidentally featuring my own thumb.",
+      "With my phone, I'd take twenty photos without thinking. | With the camera, I take one, and I care about it.",
+      "Grandad laughed and said that some of the best photographs happen | when you lose a bit of control.",
+      "This camera has given me a few dozen that I'll treasure forever, | along with hours of conversations with my grandad that I'll treasure even more."
+    ]
+  },
+
+  /* ============================== 35  MY FAVOURITE ROOM */
   {
     id: "favourite-room-a1",
     title: "My Favourite Room",
@@ -6297,7 +6479,7 @@ So, if you really want to know me, don't just ask me questions. Come up to the a
     ]
   },
 
-  /* ============================== 35  MY FAVOURITE SINGER */
+  /* ============================== 36  MY FAVOURITE SINGER */
   {
     id: "favourite-singer-a1",
     title: "My Favourite Singer",
@@ -6475,7 +6657,7 @@ I've been learning guitar for three years, and whenever I feel like giving up, I
     ]
   },
 
-  /* ============================== 36  MY FAVOURITE SPORT */
+  /* ============================== 37  MY FAVOURITE SPORT */
   {
     id: "favourite-sport-a1",
     title: "My Favourite Sport",
@@ -6648,188 +6830,6 @@ So, next time you see someone vaulting a wall in the park, don't assume they're 
       "Good traceurs respect public spaces, | never damage property and leave if someone asks them to.",
       "The idea is that you train not to show off, but | so that you're capable of helping others.",
       "They've probably spent months preparing | for that one smooth movement."
-    ]
-  },
-
-  /* ============================== 37  MY FAVOURITE THING */
-  {
-    id: "favourite-thing-a1",
-    title: "My Favourite Thing",
-    level: "A1",
-    topic: "Things I love",
-    grammar: ["Present Simple"],
-    intro: "Mia's favourite thing is very old.",
-    audio: "audio/uk/favourite-thing-a1.mp3",
-    audioUS: "audio/us/favourite-thing-a1.mp3",
-    audioCredit: "Computer voice made with Kokoro (open source)",
-    audioSpeed: "1",
-    audioCuts: "1.9 4.83 8.61 11.42 14.48 16.85 20.02 24.14 27.7 30.9 34.12 37.13",
-    audioCutsUS: "1.66 4.46 8.09 10.69 13.54 15.57 18.27 22.21 25.54 28.45 31.41 33.88",
-    text: `Hi, I'm Mia. My favourite thing is an old camera. It was my grandad's camera, and now it's mine.
-
-The camera is black and silver. It's heavy, and it's older than my mum! It doesn't have a screen. I can't see my photos at once.
-
-I take photos of my friends, my cat and the sky. Then my grandad and I take the film to a shop. After a week, I get my photos.
-
-I love my camera because it's special. Every photo is a surprise.
-
-What is your favourite thing?`,
-    questions: [
-      { q: "What is Mia's favourite thing?", options: ["A phone", "*An old camera", "A watch"] },
-      { q: "Whose camera was it?", options: ["*Her grandad's", "Her mum's", "Her teacher's"] },
-      { q: "What colour is the camera?", options: ["Red and white", "*Black and silver", "Blue"] },
-      { q: "What is the camera like?", options: ["Light and new", "*Heavy and old", "Small and pink"] },
-      { q: "Does the camera have a screen?", options: ["Yes, it does", "*No, it doesn't", "It has two screens"] },
-      { q: "What does Mia take photos of?", options: ["*Her friends, her cat and the sky", "Cars and buses", "Food"] },
-      { q: "Where do they take the film?", options: ["*To a shop", "To school", "To the post office"] },
-      { q: "When does Mia get her photos?", options: ["The same day", "*After a week", "After a month"] },
-      { q: "Why does she love the camera?", options: ["It's expensive", "*It's special", "It's new"] },
-      { q: "What is every photo?", options: ["*A surprise", "Perfect", "Black and white"] }
-    ],
-    finish: [
-      "It was my grandad's camera, | and now it's mine.",
-      "The camera is | black and silver.",
-      "It doesn't have | a screen.",
-      "Then my grandad and I | take the film to a shop.",
-      "Every photo | is a surprise."
-    ]
-  },
-
-  {
-    id: "favourite-thing-a2",
-    title: "My Favourite Thing",
-    level: "A2",
-    topic: "Things I love",
-    grammar: ["Present Simple", "Past Simple"],
-    intro: "Why Mia prefers an old film camera to her phone.",
-    audio: "audio/uk/favourite-thing-a2.mp3",
-    audioUS: "audio/us/favourite-thing-a2.mp3",
-    audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.76 5.44 8.62 12.97 18.68 24.34 33.12 39.57 43.11 47.2",
-    audioCutsUS: "1.55 5.33 8.31 12.52 18.38 23.97 33.55 40.19 43.74 47.75",
-    text: `Hi, I'm Mia. Most of my friends say their favourite thing is their phone. Mine is my grandad's old film camera.
-
-It's black and silver, it's heavy, and it's about fifty years old. It doesn't have a screen, so I never know if my photos are good until they come back from the shop. Each film has only thirty-six photos, so I think carefully before I press the button.
-
-Usually, I take pictures of ordinary things, like my cat sleeping in the sun, my friends laughing at the bus stop, or the sky before a storm. My grandad always comes with me to collect the photos, and we look at them together over a cup of hot chocolate.
-
-I love this camera because it makes me slow down. With my phone, I take a hundred photos and look at none of them. With the camera, every photo matters.`,
-    questions: [
-      { q: "What do most of Mia's friends say?", options: ["*Their favourite thing is their phone", "They don't like cameras", "They want a camera"] },
-      { q: "How old is the camera?", options: ["About ten years old", "*About fifty years old", "About a hundred years old"] },
-      { q: "Why doesn't Mia know if her photos are good?", options: ["*The camera doesn't have a screen", "She doesn't look at them", "Her grandad keeps them"] },
-      { q: "How many photos does each film have?", options: ["Twelve", "*Thirty-six", "A hundred"] },
-      { q: "What does Mia do before she presses the button?", options: ["*She thinks carefully", "She asks her grandad", "She checks the screen"] },
-      { q: "What does she usually take pictures of?", options: ["Famous places", "*Ordinary things", "Only her family"] },
-      { q: "What is her cat doing in the photos?", options: ["Eating", "*Sleeping in the sun", "Playing"] },
-      { q: "Who goes with her to collect the photos?", options: ["Her mum", "*Her grandad", "Her friends"] },
-      { q: "What do they drink?", options: ["Tea", "*Hot chocolate", "Lemonade"] },
-      { q: "Why does Mia love the camera?", options: ["It's expensive", "*It makes her slow down", "It takes perfect photos"] }
-    ],
-    finish: [
-      "Most of my friends say | their favourite thing is their phone.",
-      "It doesn't have a screen, so | I never know if my photos are good until they come back from the shop.",
-      "Each film has only thirty-six photos, so | I think carefully before I press the button.",
-      "My grandad always comes with me | to collect the photos",
-      "With the camera, | every photo matters."
-    ]
-  },
-
-  {
-    id: "favourite-thing-b1",
-    title: "My Favourite Thing",
-    level: "B1",
-    topic: "Things I love",
-    grammar: ["Present Simple", "Past Simple", "Conditionals"],
-    intro: "Mia's grandad's camera taught her how to look.",
-    dictation: "1, 3, 5-9, 11, 13-15, 17, 19-21, 23-24",
-    audio: "audio/uk/favourite-thing-b1.mp3",
-    audioUS: "audio/us/favourite-thing-b1.mp3",
-    audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.77 7.53 12.29 19.8 24.87 27.36 30.24 36.35 39.69 46.54 50.15 57.2 59.81 64.39 69.2 79.8 83.06 90.56 93.59 97.31 100.44 106.14 109.93",
-    audioCutsUS: "1.54 7.33 12.52 20.16 25.24 27.39 29.96 36.29 39.44 46.27 49.85 57.12 59.48 64.28 69.2 80.29 83.7 91.45 94.21 98.04 100.92 106.69 110.52",
-    text: `Hi, I'm Mia. If you asked my classmates about their favourite possession, most of them would hold up their phones. Mine is a heavy, slightly scratched film camera that belonged to my grandad.
-
-He bought it about fifty years ago and used it to photograph everything from family holidays to my mum's first steps. When he gave it to me last year, he told me that a camera doesn't just record what you see. It teaches you how to look.
-
-At first, I found it frustrating. There's no screen, each film has only thirty-six shots, and developing the photos costs money. But those limits are exactly what I've come to love. I wait for the light to be right, I think about what's in the frame, and then I take one picture instead of twenty.
-
-Some of my favourite pictures are actually mistakes. Once, I forgot to wind the film on, so two photos were taken on top of each other: my cat and a tree in the park. It looks like a cat made of leaves. Grandad says that the best photos sometimes happen when you lose control.
-
-Using an old camera has made me curious about how photography began. The first photographs, taken almost two hundred years ago, needed people to stay completely still for a long time, which is one reason why people in old portraits rarely smile. If they had moved, their faces would have been blurry. For most of the twentieth century, everyone used film, and you didn't know if your photos were good until they came back from the shop. Grandad says that waiting was half the fun. If I had grown up then, I think I would have agreed with him.
-
-The best moment is collecting the prints. Grandad and I spread them across the kitchen table, and he tells me what he would have done differently.
-
-My phone holds thousands of photos I never look at. The camera holds a few that I'll keep forever.`,
-    questions: [
-      { q: "How is Mia's favourite possession different from her classmates'?", options: ["*It's old and not a phone", "It's very expensive", "It's a book"] },
-      { q: "What did Mia's grandad use the camera for?", options: ["*Taking pictures of family moments", "His work", "Taking pictures of birds"] },
-      { q: "What did Grandad tell Mia about cameras?", options: ["*They help you learn to see things", "They're very expensive", "They break easily"] },
-      { q: "Why was the camera annoying at first?", options: ["*There was no screen and only a few shots", "It was too heavy", "It was broken"] },
-      { q: "How many photos can Mia take on one film?", options: ["Twelve", "*Thirty-six", "A hundred"] },
-      { q: "What does Mia like about the camera's limits?", options: ["*They make her think before she takes a photo", "They save her time", "They make the photos look old"] },
-      { q: "What happened when Mia forgot to wind the film on?", options: ["*Two pictures ended up on one photo", "The film was ruined", "The camera broke"] },
-      { q: "What did that photo look like?", options: ["*A cat made of leaves", "A tree with eyes", "A blurred cat"] },
-      { q: "What does Grandad say about mistakes?", options: ["*They can make great photos", "You should avoid them", "They waste money"] },
-      { q: "What do Mia and Grandad do with the prints?", options: ["*Look at them together and talk about them", "Put them in an album", "Hang them on the wall"] },
-      { q: "What does Mia say about the photos on her phone?", options: ["*She never looks at them", "They're better", "She deletes them"] }
-    ],
-    finish: [
-      "Mine is a heavy, slightly scratched film camera | that belonged to my grandad.",
-      "At first, | I found it frustrating.",
-      "But those limits are | exactly what I've come to love.",
-      "The best moment is | collecting the prints.",
-      "My phone holds thousands of photos | I never look at."
-    ]
-  },
-
-  {
-    id: "favourite-thing-b2",
-    title: "My Favourite Thing",
-    level: "B2",
-    topic: "Things I love",
-    grammar: ["Past Simple", "Present Perfect", "Modal Verbs", "Conditionals"],
-    intro: "Mia explains how her grandad's old film camera taught her to see the world differently.",
-    dictation: "1-4, 8-12, 15-17, 20-22, 25-26, 29-30",
-    audio: "audio/uk/favourite-thing-b2.mp3",
-    audioUS: "audio/us/favourite-thing-b2.mp3",
-    audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.76 8.47 12.86 18.21 25.88 28.66 36.74 41.97 48.87 51.33 55.95 60.06 66.61 72.24 78 81.7 87.23 95.74 100.38 104.09 107.81 111.85 120.2 123.14 128.53 133.71 140.05 146.5 151.51",
-    audioCutsUS: "1.54 8.54 13.17 18.41 26.41 29.08 37.83 43.2 50.46 52.65 57.42 61.55 68.49 74.08 80.09 84.02 89.58 98.47 103.12 106.55 109.94 113.96 123.06 125.88 131.74 137.09 143.62 150.22 155.22",
-    text: `Hi, I'm Mia. If you asked my classmates to name their most precious possession, I'm fairly sure most of them would hold up their phones. Mine is a heavy, slightly battered film camera with a scratched leather strap. It belonged to my grandad, and I wouldn't swap it for the newest phone on the market.
-
-Grandad bought the camera about fifty years ago, when he was a young man, saving up for months from his wages at a printing factory. For decades, it went everywhere with him. It recorded his wedding, countless family holidays by the sea, my mum's first wobbly steps and, much later, my own first birthday. Last year, when his eyesight started to deteriorate, he decided to pass it on to me. As he put it into my hands, he said something I've thought about ever since: "A camera doesn't just record what you see. It teaches you how to look."
-
-To be honest, my first few weeks with it were incredibly frustrating. There's no screen, so you can't check a picture after you've taken it. You have to set the focus and the exposure yourself, which means thinking about how much light is reaching the film. Each roll of film holds only thirty-six exposures, and getting it developed isn't cheap. My first roll came back mostly blurry, dark or accidentally featuring my own thumb.
-
-Gradually, though, I began to appreciate those limits. Because every shot costs money and you can't delete anything, you become much more deliberate. Before pressing the shutter, I now notice things I would once have ignored: the direction of the light, the shapes of shadows, what's at the edge of the frame. I'll often wait several minutes for someone to walk into exactly the right spot. With my phone, I'd take twenty photos without thinking. With the camera, I take one, and I care about it.
-
-Some of my favourite images are actually happy accidents. Once, I forgot to wind the film on, and two pictures were exposed on top of each other: my cat curled up on the windowsill and a tree in the park. The result looks like a cat made of leaves. Grandad laughed and said that some of the best photographs happen when you lose a bit of control.
-
-The best part of the whole process is collecting the prints from a small shop in town. Grandad and I spread them across the kitchen table, and he examines each one through a magnifying glass. He tells me what works, what he would have done differently, and stories about the places in his own old photos.
-
-My phone contains thousands of images I've never looked at a second time. This camera has given me a few dozen that I'll treasure forever, along with hours of conversations with my grandad that I'll treasure even more.`,
-    questions: [
-      { q: "What does Grandad do when he looks at Mia's prints?", options: ["*Studies them closely and gives advice", "Puts them in albums", "Shows them to his friends"] },
-      { q: "Why didn't Mia like the camera at first?", options: ["*It was hard to use and her photos came out badly", "It was too heavy", "She preferred her phone"] },
-      { q: "What did Grandad do for a living when he was young?", options: ["*He worked in a printing factory", "He was a photographer", "He sold cameras"] },
-      { q: "What has the camera changed about the way Mia takes photos?", options: ["*She thinks carefully and is patient", "She takes more photos", "She only photographs people"] },
-      { q: "Which of these did Grandad NOT photograph, according to Mia?", options: ["His wedding", "Mia's mum learning to walk", "*His first car"] },
-      { q: "What does Grandad think about mistakes in photography?", options: ["*Some of the best pictures come from losing control", "They waste money", "You should avoid them"] },
-      { q: "Why does Mia often wait several minutes before taking a picture?", options: ["*For someone to be in exactly the right place", "For the camera to warm up", "For better weather"] },
-      { q: "Where does Mia get her photos developed?", options: ["*At a small local shop", "Online", "At home"] },
-      { q: "What does Mia say about the pictures on her phone?", options: ["*She never looks at most of them again", "They're better than film", "She prints them all"] },
-      { q: "Why did Grandad give Mia the camera?", options: ["*His eyes were getting worse", "He was bored with it", "It was her birthday"] },
-      { q: "What did Mia's double-exposure photo look like?", options: ["*A cat that seemed to be made of leaves", "A tree with a cat's face", "A blurred garden"] },
-      { q: "What does Mia value most about the camera?", options: ["*The time it gives her with her grandad", "That it's old", "The money it's worth"] }
-    ],
-    finish: [
-      "Mine is a heavy, slightly battered film camera | with a scratched leather strap.",
-      "\"A camera doesn't just record what you see. | It teaches you how to look.\"",
-      "My first roll came back mostly blurry, dark | or accidentally featuring my own thumb.",
-      "With my phone, I'd take twenty photos without thinking. | With the camera, I take one, and I care about it.",
-      "Grandad laughed and said that some of the best photographs happen | when you lose a bit of control.",
-      "This camera has given me a few dozen that I'll treasure forever, | along with hours of conversations with my grandad that I'll treasure even more."
     ]
   },
 

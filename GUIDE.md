@@ -30,9 +30,9 @@ The website belongs to whichever GitHub account holds it. To make it the school'
    This special name makes the website appear at that address.
 3. Choose **Public**. Click **Create repository**.
 4. On the next page, click the link **uploading an existing file**.
-5. The website comes as **14 upload packs** (`upload-01` to `upload-14`), because GitHub's website only accepts small uploads (about 20 MB at a time works). Download **upload-packs.zip**, right-click it and choose **Extract All**. Open the folder **upload-01** first. Then drag everything inside it (**index.html**, **lessons.js**, **GUIDE.md** and the **audio** and **images** folders) into the box. Dragging the folders keeps the recordings inside `audio/uk` and `audio/us`, which the website needs.
+5. The website comes as **16 upload packs** (`upload-01` to `upload-16`), because GitHub's website only accepts small uploads (about 20 MB at a time works). Download **upload-packs.zip**, right-click it and choose **Extract All**. Open the folder **upload-01** first. Then drag everything inside it (**index.html**, **lessons.js**, **GUIDE.md** and the **audio** and **images** folders) into the box. Dragging the folders keeps the recordings inside `audio/uk` and `audio/us`, which the website needs.
 6. Scroll down and click the green **Commit changes** button. ("Commit" just means "save".)
-   Then do the same with **upload-02** to **upload-14**: on your repository's main page, click **Add file → Upload files**, drag in the **audio** folder from inside the pack (the folder itself, not the files in it), and commit. Each pack only adds recordings, so the order doesn't matter after pack 1. Upload all 14 packs before you share the link, because a lesson can't play its recording until its pack is uploaded.
+   Then do the same with **upload-02** to **upload-16**: on your repository's main page, click **Add file → Upload files**, drag in the **audio** folder from inside the pack (the folder itself, not the files in it), and commit. Each pack only adds recordings, so the order doesn't matter after pack 1. Upload all 16 packs before you share the link, because a lesson can't play its recording until its pack is uploaded.
 7. Wait 1 to 2 minutes, then open `https://yourschool-english.github.io/` in your browser. Your website is live.
 
 If the page doesn't appear: open the repository, click **Settings** → **Pages** (left menu). Under **Branch**, choose **main** and **/(root)**, click **Save**, and wait two minutes.
@@ -85,7 +85,7 @@ Second paragraph here.`,          // the talk. Empty line = new paragraph. See t
 |---|---|---|---|---|
 | A1 | 90 to 140 | under 1 minute | 10 | 5 |
 | A2 | 140 to 190 | about 1 minute | 10 to 12 | 5 |
-| B1 | 220 to 240 | up to 1.5 minutes | 10 to 13 | 5 |
+| B1 | about 300 to 340 | about 2 minutes | 10 to 13 | 5 |
 | B2 | 400 to 500 | about 2.5 to 3 minutes | 12 | 6 |
 
 ### Grammar tags
