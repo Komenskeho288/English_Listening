@@ -180,6 +180,16 @@ a { color: var(--accent); }
 
 /* Full dictation */
 .sent.dsel { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+#s-code.locked { background: var(--accent-soft); color: var(--muted); cursor: not-allowed; }
+.res { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-bottom: 12px; }
+.res-item { display: grid; gap: 0; }
+.res-item b { font-family: var(--font-display); font-size: 1.1rem; }
+.send { margin-top: 18px; padding: 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); }
+.send-fields { display: flex; flex-wrap: wrap; gap: 12px; }
+.send-fields label { display: grid; gap: 4px; font-size: 0.85rem; color: var(--muted); flex: 1 1 200px; }
+.send-fields label:not(:first-child) { flex: 0 1 140px; }
+.send-fields input { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 9px 12px; font-size: 1rem; color: var(--ink); }
+.row-btns { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
 .dictbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
 textarea.full { width: 100%; min-height: 220px; border: 1px solid var(--line); background: var(--bg); border-radius: 8px; padding: 12px 14px; font-size: 1.05rem; line-height: 1.7; resize: vertical; }
 .result { margin-top: 14px; display: grid; gap: 12px; }
@@ -239,6 +249,7 @@ footer { margin-top: 40px; color: var(--muted); font-size: 0.8rem; }
 
 <!-- Lessons live in lessons.js. Edit that file to add or change lessons. -->
 <script src="lessons.js"></script>
+<script src="teachers.js"></script>
 <script>
 /* You don't need to change anything in this file. Lessons are in lessons.js. */
 
@@ -438,14 +449,27 @@ function markDiff(answer, typed) {
   const matched = lcs(T, A);
   const pairs = matched.concat([[T.length, A.length]]);
   const sep = single ? "" : " ", gap = single ? "_" : "___";
-  const yours = [], right = [];
+  const yours = [], right = [], toks = [];
   let i = 0, j = 0;
   for (const [pi, pj] of pairs) {
-    for (; i < pi; i++) yours.push(`<span class="d-bad">${esc(T[i])}</span>`);
-    for (; j < pj; j++) { yours.push(`<span class="d-gap">${gap}</span>`); right.push(`<span class="d-miss">${esc(A[j])}</span>`); }
-    if (pi < T.length) { yours.push(`<span class="d-ok">${esc(T[pi])}</span>`); right.push(`<span class="d-ok">${esc(A[pj])}</span>`); i = pi + 1; j = pj + 1; }
+    for (; i < pi; i++) { yours.push(`<span class="d-bad">${esc(T[i])}</span>`); toks.push([T[i], "bad"]); }
+    for (; j < pj; j++) { yours.push(`<span class="d-gap">${gap}</span>`); right.push(`<span class="d-miss">${esc(A[j])}</span>`); toks.push([A[j], "miss"]); }
+    if (pi < T.length) { yours.push(`<span class="d-ok">${esc(T[pi])}</span>`); right.push(`<span class="d-ok">${esc(A[pj])}</span>`); toks.push([T[pi], "ok"]); i = pi + 1; j = pj + 1; }
   }
-  return { yours: yours.join(sep), right: right.join(sep), correct: matched.length, total: A.length, extra: T.length - matched.length };
+  return { yours: yours.join(sep), right: right.join(sep), toks, correct: matched.length, total: A.length, extra: T.length - matched.length };
+}
+
+/* Teachers who collect results are listed in teachers.js. A student types their teacher's code once
+   (or opens the site with ?teacher=CODE, which locks the code on this device). */
+const TEACHERS_ = (window.TEACHERS || []).filter(t => t && t.code && /^https:\/\/script\.google\.com\//.test(t.sendTo || ""));
+const findTeacher = c => TEACHERS_.find(t => String(t.code).trim().toUpperCase() === String(c || "").trim().toUpperCase()) || null;
+(() => { const m = /[?&]teacher=([^&#]+)/i.exec(location.search); if (m) { setPref("teacher", decodeURIComponent(m[1]).toUpperCase()); setPref("teacherLink", "1"); } })();
+/* Typing boxes: no spellcheck, no Grammarly, no pasting or dropping text in. */
+const NOHELP = 'autocomplete="off" autocapitalize="off" spellcheck="false" autocorrect="off" data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false"';
+function noPaste(el, msg) {
+  const stop = e => { e.preventDefault(); if (msg) msg("Pasting is switched off. Please type what you hear."); };
+  el.addEventListener("paste", stop); el.addEventListener("drop", stop);
+  el.addEventListener("beforeinput", e => { if (/^insertFrom(Paste|Drop|PasteAsQuotation)$/.test(e.inputType)) stop(e); });
 }
 
 /* ---------- views ---------- */
@@ -582,7 +606,13 @@ function renderLesson(L) {
   if (D.finish.length) steps.push(["finish", "Finish the sentence"]);
   if (L.fullDictation !== false && D.sentences.length) steps.push(["full", "Full dictation"]);
   if (D.sentences.length) steps.push(["transcript", "Transcript"]);
+  if (TEACHERS_.length) steps.push(["send", "Send"]);
   const num = id => steps.findIndex(s => s[0] === id) + 1;
+  const HASFULL = steps.some(s => s[0] === "full");
+  /* When work can be sent to a teacher, the transcript opens only after the dictation has been checked once. */
+  const resKey = "ls-res-" + L.id;
+  const RES = (() => { const e = { quiz: "", finish: "", dict: "", dtext: "", d: { q: {}, f: [], w: null } }; try { const v = JSON.parse(sessionStorage.getItem(resKey) || "{}"); return Object.assign(e, v, { d: Object.assign(e.d, v.d || {}) }); } catch (err) { return e; } })();
+  const LOCKTR = TEACHERS_.length > 0 && HASFULL && !RES.dict;
   const mins = Math.round(words(D.fullText).length / 130 * 2) / 2;
 
   app.innerHTML = `
@@ -664,7 +694,7 @@ function renderLesson(L) {
             <div class="dbody">
               <div class="prompt">${esc(f.start)} <span>…</span></div>
               <div class="dinput">
-                <input id="fin-${esc(L.id)}-${i}" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Finish sentence ${i + 1}" placeholder="Type the end of the sentence">
+                <input id="fin-${esc(L.id)}-${i}" type="text" ${NOHELP} aria-label="Finish sentence ${i + 1}" placeholder="Type the end of the sentence">
                 <button class="btn" data-check>Check</button>
               </div>
             </div>
@@ -682,7 +712,7 @@ function renderLesson(L) {
             <button class="say" aria-label="Listen to part ${i + 1}">${ICON.speak}</button>
             <div class="dbody">
               <div class="dinput">
-                <input id="ex-${esc(L.id)}-${i}" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Type part ${i + 1}" placeholder="Type what you hear">
+                <input id="ex-${esc(L.id)}-${i}" type="text" ${NOHELP} aria-label="Type part ${i + 1}" placeholder="Type what you hear">
                 <button class="btn" data-check>Check</button>
               </div>
               <span class="plays" aria-live="polite"></span>
@@ -702,7 +732,7 @@ function renderLesson(L) {
           <button class="btn" id="fd-next">${ICON.next}<span>Next sentence</span></button>
           <span class="status" id="fd-status"></span>
         </div>` : ""}
-        <textarea class="full" id="full-${esc(L.id)}" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Type the dictation here" placeholder="Start typing here…"></textarea>
+        <textarea class="full" id="full-${esc(L.id)}" ${NOHELP} aria-label="Type the dictation here" placeholder="Start typing here…"></textarea>
         <div class="dictbar" style="margin-top:12px"><button class="btn primary" id="fd-check">Check my dictation</button></div>
         <div class="result" id="fd-result" aria-live="polite"></div>
       </section>` : ""}
@@ -711,8 +741,32 @@ function renderLesson(L) {
       <section class="step" id="s-transcript" aria-labelledby="h-transcript">
         ${stepHead(num("transcript"), "transcript", "Check with the transcript")}
         <p class="hint">Finished? Open the transcript to check your work. Tap any sentence to hear it again.${D.dict.length < D.sentences.length ? " The sentences from the dictation are underlined." : ""}</p>
-        <button class="btn" id="tr-show">Show the transcript</button>
+        ${LOCKTR ? `<p class="small" id="tr-lock">Check your dictation first (step ${num("full")}). Then you can open the transcript.</p>` : ""}
+        <button class="btn" id="tr-show"${LOCKTR ? " disabled" : ""}>Show the transcript</button>
         <div class="transcript" id="tr-text" hidden>${(() => { let k = 0; return D.paras.map(p => `<p>${splitSentences(p).map(() => { const i = k++; return `<span class="sent${D.dict.length < D.sentences.length && D.dict.includes(i) ? " dsel" : ""}" data-s="${i}">${esc(D.sentences[i])}</span>`; }).join(" ")}</p>`).join(""); })()}</div>
+      </section>` : ""}
+
+      ${TEACHERS_.length ? `
+      <section class="step" id="s-send" aria-labelledby="h-send">
+        ${stepHead(num("send"), "send", "Send to my teacher")}
+        <p class="hint">Send your results${HASFULL ? " or your dictation with your results" : ""} to your teacher. Only your first try at each task counts.</p>
+        <div class="res" id="res" aria-live="polite"></div>
+        <form class="send" id="send-form" method="post" action="" target="_blank">
+          <div class="send-fields">
+            <label>First name and surname<input name="name" id="s-name" required maxlength="60" autocomplete="off" spellcheck="false"></label>
+            <label>Class<input name="cls" id="s-cls" required maxlength="20" autocomplete="off" placeholder="e.g. 8.A"></label>
+            <label>Teacher code<input name="code" id="s-code" required maxlength="20" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="from your teacher"></label>
+          </div>
+          <p class="small" id="s-who" aria-live="polite"></p>
+          <input type="hidden" name="site" value="listening"><input type="hidden" name="title" value="${esc(L.title)}"><input type="hidden" name="level" value="${esc(L.level || "")}">
+          <input type="hidden" name="text" id="f-text"><input type="hidden" name="quiz" id="f-quiz"><input type="hidden" name="finish" id="f-finish"><input type="hidden" name="dict" id="f-dict"><input type="hidden" name="writingWords" id="f-ww"><input type="hidden" name="detail" id="f-detail">
+          <div class="row-btns">
+            <button class="btn primary" type="submit" name="kind" value="scores" id="s-send-scores">Send my results</button>
+            ${HASFULL ? `<button class="btn primary" type="submit" name="kind" value="writing" id="s-send-text">Send my dictation and results</button>` : ""}
+            <span class="small" id="s-msg" aria-live="polite"></span>
+          </div>
+          <p class="small">A new tab opens to confirm that it has arrived. You need to be signed in with your <b>school Google account</b>. If Google asks you to sign in, do it, then come back to this tab and press Send again. Your work stays here.</p>
+        </form>
       </section>` : ""}
     </div>`;
 
@@ -724,6 +778,7 @@ function renderLesson(L) {
     if ("IntersectionObserver" in window && quizSec) new IntersectionObserver(es => es.forEach(e => { fab.hidden = !e.isIntersecting; if (!e.isIntersecting) pop.hidden = true; })).observe(quizSec);
     else fab.hidden = false;
   }
+  const unlockTr = () => { const b = $("#tr-show"), m = $("#tr-lock"); if (b) b.disabled = false; if (m) m.remove(); };
   $("#tr-show") && ($("#tr-show").onclick = () => { const t = $("#tr-text"); t.hidden = !t.hidden; $("#tr-show").textContent = t.hidden ? "Show the transcript" : "Hide the transcript"; });
   app.querySelectorAll(".sent").forEach(el => el.onclick = () => {
     app.querySelectorAll(".sent.now").forEach(x => x.classList.remove("now"));
@@ -785,13 +840,34 @@ function renderLesson(L) {
     fdShow();
   }
   const fdCheck = $("#fd-check");
-  let dictSaved = false; /* only the first check counts, because later checks come after the red marks */
+  /* Only the first check counts, because later checks come after the red marks. Scores and the
+     draft are kept in this browser tab only (shared school devices): a reload keeps them,
+     the next student who opens the site in a new tab starts fresh. */
+  let dictSaved = !!RES.dict;
+  const wordsIn = t => (String(t || "").match(/[A-Za-zÀ-ž0-9'’-]+/g) || []).length;
+  function saveRes() {
+    try { sessionStorage.setItem(resKey, JSON.stringify(RES)); } catch (e) {}
+    const box = $("#res"); if (!box) return;
+    const rows = [D.questions.length && ["Quiz", RES.quiz], D.finish.length && ["Sentences", RES.finish], HASFULL && ["Dictation", RES.dict ? RES.dict.split("/")[0] + " of " + RES.dict.split("/")[1] + " words" : ""]].filter(Boolean);
+    box.innerHTML = rows.map(([k, v]) => `<span class="res-item"><span class="label">${k}</span><b>${v ? esc(v) : "not done yet"}</b></span>`).join("");
+  }
+  const taFull = $("textarea.full");
+  if (taFull) {
+    const key = "ls-draft-" + L.id;
+    try { taFull.value = sessionStorage.getItem(key) || ""; } catch (e) {}
+    taFull.addEventListener("input", () => { try { sessionStorage.setItem(key, taFull.value); } catch (e) {} });
+    noPaste(taFull, m => { $("#fd-result").innerHTML = `<p class="small">${m}</p>`; });
+  }
   if (fdCheck) fdCheck.onclick = () => {
     const ta = $("textarea.full"), out = $("#fd-result");
     if (!ta.value.trim()) { out.innerHTML = `<p class="small">Type the talk in the box first.</p>`; return; }
     const d = markDiff(D.dictText, ta.value);
     const pct = Math.round(d.correct / d.total * 100);
-    if (!dictSaved) { dictSaved = true; saveProgress(L.id, "dictation", pct + "%"); }
+    if (!dictSaved) {
+      dictSaved = true; saveProgress(L.id, "dictation", pct + "%");
+      RES.dict = `${d.correct}/${d.total}`; RES.dtext = ta.value; RES.d.w = { c: d.correct, n: d.total, t: d.toks }; saveRes();
+    }
+    unlockTr();
     out.innerHTML = `
       <div><span class="big-score">${pct}%</span> <span class="small">${d.correct} of ${d.total} words right${d.extra ? `, plus ${d.extra} wrong or extra` : ""}.</span></div>
       <div><span class="label">Your dictation</span><div class="box">${d.yours}</div></div>
@@ -805,6 +881,7 @@ function renderLesson(L) {
     const qi = +fs.dataset.q, q = D.questions[qi];
     fs.querySelectorAll(".opt").forEach(b => b.onclick = () => {
       const oi = +b.dataset.o;
+      if (!RES.d.q[qi]) { RES.d.q[qi] = [q.q, q.options[oi], q.correct >= 0 ? q.options[q.correct] : ""]; }
       if (oi === q.correct || q.correct < 0) {
         b.classList.add("right");
         fs.querySelectorAll(".opt").forEach(x => x.disabled = true);
@@ -819,6 +896,9 @@ function renderLesson(L) {
         $("#qscore").textContent = `Quiz score: ${firstTry} out of ${D.questions.length} right first time.`;
         saveProgress(L.id, "quiz", `${firstTry}/${D.questions.length}`);
       }
+      const qa = Object.values(RES.d.q);
+      if (qa.length === D.questions.length && !RES.quiz) RES.quiz = `${qa.filter(x => !x[2] || x[1] === x[2]).length}/${D.questions.length}`;
+      saveRes();
     });
   });
 
@@ -846,9 +926,16 @@ function renderLesson(L) {
       count++; if (plays) plays.textContent = `Played ${count} ${count === 1 ? "time" : "times"}`;
       input.focus({ preventScroll: true });
     };
+    noPaste(input, m => { fb.innerHTML = `<span class="small">${m}</span>`; });
     const check = () => {
       const typed = input.value;
       if (!typed.trim()) { fb.innerHTML = `<span class="small">Type your answer first.</span>`; return; }
+      if (kind === "finish" && !RES.d.f[i]) {
+        RES.d.f[i] = [D.finish[i].start, typed.trim(), answer, norm(typed) === norm(answer)];
+        const fa = RES.d.f.filter(Boolean);
+        if (fa.length === D.finish.length && !RES.finish) RES.finish = `${fa.filter(x => x[3]).length}/${D.finish.length}`;
+        saveRes();
+      }
       if (norm(typed) === norm(answer)) {
         if (!(i in results[kind])) results[kind][i] = true;
         row.classList.add("ok"); input.disabled = true; $("[data-check]", row).disabled = true;
@@ -866,6 +953,37 @@ function renderLesson(L) {
     input.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); check(); } };
   });
 
+  /* ----- Send to my teacher (results, or dictation and results) ----- */
+  const form = $("#send-form");
+  if (form) {
+    saveRes();
+    $("#s-cls").value = getPref("class", ""); $("#s-code").value = getPref("teacher", "");
+    const btns = [...form.querySelectorAll("button[type=submit]")];
+    const who = () => { const t = findTeacher($("#s-code").value);
+      form.action = t ? t.sendTo : "";
+      $("#s-who").textContent = t ? `This goes to ${t.name}.` : ($("#s-code").value.trim() ? "This teacher code doesn't exist. Check it with your teacher." : "Your teacher gives you a code, so your work goes only to them.");
+      btns.forEach(b => b.disabled = !t); return t; };
+    $("#s-code").oninput = who; who();
+    /* A teacher's link (?teacher=CODE) locks the code on this device. Only another teacher's link changes it. */
+    if (getPref("teacherLink", "") && findTeacher(getPref("teacher", ""))) { $("#s-code").readOnly = true; $("#s-code").classList.add("locked"); }
+    form.onsubmit = e => {
+      const t = who(); if (!t) { e.preventDefault(); return; }
+      const kind = e.submitter && e.submitter.value === "writing" ? "writing" : "scores";
+      if (kind === "writing" && !RES.dict) {
+        /* Not checked yet: sending counts as the first check. */
+        if (!taFull || wordsIn(taFull.value) < 3) { e.preventDefault(); $("#s-msg").textContent = `Type your dictation first (step ${num("full")}).`; if (taFull) taFull.focus(); return; }
+        fdCheck.click();
+      }
+      if (kind === "scores" && !RES.quiz && !RES.finish && !RES.dict) { e.preventDefault(); $("#s-msg").textContent = "Finish at least one task first: answer every quiz question, finish every sentence or check your dictation."; return; }
+      setPref("class", $("#s-cls").value.trim()); setPref("teacher", t.code.toUpperCase());
+      const detail = { q: RES.d.q, f: RES.d.f.filter(Boolean) };
+      if (kind === "writing") detail.w = RES.d.w;
+      $("#f-text").value = kind === "writing" ? RES.dtext : "";
+      $("#f-quiz").value = RES.quiz; $("#f-finish").value = RES.finish; $("#f-dict").value = RES.dict;
+      $("#f-ww").value = wordsIn(RES.dtext) || ""; $("#f-detail").value = JSON.stringify(detail);
+      $("#s-msg").textContent = kind === "writing" ? "Sending your dictation and results… Check the new tab." : "Sending your results… Check the new tab.";
+    };
+  }
   window.scrollTo(0, 0);
 }
 
