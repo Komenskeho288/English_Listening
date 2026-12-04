@@ -1187,8 +1187,8 @@ So, if a British person ever tells you it's "a bit nippy", don't just reply "yes
     audioUS: "audio/us/christmas-world-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.62 6.55 9.33 14.25 18.57 23.46 27.09 33 36.23 39.73 43.09 47.56 51.2 54.52",
-    audioCutsUS: "1.69 4.79 6.71 11.12 14.5 19.02 21.8 27.16 29.59 32.22 34.69 38.3 41.02 43.34",
+    audioCuts: "2.21 6.02 8.79 13.55 17.72 22.54 26.14 31.68 34.93 38.4 41.72 46.07 49.71 52.99",
+    audioCutsUS: "1.68 4.74 6.87 11.14 14.24 18.7 21.38 26.34 28.79 31.4 34.02 37.54 40.19 42.71",
     text: `Hi, I'm Oliver. I'm twelve, and I live in the Czech Republic. I love Christmas!
 
 In my country, the big day is the twenty-fourth of December. In the evening, we eat fish and potato salad. Then a little bell rings, and we open our presents under the tree.
@@ -1229,8 +1229,8 @@ One day, I want to visit Iceland at Christmas and see the snow and the northern 
     audio: "audio/uk/christmas-world-a2.mp3",
     audioUS: "audio/us/christmas-world-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.91 6.96 12.29 15.4 20.87 26.81 33.13 35.27 39.77 43.31 46.74 51.77 54.8 59.7 68.03",
-    audioCutsUS: "3.17 5.42 10.43 12.92 18 23.84 30.36 32.05 35.99 38.51 41.11 45.5 47.65 52.22 61.31",
+    audioCuts: "3.66 6.79 12.08 15.32 20.68 26.48 32.66 34.86 39.32 42.74 46.15 50.86 53.78 58.69 66.97",
+    audioCutsUS: "3.19 5.55 10.71 13.42 18.76 24.75 31.51 33.36 37.53 40.28 43.12 47.49 49.79 54.4 63.51",
     text: `Hi, I'm Oliver, and I'm from the Czech Republic. My friend Elín is from Iceland. We met on a school exchange last year, and last week we talked about Christmas. Our traditions are very different!
 
 In my country, we celebrate on Christmas Eve, the twenty-fourth of December. Many families buy a live carp a few days before, and it swims in the bath until dinner. Some people don't eat anything all day, because the old story says they'll see a golden pig in the evening. I've never seen it! Our presents come from Baby Jesus, not Father Christmas.
@@ -1270,8 +1270,8 @@ The most unusual tradition I know is in Japan, where lots of families eat fried 
     audio: "audio/uk/christmas-world-b1.mp3",
     audioUS: "audio/us/christmas-world-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.92 11.83 17.5 21.93 28.04 34.38 39.74 43.7 48.83 56.26 60.65 67.61 73.68 80.42 85.61 93.22 96.89 106.09 112.02 116.34",
-    audioCutsUS: "4.36 11.18 16.57 20.36 26.29 32.61 37.66 40.9 45.6 53.48 57.13 64.28 70.11 76.97 81.74 89.65 92.45 102.43 108.44 112.31",
+    audioCuts: "4.55 11.38 16.95 21.42 27.31 33.29 38.41 42.31 47.27 54.42 58.58 65.31 71.14 77.81 82.81 90.13 93.68 102.58 108.4 112.68",
+    audioCutsUS: "4.23 11.16 16.66 20.53 26.38 32.44 37.58 40.73 45.37 52.92 56.15 63.01 68.73 75.59 80.23 87.74 90.56 100.36 105.99 109.82",
     text: `Hi, I'm Oliver, and I live in a small town in the Czech Republic. Last year, I met Elín, a girl from Iceland, on a school exchange, and we still video call every week. In December, we compared our Christmas traditions, and we both ended up laughing.
 
 In my family, the most important day is Christmas Eve. A few days before, Dad buys a live carp, which swims in our bath until it's time to cook it. During the day, some people don't eat at all, hoping to see a golden pig on the wall in the evening. After dinner, my sister and I wait in another room until we hear a little bell. That means Baby Jesus has brought the presents.
@@ -1316,8 +1316,8 @@ If I could see one tradition with my own eyes, it would be the Giant Lantern Fes
     audio: "audio/uk/christmas-world-b2.mp3",
     audioUS: "audio/us/christmas-world-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.91 11.91 18.89 25.07 27.79 35.82 43.48 51.45 56.27 69.47 79.25 84.66 88.69 98.53 106.91 114.53 122.47 129.25 138.44 142.87 154.75 163.61 171.56 178.18 182.99 186.77",
-    audioCutsUS: "4.36 12.03 18.87 24.79 26.86 35.16 43.27 51.48 56.02 70.45 80.81 86.03 89.13 99.94 108.64 116.35 124.67 131.55 141.58 145.26 158.16 167.43 175.78 182.59 186.68 189.7",
+    audioCuts: "4.71 11.77 18.66 24.76 27.5 35.6 43.21 51.25 56.04 68.91 78.65 84.05 88.06 97.93 106.39 113.85 121.81 128.5 137.76 142.16 153.98 162.85 170.77 177.57 182.32 186.07",
+    audioCutsUS: "4.35 11.86 18.91 24.83 26.85 35.3 43.46 51.84 56.49 71.23 81.85 87.01 90.21 100.87 109.78 117.35 125.69 132.68 142.39 146.26 159.07 168.51 177.04 183.86 188.06 191.07",
     text: `Hi, I'm Oliver, and I live in a small town in the Czech Republic. Last spring, our school took part in an exchange with a school in Reykjavík, and I was paired with a girl called Elín. We've stayed in touch ever since, and in December we decided to compare how our families celebrate Christmas. Within about five minutes, we'd both decided that the other's country was completely mad.
 
 Let me start with mine. In the Czech Republic, the main celebration takes place on Christmas Eve, the twenty-fourth of December, rather than on Christmas Day. Many families still buy a live carp a few days beforehand, and it's kept swimming in the bath until it's time to prepare dinner. In our house, this causes a crisis every year, because my little sister names the fish and then refuses to let anyone cook it. Some years, the carp has ended up being released into the river instead. Dinner is usually fried carp or schnitzel with potato salad, and some people fast all day in the hope of seeing a golden piglet appear on the wall, a reward that, as far as I know, nobody has ever actually received.
@@ -3736,8 +3736,8 @@ So the next time you walk through a forest, remember that you're walking on top 
     audioUS: "audio/us/just-be-yourself-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.44 4.69 7.96 11.19 15.07 18.39 20.79 24.18 26.91 29.8 33.88 37.11 39.99 43.81 47.65 50.61 54.32 57.77 60.93",
-    audioCutsUS: "1.56 3.1 5.47 7.94 10.73 13.05 14.84 17.37 19.21 21.18 24.53 26.93 28.88 31.96 34.95 36.94 39.86 42.23 44.59",
+    audioCuts: "2.13 4.42 7.72 10.89 14.5 17.77 20.21 23.56 26.23 29.14 33.12 36.18 39.08 42.85 46.64 49.42 53.07 56.45 59.64",
+    audioCutsUS: "1.53 3.23 5.61 8.12 10.91 13.27 15.09 17.69 19.65 21.71 24.88 27.13 29.18 32.25 35.03 37.05 39.9 42.31 44.69",
     text: `Hi, I'm Mark. I'm thirteen. Last year, I went to a new school. I didn't have any friends there.
 
 The boys in my class love football. I said, I love football too! But it wasn't true. I don't like football very much.
@@ -3778,8 +3778,8 @@ Now I have lots of friends. We draw together after school. It's good to be you!`
     audio: "audio/uk/just-be-yourself-a2.mp3",
     audioUS: "audio/us/just-be-yourself-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.31 5.99 9.85 13.31 16.62 21.82 24.19 27.16 31.48 34.3 37.56 41.71 45.04 47.56 49.59 55.12 60.44",
-    audioCutsUS: "2.52 4.54 7.55 10.15 12.75 17.59 19.43 21.46 25.09 27.05 29.44 32.84 35.58 37.4 39.02 44.21 49.13",
+    audioCuts: "3.23 6.06 9.8 13.3 16.5 21.4 23.86 26.85 31.05 33.82 37.13 41.19 44.45 46.96 49.2 54.58 59.74",
+    audioCutsUS: "2.44 4.53 7.43 10.21 12.96 17.63 19.57 21.65 25.23 27.33 29.86 33.29 36.13 38.02 39.77 44.89 49.76",
     text: `People often say, just be yourself. But it isn't always easy. My name is Mark, and this is my story.
 
 Last year, I started at a new school. I wanted the other students to like me. Most of the boys in my class loved football, so I said I loved it too. But it wasn't true.
@@ -3821,8 +3821,8 @@ Now lots of people like my comics, and we have a comic club after school. Being 
     audio: "audio/uk/just-be-yourself-b1.mp3",
     audioUS: "audio/us/just-be-yourself-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.12 7.46 11.25 16.21 21.68 25.29 29.38 33.74 39.07 43.98 48.44 51.04 55.09 58.91 62.48 67.25 72.06 78.47 81.92 85.83 92.17 97.62 104.59 109.2 111.27 115.36 119.42 124.22 127.53",
-    audioCutsUS: "3.48 6.21 9.18 13.6 18.73 21.46 24.8 28.57 33.56 38.16 41.94 43.7 47.27 50.3 53.02 57.27 61.79 68.34 71.07 74.2 80.55 85.89 92.89 97.09 98.8 102.36 105.9 110.1 112.45",
+    audioCuts: "3.99 7.17 10.85 15.6 20.79 24.08 27.98 32.1 37.21 41.93 46.22 48.81 52.71 56.39 59.9 64.58 69.12 75.31 78.59 82.42 88.46 93.66 100.43 104.89 107.06 111.01 115.01 119.5 122.86",
+    audioCutsUS: "3.42 6.02 8.91 13.47 18.44 21.2 24.39 28.11 33.02 37.54 41.42 43.26 46.8 49.86 52.65 56.83 61.25 67.82 70.57 73.75 80.09 85.39 92.24 96.31 98.12 101.5 105.03 109.05 111.44",
     text: `People often tell teenagers to just be themselves. It sounds easy, but I don't think it is. My name is Mark, and here is my story.
 
 When I started at a new school last year, I really wanted to fit in. Most of the boys in my class loved football, so I pretended to love it too. I watched matches I didn't care about.
@@ -3873,8 +3873,8 @@ I still watch football sometimes, but only when I want to. Being yourself is sca
     audio: "audio/uk/just-be-yourself-b2.mp3",
     audioUS: "audio/us/just-be-yourself-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "5.95 11.54 16.52 20.57 26.11 33.83 43.87 46.42 48.93 55.55 59.97 68.81 73.3 78.97 87.25 93.47 96.49 100.2 104.94 106.85 111.86 115.22 120.36 128.49 135.5 140.63 146 151.31 153.91 158.6 162.47 167.5 170.3",
-    audioCutsUS: "5.96 11.35 16.12 19.66 24.96 33.22 43.87 45.51 47.38 54.11 57.97 67.39 71.38 76.69 85.69 91.55 93.69 96.72 101.17 102.66 107.3 109.81 114.91 123.72 130.89 135.69 140.69 145.7 147.53 151.75 155.16 160.13 162.02",
+    audioCuts: "6.16 11.92 17.08 21.35 26.98 34.7 44.81 47.43 50 56.88 61.55 70.51 75.07 80.79 89.28 95.46 98.55 102.26 107.31 109.21 114.39 117.94 123.33 131.75 138.96 144.34 149.97 155.18 157.83 162.58 166.72 171.79 174.69",
+    audioCutsUS: "5.87 11.43 16.18 19.85 25.34 34.19 45.34 47.06 48.92 56 59.67 69.5 73.55 79.02 88.41 94.5 96.7 99.74 104.47 106.07 110.98 113.69 119.09 128.4 136.12 141.2 146.62 151.64 153.65 158.1 161.58 166.8 168.8",
     text: `My name is Mark, and I've always found the advice "just be yourself" slightly irritating. Adults say it as if it were the simplest thing in the world, like tying your shoelaces. But when you're a teenager, you're still working out who "yourself" actually is. And even if you know, showing it can feel like a risk.
 
 When I moved to a new school last year, I made a decision on the very first day. Most of the boys in my class were obsessed with football, so I became obsessed with football too, or at least I pretended to be. I memorised players' names and transfer fees, watched matches I found painfully dull and nodded enthusiastically at conversations I didn't really follow. It worked, in a way. People accepted me. But I came home every evening feeling exhausted, as though I'd spent the whole day acting in a play.
@@ -4666,9 +4666,10 @@ Looking back, what makes this the best present isn't just Noodle herself. It's k
     grammar: ["Present Simple"],
     intro: "Tessa tells us about her best friend, Lily.",
     audio: "audio/uk/my-best-friend-a1.mp3",
-    audioUS: "audio/my-best-friend-a1.mp3",
-    audioCredit: "American voice made with ElevenLabs (elevenlabs.io). British voice made with Kokoro (open source).",
-    audioCuts: "1.54 3.81 9.26 11.86 14.3 17.32 21.14 24.16 27.32 31.03 34.63 37.41 40.88 43.62 47.08 50 52.4",
+    audioUS: "audio/us/my-best-friend-a1.mp3",
+    audioCredit: "Computer voice made with Kokoro (open source)",
+    audioCuts: "1.7 3.91 9.18 11.97 14.45 17.58 21.5 24.7 27.97 31.83 35.63 38.45 42.08 44.93 48.42 51.47 54.07",
+    audioCutsUS: "1.4 3.33 8.9 11.44 13.69 16.6 20.5 23.59 26.55 30.4 34.18 36.96 40.65 43.19 46.46 49.34 51.6",
     text: `Hello! My name is Tessa. I am twelve years old, and I live in a small town with my mum, my dad and my brother.
 
 My best friend is called Lily. She is in my class at school. Lily has long red hair and green eyes. She is very funny, and she always helps me with maths.
@@ -4711,8 +4712,8 @@ Who is your best friend? What do you do together?`,
     audio: "audio/uk/my-best-friend-a2.mp3",
     audioUS: "audio/us/my-best-friend-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.54 3.8 8.64 10.99 15.96 19.32 24.02 27.11 31.68 35.48 39.13 41.91 45.33 48.99 52.12 54.15",
-    audioCutsUS: "1.27 3.18 8.18 10.34 15.36 18.62 23.21 26.12 30.57 34.48 37.94 40.55 43.91 47.36 50.4 52.08",
+    audioCuts: "1.65 3.76 8.31 10.79 15.75 19.06 23.56 26.66 30.96 34.92 38.59 41.27 44.71 48.41 51.57 53.6",
+    audioCutsUS: "1.35 3.18 8.01 10.23 15.22 18.5 23.05 26.1 30.35 34.28 37.84 40.42 43.9 47.4 50.56 52.38",
     text: `Hello! My name is Tessa. I'm twelve, and I live in a small town with my parents and my older brother.
 
 My best friend is Lily. We met on our first day at school, when we were both lost and couldn't find our classroom. Lily has long red hair, and she's very funny. She's also really good at maths, and she often helps me with my homework.
@@ -4756,8 +4757,8 @@ What about you? Who is your best friend?`,
     audio: "audio/uk/my-best-friend-b1.mp3",
     audioUS: "audio/us/my-best-friend-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.02 5.91 9.06 14.55 17.47 20.94 25.16 29.14 34.35 38.8 43.43 49.72 52.16 61.26 64.56 69.67 72.31 77.36 82.32 86.99 89.91 94.64 97.9 101.12",
-    audioCutsUS: "1.8 5.75 8.64 14.26 16.96 20.41 24.69 28.39 33.65 38.31 42.91 49.26 51.51 60.95 64.11 69.33 71.69 76.84 81.98 86.94 89.7 94.47 97.56 100.56",
+    audioCuts: "1.9 5.71 8.9 14.23 17.18 20.67 25.03 28.9 34.18 38.69 43.37 49.74 52.3 61.27 64.61 69.69 72.45 77.57 82.52 87.29 90.33 95 98.47 101.74",
+    audioCutsUS: "1.65 5.58 8.45 14.04 16.73 20.31 24.63 28.34 33.6 38.3 42.86 49.4 51.79 61.31 64.46 69.61 72.04 77.08 82.18 86.99 89.88 94.64 97.77 100.83",
     text: `Hi, I'm Tessa. I'm twelve, and I want to tell you about my best friend, Lily.
 
 We met in a slightly embarrassing way. On our first day at secondary school, we both got lost and ended up in the teachers' kitchen. A teacher found us eating biscuits there! We laughed so much that we've been friends ever since.
@@ -4807,8 +4808,8 @@ A good friend isn't someone who's perfect. It's someone who makes ordinary days 
     audio: "audio/uk/my-best-friend-b2.mp3",
     audioUS: "audio/us/my-best-friend-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.02 6.09 10 16.77 19.71 23.55 28.28 36.23 38.2 47.25 50.12 56.01 58.8 61.47 65.77 70.11 77.45 83.98 90.48 98.2 101.28 104.44 106.92 114.83 120.94 128.6 130.6 141.35 145.32 148.66 153.55",
-    audioCutsUS: "1.81 5.72 9.65 16.84 19.57 23.54 28.3 36.67 38.38 47.91 50.53 56.51 59.06 61.48 65.81 70.05 77.72 84.71 91.09 99.17 101.98 104.72 106.81 114.94 121.09 128.97 130.77 142.25 146.12 149.41 154.44",
+    audioCuts: "1.92 5.99 9.89 16.68 19.88 23.76 28.53 36.59 38.63 47.35 50.25 55.84 58.74 61.47 65.67 70.06 77.63 84.05 90.43 98.3 101.48 104.57 107.1 114.87 121.04 128.61 130.76 141.6 145.61 148.98 153.92",
+    audioCutsUS: "1.73 5.71 9.61 16.97 19.9 23.8 28.68 37.14 38.91 48.61 51.36 57.58 60.28 62.78 67.12 71.43 79.44 86.44 93.05 101.5 104.4 107.19 109.34 117.69 124.03 131.83 133.7 145.46 149.3 152.63 157.59",
     text: `Hi, I'm Tessa. They say you can't choose your family, but you can choose your friends. In my case, though, I'm not sure I chose my best friend at all. I think it was more of an accident, involving a wrong turn, a staff kitchen and a packet of chocolate biscuits.
 
 It was our first day at secondary school. The building was enormous, and the corridors all looked the same. I'd been sent to find a classroom on the second floor and got hopelessly lost. I opened a door, hoping for the best, and found myself in the teachers' kitchen, where another girl, equally lost, was already standing. Her name was Lily. We were so relieved not to be alone that we sat down to work out where we were, and somehow ended up eating a few biscuits from an open packet on the table. That's exactly when a teacher walked in. She was more amused than angry, but we were mortified, and we laughed about it for the rest of the week. We've been inseparable ever since.
@@ -5116,8 +5117,8 @@ I know it isn't easy to become a vet. You have to study for a long time, and I n
     audio: "audio/uk/my-dream-job-b1.mp3",
     audioUS: "audio/us/my-dream-job-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.7 6.71 12.2 16.5 19.71 24.84 28.53 31.46 36.86 39.99 42.63 46.67 54.51 60.88 66.28 73.16 78.41 83.77 87.13 89.74 92.09 96.69 100.78 105.64 107.59",
-    audioCutsUS: "4.71 6.45 12.42 16.66 19.55 24.93 28.51 31.02 36.62 39.67 41.94 46.11 54.26 60.91 66.47 73.78 78.98 84.51 87.95 90.31 92.38 96.95 101.17 106.1 107.79",
+    audioCuts: "4.53 6.49 11.77 16.09 19.27 24.29 27.99 30.79 36.11 39.33 41.97 46.01 53.71 59.95 65.11 71.87 76.91 82.16 85.58 88.3 90.65 95.07 99.13 103.87 105.89",
+    audioCutsUS: "4.42 6.19 11.79 16.05 18.89 24.07 27.52 30.05 35.53 38.65 41.01 45.14 52.95 59.44 64.94 72.06 77.27 82.74 85.98 88.3 90.38 94.79 98.87 103.68 105.44",
     text: `Every time an adult asks me what I want to be, I give the same answer. I want to be a vet. My name is Nina, I'm thirteen, and I've loved animals for as long as I can remember.
 
 Last summer, I volunteered at an animal shelter near my home. I thought I'd spend all day playing with puppies. In fact, I mostly cleaned cages, washed bowls and carried heavy bags of food. It was hard work, and some days it was really sad.
@@ -5215,8 +5216,8 @@ So my answer hasn't changed. It's just become more realistic.`,
     audioUS: "audio/us/my-family-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.62 6.83 11.45 14.97 17.38 21.61 25.36 28.13 31.42 34.76 37.8 40.02 43.62 45.88 49.91 52.59 56.09",
-    audioCutsUS: "1.84 5.29 9.15 11.84 13.68 17.12 20.12 22 24.23 26.46 28.62 30.2 32.98 34.61 37.97 40.02 42.57",
+    audioCuts: "2.47 6.9 11.5 15.06 17.57 21.93 25.83 28.88 32.13 35.55 38.76 41.21 44.93 47.22 51.44 54.31 58.07",
+    audioCutsUS: "1.77 5 8.75 11.48 13.39 16.88 19.95 22.01 24.39 26.69 28.93 30.67 33.39 35.15 38.51 40.66 43.26",
     text: `Hi, I'm Jacob. My favourite TV family is the Simpsons. They're yellow, and they live in a town called Springfield.
 
 There are five people in the family. Homer is the dad. He works at a power station, and he loves doughnuts. He's lazy, but he loves his family.
@@ -5257,8 +5258,8 @@ They also have a dog and a cat. The Simpsons aren't perfect, but they're very fu
     audio: "audio/uk/my-family-a2.mp3",
     audioUS: "audio/us/my-family-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.35 8.41 10.94 17.77 21.34 28.19 31.85 35.1 41.61 44.8 52.86 57.61 62.11 67.19 70.98",
-    audioCutsUS: "1.71 7.87 9.72 16.55 19.26 26.06 28.82 31.07 37.33 39.62 48.18 52.59 56.7 61.37 64.39",
+    audioCuts: "2.16 8.31 10.94 17.57 21.07 27.72 31.48 34.72 41.03 44.17 52.21 57 61.58 66.64 70.48",
+    audioCutsUS: "1.63 7.44 9.38 15.89 18.63 25.44 28.28 30.61 36.55 38.77 46.9 51.3 55.35 59.96 62.99",
     text: `Hi, I'm Jacob. People often say there's no such thing as a normal family, and TV families prove it.
 
 Take the Simpsons. Homer, the dad, is lazy and makes lots of mistakes, but he always tries to do the right thing in the end. Marge, the mum, keeps everyone together. Bart, their son, is always in trouble, and Lisa, his younger sister, is the cleverest person in the house. And there's baby Maggie, who never speaks.
@@ -5301,8 +5302,8 @@ I think a family isn't about being normal. It's about people who care about you.
     audio: "audio/uk/my-family-b1.mp3",
     audioUS: "audio/us/my-family-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.35 8.01 11.96 15.53 22.25 29.19 34.01 38.47 43.43 47.79 53.74 59.12 63.33 71.45 75.53 83.59 90.12 95.65 100.81 106.31",
-    audioCutsUS: "1.71 7.23 10.63 13.37 20.02 27.2 31.42 35.44 40.02 43.77 49.58 54.82 58.59 66.94 70.41 78.73 85.3 90.64 95.44 100.76",
+    audioCuts: "2.07 7.32 11.22 14.58 21.06 27.62 32.14 36.36 41.04 45.03 50.63 55.74 59.79 67.53 71.46 78.93 85.06 90.12 94.94 100.07",
+    audioCutsUS: "1.65 6.96 10.41 13.21 19.78 26.69 30.62 34.4 38.97 42.58 48.24 53.39 57.17 65.63 68.88 76.91 83.16 88.35 93 98.37",
     text: `Hi, I'm Jacob. When teachers ask us to draw a family tree, mine always needs extra paper. It isn't a simple tree; it's more like a forest.
 
 My parents divorced when I was seven. I was upset at the time, of course, but they made sure I knew it wasn't my fault and that they both still loved me. Now I live with my mum during the week and spend weekends with my dad, who lives about twenty minutes away.
@@ -5349,8 +5350,8 @@ It's complicated, but I've realised that more family means more people who've go
     audio: "audio/uk/my-family-b2.mp3",
     audioUS: "audio/us/my-family-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.35 9.16 16.38 19.44 22.36 29.86 40.56 43.13 49.35 53.68 58.81 62.29 67.22 73.02 77.83 82.92 86.41 94.64 98.39 102.76 107.73 112.52 115.7 122.49 128.5 133.73 139.08 145.5 148.56 153.44",
-    audioCutsUS: "1.71 8.56 15.8 17.89 19.99 27.77 39.12 40.94 46.98 50.66 55.35 57.86 62.37 68.06 72.36 77.17 79.94 88.38 91.4 95.36 99.94 103.8 105.97 112.87 118.66 123.59 128.97 135.41 137.57 142.05",
+    audioCuts: "2.15 8.81 15.81 18.84 21.76 29.24 39.79 42.35 48.43 52.65 57.78 61.12 65.85 71.7 76.27 81.3 84.73 92.83 96.56 100.84 105.81 110.4 113.54 120.13 125.99 131.06 136.42 142.84 145.8 150.56",
+    audioCutsUS: "1.64 8.31 15.23 17.32 19.47 27.28 38.69 40.56 46.68 50.22 54.9 57.37 61.56 67.16 71.17 75.8 78.48 86.79 89.9 93.82 98.32 102.1 104.32 111.06 116.96 121.78 127.16 133.82 135.88 140.17",
     text: `Hi, I'm Jacob. A few years ago, if you'd asked me to describe my family, I'd have mumbled something and changed the subject. These days, I quite enjoy explaining it, mostly because people's faces when I get to the end are priceless.
 
 Let's start with my parents. They divorced when I was seven. I remember feeling as if the floor had disappeared, and for a while, I secretly believed I must have done something to cause it. What helped most was that they sat me down together, more than once, and told me clearly that it wasn't my fault, that they'd both always be my parents, and that I wouldn't have to choose between them. They've kept that promise. They still come to my school events together, and they've never once criticised each other in front of me. I know not everyone is that lucky, and I'm grateful.
@@ -5760,8 +5761,8 @@ The film won an Oscar for best animated feature and has influenced many animated
     audioUS: "audio/us/favourite-game-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.6 5.87 9.75 13.88 18 21.35 24.67 28.39 32.13 35.53 39.63 43.2 47.91",
-    audioCutsUS: "1.76 4.27 7.4 10.53 13.69 16.13 18.39 21.28 24.05 26.59 29.99 32.48 36.84",
+    audioCuts: "2.19 5.57 9.43 13.55 17.59 20.96 24.26 27.9 31.61 34.91 39.13 42.65 47.27",
+    audioCutsUS: "1.75 4.19 7.3 10.45 13.6 16.14 18.65 21.54 24.36 26.98 30.49 33.07 37.44",
     text: `Hi, I'm Lucas. My favourite game is Minecraft. I play it on my computer at the weekend.
 
 In Minecraft, the world is made of blocks. You can build houses, castles and bridges. I have a big house by the sea.
@@ -5802,8 +5803,8 @@ My mum says I play too much. I play for one hour on Saturday and one hour on Sun
     audio: "audio/uk/favourite-game-a2.mp3",
     audioUS: "audio/us/favourite-game-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.31 5.36 11.57 16.91 21.78 27.27 30.5 35.96 39.99 45.04 49.19 54.09 58.84",
-    audioCutsUS: "1.65 4.03 10.01 15.15 19.67 24.79 27.22 32.33 35.53 40.22 43.72 48.3 52.45",
+    audioCuts: "2.08 5.25 11.53 16.89 21.81 27.36 30.72 36.22 40.46 45.62 49.92 54.7 59.46",
+    audioCutsUS: "1.65 3.95 9.97 15.12 19.51 24.72 27.26 32.36 35.62 40.31 43.92 48.32 52.59",
     text: `Hi, I'm Lucas. My favourite game is Minecraft. It's more than ten years old, but millions of people still play it, and I can understand why.
 
 The whole world is made of blocks, and you can use them to build almost anything. In creative mode, you have every block you need, so you can just build. I once spent three weekends building a copy of our school, with every classroom!
@@ -5845,8 +5846,8 @@ My parents worried that I played too much, so now we have a rule. I can play for
     audio: "audio/uk/favourite-game-b1.mp3",
     audioUS: "audio/us/favourite-game-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.31 11.14 14.26 19.02 23.57 30.44 35.77 39.44 47.63 53.91 59.58 64.15 69.73 74.75 79.2 86.86 93.11 100.78 105.77 109.78 116.59 122.5",
-    audioCutsUS: "1.65 10.94 13.12 17.59 21.64 28.59 33.38 36.33 44.98 51.05 56.36 60.4 65.85 70.33 74.25 82.5 88.65 96.32 100.84 104.27 111.02 116.51",
+    audioCuts: "2.07 10.94 14.08 18.99 23.62 30.47 35.75 39.52 47.67 53.98 59.6 64.12 69.86 74.95 79.59 87.25 93.53 101.15 106.06 110.12 116.88 122.78",
+    audioCutsUS: "1.65 11.21 13.53 17.99 22.17 29.02 33.83 36.87 45.65 51.63 57.02 61.18 66.71 71.33 75.24 83.52 89.79 97.48 102.02 105.34 112.02 117.55",
     text: `Hi, I'm Lucas. My favourite game is Minecraft, and before you say it's for little kids, let me explain why I think it's one of the most impressive games ever made.
 
 On the surface, it's simple. The world is made of blocks, and you can dig, collect and build with them. But that simplicity is exactly what makes it so creative. Players have built entire cities, working computers and huge copies of real places, block by block. I spent three weekends recreating my school, and I'm still proud of it.
@@ -5894,8 +5895,8 @@ Of course, it's easy to lose track of time, so my parents and I agreed on a limi
     audio: "audio/uk/favourite-game-b2.mp3",
     audioUS: "audio/us/favourite-game-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.31 10.98 14.38 21.16 33.84 37.34 45.48 49.94 57.36 62.12 65.2 72.23 84.83 91.7 94.35 97.66 101.95 109.14 117.44 121.27 127.47 133.21 137.43 145.77 153.74 157.62 162.24 167.8 173.5 179.02 185.2",
-    audioCutsUS: "1.65 10.86 13.35 20.28 34.43 37.16 45.88 50.06 57.57 61.8 64.12 71.16 84.71 91.58 93.44 95.94 99.7 106.98 115.15 118.36 124.23 129.71 133.28 142.25 150.47 153.53 157.87 163.17 168.74 173.97 180.05",
+    audioCuts: "2.05 10.53 13.88 20.51 33.33 36.94 45.02 49.43 56.89 61.68 64.82 71.77 84.2 91.06 93.7 97.04 101.41 108.75 117 120.79 126.84 132.5 136.77 145.09 152.96 156.78 161.34 166.95 172.66 178.06 184.3",
+    audioCutsUS: "1.62 10.6 13 19.82 33.99 36.81 45.49 49.43 56.98 61.19 63.49 70.47 83.86 90.62 92.47 95.01 98.81 106.17 114.22 117.25 123.05 128.55 132.06 140.97 149.14 152.15 156.27 161.6 167.14 172.2 178.28",
     text: `Hi, I'm Lucas. My favourite game is Minecraft, and I'm used to the reaction that usually follows: a raised eyebrow and the comment that it's "for little kids". I understand why people think that. The graphics are deliberately blocky, and there are no complicated storylines or realistic explosions. But I'd argue that this simplicity is precisely what makes it one of the most creative and influential games ever made, and the sales figures support me: it's frequently described as the best-selling video game of all time.
 
 The basic concept couldn't be simpler. The game world is made entirely of cubes, each representing a different material such as soil, stone, wood, sand or iron. You can break blocks, collect them and place them wherever you like. The world is generated randomly, so no two players start in exactly the same place, and it's practically endless. You could walk in one direction for days without reaching the edge.
@@ -8205,8 +8206,8 @@ In the end, I chose cooking. Food makes people happy, and one day I want to cook
     audio: "audio/uk/one-extra-hour-b1.mp3",
     audioUS: "audio/us/one-extra-hour-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.73 5.79 10.86 13.48 15.14 19.52 24.67 28.13 31.57 38.16 40.96 46.89 49.79 58.3 62.41 69.59 74.09 76.78 81.59 85.27 88.97 93.11 97.36 101.64 103.85 108.23",
-    audioCutsUS: "3.73 5.41 10.66 13.17 14.55 18.98 24.41 27.78 31.04 37.58 40.28 46.41 49.02 58.12 62.26 69.75 74.23 76.64 81.83 85.56 89.16 93.2 97.62 102 104.02 108.53",
+    audioCuts: "3.71 5.77 10.6 13.34 14.94 19.1 24.19 27.62 30.9 37.06 39.97 45.41 48.32 56.43 60.52 67.41 71.75 74.48 78.92 82.62 86.19 90.23 94.34 98.53 100.81 105.1",
+    audioCutsUS: "3.61 5.42 10.7 13.23 14.66 19.02 24.28 27.59 30.82 37.29 40.18 46.22 48.98 57.89 61.89 69.29 73.69 76.08 80.88 84.61 88.16 92.23 96.55 100.87 102.93 107.34",
     text: `Imagine that every day suddenly had one extra hour. How would you spend it? I'm Sofia, and I've spent a surprising amount of time thinking about this question.
 
 My first answer was obvious. I'd sleep! I'm exhausted every morning, and I honestly hate my alarm clock. But I soon realised that an extra hour of sleep wouldn't change my life very much.
@@ -8253,8 +8254,8 @@ In the end, I chose cooking, because food brings people together. But here's the
     audio: "audio/uk/one-extra-hour-b2.mp3",
     audioUS: "audio/us/one-extra-hour-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.96 8.19 10.94 21.95 24.36 30.27 33.27 36.81 43.8 49.83 56 59.63 63.8 69.17 76.87 83.5 87.06 94.61 98.84 103.09 107.3 110.53 116.28 123.31 129.6 132.84 137.24 143.8 146.97 150.34 153.6 160.17 162.35",
-    audioCutsUS: "1.76 8.28 10.62 22.05 24.19 30.2 33.13 36.59 43.97 50.16 56.48 59.78 63.91 69.47 77.34 84.17 87.75 95.61 100.11 104.39 108.6 111.91 117.99 125.47 132.16 135.03 139.44 146.39 149.68 152.62 155.83 162.34 164.22",
+    audioCuts: "1.92 7.91 10.55 20.89 23.32 29.1 32.14 35.52 42.07 47.84 53.69 57.27 61.31 66.23 73.52 79.73 83.34 90.7 94.8 98.98 102.97 106.16 111.64 118.36 124.43 127.6 131.73 138.24 141.37 144.61 147.77 153.83 156.06",
+    audioCutsUS: "1.66 8.1 10.38 21.3 23.36 29.45 32.35 35.72 42.67 48.66 54.62 57.93 61.99 67.26 74.8 81.38 84.71 92.4 96.87 101.07 104.97 108.19 113.99 121.01 127.39 130.22 134.29 141.27 144.46 147.34 150.44 156.67 158.56",
     text: `Hi, I'm Sofia. Once a year, on the last Sunday in October, the clocks in Britain go back and we all get an extra hour. Most people simply sleep through it. But last October, lying in bed at what my body insisted was eight o'clock and my clock insisted was seven, I started wondering: what if every single day had an extra hour? What would I actually do with it? I ended up asking everyone I know, and the answers revealed a lot about them, and about me.
 
 My first answer, I'll admit, was sleep. I'm one of those people who are exhausted every morning. My alarm goes off, I press snooze three times, and I drag myself out of bed feeling as though I've been run over. Scientists say that teenagers often need more sleep than adults, so I could probably justify it. But when I thought about it more carefully, I realised that an extra hour in bed wouldn't change my life. It would just make me slightly less grumpy at breakfast.
@@ -8853,8 +8854,8 @@ None of this means we should be afraid of the internet. It's where I talk to fri
     audioUS: "audio/us/talking-to-history-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.08 7.62 10.65 14.21 18.47 22.75 25.31 28.26 30.25 33.06 36.32 40.61",
-    audioCutsUS: "1.8 7.23 9.89 13.24 17.33 21.7 23.83 26.34 27.87 30.33 33.4 37.7",
+    audioCuts: "1.98 7.4 10.53 14.21 18.54 22.93 25.53 28.53 30.7 33.68 36.98 41.16",
+    audioCutsUS: "1.72 6.82 9.55 13.01 17.15 21.52 23.8 26.49 28.27 30.73 33.82 37.89",
     text: `Hi, I'm Hannah. If I could talk to a famous person from history, I would talk to Marie Curie.
 
 Marie Curie was a scientist. She was born in Poland, and she lived in France. She worked very hard, and she won two Nobel Prizes!
@@ -8895,8 +8896,8 @@ I love science, and I want to be a scientist one day. Marie Curie is my hero.`,
     audio: "audio/uk/talking-to-history-a2.mp3",
     audioUS: "audio/us/talking-to-history-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.83 7.17 10.29 15.43 20.3 24.15 29.56 31.89 36.73 41.8 46.23 48.98",
-    audioCutsUS: "1.66 6.84 9.76 14.79 19.78 23.48 28.99 30.95 35.79 40.73 45.33 47.63",
+    audioCuts: "1.8 6.97 10.15 15.18 19.89 23.75 29 31.44 36.17 41.19 45.56 48.32",
+    audioCutsUS: "1.61 6.82 9.75 14.82 19.72 23.47 28.9 31.08 35.89 40.85 45.39 47.83",
     text: `Hi, I'm Hannah. If I could have a conversation with anyone from history, I would choose Marie Curie.
 
 Marie was born in Warsaw, in Poland. Girls couldn't go to university there at that time, so she moved to Paris to study. She was very poor, and sometimes she didn't have enough money for food or heating. But she became one of the most important scientists in the world. She discovered two new elements, and she was the first woman to win a Nobel Prize.
@@ -8938,8 +8939,8 @@ I'd choose her because she shows that you shouldn't let anyone tell you what you
     audio: "audio/uk/talking-to-history-b1.mp3",
     audioUS: "audio/us/talking-to-history-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.83 6.96 12.71 15.18 24.3 33.4 36.45 41.16 51.02 54.7 65.27 69.74 73.43 80.48 85.45 91.2 94.89 98.56 106.73 110.36",
-    audioCutsUS: "1.66 6.87 12.7 14.95 24.54 34 37.05 41.73 51.95 55.53 66.45 71.05 74.75 82.09 87.44 93.43 97.11 100.7 108.91 112.52",
+    audioCuts: "1.75 6.58 12.11 14.64 23.2 31.93 35.06 39.48 48.62 52.28 61.88 66.18 69.79 76.58 81.17 86.78 90.37 93.99 101.49 105.07",
+    audioCutsUS: "1.56 6.68 12.47 14.77 24.33 33.77 36.87 41.42 51.48 55.14 65.89 70.45 74.27 81.77 86.89 92.89 96.69 100.37 108.47 112.15",
     text: `Hi, I'm Hannah. If I could sit down with anyone from history, I wouldn't choose a king or an emperor. I'd choose Marie Curie, the scientist who changed our understanding of radioactivity.
 
 Her story is remarkable. Women weren't allowed to attend university in Poland, so she studied in secret before moving to Paris, where she lived on bread and tea in a freezing attic. Despite this, she discovered two elements, polonium and radium, and became the first person ever to win Nobel Prizes in two different sciences.
@@ -8986,8 +8987,8 @@ I think her answers would teach me more than any textbook. She proves that curio
     audio: "audio/uk/talking-to-history-b2.mp3",
     audioUS: "audio/us/talking-to-history-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.83 8.1 12.21 18.29 22.48 30.05 42.01 50.54 54.09 62.59 66.47 71.02 80.48 84.86 91.09 95.91 101.28 106.06 112.25 115.48 120.94 126.88 134.57 142.39 147.97 151 154.25 161.78 167.11 172.26 174.93",
-    audioCutsUS: "1.66 8.26 12.58 18.73 22.85 31.26 44.4 53.52 57.09 66.1 69.95 74.36 84.42 88.71 95.16 99.84 105.62 110.41 116.76 120.05 125.53 131.71 139.69 147.88 153.64 156.62 159.71 167.72 173.05 178.44 180.75",
+    audioCuts: "1.79 7.72 11.96 17.8 21.9 29.18 40.99 49.3 52.82 60.96 64.89 69.27 78.59 82.79 89.01 93.55 98.72 103.43 109.51 112.81 118.04 123.93 131.18 138.79 144.34 147.42 150.57 157.88 162.94 168.13 170.83",
+    audioCutsUS: "1.56 7.97 12.28 18.33 22.39 30.46 43.29 52.1 55.64 64.7 68.56 72.83 82.79 86.95 93.38 98.01 103.62 108.32 114.63 117.85 123.25 129.37 137.07 145.13 150.83 153.69 156.57 164.26 169.24 174.87 177.13",
     text: `Hi, I'm Hannah. Our history teacher recently asked us to choose one person from the past we'd most like to interview. Lots of my classmates picked emperors, explorers or musicians. I chose Marie Curie, the physicist and chemist who helped to found the science of radioactivity. The more I've read about her, the more questions I'd want to ask.
 
 Marie was born Maria Skłodowska in Warsaw in eighteen sixty-seven, when Poland was controlled by the Russian Empire. Women weren't permitted to attend university there, so she and her sister joined a secret, illegal network of classes known as the Flying University, which moved from place to place to avoid the authorities. The sisters made a pact: Maria would work as a governess to fund her sister's medical studies in Paris, and then her sister would help her in return. Years later, Maria finally arrived at the Sorbonne. She was so poor that she lived in a tiny unheated attic, sometimes surviving on bread and tea, and once fainted from hunger in the library. Despite all this, she finished top of her class in physics.
