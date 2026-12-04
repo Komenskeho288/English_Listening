@@ -1182,14 +1182,14 @@ So, if a British person ever tells you it's "a bit nippy", don't just reply "yes
     level: "A1",
     topic: "Holidays",
     grammar: ["Present Simple", "There is / There are"],
-    intro: "Ondra from the Czech Republic and his friend Elín from Iceland talk about Christmas.",
+    intro: "Oliver from the Czech Republic and his friend Elín from Iceland talk about Christmas.",
     audio: "audio/uk/christmas-world-a1.mp3",
     audioUS: "audio/us/christmas-world-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
     audioCuts: "2.62 6.55 9.33 14.25 18.57 23.46 27.09 33 36.23 39.73 43.09 47.56 51.2 54.52",
     audioCutsUS: "1.69 4.79 6.71 11.12 14.5 19.02 21.8 27.16 29.59 32.22 34.69 38.3 41.02 43.34",
-    text: `Hi, I'm Ondra. I'm twelve, and I live in the Czech Republic. I love Christmas!
+    text: `Hi, I'm Oliver. I'm twelve, and I live in the Czech Republic. I love Christmas!
 
 In my country, the big day is the twenty-fourth of December. In the evening, we eat fish and potato salad. Then a little bell rings, and we open our presents under the tree.
 
@@ -1199,16 +1199,16 @@ On Christmas Eve, people in Iceland give books. Then they read in bed and eat ch
 
 One day, I want to visit Iceland at Christmas and see the snow and the northern lights.`,
     questions: [
-      { q: "Where does Ondra live?", options: ["*In the Czech Republic", "In Iceland", "In England"] },
-      { q: "When is the big day in Ondra's country?", options: ["*On the twenty-fourth of December", "On the twenty-fifth of December", "On the first of January"] },
-      { q: "What does Ondra's family eat in the evening?", options: ["*Fish and potato salad", "Turkey", "Pizza"] },
+      { q: "Where does Oliver live?", options: ["*In the Czech Republic", "In Iceland", "In England"] },
+      { q: "When is the big day in Oliver's country?", options: ["*On the twenty-fourth of December", "On the twenty-fifth of December", "On the first of January"] },
+      { q: "What does Oliver's family eat in the evening?", options: ["*Fish and potato salad", "Turkey", "Pizza"] },
       { q: "What happens before they open presents?", options: ["*A little bell rings", "They sing a song", "They go to bed"] },
       { q: "Where does Elín live?", options: ["*In Iceland", "In Norway", "In the Czech Republic"] },
       { q: "How many Yule Lads are there?", options: ["Three", "Ten", "*Thirteen"] },
       { q: "Where do children put a shoe?", options: ["Under the tree", "*In the window", "By the door"] },
       { q: "What do bad children get?", options: ["Nothing", "*A potato", "A book"] },
       { q: "What do people in Iceland give on Christmas Eve?", options: ["*Books", "Shoes", "Fish"] },
-      { q: "What does Ondra want to see in Iceland?", options: ["*The snow and the northern lights", "The sea", "A volcano"] }
+      { q: "What does Oliver want to see in Iceland?", options: ["*The snow and the northern lights", "The sea", "A volcano"] }
     ],
     finish: [
       "In the evening, | we eat fish and potato salad.",
@@ -1225,13 +1225,13 @@ One day, I want to visit Iceland at Christmas and see the snow and the northern 
     level: "A2",
     topic: "Holidays",
     grammar: ["Present Simple", "Present Perfect", "Modal Verbs"],
-    intro: "Ondra compares Czech Christmas with his friend Elín's Icelandic one.",
+    intro: "Oliver compares Czech Christmas with his friend Elín's Icelandic one.",
     audio: "audio/uk/christmas-world-a2.mp3",
     audioUS: "audio/us/christmas-world-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "3.91 6.96 12.29 15.4 20.87 26.81 33.13 35.27 39.77 43.31 46.74 51.77 54.8 59.7 68.03",
     audioCutsUS: "3.17 5.42 10.43 12.92 18 23.84 30.36 32.05 35.99 38.51 41.11 45.5 47.65 52.22 61.31",
-    text: `Hi, I'm Ondra, and I'm from the Czech Republic. My friend Elín is from Iceland. We met on a school exchange last year, and last week we talked about Christmas. Our traditions are very different!
+    text: `Hi, I'm Oliver, and I'm from the Czech Republic. My friend Elín is from Iceland. We met on a school exchange last year, and last week we talked about Christmas. Our traditions are very different!
 
 In my country, we celebrate on Christmas Eve, the twenty-fourth of December. Many families buy a live carp a few days before, and it swims in the bath until dinner. Some people don't eat anything all day, because the old story says they'll see a golden pig in the evening. I've never seen it! Our presents come from Baby Jesus, not Father Christmas.
 
@@ -1239,16 +1239,16 @@ In Iceland, Christmas is longer. For thirteen nights, the Yule Lads visit. They'
 
 The most unusual tradition I know is in Japan, where lots of families eat fried chicken from a fast-food restaurant at Christmas. One day, I'd love to see the giant lanterns in the Philippines.`,
     questions: [
-      { q: "How did Ondra and Elín meet?", options: ["*On a school exchange", "On holiday", "Online"] },
+      { q: "How did Oliver and Elín meet?", options: ["*On a school exchange", "On holiday", "Online"] },
       { q: "Where does the carp swim before dinner?", options: ["*In the bath", "In a lake", "In the kitchen sink"] },
       { q: "Why don't some people eat all day?", options: ["*To see a golden pig in the evening", "Because they're ill", "To save money"] },
-      { q: "Has Ondra seen the golden pig?", options: ["Yes, every year", "*No, never", "Yes, once"] },
+      { q: "Has Oliver seen the golden pig?", options: ["Yes, every year", "*No, never", "Yes, once"] },
       { q: "Who brings presents in the Czech Republic?", options: ["Father Christmas", "*Baby Jesus", "The Yule Lads"] },
       { q: "How many nights do the Yule Lads visit?", options: ["Three", "Seven", "*Thirteen"] },
       { q: "Which is the name of a Yule Lad?", options: ["*Spoon Licker", "Cake Eater", "Snow Maker"] },
       { q: "Who does the Yule Cat eat, according to the story?", options: ["*People who don't get new clothes", "Naughty children", "People who eat fish"] },
       { q: "What do lots of families in Japan eat at Christmas?", options: ["Fish", "*Fried chicken", "Turkey"] },
-      { q: "What would Ondra love to see in the Philippines?", options: ["*Giant lanterns", "Big Christmas trees", "Snow"] }
+      { q: "What would Oliver love to see in the Philippines?", options: ["*Giant lanterns", "Big Christmas trees", "Snow"] }
     ],
     finish: [
       "We met on a school exchange last year, | and last week we talked about Christmas.",
@@ -1265,14 +1265,14 @@ The most unusual tradition I know is in Japan, where lots of families eat fried 
     level: "B1",
     topic: "Holidays",
     grammar: ["Present Simple", "Relative Clauses", "Conditionals"],
-    intro: "Ondra and his Icelandic friend Elín swap Christmas traditions, from carp in the bath to the Yule Cat.",
+    intro: "Oliver and his Icelandic friend Elín swap Christmas traditions, from carp in the bath to the Yule Cat.",
     dictation: "1-9, 11-13, 15, 17, 19-21",
     audio: "audio/uk/christmas-world-b1.mp3",
     audioUS: "audio/us/christmas-world-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "4.92 11.83 17.5 21.93 28.04 34.38 39.74 43.7 48.83 56.26 60.65 67.61 73.68 80.42 85.61 93.22 96.89 106.09 112.02 116.34",
     audioCutsUS: "4.36 11.18 16.57 20.36 26.29 32.61 37.66 40.9 45.6 53.48 57.13 64.28 70.11 76.97 81.74 89.65 92.45 102.43 108.44 112.31",
-    text: `Hi, I'm Ondra, and I live in a small town in the Czech Republic. Last year, I met Elín, a girl from Iceland, on a school exchange, and we still video call every week. In December, we compared our Christmas traditions, and we both ended up laughing.
+    text: `Hi, I'm Oliver, and I live in a small town in the Czech Republic. Last year, I met Elín, a girl from Iceland, on a school exchange, and we still video call every week. In December, we compared our Christmas traditions, and we both ended up laughing.
 
 In my family, the most important day is Christmas Eve. A few days before, Dad buys a live carp, which swims in our bath until it's time to cook it. During the day, some people don't eat at all, hoping to see a golden pig on the wall in the evening. After dinner, my sister and I wait in another room until we hear a little bell. That means Baby Jesus has brought the presents.
 
@@ -1284,8 +1284,8 @@ We also discovered some traditions we'd love to borrow from each other. In Icela
 
 If I could see one tradition with my own eyes, it would be the Giant Lantern Festival in the Philippines, where huge lanterns flash with thousands of lights.`,
     questions: [
-      { q: "How do Ondra and Elín keep in touch?", options: ["They write letters", "*They talk on video once a week", "They visit each other every month"] },
-      { q: "What does Ondra's father bring home before Christmas?", options: ["*A fish that is still alive", "A Christmas tree", "A golden pig"] },
+      { q: "How do Oliver and Elín keep in touch?", options: ["They write letters", "*They talk on video once a week", "They visit each other every month"] },
+      { q: "What does Oliver's father bring home before Christmas?", options: ["*A fish that is still alive", "A Christmas tree", "A golden pig"] },
       { q: "Why do some Czech people go hungry on Christmas Eve?", options: ["*They hope for a special sight in the evening", "They're saving room for dinner", "It's a religious rule"] },
       { q: "What happens just before the children get their presents?", options: ["*They hear a bell", "They sing a carol", "They eat the carp"] },
       { q: "How did Elín feel about the carp?", options: ["Amused", "*Very surprised", "Jealous"] },
@@ -1294,7 +1294,7 @@ If I could see one tradition with my own eyes, it would be the Giant Lantern Fes
       { q: "What do the Yule Lads' names tell you?", options: ["*What naughty thing each one does", "Where they live", "How old they are"] },
       { q: "Who is in danger from the Yule Cat, according to the story?", options: ["*People without new clothes", "Children who don't sleep", "Anyone who eats meat"] },
       { q: "What happens in Caracas on Christmas morning?", options: ["*People skate along streets closed to cars", "People swim in the sea", "People light lanterns"] },
-      { q: "What would Ondra most like to see?", options: ["Roller-skating in Venezuela", "*A festival of lights in the Philippines", "The Yule Lads in Iceland"] }
+      { q: "What would Oliver most like to see?", options: ["Roller-skating in Venezuela", "*A festival of lights in the Philippines", "The Yule Lads in Iceland"] }
     ],
     finish: [
       "A few days before, Dad buys a live carp, | which swims in our bath until it's time to cook it.",
@@ -1311,14 +1311,14 @@ If I could see one tradition with my own eyes, it would be the Giant Lantern Fes
     level: "B2",
     topic: "Holidays",
     grammar: ["Present Simple", "Passive", "Conditionals", "Relative Clauses"],
-    intro: "Ondra and his Icelandic friend Elín compare Christmas customs and go hunting for the world's strangest traditions.",
+    intro: "Oliver and his Icelandic friend Elín compare Christmas customs and go hunting for the world's strangest traditions.",
     dictation: "1-4, 6-8, 11-14, 16-17, 19-20, 22-23, 25, 27",
     audio: "audio/uk/christmas-world-b2.mp3",
     audioUS: "audio/us/christmas-world-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "4.91 11.91 18.89 25.07 27.79 35.82 43.48 51.45 56.27 69.47 79.25 84.66 88.69 98.53 106.91 114.53 122.47 129.25 138.44 142.87 154.75 163.61 171.56 178.18 182.99 186.77",
     audioCutsUS: "4.36 12.03 18.87 24.79 26.86 35.16 43.27 51.48 56.02 70.45 80.81 86.03 89.13 99.94 108.64 116.35 124.67 131.55 141.58 145.26 158.16 167.43 175.78 182.59 186.68 189.7",
-    text: `Hi, I'm Ondra, and I live in a small town in the Czech Republic. Last spring, our school took part in an exchange with a school in Reykjavík, and I was paired with a girl called Elín. We've stayed in touch ever since, and in December we decided to compare how our families celebrate Christmas. Within about five minutes, we'd both decided that the other's country was completely mad.
+    text: `Hi, I'm Oliver, and I live in a small town in the Czech Republic. Last spring, our school took part in an exchange with a school in Reykjavík, and I was paired with a girl called Elín. We've stayed in touch ever since, and in December we decided to compare how our families celebrate Christmas. Within about five minutes, we'd both decided that the other's country was completely mad.
 
 Let me start with mine. In the Czech Republic, the main celebration takes place on Christmas Eve, the twenty-fourth of December, rather than on Christmas Day. Many families still buy a live carp a few days beforehand, and it's kept swimming in the bath until it's time to prepare dinner. In our house, this causes a crisis every year, because my little sister names the fish and then refuses to let anyone cook it. Some years, the carp has ended up being released into the river instead. Dinner is usually fried carp or schnitzel with potato salad, and some people fast all day in the hope of seeing a golden piglet appear on the wall, a reward that, as far as I know, nobody has ever actually received.
 
@@ -1330,14 +1330,14 @@ Together, we searched for the strangest customs elsewhere. In Japan, where Chris
 
 If I could witness one tradition with my own eyes, it would be the Giant Lantern Festival in San Fernando, in the Philippines. The lanterns are several metres wide and covered with thousands of lights that flash in patterns to music. Elín, meanwhile, says she wants to come to my house next December. She claims it's to experience Czech traditions. I suspect she just wants to meet the carp.`,
     questions: [
-      { q: "What does Ondra suggest about the golden piglet?", options: ["*Nobody has actually seen it", "Many children see it", "It only appears in the bath"] },
-      { q: "Why might Elín want to visit Ondra next Christmas, in his opinion?", options: ["*She's curious about the fish", "She wants to see the bell", "She wants Czech presents"] },
+      { q: "What does Oliver suggest about the golden piglet?", options: ["*Nobody has actually seen it", "Many children see it", "It only appears in the bath"] },
+      { q: "Why might Elín want to visit Oliver next Christmas, in his opinion?", options: ["*She's curious about the fish", "She wants to see the bell", "She wants Czech presents"] },
       { q: "What does Elín say is the best night of the year?", options: ["*Christmas Eve, spent reading", "The night the first Yule Lad comes", "New Year's Eve"] },
       { q: "Why was the Yule Cat story probably invented?", options: ["*To make workers finish their jobs before the holidays", "To sell new clothes", "To scare naughty children"] },
       { q: "How did Elín react when she heard about the carp?", options: ["*She laughed so much she couldn't hold her phone", "She was disgusted", "She didn't believe him"] },
       { q: "What do the Yule Lads' names describe?", options: ["*The naughty thing each one does", "Where they live", "What they give children"] },
       { q: "Why is Christmas fried chicken popular in Japan?", options: ["*Clever marketing", "It's an old Japanese tradition", "Turkey is too expensive"] },
-      { q: "How did Ondra and Elín meet?", options: ["*Their schools organised an exchange", "Online", "On holiday in Iceland"] },
+      { q: "How did Oliver and Elín meet?", options: ["*Their schools organised an exchange", "Online", "On holiday in Iceland"] },
       { q: "What is unusual about the main Czech celebration?", options: ["*It happens the day before Christmas Day", "It happens in January", "It lasts thirteen days"] },
       { q: "What signal tells Czech children that presents have arrived?", options: ["*The sound of a bell", "A knock on the door", "A song on the radio"] },
       { q: "What makes the lanterns in San Fernando special?", options: ["*They're huge and their lights flash to music", "They float on water", "They're made of paper"] },

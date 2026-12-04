@@ -431,30 +431,54 @@ function parseLesson(L) {
   const dict = pickDictation(L.dictation, sentences.length);
   return { paras, sentences, fullText: paras.join("\n\n"), dict, dictText: dict.map(i => sentences[i]).join(" "), questions, finish, excerpts: [] };
 }
-const norm = s => String(s).toLowerCase().replace(/[‘’`´]/g, "'").replace(/[^a-z0-9'\s-]/g, " ").replace(/(^|\s)-+|-+(\s|$)/g, " ").replace(/\s+/g, " ").trim();
+/* Comparing typed answers: capitals, accents (é = e) and every kind of apostrophe (' ’ ` ´) don't matter.
+   Short and long forms are both right: I'm = I am, don't = do not, can't = cannot, he's = he is / he has. */
+const APOS_ = /[‘’`´ʼʹ′‛＇]/g;
+const norm = s => String(s).replace(APOS_, "'").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9'\s-]/g, " ").replace(/(^|\s)-+|-+(\s|$)/g, " ").replace(/\s+/g, " ").trim();
 const words = s => norm(s).split(" ").filter(Boolean);
+const S_WORDS_ = new Set(["he", "she", "it", "there", "here", "that", "what", "who", "where", "when", "how", "why", "everyone", "everybody", "everything", "nobody", "nothing", "someone", "somebody", "something"]);
+function expandWord(w) {
+  const m = /^(.+)'(m|re|ve|ll|d|s)$/.exec(w);
+  if (w === "won't") return ["will", "not"];
+  if (w === "can't" || w === "cannot") return ["can", "not"];
+  if (w === "shan't") return ["shall", "not"];
+  if (w === "let's") return ["let", "us"];
+  if (/^[a-z]+n't$/.test(w)) return [w.slice(0, -3), "not"];
+  if (!m) return [w];
+  const [, a, b] = m;
+  if (b === "m") return [a, "am"];
+  if (b === "re") return [a, "are"];
+  if (b === "ve") return [a, "have"];
+  if (b === "ll") return [a, "will"];
+  if (b === "d") return [a, "would|had"];
+  return S_WORDS_.has(a) ? [a, "is|has"] : [w];
+}
+const ansWords = s => words(s).flatMap(expandWord);
+const sameWord = (a, b) => a === b || (a.includes("|") && a.split("|").includes(b)) || (b.includes("|") && b.split("|").includes(a));
+const sameAnswer = (typed, answer) => { const t = ansWords(typed), a = ansWords(answer); return t.length === a.length && t.every((w, i) => sameWord(w, a[i])); };
+const showWord = w => w.split("|")[0];
 
 /* Compare a student's answer with the right one, word by word (or letter by letter for one word). */
 function lcs(a, b) {
   const n = a.length, m = b.length, dp = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
-  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) dp[i][j] = sameWord(a[i], b[j]) ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
   const pairs = []; let i = 0, j = 0;
-  while (i < n && j < m) { if (a[i] === b[j]) { pairs.push([i, j]); i++; j++; } else if (dp[i + 1][j] >= dp[i][j + 1]) i++; else j++; }
+  while (i < n && j < m) { if (sameWord(a[i], b[j])) { pairs.push([i, j]); i++; j++; } else if (dp[i + 1][j] >= dp[i][j + 1]) i++; else j++; }
   return pairs;
 }
 function markDiff(answer, typed) {
-  const single = !/\s/.test(answer.trim());
-  const A = single ? [...norm(answer)] : words(answer);
-  const T = single ? [...norm(typed)] : words(typed);
+  const single = ansWords(answer).length < 2 && ansWords(typed).length < 2;
+  const A = single ? [...norm(answer)] : ansWords(answer);
+  const T = single ? [...norm(typed)] : ansWords(typed);
   const matched = lcs(T, A);
   const pairs = matched.concat([[T.length, A.length]]);
   const sep = single ? "" : " ", gap = single ? "_" : "___";
   const yours = [], right = [], toks = [];
   let i = 0, j = 0;
   for (const [pi, pj] of pairs) {
-    for (; i < pi; i++) { yours.push(`<span class="d-bad">${esc(T[i])}</span>`); toks.push([T[i], "bad"]); }
-    for (; j < pj; j++) { yours.push(`<span class="d-gap">${gap}</span>`); right.push(`<span class="d-miss">${esc(A[j])}</span>`); toks.push([A[j], "miss"]); }
-    if (pi < T.length) { yours.push(`<span class="d-ok">${esc(T[pi])}</span>`); right.push(`<span class="d-ok">${esc(A[pj])}</span>`); toks.push([T[pi], "ok"]); i = pi + 1; j = pj + 1; }
+    for (; i < pi; i++) { yours.push(`<span class="d-bad">${esc(showWord(T[i]))}</span>`); toks.push([showWord(T[i]), "bad"]); }
+    for (; j < pj; j++) { yours.push(`<span class="d-gap">${gap}</span>`); right.push(`<span class="d-miss">${esc(showWord(A[j]))}</span>`); toks.push([showWord(A[j]), "miss"]); }
+    if (pi < T.length) { yours.push(`<span class="d-ok">${esc(showWord(T[pi]))}</span>`); right.push(`<span class="d-ok">${esc(showWord(A[pj]))}</span>`); toks.push([showWord(T[pi]), "ok"]); i = pi + 1; j = pj + 1; }
   }
   return { yours: yours.join(sep), right: right.join(sep), toks, correct: matched.length, total: A.length, extra: T.length - matched.length };
 }
@@ -725,7 +749,7 @@ function renderLesson(L) {
       ${steps.some(s => s[0] === "full") ? `
       <section class="step" id="s-full" aria-labelledby="h-full">
         ${stepHead(num("full"), "full", "Full dictation")}
-        <p class="hint">${D.dict.length < D.sentences.length ? `Write ${D.dict.length} sentences from the talk. Together they tell the story in a shorter way.` : "Write the whole talk."} Play one sentence, type it, then go to the next one. Repeat a sentence as often as you need. Capital letters and punctuation don't count.</p>
+        <p class="hint">${D.dict.length < D.sentences.length ? `Write ${D.dict.length} sentences from the talk. Together they tell the story in a shorter way.` : "Write the whole talk."} Play one sentence, type it, then go to the next one. Repeat a sentence as often as you need. Capital letters and punctuation don't count. Short and long forms are both fine (I'm or I am, don't or do not).</p>
         ${canSpeak ? `<div class="dictbar">
           <button class="btn" id="fd-prev" aria-label="Previous sentence">${ICON.prev}</button>
           <button class="btn primary" id="fd-play">${ICON.play}<span>Play sentence</span></button>
@@ -931,12 +955,12 @@ function renderLesson(L) {
       const typed = input.value;
       if (!typed.trim()) { fb.innerHTML = `<span class="small">Type your answer first.</span>`; return; }
       if (kind === "finish" && !RES.d.f[i]) {
-        RES.d.f[i] = [D.finish[i].start, typed.trim(), answer, norm(typed) === norm(answer)];
+        RES.d.f[i] = [D.finish[i].start, typed.trim(), answer, sameAnswer(typed, answer)];
         const fa = RES.d.f.filter(Boolean);
         if (fa.length === D.finish.length && !RES.finish) RES.finish = `${fa.filter(x => x[3]).length}/${D.finish.length}`;
         saveRes();
       }
-      if (norm(typed) === norm(answer)) {
+      if (sameAnswer(typed, answer)) {
         if (!(i in results[kind])) results[kind][i] = true;
         row.classList.add("ok"); input.disabled = true; $("[data-check]", row).disabled = true;
         fb.innerHTML = `<span class="d-ok">✓ Correct!</span>`;
