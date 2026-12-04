@@ -3731,14 +3731,14 @@ So the next time you walk through a forest, remember that you're walking on top 
     level: "A1",
     topic: "Growing up",
     grammar: ["Past Simple", "Present Simple"],
-    intro: "Marek is new at school. He says he loves football, but he doesn't.",
+    intro: "Mark is new at school. He says he loves football, but he doesn't.",
     audio: "audio/uk/just-be-yourself-a1.mp3",
     audioUS: "audio/us/just-be-yourself-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
     audioCuts: "2.44 4.69 7.96 11.19 15.07 18.39 20.79 24.18 26.91 29.8 33.88 37.11 39.99 43.81 47.65 50.61 54.32 57.77 60.93",
     audioCutsUS: "1.56 3.1 5.47 7.94 10.73 13.05 14.84 17.37 19.21 21.18 24.53 26.93 28.88 31.96 34.95 36.94 39.86 42.23 44.59",
-    text: `Hi, I'm Marek. I'm thirteen. Last year, I went to a new school. I didn't have any friends there.
+    text: `Hi, I'm Mark. I'm thirteen. Last year, I went to a new school. I didn't have any friends there.
 
 The boys in my class love football. I said, I love football too! But it wasn't true. I don't like football very much.
 
@@ -3748,11 +3748,11 @@ One day, my sketchbook fell on the floor. A girl in my class looked at my drawin
 
 Now I have lots of friends. We draw together after school. It's good to be you!`,
     questions: [
-      { q: "How old is Marek?", options: ["Twelve", "*Thirteen", "Fourteen"] },
+      { q: "How old is Mark?", options: ["Twelve", "*Thirteen", "Fourteen"] },
       { q: "When did he go to a new school?", options: ["*Last year", "Last week", "Today"] },
       { q: "What do the boys in his class love?", options: ["Drawing", "*Football", "Music"] },
-      { q: "Does Marek like football very much?", options: ["Yes, he does", "*No, he doesn't", "He doesn't know"] },
-      { q: "What does Marek love?", options: ["*Drawing", "Swimming", "Singing"] },
+      { q: "Does Mark like football very much?", options: ["Yes, he does", "*No, he doesn't", "He doesn't know"] },
+      { q: "What does Mark love?", options: ["*Drawing", "Swimming", "Singing"] },
       { q: "What can his animals do?", options: ["Swim and sing", "*Fly, and they are very strong", "Talk and dance"] },
       { q: "Where were his drawings?", options: ["*In his bag", "On the wall", "At home"] },
       { q: "What fell on the floor?", options: ["His phone", "*His sketchbook", "His bag"] },
@@ -3774,13 +3774,13 @@ Now I have lots of friends. We draw together after school. It's good to be you!`
     level: "A2",
     topic: "Growing up",
     grammar: ["Past Simple", "Reported Speech"],
-    intro: "Marek hides his comics at his new school. Then his sketchbook falls on the floor.",
+    intro: "Mark hides his comics at his new school. Then his sketchbook falls on the floor.",
     audio: "audio/uk/just-be-yourself-a2.mp3",
     audioUS: "audio/us/just-be-yourself-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "3.31 5.99 9.85 13.31 16.62 21.82 24.19 27.16 31.48 34.3 37.56 41.71 45.04 47.56 49.59 55.12 60.44",
     audioCutsUS: "2.52 4.54 7.55 10.15 12.75 17.59 19.43 21.46 25.09 27.05 29.44 32.84 35.58 37.4 39.02 44.21 49.13",
-    text: `People often say, just be yourself. But it isn't always easy. My name is Marek, and this is my story.
+    text: `People often say, just be yourself. But it isn't always easy. My name is Mark, and this is my story.
 
 Last year, I started at a new school. I wanted the other students to like me. Most of the boys in my class loved football, so I said I loved it too. But it wasn't true.
 
@@ -3790,10 +3790,10 @@ One day in class, my sketchbook fell on the floor. A girl picked it up and looke
 
 Now lots of people like my comics, and we have a comic club after school. Being yourself is scary at first, but it's easier than pretending.`,
     questions: [
-      { q: "When did Marek start at a new school?", options: ["*Last year", "Last month", "Two years ago"] },
-      { q: "What did Marek want?", options: ["*The other students to like him", "To be the best at football", "To change school again"] },
+      { q: "When did Mark start at a new school?", options: ["*Last year", "Last month", "Two years ago"] },
+      { q: "What did Mark want?", options: ["*The other students to like him", "To be the best at football", "To change school again"] },
       { q: "What did most of the boys love?", options: ["Drawing", "*Football", "Music"] },
-      { q: "What does Marek really love?", options: ["*Drawing", "Football", "Computer games"] },
+      { q: "What does Mark really love?", options: ["*Drawing", "Football", "Computer games"] },
       { q: "What are his comics about?", options: ["*Funny animals with superpowers", "Football players", "His teachers"] },
       { q: "Why didn't he show his comics to anyone?", options: ["*He was afraid people would laugh", "They weren't finished", "His teacher said no"] },
       { q: "Where did his sketchbook fall?", options: ["*On the floor in class", "On the bus", "In the park"] },
@@ -3816,14 +3816,14 @@ Now lots of people like my comics, and we have a comic club after school. Being 
     level: "B1",
     topic: "Growing up",
     grammar: ["Past Simple", "Reported Speech"],
-    intro: "Marek pretends to love football at his new school. Then his secret falls on the floor.",
+    intro: "Mark pretends to love football at his new school. Then his secret falls on the floor.",
     dictation: "1-3, 6-8, 12, 14-15, 19-20, 25-30",
     audio: "audio/uk/just-be-yourself-b1.mp3",
     audioUS: "audio/us/just-be-yourself-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "4.12 7.46 11.25 16.21 21.68 25.29 29.38 33.74 39.07 43.98 48.44 51.04 55.09 58.91 62.48 67.25 72.06 78.47 81.92 85.83 92.17 97.62 104.59 109.2 111.27 115.36 119.42 124.22 127.53",
     audioCutsUS: "3.48 6.21 9.18 13.6 18.73 21.46 24.8 28.57 33.56 38.16 41.94 43.7 47.27 50.3 53.02 57.27 61.79 68.34 71.07 74.2 80.55 85.89 92.89 97.09 98.8 102.36 105.9 110.1 112.45",
-    text: `People often tell teenagers to just be themselves. It sounds easy, but I don't think it is. My name is Marek, and here is my story.
+    text: `People often tell teenagers to just be themselves. It sounds easy, but I don't think it is. My name is Mark, and here is my story.
 
 When I started at a new school last year, I really wanted to fit in. Most of the boys in my class loved football, so I pretended to love it too. I watched matches I didn't care about.
 
@@ -3839,19 +3839,19 @@ Soon, other people wanted to see my drawings too. Now we even have a small comic
 
 I still watch football sometimes, but only when I want to. Being yourself is scary at first. But it's much less tiring than pretending.`,
     questions: [
-      { q: "What does Marek think about the advice \"just be yourself\"?", options: ["*It's harder than it sounds", "It's silly", "It's the best advice"] },
-      { q: "Why did Marek watch football matches?", options: ["*He wanted the other boys to like him", "He loved football", "His dad made him"] },
-      { q: "What does Marek really love doing?", options: ["Playing football", "*Making comics", "Reading"] },
-      { q: "Where did Marek hide his sketchbook?", options: ["*In his bag", "Under his bed", "In his locker"] },
+      { q: "What does Mark think about the advice \"just be yourself\"?", options: ["*It's harder than it sounds", "It's silly", "It's the best advice"] },
+      { q: "Why did Mark watch football matches?", options: ["*He wanted the other boys to like him", "He loved football", "His dad made him"] },
+      { q: "What does Mark really love doing?", options: ["Playing football", "*Making comics", "Reading"] },
+      { q: "Where did Mark hide his sketchbook?", options: ["*In his bag", "Under his bed", "In his locker"] },
       { q: "How did the girl see his drawings?", options: ["*She found his sketchbook on the floor", "He showed her", "Tom told her"] },
-      { q: "How did Marek feel at that moment?", options: ["*Very embarrassed", "Proud", "Angry"] },
+      { q: "How did Mark feel at that moment?", options: ["*Very embarrassed", "Proud", "Angry"] },
       { q: "What did the girl think of his comics?", options: ["They were funny", "*They were great", "They were strange"] },
       { q: "Who did the girl want a comic for?", options: ["Herself", "*Her younger brother", "Her teacher"] },
       { q: "What did Tom like drawing?", options: ["*Cars and robots", "Animals", "Football players"] },
       { q: "Why did Tom keep his drawings secret?", options: ["*He thought others saw him as a sports person", "He was bad at drawing", "His parents didn't like it"] },
-      { q: "What did Marek realise about Tom?", options: ["*Tom had been pretending too", "Tom didn't like him", "Tom was a better artist"] },
+      { q: "What did Mark realise about Tom?", options: ["*Tom had been pretending too", "Tom didn't like him", "Tom was a better artist"] },
       { q: "What did the students start?", options: ["*A comic club", "A football team", "A school magazine"] },
-      { q: "What has Marek learned?", options: ["*Pretending is more tiring than being yourself", "Football is boring", "You should never change schools"] }
+      { q: "What has Mark learned?", options: ["*Pretending is more tiring than being yourself", "Football is boring", "You should never change schools"] }
     ],
     finish: [
       "When I started at a new school last year, | I really wanted to fit in.",
@@ -3868,20 +3868,20 @@ I still watch football sometimes, but only when I want to. Being yourself is sca
     level: "B2",
     topic: "Growing up",
     grammar: ["Past Simple", "Past Perfect", "Past Continuous", "Conditionals"],
-    intro: "Marek looks back on a year of pretending, and asks what \"being yourself\" really means.",
+    intro: "Mark looks back on a year of pretending, and asks what \"being yourself\" really means.",
     dictation: "1-3, 5, 8, 10-11, 14, 16, 18-21, 26-27, 29-30, 32, 34",
     audio: "audio/uk/just-be-yourself-b2.mp3",
     audioUS: "audio/us/just-be-yourself-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "5.95 11.54 16.52 20.57 26.11 33.83 43.87 46.42 48.93 55.55 59.97 68.81 73.3 78.97 87.25 93.47 96.49 100.2 104.94 106.85 111.86 115.22 120.36 128.49 135.5 140.63 146 151.31 153.91 158.6 162.47 167.5 170.3",
     audioCutsUS: "5.96 11.35 16.12 19.66 24.96 33.22 43.87 45.51 47.38 54.11 57.97 67.39 71.38 76.69 85.69 91.55 93.69 96.72 101.17 102.66 107.3 109.81 114.91 123.72 130.89 135.69 140.69 145.7 147.53 151.75 155.16 160.13 162.02",
-    text: `My name is Marek, and I've always found the advice "just be yourself" slightly irritating. Adults say it as if it were the simplest thing in the world, like tying your shoelaces. But when you're a teenager, you're still working out who "yourself" actually is. And even if you know, showing it can feel like a risk.
+    text: `My name is Mark, and I've always found the advice "just be yourself" slightly irritating. Adults say it as if it were the simplest thing in the world, like tying your shoelaces. But when you're a teenager, you're still working out who "yourself" actually is. And even if you know, showing it can feel like a risk.
 
 When I moved to a new school last year, I made a decision on the very first day. Most of the boys in my class were obsessed with football, so I became obsessed with football too, or at least I pretended to be. I memorised players' names and transfer fees, watched matches I found painfully dull and nodded enthusiastically at conversations I didn't really follow. It worked, in a way. People accepted me. But I came home every evening feeling exhausted, as though I'd spent the whole day acting in a play.
 
 What nobody knew was that my real passion is drawing. I'd been creating comics since I was small, mostly about bizarre animals with ridiculous superpowers, like a hedgehog who could control the weather. I carried my sketchbook everywhere, but it never left my bag. I was convinced that if anyone saw it, I'd be labelled as childish or weird.
 
-Then, one afternoon, during a particularly boring geography lesson, the sketchbook slipped out of my bag and landed open on the floor. Before I could grab it, a girl called Eliška picked it up and started flicking through the pages. I remember my face burning. I genuinely wanted the ground to swallow me. But instead of laughing, she looked up and said, "Did you draw all of these? They're brilliant." Then she asked whether I'd draw a comic for her little brother's birthday.
+Then, one afternoon, during a particularly boring geography lesson, the sketchbook slipped out of my bag and landed open on the floor. Before I could grab it, a girl called Eliza picked it up and started flicking through the pages. I remember my face burning. I genuinely wanted the ground to swallow me. But instead of laughing, she looked up and said, "Did you draw all of these? They're brilliant." Then she asked whether I'd draw a comic for her little brother's birthday.
 
 Word spread surprisingly quickly. Within a couple of weeks, people I'd barely spoken to were asking to see my work. And here's the part that really surprised me: two of the most dedicated football fans in my class turned out to be secret artists too. One of them had been hiding a notebook full of robots, because he thought everyone expected him to be "the sporty one". All of us had been pretending, each of us assuming we were the only one.
 
@@ -3889,18 +3889,18 @@ Today, we run a comic club after school, with about ten regular members. I still
 
 So, what have I learned? I don't think being yourself means ignoring what other people think. That's impossible, and probably not even healthy. For me, it means not wasting energy hiding the things that make you happy. Pretending is tiring. Being honest is frightening at first, but it gets easier, and it's the only way to find people who like you for who you really are.`,
     questions: [
-      { q: "How did Marek feel at the end of each school day at first?", options: ["*Worn out from pretending", "Happy to be accepted", "Lonely and bored"] },
-      { q: "What did Marek's comic hedgehog do?", options: ["*Control the weather", "Play football", "Fly"] },
-      { q: "Why does Marek think \"just be yourself\" is hard advice for teenagers?", options: ["*They may not yet know who they are", "They don't listen to adults", "It's too simple"] },
-      { q: "What did Marek do to appear interested in football?", options: ["*He learned facts about players and money", "He joined the school team", "He bought a football shirt"] },
-      { q: "What was the reaction to Marek's drawings once people knew?", options: ["*Many people wanted to see them", "People laughed", "Nobody cared"] },
-      { q: "What did Marek and some of the football fans have in common?", options: ["*They were all hiding their love of drawing", "They all hated football", "They all wanted to leave the school"] },
-      { q: "How did Marek feel when Eliška picked up his sketchbook?", options: ["*Deeply embarrassed", "Proud", "Angry"] },
-      { q: "What does Marek say about ignoring other people's opinions?", options: ["*It isn't possible or even good for you", "It's the key to happiness", "It's easy"] },
-      { q: "In which lesson did Marek's secret come out?", options: ["Art", "*Geography", "Maths"] },
-      { q: "What does Marek now do with football?", options: ["*Watches it sometimes, when he chooses", "Never watches it", "Plays in a team"] },
-      { q: "What does Marek think being yourself means?", options: ["*Not hiding what makes you happy", "Doing what you want all the time", "Ignoring others"] },
-      { q: "How does Marek describe being honest about yourself?", options: ["*Scary at first, then easier", "Always easy", "Never worth it"] }
+      { q: "How did Mark feel at the end of each school day at first?", options: ["*Worn out from pretending", "Happy to be accepted", "Lonely and bored"] },
+      { q: "What did Mark's comic hedgehog do?", options: ["*Control the weather", "Play football", "Fly"] },
+      { q: "Why does Mark think \"just be yourself\" is hard advice for teenagers?", options: ["*They may not yet know who they are", "They don't listen to adults", "It's too simple"] },
+      { q: "What did Mark do to appear interested in football?", options: ["*He learned facts about players and money", "He joined the school team", "He bought a football shirt"] },
+      { q: "What was the reaction to Mark's drawings once people knew?", options: ["*Many people wanted to see them", "People laughed", "Nobody cared"] },
+      { q: "What did Mark and some of the football fans have in common?", options: ["*They were all hiding their love of drawing", "They all hated football", "They all wanted to leave the school"] },
+      { q: "How did Mark feel when Eliza picked up his sketchbook?", options: ["*Deeply embarrassed", "Proud", "Angry"] },
+      { q: "What does Mark say about ignoring other people's opinions?", options: ["*It isn't possible or even good for you", "It's the key to happiness", "It's easy"] },
+      { q: "In which lesson did Mark's secret come out?", options: ["Art", "*Geography", "Maths"] },
+      { q: "What does Mark now do with football?", options: ["*Watches it sometimes, when he chooses", "Never watches it", "Plays in a team"] },
+      { q: "What does Mark think being yourself means?", options: ["*Not hiding what makes you happy", "Doing what you want all the time", "Ignoring others"] },
+      { q: "How does Mark describe being honest about yourself?", options: ["*Scary at first, then easier", "Always easy", "Never worth it"] }
     ],
     finish: [
       "Adults say it as if it were the simplest thing in the world, | like tying your shoelaces.",
@@ -4664,12 +4664,12 @@ Looking back, what makes this the best present isn't just Noodle herself. It's k
     level: "A1",
     topic: "Friends",
     grammar: ["Present Simple"],
-    intro: "Tereza tells us about her best friend, Lily.",
+    intro: "Tessa tells us about her best friend, Lily.",
     audio: "audio/uk/my-best-friend-a1.mp3",
     audioUS: "audio/my-best-friend-a1.mp3",
     audioCredit: "American voice made with ElevenLabs (elevenlabs.io). British voice made with Kokoro (open source).",
     audioCuts: "1.54 3.81 9.26 11.86 14.3 17.32 21.14 24.16 27.32 31.03 34.63 37.41 40.88 43.62 47.08 50 52.4",
-    text: `Hello! My name is Tereza. I am twelve years old, and I live in a small town with my mum, my dad and my brother.
+    text: `Hello! My name is Tessa. I am twelve years old, and I live in a small town with my mum, my dad and my brother.
 
 My best friend is called Lily. She is in my class at school. Lily has long red hair and green eyes. She is very funny, and she always helps me with maths.
 
@@ -4681,16 +4681,16 @@ Lily has a cat called Pepper. Pepper is black and white, and he sleeps all day. 
 
 Who is your best friend? What do you do together?`,
     questions: [
-      { q: "How old is Tereza?", options: ["Ten", "*Twelve", "Fourteen"] },
-      { q: "Where does Tereza live?", options: ["In a big city", "*In a small town", "In a village by the sea"] },
+      { q: "How old is Tessa?", options: ["Ten", "*Twelve", "Fourteen"] },
+      { q: "Where does Tessa live?", options: ["In a big city", "*In a small town", "In a village by the sea"] },
       { q: "Who is Lily?", options: ["Her sister", "*Her best friend", "Her teacher"] },
       { q: "What colour is Lily's hair?", options: ["Brown", "Black", "*Red"] },
-      { q: "What does Lily help Tereza with?", options: ["English", "*Maths", "Music"] },
+      { q: "What does Lily help Tessa with?", options: ["English", "*Maths", "Music"] },
       { q: "Where do they go after school?", options: ["*To the park", "To the cinema", "To the shops"] },
-      { q: "What ice cream does Tereza like?", options: ["Chocolate", "*Strawberry", "Vanilla"] },
-      { q: "What does Tereza do in their videos?", options: ["She sings", "She dances", "*She plays the piano"] },
+      { q: "What ice cream does Tessa like?", options: ["Chocolate", "*Strawberry", "Vanilla"] },
+      { q: "What does Tessa do in their videos?", options: ["She sings", "She dances", "*She plays the piano"] },
       { q: "What is Pepper?", options: ["A dog", "*A cat", "A rabbit"] },
-      { q: "What pet does Tereza want?", options: ["A cat", "*A dog", "A fish"] }
+      { q: "What pet does Tessa want?", options: ["A cat", "*A dog", "A fish"] }
     ],
     finish: [
       "She is very funny, and | she always helps me with maths.",
@@ -4707,13 +4707,13 @@ Who is your best friend? What do you do together?`,
     level: "A2",
     topic: "Friends",
     grammar: ["Present Simple", "Past Simple"],
-    intro: "Tereza tells us how she met her best friend, Lily.",
+    intro: "Tessa tells us how she met her best friend, Lily.",
     audio: "audio/uk/my-best-friend-a2.mp3",
     audioUS: "audio/us/my-best-friend-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "1.54 3.8 8.64 10.99 15.96 19.32 24.02 27.11 31.68 35.48 39.13 41.91 45.33 48.99 52.12 54.15",
     audioCutsUS: "1.27 3.18 8.18 10.34 15.36 18.62 23.21 26.12 30.57 34.48 37.94 40.55 43.91 47.36 50.4 52.08",
-    text: `Hello! My name is Tereza. I'm twelve, and I live in a small town with my parents and my older brother.
+    text: `Hello! My name is Tessa. I'm twelve, and I live in a small town with my parents and my older brother.
 
 My best friend is Lily. We met on our first day at school, when we were both lost and couldn't find our classroom. Lily has long red hair, and she's very funny. She's also really good at maths, and she often helps me with my homework.
 
@@ -4725,16 +4725,16 @@ Lily has a lazy black and white cat called Pepper. I'd love a pet too, but my mu
 
 What about you? Who is your best friend?`,
     questions: [
-      { q: "Who does Tereza live with?", options: ["*Her parents and her older brother", "Her grandmother", "Her mum and her sister"] },
-      { q: "When did Tereza and Lily meet?", options: ["*On their first day at school", "On holiday", "At a birthday party"] },
+      { q: "Who does Tessa live with?", options: ["*Her parents and her older brother", "Her grandmother", "Her mum and her sister"] },
+      { q: "When did Tessa and Lily meet?", options: ["*On their first day at school", "On holiday", "At a birthday party"] },
       { q: "What was the problem that day?", options: ["It was raining", "*They couldn't find their classroom", "They were late"] },
       { q: "What is Lily really good at?", options: ["English", "*Maths", "Sport"] },
       { q: "Where do they usually go after school?", options: ["To the cinema", "*To the park", "To Lily's house"] },
       { q: "What do they eat there?", options: ["Pizza", "*Ice cream", "Sandwiches"] },
-      { q: "Which ice cream does Tereza prefer?", options: ["Chocolate", "*Strawberry", "Vanilla"] },
+      { q: "Which ice cream does Tessa prefer?", options: ["Chocolate", "*Strawberry", "Vanilla"] },
       { q: "What do they make at the weekend?", options: ["Cakes", "*Music videos", "Comics"] },
       { q: "What is Pepper like?", options: ["Small and noisy", "*Lazy, black and white", "Young and brown"] },
-      { q: "Why doesn't Tereza have a pet?", options: ["*Her mum says no", "She doesn't like animals", "She is allergic"] }
+      { q: "Why doesn't Tessa have a pet?", options: ["*Her mum says no", "She doesn't like animals", "She is allergic"] }
     ],
     finish: [
       "We met on our first day | at school",
@@ -4751,14 +4751,14 @@ What about you? Who is your best friend?`,
     level: "B1",
     topic: "Friends",
     grammar: ["Present Simple", "Past Simple", "Relative Clauses"],
-    intro: "Tereza explains what makes Lily such a good friend.",
+    intro: "Tessa explains what makes Lily such a good friend.",
     dictation: "1-3, 5-8, 10-11, 13, 15, 17, 21-25",
     audio: "audio/uk/my-best-friend-b1.mp3",
     audioUS: "audio/us/my-best-friend-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "2.02 5.91 9.06 14.55 17.47 20.94 25.16 29.14 34.35 38.8 43.43 49.72 52.16 61.26 64.56 69.67 72.31 77.36 82.32 86.99 89.91 94.64 97.9 101.12",
     audioCutsUS: "1.8 5.75 8.64 14.26 16.96 20.41 24.69 28.39 33.65 38.31 42.91 49.26 51.51 60.95 64.11 69.33 71.69 76.84 81.98 86.94 89.7 94.47 97.56 100.56",
-    text: `Hi, I'm Tereza. I'm twelve, and I want to tell you about my best friend, Lily.
+    text: `Hi, I'm Tessa. I'm twelve, and I want to tell you about my best friend, Lily.
 
 We met in a slightly embarrassing way. On our first day at secondary school, we both got lost and ended up in the teachers' kitchen. A teacher found us eating biscuits there! We laughed so much that we've been friends ever since.
 
@@ -4777,15 +4777,15 @@ A good friend isn't someone who's perfect. It's someone who makes ordinary days 
       { q: "Why is the way the girls met a bit embarrassing?", options: ["*They were found in a room they shouldn't have been in", "They fell over in the corridor", "They arrived late for a lesson"] },
       { q: "What were the girls doing when they were found?", options: ["*Having a snack", "Making tea", "Hiding from a teacher"] },
       { q: "What does Lily do for other people?", options: ["*She helps them feel relaxed", "She makes them laugh", "She gives them presents"] },
-      { q: "Which school subject does Lily help Tereza with?", options: ["English", "*Maths", "Science"] },
-      { q: "How does Lily make Tereza feel when she helps her?", options: ["*Not stupid at all", "A bit silly", "Bored"] },
+      { q: "Which school subject does Lily help Tessa with?", options: ["English", "*Maths", "Science"] },
+      { q: "How does Lily make Tessa feel when she helps her?", options: ["*Not stupid at all", "A bit silly", "Bored"] },
       { q: "What do the girls do on their favourite bench?", options: ["*Talk for a long time", "Do their homework", "Eat ice cream"] },
-      { q: "Why was Tereza scared last year?", options: ["*She thought she might lose her friend", "Lily was ill", "She changed schools"] },
+      { q: "Why was Tessa scared last year?", options: ["*She thought she might lose her friend", "Lily was ill", "She changed schools"] },
       { q: "How do the girls stay in touch during the week?", options: ["*They do homework together on video", "They write letters", "They meet every day"] },
       { q: "Why do they meet halfway on Saturdays?", options: ["*It's fair for both of them", "The café is near school", "Their parents work there"] },
-      { q: "What is the café famous for, according to Tereza?", options: ["*Its hot chocolate", "Its cakes", "Its ice cream"] },
+      { q: "What is the café famous for, according to Tessa?", options: ["*Its hot chocolate", "Its cakes", "Its ice cream"] },
       { q: "What do the girls disagree about?", options: ["*Ice cream flavours", "Music", "Films"] },
-      { q: "What does Tereza think makes someone a good friend?", options: ["*They make normal days more fun", "They never argue with you", "They're always perfect"] }
+      { q: "What does Tessa think makes someone a good friend?", options: ["*They make normal days more fun", "They never argue with you", "They're always perfect"] }
     ],
     finish: [
       "On our first day at secondary school, | we both got lost and ended up in the teachers' kitchen.",
@@ -4802,14 +4802,14 @@ A good friend isn't someone who's perfect. It's someone who makes ordinary days 
     level: "B2",
     topic: "Friends",
     grammar: ["Past Simple", "Present Perfect", "Present Simple", "Comparatives & Superlatives"],
-    intro: "Tereza reflects on her friendship with Lily and what makes a friendship last.",
+    intro: "Tessa reflects on her friendship with Lily and what makes a friendship last.",
     dictation: "1-5, 9, 11-16, 18, 20, 24-25, 27, 31-32",
     audio: "audio/uk/my-best-friend-b2.mp3",
     audioUS: "audio/us/my-best-friend-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "2.02 6.09 10 16.77 19.71 23.55 28.28 36.23 38.2 47.25 50.12 56.01 58.8 61.47 65.77 70.11 77.45 83.98 90.48 98.2 101.28 104.44 106.92 114.83 120.94 128.6 130.6 141.35 145.32 148.66 153.55",
     audioCutsUS: "1.81 5.72 9.65 16.84 19.57 23.54 28.3 36.67 38.38 47.91 50.53 56.51 59.06 61.48 65.81 70.05 77.72 84.71 91.09 99.17 101.98 104.72 106.81 114.94 121.09 128.97 130.77 142.25 146.12 149.41 154.44",
-    text: `Hi, I'm Tereza. They say you can't choose your family, but you can choose your friends. In my case, though, I'm not sure I chose my best friend at all. I think it was more of an accident, involving a wrong turn, a staff kitchen and a packet of chocolate biscuits.
+    text: `Hi, I'm Tessa. They say you can't choose your family, but you can choose your friends. In my case, though, I'm not sure I chose my best friend at all. I think it was more of an accident, involving a wrong turn, a staff kitchen and a packet of chocolate biscuits.
 
 It was our first day at secondary school. The building was enormous, and the corridors all looked the same. I'd been sent to find a classroom on the second floor and got hopelessly lost. I opened a door, hoping for the best, and found myself in the teachers' kitchen, where another girl, equally lost, was already standing. Her name was Lily. We were so relieved not to be alone that we sat down to work out where we were, and somehow ended up eating a few biscuits from an open packet on the table. That's exactly when a teacher walked in. She was more amused than angry, but we were mortified, and we laughed about it for the rest of the week. We've been inseparable ever since.
 
@@ -4821,18 +4821,18 @@ The real test of our friendship came last year, when Lily's family moved to the 
 
 What I've learned is that friendships don't survive on their own. Like anything valuable, they need looking after. A true friend isn't someone who's perfect, or someone who always agrees with you. It's someone who knows all your flaws and still chooses to spend their Saturday with you.`,
     questions: [
-      { q: "What does Tereza think friendships need to survive?", options: ["*Effort and care", "Luck", "Living close together"] },
+      { q: "What does Tessa think friendships need to survive?", options: ["*Effort and care", "Luck", "Living close together"] },
       { q: "Why did the two girls stay in the kitchen?", options: ["*They were relieved to find someone else who was lost", "They were hungry", "A teacher told them to wait"] },
       { q: "How did the girls feel when the teacher found them?", options: ["*Very embarrassed", "Not bothered", "Frightened"] },
-      { q: "What is the main difference between the girls?", options: ["*Tereza speaks without thinking, Lily listens", "Lily is louder", "Tereza is more patient"] },
-      { q: "Which of these did the girls NOT argue about, according to Tereza?", options: ["Ice cream", "Cats and dogs", "*Football teams"] },
-      { q: "How did the girls' longest argument end?", options: ["*Neither of them could remember what it was about", "Lily agreed with Tereza", "They asked a teacher"] },
-      { q: "Why is it difficult for Tereza to visit Lily now?", options: ["*It involves two changes of bus", "Lily lives abroad", "Lily's parents don't allow visits"] },
-      { q: "Why was Tereza worried when Lily moved?", options: ["*She'd seen other friendships fade", "Lily was angry with her", "Lily found a new friend"] },
+      { q: "What is the main difference between the girls?", options: ["*Tessa speaks without thinking, Lily listens", "Lily is louder", "Tessa is more patient"] },
+      { q: "Which of these did the girls NOT argue about, according to Tessa?", options: ["Ice cream", "Cats and dogs", "*Football teams"] },
+      { q: "How did the girls' longest argument end?", options: ["*Neither of them could remember what it was about", "Lily agreed with Tessa", "They asked a teacher"] },
+      { q: "Why is it difficult for Tessa to visit Lily now?", options: ["*It involves two changes of bus", "Lily lives abroad", "Lily's parents don't allow visits"] },
+      { q: "Why was Tessa worried when Lily moved?", options: ["*She'd seen other friendships fade", "Lily was angry with her", "Lily found a new friend"] },
       { q: "Which of these do the girls NOT do to stay in touch?", options: ["Video call", "Send silly voice messages", "*Write letters"] },
       { q: "What kind of people does Lily make feel comfortable?", options: ["*All kinds, from new students to old people", "Only her close friends", "Only children"] },
-      { q: "Why does Tereza appreciate Lily's help with maths?", options: ["*She never makes Tereza feel stupid", "She gives her answers", "She's a maths teacher's daughter"] },
-      { q: "What is Tereza's definition of a true friend?", options: ["*Someone who accepts your faults and still wants to be with you", "Someone who never argues", "Someone who lives nearby"] }
+      { q: "Why does Tessa appreciate Lily's help with maths?", options: ["*She never makes Tessa feel stupid", "She gives her answers", "She's a maths teacher's daughter"] },
+      { q: "What is Tessa's definition of a true friend?", options: ["*Someone who accepts your faults and still wants to be with you", "Someone who never argues", "Someone who lives nearby"] }
     ],
     finish: [
       "I think it was more of an accident, | involving a wrong turn, a staff kitchen and a packet of chocolate biscuits.",
@@ -5126,7 +5126,7 @@ But one moment changed everything. A tiny cat arrived with an injured leg, and I
 
 I've also discovered that there are lots of different kinds of vets. Some look after pets in towns, some work with farm animals, and some travel to wildlife parks to treat elephants or rhinos. My dream is to work with wild animals one day, perhaps helping to protect endangered species.
 
-To find out more, I interviewed our family vet, Dr Novak, for a school project. She told me that the hardest part of her job isn't the surgery, but talking to worried owners and giving them bad news. She also said she works long hours, and sometimes she's called out in the middle of the night. When I asked if she ever regretted her choice, she laughed and said never, not even once. She's going to let me spend a day at her clinic next summer. I'm already counting the days.
+To find out more, I interviewed our family vet, Dr Nolan, for a school project. She told me that the hardest part of her job isn't the surgery, but talking to worried owners and giving them bad news. She also said she works long hours, and sometimes she's called out in the middle of the night. When I asked if she ever regretted her choice, she laughed and said never, not even once. She's going to let me spend a day at her clinic next summer. I'm already counting the days.
 
 I know it won't be easy. Vets have to study for years, and I need to get much better at chemistry. Some people say that computers will do lots of jobs in the future. Maybe they will, but I don't think a computer can calm down a frightened dog.
 
@@ -5210,14 +5210,14 @@ So my answer hasn't changed. It's just become more realistic.`,
     level: "A1",
     topic: "Family",
     grammar: ["Present Simple"],
-    intro: "Jakub talks about his favourite TV family, the Simpsons.",
+    intro: "Jacob talks about his favourite TV family, the Simpsons.",
     audio: "audio/uk/my-family-a1.mp3",
     audioUS: "audio/us/my-family-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
     audioCuts: "2.62 6.83 11.45 14.97 17.38 21.61 25.36 28.13 31.42 34.76 37.8 40.02 43.62 45.88 49.91 52.59 56.09",
     audioCutsUS: "1.84 5.29 9.15 11.84 13.68 17.12 20.12 22 24.23 26.46 28.62 30.2 32.98 34.61 37.97 40.02 42.57",
-    text: `Hi, I'm Jakub. My favourite TV family is the Simpsons. They're yellow, and they live in a town called Springfield.
+    text: `Hi, I'm Jacob. My favourite TV family is the Simpsons. They're yellow, and they live in a town called Springfield.
 
 There are five people in the family. Homer is the dad. He works at a power station, and he loves doughnuts. He's lazy, but he loves his family.
 
@@ -5227,7 +5227,7 @@ They have three children. Bart is ten. He's naughty, and he likes skateboarding.
 
 They also have a dog and a cat. The Simpsons aren't perfect, but they're very funny!`,
     questions: [
-      { q: "What is Jakub's favourite TV family?", options: ["*The Simpsons", "The Addams Family", "The Griffins"] },
+      { q: "What is Jacob's favourite TV family?", options: ["*The Simpsons", "The Addams Family", "The Griffins"] },
       { q: "What colour are the Simpsons?", options: ["Green", "*Yellow", "Blue"] },
       { q: "Where do they live?", options: ["*In Springfield", "In London", "In New York"] },
       { q: "How many people are in the family?", options: ["Four", "*Five", "Six"] },
@@ -5253,13 +5253,13 @@ They also have a dog and a cat. The Simpsons aren't perfect, but they're very fu
     level: "A2",
     topic: "Family",
     grammar: ["Present Simple", "Comparatives & Superlatives"],
-    intro: "Jakub compares two famous TV families with his own.",
+    intro: "Jacob compares two famous TV families with his own.",
     audio: "audio/uk/my-family-a2.mp3",
     audioUS: "audio/us/my-family-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "2.35 8.41 10.94 17.77 21.34 28.19 31.85 35.1 41.61 44.8 52.86 57.61 62.11 67.19 70.98",
     audioCutsUS: "1.71 7.87 9.72 16.55 19.26 26.06 28.82 31.07 37.33 39.62 48.18 52.59 56.7 61.37 64.39",
-    text: `Hi, I'm Jakub. People often say there's no such thing as a normal family, and TV families prove it.
+    text: `Hi, I'm Jacob. People often say there's no such thing as a normal family, and TV families prove it.
 
 Take the Simpsons. Homer, the dad, is lazy and makes lots of mistakes, but he always tries to do the right thing in the end. Marge, the mum, keeps everyone together. Bart, their son, is always in trouble, and Lisa, his younger sister, is the cleverest person in the house. And there's baby Maggie, who never speaks.
 
@@ -5276,10 +5276,10 @@ I think a family isn't about being normal. It's about people who care about you.
       { q: "What does Maggie never do?", options: ["Sleep", "*Speak", "Cry"] },
       { q: "Where does the Addams Family live?", options: ["*In a dark, spooky house", "In a flat", "In Springfield"] },
       { q: "What does Wednesday never do?", options: ["Speak", "*Smile", "Sleep"] },
-      { q: "What does Jakub say about Gomez and Morticia?", options: ["*They love each other and their children very much", "They argue a lot", "They're very strict"] },
-      { q: "Why does Jakub have two homes?", options: ["*His parents are divorced", "His family is rich", "He goes to boarding school"] },
+      { q: "What does Jacob say about Gomez and Morticia?", options: ["*They love each other and their children very much", "They argue a lot", "They're very strict"] },
+      { q: "Why does Jacob have two homes?", options: ["*His parents are divorced", "His family is rich", "He goes to boarding school"] },
       { q: "Who is Max?", options: ["His cousin", "*His dad's girlfriend's son", "His best friend"] },
-      { q: "What is a family about, according to Jakub?", options: ["Being normal", "*People who care about you", "Living in one house"] }
+      { q: "What is a family about, according to Jacob?", options: ["Being normal", "*People who care about you", "Living in one house"] }
     ],
     finish: [
       "People often say there's no such thing as a normal family, and | TV families prove it.",
@@ -5296,38 +5296,38 @@ I think a family isn't about being normal. It's about people who care about you.
     level: "B1",
     topic: "Family",
     grammar: ["Present Simple", "Past Simple", "Present Perfect"],
-    intro: "Jakub describes his patchwork family and why it works.",
+    intro: "Jacob describes his patchwork family and why it works.",
     dictation: "1-4, 7-13, 15, 17-21",
     audio: "audio/uk/my-family-b1.mp3",
     audioUS: "audio/us/my-family-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "2.35 8.01 11.96 15.53 22.25 29.19 34.01 38.47 43.43 47.79 53.74 59.12 63.33 71.45 75.53 83.59 90.12 95.65 100.81 106.31",
     audioCutsUS: "1.71 7.23 10.63 13.37 20.02 27.2 31.42 35.44 40.02 43.77 49.58 54.82 58.59 66.94 70.41 78.73 85.3 90.64 95.44 100.76",
-    text: `Hi, I'm Jakub. When teachers ask us to draw a family tree, mine always needs extra paper. It isn't a simple tree; it's more like a forest.
+    text: `Hi, I'm Jacob. When teachers ask us to draw a family tree, mine always needs extra paper. It isn't a simple tree; it's more like a forest.
 
 My parents divorced when I was seven. I was upset at the time, of course, but they made sure I knew it wasn't my fault and that they both still loved me. Now I live with my mum during the week and spend weekends with my dad, who lives about twenty minutes away.
 
-Two years ago, my mum remarried, so I have a stepdad, Pavel. He isn't trying to replace my dad, which I really appreciate. He's just another adult on my side, and he makes amazing pancakes. Pavel has a daughter, Ema, so I also have a stepsister. We argued a lot at first, but now we're a team, especially when we want to stay up late.
+Two years ago, my mum remarried, so I have a stepdad, Paul. He isn't trying to replace my dad, which I really appreciate. He's just another adult on my side, and he makes amazing pancakes. Paul has a daughter, Emma, so I also have a stepsister. We argued a lot at first, but now we're a team, especially when we want to stay up late.
 
-Then there's my grandma, who's a widow; my grandad died before I was born. She lives nearby and collects me from school on Wednesdays. And I have a godmother, Lucie, my mum's best friend, who always remembers my birthday and sends me postcards from her travels.
+Then there's my grandma, who's a widow; my grandad died before I was born. She lives nearby and collects me from school on Wednesdays. And I have a godmother, Lucy, my mum's best friend, who always remembers my birthday and sends me postcards from her travels.
 
-Family occasions are an adventure in our house. At Christmas, I have two celebrations, one with Mum, Pavel and Ema on Christmas Eve and another with Dad on Christmas Day. Last year, Mum and Dad both came to my school concert and sat together, which made me really happy. My birthday parties have become huge, because there are so many people to invite. Sometimes I forget who's related to whom, but Grandma always knows. She says our family isn't complicated; it just has a lot of love to share.
+Family occasions are an adventure in our house. At Christmas, I have two celebrations, one with Mum, Paul and Emma on Christmas Eve and another with Dad on Christmas Day. Last year, Mum and Dad both came to my school concert and sat together, which made me really happy. My birthday parties have become huge, because there are so many people to invite. Sometimes I forget who's related to whom, but Grandma always knows. She says our family isn't complicated; it just has a lot of love to share.
 
 It's complicated, but I've realised that more family means more people who've got your back.`,
     questions: [
-      { q: "What does Jakub compare his family to?", options: ["*A forest", "A tree", "A team"] },
-      { q: "How old was Jakub when his parents separated?", options: ["Five", "*Seven", "Nine"] },
-      { q: "How did Jakub's parents help him?", options: ["*They told him he wasn't to blame", "They bought him a dog", "They moved to a new town"] },
-      { q: "Where does Jakub live from Monday to Friday?", options: ["*With his mum", "With his dad", "With his grandma"] },
-      { q: "How far away does Jakub's dad live?", options: ["*About twenty minutes away", "In another country", "Next door"] },
-      { q: "What does Jakub like about his stepdad?", options: ["*He doesn't try to take his dad's place", "He's very strict", "He plays football with him"] },
-      { q: "What is Pavel good at?", options: ["Fixing bikes", "*Making pancakes", "Telling jokes"] },
-      { q: "How do Jakub and Ema get on now?", options: ["*They work together", "They still argue a lot", "They don't talk"] },
-      { q: "Why does Jakub's grandma live alone?", options: ["*Her husband died", "She's divorced", "She likes it"] },
-      { q: "What does Jakub's grandma do for him every week?", options: ["*She picks him up from school", "She cooks for him", "She helps with homework"] },
-      { q: "Who is Lucie?", options: ["*His mum's best friend", "His aunt", "His stepsister"] },
-      { q: "How does Lucie keep in touch?", options: ["*She sends cards from places she visits", "She calls every day", "She visits every weekend"] },
-      { q: "What is Jakub's view of his family now?", options: ["*Having more family means more support", "It's too complicated", "He wishes it was simpler"] }
+      { q: "What does Jacob compare his family to?", options: ["*A forest", "A tree", "A team"] },
+      { q: "How old was Jacob when his parents separated?", options: ["Five", "*Seven", "Nine"] },
+      { q: "How did Jacob's parents help him?", options: ["*They told him he wasn't to blame", "They bought him a dog", "They moved to a new town"] },
+      { q: "Where does Jacob live from Monday to Friday?", options: ["*With his mum", "With his dad", "With his grandma"] },
+      { q: "How far away does Jacob's dad live?", options: ["*About twenty minutes away", "In another country", "Next door"] },
+      { q: "What does Jacob like about his stepdad?", options: ["*He doesn't try to take his dad's place", "He's very strict", "He plays football with him"] },
+      { q: "What is Paul good at?", options: ["Fixing bikes", "*Making pancakes", "Telling jokes"] },
+      { q: "How do Jacob and Emma get on now?", options: ["*They work together", "They still argue a lot", "They don't talk"] },
+      { q: "Why does Jacob's grandma live alone?", options: ["*Her husband died", "She's divorced", "She likes it"] },
+      { q: "What does Jacob's grandma do for him every week?", options: ["*She picks him up from school", "She cooks for him", "She helps with homework"] },
+      { q: "Who is Lucy?", options: ["*His mum's best friend", "His aunt", "His stepsister"] },
+      { q: "How does Lucy keep in touch?", options: ["*She sends cards from places she visits", "She calls every day", "She visits every weekend"] },
+      { q: "What is Jacob's view of his family now?", options: ["*Having more family means more support", "It's too complicated", "He wishes it was simpler"] }
     ],
     finish: [
       "It isn't a simple tree; | it's more like a forest.",
@@ -5344,37 +5344,37 @@ It's complicated, but I've realised that more family means more people who've go
     level: "B2",
     topic: "Family",
     grammar: ["Past Simple", "Present Perfect", "Past Perfect", "Reported Speech"],
-    intro: "Jakub reflects on growing up in a blended family and what he's learned about belonging.",
+    intro: "Jacob reflects on growing up in a blended family and what he's learned about belonging.",
     dictation: "1, 4-5, 8, 11-12, 14-17, 19-20, 22, 24, 26-28, 30-31",
     audio: "audio/uk/my-family-b2.mp3",
     audioUS: "audio/us/my-family-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "2.35 9.16 16.38 19.44 22.36 29.86 40.56 43.13 49.35 53.68 58.81 62.29 67.22 73.02 77.83 82.92 86.41 94.64 98.39 102.76 107.73 112.52 115.7 122.49 128.5 133.73 139.08 145.5 148.56 153.44",
     audioCutsUS: "1.71 8.56 15.8 17.89 19.99 27.77 39.12 40.94 46.98 50.66 55.35 57.86 62.37 68.06 72.36 77.17 79.94 88.38 91.4 95.36 99.94 103.8 105.97 112.87 118.66 123.59 128.97 135.41 137.57 142.05",
-    text: `Hi, I'm Jakub. A few years ago, if you'd asked me to describe my family, I'd have mumbled something and changed the subject. These days, I quite enjoy explaining it, mostly because people's faces when I get to the end are priceless.
+    text: `Hi, I'm Jacob. A few years ago, if you'd asked me to describe my family, I'd have mumbled something and changed the subject. These days, I quite enjoy explaining it, mostly because people's faces when I get to the end are priceless.
 
 Let's start with my parents. They divorced when I was seven. I remember feeling as if the floor had disappeared, and for a while, I secretly believed I must have done something to cause it. What helped most was that they sat me down together, more than once, and told me clearly that it wasn't my fault, that they'd both always be my parents, and that I wouldn't have to choose between them. They've kept that promise. They still come to my school events together, and they've never once criticised each other in front of me. I know not everyone is that lucky, and I'm grateful.
 
 These days, I spend weekdays with my mum and weekends with my dad. Having two homes has its downsides. I've lost count of the times I've left my PE kit at the wrong house. But it also means two bedrooms, two sets of traditions and, at Christmas, two dinners.
 
-Two years ago, my mum married Pavel, so I gained a stepdad. I was suspicious of him at first, and I'll admit I wasn't always polite. But he never tried to act like my father. Instead, he just quietly showed up: helping with maths, driving me to football, making ridiculous amounts of pancakes on Sundays. Somewhere along the way, I started to trust him. He also brought his daughter, Ema, who's a year younger than me. We fought constantly for the first six months, mainly about the bathroom. Now she's the person I'd call first if something went wrong.
+Two years ago, my mum married Paul, so I gained a stepdad. I was suspicious of him at first, and I'll admit I wasn't always polite. But he never tried to act like my father. Instead, he just quietly showed up: helping with maths, driving me to football, making ridiculous amounts of pancakes on Sundays. Somewhere along the way, I started to trust him. He also brought his daughter, Emma, who's a year younger than me. We fought constantly for the first six months, mainly about the bathroom. Now she's the person I'd call first if something went wrong.
 
-Then there's the wider family. My grandma, my mum's mum, was widowed before I was born, and she's one of the strongest people I know. She collects me from school every Wednesday and has opinions about absolutely everything. And there's my godmother, Lucie, my mum's best friend since primary school. She isn't related to me at all, yet she's been at every birthday I've ever had.
+Then there's the wider family. My grandma, my mum's mum, was widowed before I was born, and she's one of the strongest people I know. She collects me from school every Wednesday and has opinions about absolutely everything. And there's my godmother, Lucy, my mum's best friend since primary school. She isn't related to me at all, yet she's been at every birthday I've ever had.
 
 If I've learned anything, it's that family isn't defined by blood or by who lives under one roof. It's defined by who turns up. Divorce changed the shape of my family, but it didn't make it smaller. If anything, it made it bigger, louder and, most days, better.`,
     questions: [
-      { q: "What does Jakub say was the most helpful thing his parents did?", options: ["*They explained more than once that it wasn't his fault", "They bought him presents", "They moved him to a new school"] },
-      { q: "What has Jakub's experience taught him about his parents?", options: ["*He's lucky they treat each other respectfully", "They argue all the time", "They should have stayed together"] },
+      { q: "What does Jacob say was the most helpful thing his parents did?", options: ["*They explained more than once that it wasn't his fault", "They bought him presents", "They moved him to a new school"] },
+      { q: "What has Jacob's experience taught him about his parents?", options: ["*He's lucky they treat each other respectfully", "They argue all the time", "They should have stayed together"] },
       { q: "Which of these is an advantage of having two homes?", options: ["*Two Christmas dinners", "Not having a PE kit", "Less homework"] },
-      { q: "Why does Jakub mention the bathroom?", options: ["*It's what he and Ema argued about", "It's his favourite room", "Pavel built it"] },
-      { q: "Who would Jakub contact first in a crisis now?", options: ["*Ema", "Pavel", "His dad"] },
-      { q: "What does Jakub say about Lucie?", options: ["*She isn't family by blood, but she's always there", "She's his aunt", "She lives with them"] },
-      { q: "How did Pavel behave when he joined the family?", options: ["*He didn't try to replace Jakub's dad", "He was very strict", "He tried to be Jakub's father"] },
-      { q: "What does Jakub admit about his early behaviour towards Pavel?", options: ["*He was sometimes rude", "He was always polite", "He refused to speak"] },
-      { q: "How does Jakub describe his grandma?", options: ["*Strong and full of opinions", "Quiet and shy", "Strict and cold"] },
-      { q: "What did the divorce do to Jakub's family, in his view?", options: ["*Made it bigger", "Made it smaller", "Broke it"] },
-      { q: "Why does Jakub now like explaining his family?", options: ["*He enjoys people's surprised reactions", "It's his school project", "He's proud of his parents"] },
-      { q: "When do Jakub's parents still appear together?", options: ["*At his school events", "At Christmas", "At weekends"] }
+      { q: "Why does Jacob mention the bathroom?", options: ["*It's what he and Emma argued about", "It's his favourite room", "Paul built it"] },
+      { q: "Who would Jacob contact first in a crisis now?", options: ["*Emma", "Paul", "His dad"] },
+      { q: "What does Jacob say about Lucy?", options: ["*She isn't family by blood, but she's always there", "She's his aunt", "She lives with them"] },
+      { q: "How did Paul behave when he joined the family?", options: ["*He didn't try to replace Jacob's dad", "He was very strict", "He tried to be Jacob's father"] },
+      { q: "What does Jacob admit about his early behaviour towards Paul?", options: ["*He was sometimes rude", "He was always polite", "He refused to speak"] },
+      { q: "How does Jacob describe his grandma?", options: ["*Strong and full of opinions", "Quiet and shy", "Strict and cold"] },
+      { q: "What did the divorce do to Jacob's family, in his view?", options: ["*Made it bigger", "Made it smaller", "Broke it"] },
+      { q: "Why does Jacob now like explaining his family?", options: ["*He enjoys people's surprised reactions", "It's his school project", "He's proud of his parents"] },
+      { q: "When do Jacob's parents still appear together?", options: ["*At his school events", "At Christmas", "At weekends"] }
     ],
     finish: [
       "These days, I quite enjoy explaining it, | mostly because people's faces when I get to the end are priceless.",
@@ -5755,14 +5755,14 @@ The film won an Oscar for best animated feature and has influenced many animated
     level: "A1",
     topic: "Games",
     grammar: ["Present Simple"],
-    intro: "Lukas builds a house and meets monsters in Minecraft.",
+    intro: "Lucas builds a house and meets monsters in Minecraft.",
     audio: "audio/uk/favourite-game-a1.mp3",
     audioUS: "audio/us/favourite-game-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
     audioCuts: "2.6 5.87 9.75 13.88 18 21.35 24.67 28.39 32.13 35.53 39.63 43.2 47.91",
     audioCutsUS: "1.76 4.27 7.4 10.53 13.69 16.13 18.39 21.28 24.05 26.59 29.99 32.48 36.84",
-    text: `Hi, I'm Lukas. My favourite game is Minecraft. I play it on my computer at the weekend.
+    text: `Hi, I'm Lucas. My favourite game is Minecraft. I play it on my computer at the weekend.
 
 In Minecraft, the world is made of blocks. You can build houses, castles and bridges. I have a big house by the sea.
 
@@ -5772,15 +5772,15 @@ I play with my friends online. We build things together, and we talk and laugh.
 
 My mum says I play too much. I play for one hour on Saturday and one hour on Sunday. I think that's OK!`,
     questions: [
-      { q: "What is Lukas's favourite game?", options: ["Chess", "*Minecraft", "A football game"] },
+      { q: "What is Lucas's favourite game?", options: ["Chess", "*Minecraft", "A football game"] },
       { q: "When does he play?", options: ["Every day", "*At the weekend", "At school"] },
       { q: "What is the Minecraft world made of?", options: ["*Blocks", "Water", "Cards"] },
       { q: "What can you build?", options: ["*Houses, castles and bridges", "Cars and planes", "Robots"] },
-      { q: "Where is Lukas's house in the game?", options: ["In the mountains", "*By the sea", "In a city"] },
+      { q: "Where is Lucas's house in the game?", options: ["In the mountains", "*By the sea", "In a city"] },
       { q: "When do monsters come out?", options: ["In the morning", "*At night", "On Sundays"] },
       { q: "What colour are creepers?", options: ["Red", "*Green", "Black"] },
       { q: "What do creepers do?", options: ["Fly", "*Explode", "Sing"] },
-      { q: "Who does Lukas play with?", options: ["His dad", "*His friends", "His sister"] },
+      { q: "Who does Lucas play with?", options: ["His dad", "*His friends", "His sister"] },
       { q: "How long does he play on Saturday?", options: ["*One hour", "Two hours", "All day"] }
     ],
     finish: [
@@ -5804,7 +5804,7 @@ My mum says I play too much. I play for one hour on Saturday and one hour on Sun
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "2.31 5.36 11.57 16.91 21.78 27.27 30.5 35.96 39.99 45.04 49.19 54.09 58.84",
     audioCutsUS: "1.65 4.03 10.01 15.15 19.67 24.79 27.22 32.33 35.53 40.22 43.72 48.3 52.45",
-    text: `Hi, I'm Lukas. My favourite game is Minecraft. It's more than ten years old, but millions of people still play it, and I can understand why.
+    text: `Hi, I'm Lucas. My favourite game is Minecraft. It's more than ten years old, but millions of people still play it, and I can understand why.
 
 The whole world is made of blocks, and you can use them to build almost anything. In creative mode, you have every block you need, so you can just build. I once spent three weekends building a copy of our school, with every classroom!
 
@@ -5817,12 +5817,12 @@ My parents worried that I played too much, so now we have a rule. I can play for
       { q: "How old is Minecraft?", options: ["One year", "Five years", "*More than ten years"] },
       { q: "What is the world made of?", options: ["*Blocks", "Cards", "Water"] },
       { q: "What do you have in creative mode?", options: ["*Every block you need", "No blocks", "Only a few tools"] },
-      { q: "What did Lukas build once?", options: ["A castle", "*A copy of his school", "A ship"] },
+      { q: "What did Lucas build once?", options: ["A castle", "*A copy of his school", "A ship"] },
       { q: "How long did it take him?", options: ["One day", "*Three weekends", "A month"] },
       { q: "What do you have to do in survival mode?", options: ["*Find food, collect materials and build a shelter", "Win races", "Answer questions"] },
       { q: "Which monsters appear at night?", options: ["*Zombies, skeletons and creepers", "Dragons and ghosts", "Wolves and bears"] },
       { q: "Why are creepers the worst?", options: ["They're very big", "*They creep up silently and explode", "They steal your blocks"] },
-      { q: "What is the best thing about Minecraft for Lukas?", options: ["The music", "*Playing with friends", "Winning"] },
+      { q: "What is the best thing about Minecraft for Lucas?", options: ["The music", "*Playing with friends", "Winning"] },
       { q: "What is the family rule?", options: ["*Two hours at the weekend, after homework", "One hour every day", "No games at all"] }
     ],
     finish: [
@@ -5840,14 +5840,14 @@ My parents worried that I played too much, so now we have a rule. I can play for
     level: "B1",
     topic: "Games",
     grammar: ["Present Simple", "Past Simple"],
-    intro: "Lukas argues that Minecraft is one of the most impressive games ever made.",
+    intro: "Lucas argues that Minecraft is one of the most impressive games ever made.",
     dictation: "1, 3-5, 7-8, 11-15, 17, 19-23",
     audio: "audio/uk/favourite-game-b1.mp3",
     audioUS: "audio/us/favourite-game-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "2.31 11.14 14.26 19.02 23.57 30.44 35.77 39.44 47.63 53.91 59.58 64.15 69.73 74.75 79.2 86.86 93.11 100.78 105.77 109.78 116.59 122.5",
     audioCutsUS: "1.65 10.94 13.12 17.59 21.64 28.59 33.38 36.33 44.98 51.05 56.36 60.4 65.85 70.33 74.25 82.5 88.65 96.32 100.84 104.27 111.02 116.51",
-    text: `Hi, I'm Lukas. My favourite game is Minecraft, and before you say it's for little kids, let me explain why I think it's one of the most impressive games ever made.
+    text: `Hi, I'm Lucas. My favourite game is Minecraft, and before you say it's for little kids, let me explain why I think it's one of the most impressive games ever made.
 
 On the surface, it's simple. The world is made of blocks, and you can dig, collect and build with them. But that simplicity is exactly what makes it so creative. Players have built entire cities, working computers and huge copies of real places, block by block. I spent three weekends recreating my school, and I'm still proud of it.
 
@@ -5861,18 +5861,18 @@ Some schools even use a special education version to teach subjects like history
 
 Of course, it's easy to lose track of time, so my parents and I agreed on a limit. Honestly, though, I think it's made me more creative, not less.`,
     questions: [
-      { q: "What does Lukas want to prove about Minecraft?", options: ["*It's not just for young children", "It's easy", "It's the best-selling game"] },
-      { q: "Why is Minecraft so creative, according to Lukas?", options: ["*Because it's so simple", "Because of the music", "Because it has lots of rules"] },
-      { q: "Which of these does Lukas NOT say players have built?", options: ["Working computers", "Copies of real places", "*Real houses"] },
-      { q: "How long did it take Lukas to build his school?", options: ["One weekend", "*Three weekends", "Two months"] },
+      { q: "What does Lucas want to prove about Minecraft?", options: ["*It's not just for young children", "It's easy", "It's the best-selling game"] },
+      { q: "Why is Minecraft so creative, according to Lucas?", options: ["*Because it's so simple", "Because of the music", "Because it has lots of rules"] },
+      { q: "Which of these does Lucas NOT say players have built?", options: ["Working computers", "Copies of real places", "*Real houses"] },
+      { q: "How long did it take Lucas to build his school?", options: ["One weekend", "*Three weekends", "Two months"] },
       { q: "What do you have at the start of survival mode?", options: ["*Nothing at all", "A house", "Lots of food"] },
       { q: "Why do you need a shelter before night?", options: ["*Dangerous creatures appear", "It gets very cold", "You need to sleep"] },
       { q: "What do you learn without noticing in survival mode?", options: ["*How to plan and use things carefully", "How to fight", "How to draw"] },
-      { q: "Where does Lukas's cousin live?", options: ["Next door", "In the same town", "*Abroad"] },
+      { q: "Where does Lucas's cousin live?", options: ["Next door", "In the same town", "*Abroad"] },
       { q: "What was special about the castle they built?", options: ["*It had a hidden room", "It was the tallest building", "It was made of gold"] },
       { q: "How long did they spend on the castle?", options: ["A weekend", "*About two weeks", "Three months"] },
       { q: "What do some schools use Minecraft to teach?", options: ["*History and coding", "Maths and music", "Art and sport"] },
-      { q: "Why did Lukas and his parents make an agreement?", options: ["*Because it's easy to play for too long", "Because his marks went down", "Because the game is expensive"] }
+      { q: "Why did Lucas and his parents make an agreement?", options: ["*Because it's easy to play for too long", "Because his marks went down", "Because the game is expensive"] }
     ],
     finish: [
       "On the surface, | it's simple.",
@@ -5889,14 +5889,14 @@ Of course, it's easy to lose track of time, so my parents and I agreed on a limi
     level: "B2",
     topic: "Games",
     grammar: ["Present Simple", "Passive", "Modal Verbs", "Comparatives & Superlatives"],
-    intro: "Lukas argues that Minecraft is a game about creativity, planning and cooperation.",
+    intro: "Lucas argues that Minecraft is a game about creativity, planning and cooperation.",
     dictation: "1, 4, 6, 8, 11-12, 14, 17-19, 21, 23-24, 26-29, 31-32",
     audio: "audio/uk/favourite-game-b2.mp3",
     audioUS: "audio/us/favourite-game-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "2.31 10.98 14.38 21.16 33.84 37.34 45.48 49.94 57.36 62.12 65.2 72.23 84.83 91.7 94.35 97.66 101.95 109.14 117.44 121.27 127.47 133.21 137.43 145.77 153.74 157.62 162.24 167.8 173.5 179.02 185.2",
     audioCutsUS: "1.65 10.86 13.35 20.28 34.43 37.16 45.88 50.06 57.57 61.8 64.12 71.16 84.71 91.58 93.44 95.94 99.7 106.98 115.15 118.36 124.23 129.71 133.28 142.25 150.47 153.53 157.87 163.17 168.74 173.97 180.05",
-    text: `Hi, I'm Lukas. My favourite game is Minecraft, and I'm used to the reaction that usually follows: a raised eyebrow and the comment that it's "for little kids". I understand why people think that. The graphics are deliberately blocky, and there are no complicated storylines or realistic explosions. But I'd argue that this simplicity is precisely what makes it one of the most creative and influential games ever made, and the sales figures support me: it's frequently described as the best-selling video game of all time.
+    text: `Hi, I'm Lucas. My favourite game is Minecraft, and I'm used to the reaction that usually follows: a raised eyebrow and the comment that it's "for little kids". I understand why people think that. The graphics are deliberately blocky, and there are no complicated storylines or realistic explosions. But I'd argue that this simplicity is precisely what makes it one of the most creative and influential games ever made, and the sales figures support me: it's frequently described as the best-selling video game of all time.
 
 The basic concept couldn't be simpler. The game world is made entirely of cubes, each representing a different material such as soil, stone, wood, sand or iron. You can break blocks, collect them and place them wherever you like. The world is generated randomly, so no two players start in exactly the same place, and it's practically endless. You could walk in one direction for days without reaching the edge.
 
@@ -5910,18 +5910,18 @@ For me, though, the social side matters most. My cousin lives abroad, and we rar
 
 I'll admit it's easy to lose track of time, so my parents and I have agreed on clear limits. But I'm convinced the game has made me more creative, patient and cooperative, not less.`,
     questions: [
-      { q: "Why does Lukas call survival mode \"economics\"?", options: ["*You must decide how to use limited resources", "You can buy and sell", "It's boring"] },
-      { q: "What did Lukas's model of his school include?", options: ["*A slightly bent bike shed", "His classroom only", "The teachers"] },
-      { q: "How does Lukas explain why some people think Minecraft is childish?", options: ["*The graphics are simple and there's no big story", "It's very cheap", "It's only played by children"] },
-      { q: "What proves Minecraft's popularity, according to Lukas?", options: ["*How many copies it has sold", "The awards it has won", "How many players are adults"] },
+      { q: "Why does Lucas call survival mode \"economics\"?", options: ["*You must decide how to use limited resources", "You can buy and sell", "It's boring"] },
+      { q: "What did Lucas's model of his school include?", options: ["*A slightly bent bike shed", "His classroom only", "The teachers"] },
+      { q: "How does Lucas explain why some people think Minecraft is childish?", options: ["*The graphics are simple and there's no big story", "It's very cheap", "It's only played by children"] },
+      { q: "What proves Minecraft's popularity, according to Lucas?", options: ["*How many copies it has sold", "The awards it has won", "How many players are adults"] },
       { q: "How big is a Minecraft world?", options: ["*So big it almost has no end", "About the size of a town", "As big as a real country"] },
-      { q: "What is the most important thing about the game for Lukas?", options: ["*Playing together with his cousin", "Building alone", "Fighting creatures"] },
+      { q: "What is the most important thing about the game for Lucas?", options: ["*Playing together with his cousin", "Building alone", "Fighting creatures"] },
       { q: "What makes creepers dangerous?", options: ["*They approach quietly and blow up", "They're very fast", "They fly"] },
       { q: "What can't you do in survival mode that you can in creative mode?", options: ["*Fly and have endless materials", "Build", "Collect blocks"] },
       { q: "Which subject is NOT mentioned as taught with the education edition?", options: ["Chemistry", "Coding", "*Geography"] },
       { q: "How did the castle project with his cousin go?", options: ["*It took weeks and needed compromise", "It was finished in a day", "They gave up"] },
-      { q: "Why have Lukas and his parents set rules?", options: ["*He can easily play for too long", "His marks dropped", "The game is violent"] },
-      { q: "What does Lukas say the game has done for him?", options: ["*Made him more creative and better at working with others", "Made him tired", "Made him want to be a programmer"] }
+      { q: "Why have Lucas and his parents set rules?", options: ["*He can easily play for too long", "His marks dropped", "The game is violent"] },
+      { q: "What does Lucas say the game has done for him?", options: ["*Made him more creative and better at working with others", "Made him tired", "Made him want to be a programmer"] }
     ],
     finish: [
       "The graphics are deliberately blocky, and there are no | complicated storylines or realistic explosions.",
@@ -8213,7 +8213,7 @@ My first answer was obvious. I'd sleep! I'm exhausted every morning, and I hones
 
 My second idea was to learn a real skill. At the moment, I can only make toast and pasta. My grandmother cooks the most amazing vegetable soup, and I've always wanted her to teach me her secrets.
 
-My friends had very different answers. My best friend, Klára, would practise the piano, because she has an important exam next spring. My brother would play video games, of course. And my dad said he'd simply sit in the garden with a cup of coffee and do absolutely nothing, which he says is a skill most people have forgotten.
+My friends had very different answers. My best friend, Clara, would practise the piano, because she has an important exam next spring. My brother would play video games, of course. And my dad said he'd simply sit in the garden with a cup of coffee and do absolutely nothing, which he says is a skill most people have forgotten.
 
 I also asked my grandmother, and her answer surprised me. She said that when she was young, there wasn't much to do in the evenings, so people visited each other, played cards and talked. She thinks we have more free time than ever, but we've forgotten how to use it. I've noticed that she's probably right. When I'm bored, I pick up my phone instead of doing something I'd actually enjoy. If I had an extra hour, would it really be any different?
 
@@ -8226,7 +8226,7 @@ In the end, I chose cooking, because food brings people together. But here's the
       { q: "Why didn't Sofia choose sleep in the end?", options: ["*It wouldn't make a big difference to her life", "Her mum said no", "She already sleeps a lot"] },
       { q: "What can Sofia cook now?", options: ["*Very simple things", "Lots of dishes", "Nothing"] },
       { q: "Who does Sofia want to learn from?", options: ["*Her grandmother", "Her dad", "A chef on TV"] },
-      { q: "Why would Klára practise the piano?", options: ["*She has an exam soon", "She wants to be famous", "Her teacher said so"] },
+      { q: "Why would Clara practise the piano?", options: ["*She has an exam soon", "She wants to be famous", "Her teacher said so"] },
       { q: "What would Sofia's dad do with the extra hour?", options: ["*Relax in the garden", "Work", "Play video games"] },
       { q: "What does Sofia's dad say about doing nothing?", options: ["*Most people have forgotten how to do it", "It's a waste of time", "It's boring"] },
       { q: "What problem does Sofia have in winter?", options: ["*She hardly sees daylight", "She's always cold", "Her dog won't go out"] },
@@ -8263,7 +8263,7 @@ My second idea was to learn a genuinely useful skill. At the moment, my cooking 
 
 My third idea was to spend more time outside. In winter, I leave home in the dark and come back in the dark, and some weeks I barely see daylight except through a classroom window. I'd love to take my dog for long walks or cycle along the river.
 
-What fascinated me was how different other people's answers were. My best friend, Klára, would practise the piano for her exam. My brother, predictably, would play video games. My mum said she'd read a novel without being interrupted, which made everyone look slightly guilty. And my dad said he'd sit in the garden with a coffee and do absolutely nothing, which he insists is a forgotten art.
+What fascinated me was how different other people's answers were. My best friend, Clara, would practise the piano for her exam. My brother, predictably, would play video games. My mum said she'd read a novel without being interrupted, which made everyone look slightly guilty. And my dad said he'd sit in the garden with a coffee and do absolutely nothing, which he insists is a forgotten art.
 
 In the end, I chose cooking, because I love the idea that food connects people across generations. But then something rather uncomfortable happened. Out of curiosity, I checked the screen-time report on my phone. It showed that, on average, I was spending well over an hour a day scrolling through videos I couldn't even remember. In other words, I already had my extra hour. I'd just been giving it away without noticing.
 
@@ -8275,7 +8275,7 @@ So, last month, I made a deal with myself. Every time I want to open a video app
       { q: "What does Sofia joke about her cooking?", options: ["*She can only make toast and pasta", "She burns everything", "She cooks too much"] },
       { q: "Why does Sofia want to learn Grandma's soup soon?", options: ["*The recipe isn't written anywhere", "Grandma is moving", "Her school has a competition"] },
       { q: "What would an extra hour of sleep change for Sofia?", options: ["*Only her mood at breakfast", "Her whole life", "Her grades"] },
-      { q: "Which answer did Sofia find predictable?", options: ["*Her brother's", "Her dad's", "Klára's"] },
+      { q: "Which answer did Sofia find predictable?", options: ["*Her brother's", "Her dad's", "Clara's"] },
       { q: "What does Sofia's dad believe about doing nothing?", options: ["*It's a skill people have lost", "It's lazy", "It's impossible"] },
       { q: "Why does Sofia long to be outdoors?", options: ["*She hardly sees daylight in winter", "She's training for a race", "She wants a new dog"] },
       { q: "What rule has Sofia made for herself?", options: ["*To think about her list before opening a video app", "To delete video apps", "To sleep an hour earlier"] },
@@ -8848,14 +8848,14 @@ None of this means we should be afraid of the internet. It's where I talk to fri
     level: "A1",
     topic: "Famous people",
     grammar: ["Conditionals", "Past Simple"],
-    intro: "Hana would like to meet Marie Curie.",
+    intro: "Hannah would like to meet Marie Curie.",
     audio: "audio/uk/talking-to-history-a1.mp3",
     audioUS: "audio/us/talking-to-history-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
     audioCuts: "2.08 7.62 10.65 14.21 18.47 22.75 25.31 28.26 30.25 33.06 36.32 40.61",
     audioCutsUS: "1.8 7.23 9.89 13.24 17.33 21.7 23.83 26.34 27.87 30.33 33.4 37.7",
-    text: `Hi, I'm Hana. If I could talk to a famous person from history, I would talk to Marie Curie.
+    text: `Hi, I'm Hannah. If I could talk to a famous person from history, I would talk to Marie Curie.
 
 Marie Curie was a scientist. She was born in Poland, and she lived in France. She worked very hard, and she won two Nobel Prizes!
 
@@ -8865,16 +8865,16 @@ I would ask her three questions. Were you scared? What was your favourite experi
 
 I love science, and I want to be a scientist one day. Marie Curie is my hero.`,
     questions: [
-      { q: "Who would Hana talk to?", options: ["*Marie Curie", "Albert Einstein", "Queen Victoria"] },
+      { q: "Who would Hannah talk to?", options: ["*Marie Curie", "Albert Einstein", "Queen Victoria"] },
       { q: "What was Marie Curie's job?", options: ["A teacher", "*A scientist", "A doctor"] },
       { q: "Where was she born?", options: ["In France", "*In Poland", "In England"] },
       { q: "Where did she live?", options: ["In Poland", "*In France", "In America"] },
       { q: "How many Nobel Prizes did she win?", options: ["One", "*Two", "Three"] },
       { q: "What did many people think at that time?", options: ["*Science was only for men", "Science was boring", "Science was easy"] },
       { q: "Did Marie stop?", options: ["*No, she didn't", "Yes, she did", "Yes, for one year"] },
-      { q: "How many questions would Hana ask?", options: ["Two", "*Three", "Five"] },
-      { q: "What does Hana love?", options: ["Music", "*Science", "Sport"] },
-      { q: "What does Hana want to be one day?", options: ["A teacher", "*A scientist", "A writer"] }
+      { q: "How many questions would Hannah ask?", options: ["Two", "*Three", "Five"] },
+      { q: "What does Hannah love?", options: ["Music", "*Science", "Sport"] },
+      { q: "What does Hannah want to be one day?", options: ["A teacher", "*A scientist", "A writer"] }
     ],
     finish: [
       "If I could talk to a famous person from history, | I would talk to Marie Curie.",
@@ -8891,13 +8891,13 @@ I love science, and I want to be a scientist one day. Marie Curie is my hero.`,
     level: "A2",
     topic: "Famous people",
     grammar: ["Conditionals", "Past Simple"],
-    intro: "Why Hana chose Marie Curie, and what she would ask her.",
+    intro: "Why Hannah chose Marie Curie, and what she would ask her.",
     audio: "audio/uk/talking-to-history-a2.mp3",
     audioUS: "audio/us/talking-to-history-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "1.83 7.17 10.29 15.43 20.3 24.15 29.56 31.89 36.73 41.8 46.23 48.98",
     audioCutsUS: "1.66 6.84 9.76 14.79 19.78 23.48 28.99 30.95 35.79 40.73 45.33 47.63",
-    text: `Hi, I'm Hana. If I could have a conversation with anyone from history, I would choose Marie Curie.
+    text: `Hi, I'm Hannah. If I could have a conversation with anyone from history, I would choose Marie Curie.
 
 Marie was born in Warsaw, in Poland. Girls couldn't go to university there at that time, so she moved to Paris to study. She was very poor, and sometimes she didn't have enough money for food or heating. But she became one of the most important scientists in the world. She discovered two new elements, and she was the first woman to win a Nobel Prize.
 
@@ -8907,16 +8907,16 @@ Finally, I'd tell her that her work helps doctors treat cancer today. I think sh
 
 I'd choose her because she shows that you shouldn't let anyone tell you what you can't do.`,
     questions: [
-      { q: "Who would Hana choose?", options: ["Isaac Newton", "*Marie Curie", "Florence Nightingale"] },
+      { q: "Who would Hannah choose?", options: ["Isaac Newton", "*Marie Curie", "Florence Nightingale"] },
       { q: "Where was Marie born?", options: ["*In Warsaw", "In Paris", "In London"] },
       { q: "Why did she move to Paris?", options: ["*Girls couldn't go to university in Poland", "She got a job there", "Her family lived there"] },
       { q: "What was her life like in Paris at first?", options: ["Easy", "*She was very poor", "She was famous"] },
       { q: "What did she sometimes not have enough money for?", options: ["*Food or heating", "Books", "Clothes"] },
       { q: "How many new elements did she discover?", options: ["One", "*Two", "Four"] },
       { q: "What was she the first woman to do?", options: ["*Win a Nobel Prize", "Go to university", "Become a doctor"] },
-      { q: "What would Hana ask first?", options: ["*How she kept going when people said women couldn't be scientists", "Where she lived", "What her favourite food was"] },
-      { q: "What would Hana tell her?", options: ["*Her work helps doctors treat cancer today", "She is in a film", "Her house is a museum"] },
-      { q: "Why would Hana choose her?", options: ["She was rich", "*She shows you shouldn't let anyone tell you what you can't do", "She was French"] }
+      { q: "What would Hannah ask first?", options: ["*How she kept going when people said women couldn't be scientists", "Where she lived", "What her favourite food was"] },
+      { q: "What would Hannah tell her?", options: ["*Her work helps doctors treat cancer today", "She is in a film", "Her house is a museum"] },
+      { q: "Why would Hannah choose her?", options: ["She was rich", "*She shows you shouldn't let anyone tell you what you can't do", "She was French"] }
     ],
     finish: [
       "Girls couldn't go to university there at that time, so | she moved to Paris to study.",
@@ -8933,14 +8933,14 @@ I'd choose her because she shows that you shouldn't let anyone tell you what you
     level: "B1",
     topic: "Famous people",
     grammar: ["Conditionals", "Past Simple"],
-    intro: "Hana's questions for Marie Curie, and why the answers would matter.",
+    intro: "Hannah's questions for Marie Curie, and why the answers would matter.",
     dictation: "1-4, 7-8, 10, 12-21",
     audio: "audio/uk/talking-to-history-b1.mp3",
     audioUS: "audio/us/talking-to-history-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "1.83 6.96 12.71 15.18 24.3 33.4 36.45 41.16 51.02 54.7 65.27 69.74 73.43 80.48 85.45 91.2 94.89 98.56 106.73 110.36",
     audioCutsUS: "1.66 6.87 12.7 14.95 24.54 34 37.05 41.73 51.95 55.53 66.45 71.05 74.75 82.09 87.44 93.43 97.11 100.7 108.91 112.52",
-    text: `Hi, I'm Hana. If I could sit down with anyone from history, I wouldn't choose a king or an emperor. I'd choose Marie Curie, the scientist who changed our understanding of radioactivity.
+    text: `Hi, I'm Hannah. If I could sit down with anyone from history, I wouldn't choose a king or an emperor. I'd choose Marie Curie, the scientist who changed our understanding of radioactivity.
 
 Her story is remarkable. Women weren't allowed to attend university in Poland, so she studied in secret before moving to Paris, where she lived on bread and tea in a freezing attic. Despite this, she discovered two elements, polonium and radium, and became the first person ever to win Nobel Prizes in two different sciences.
 
@@ -8954,7 +8954,7 @@ Most of all, I'd want to know what kept her motivated after her husband died in 
 
 I think her answers would teach me more than any textbook. She proves that curiosity and determination can overcome almost anything.`,
     questions: [
-      { q: "What kind of person from history would Hana like to meet?", options: ["A powerful ruler", "*A scientist", "An explorer"] },
+      { q: "What kind of person from history would Hannah like to meet?", options: ["A powerful ruler", "*A scientist", "An explorer"] },
       { q: "Why couldn't Marie Curie study openly in Poland?", options: ["*Universities there didn't accept women", "She was too poor", "She didn't speak Polish"] },
       { q: "What was life like for Marie Curie in Paris at first?", options: ["*She was poor and cold", "She lived with a rich family", "She worked in a hospital"] },
       { q: "How many new elements did she find?", options: ["One", "*Two", "Four"] },
@@ -8963,8 +8963,8 @@ I think her answers would teach me more than any textbook. She proves that curio
       { q: "How did radiation affect Marie Curie?", options: ["*It harmed her health over time", "It made her stronger", "It didn't affect her"] },
       { q: "What did her mobile units help doctors do?", options: ["*Find bullets and broken bones in soldiers", "Make new medicines", "Train new nurses"] },
       { q: "Why did Marie Curie learn to drive?", options: ["*To take machines to the front line herself", "To visit Poland", "To go to work faster"] },
-      { q: "What would Hana most like to ask about?", options: ["*How she kept going after losing her husband", "How she won her prizes", "What Paris was like"] },
-      { q: "What does Hana think about learning from Marie Curie?", options: ["*She'd learn more from her than from books", "She'd find it hard to understand", "She'd rather read about her"] }
+      { q: "What would Hannah most like to ask about?", options: ["*How she kept going after losing her husband", "How she won her prizes", "What Paris was like"] },
+      { q: "What does Hannah think about learning from Marie Curie?", options: ["*She'd learn more from her than from books", "She'd find it hard to understand", "She'd rather read about her"] }
     ],
     finish: [
       "If I could sit down with anyone from history, | I wouldn't choose a king or an emperor.",
@@ -8981,14 +8981,14 @@ I think her answers would teach me more than any textbook. She proves that curio
     level: "B2",
     topic: "Famous people",
     grammar: ["Conditionals", "Past Simple", "Passive", "Past Perfect"],
-    intro: "Hana imagines an interview with Marie Curie and explains why her story still matters.",
+    intro: "Hannah imagines an interview with Marie Curie and explains why her story still matters.",
     dictation: "1-2, 4, 6, 9, 12, 14-15, 17-19, 21, 23-24, 26-28, 30, 32",
     audio: "audio/uk/talking-to-history-b2.mp3",
     audioUS: "audio/us/talking-to-history-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "1.83 8.1 12.21 18.29 22.48 30.05 42.01 50.54 54.09 62.59 66.47 71.02 80.48 84.86 91.09 95.91 101.28 106.06 112.25 115.48 120.94 126.88 134.57 142.39 147.97 151 154.25 161.78 167.11 172.26 174.93",
     audioCutsUS: "1.66 8.26 12.58 18.73 22.85 31.26 44.4 53.52 57.09 66.1 69.95 74.36 84.42 88.71 95.16 99.84 105.62 110.41 116.76 120.05 125.53 131.71 139.69 147.88 153.64 156.62 159.71 167.72 173.05 178.44 180.75",
-    text: `Hi, I'm Hana. Our history teacher recently asked us to choose one person from the past we'd most like to interview. Lots of my classmates picked emperors, explorers or musicians. I chose Marie Curie, the physicist and chemist who helped to found the science of radioactivity. The more I've read about her, the more questions I'd want to ask.
+    text: `Hi, I'm Hannah. Our history teacher recently asked us to choose one person from the past we'd most like to interview. Lots of my classmates picked emperors, explorers or musicians. I chose Marie Curie, the physicist and chemist who helped to found the science of radioactivity. The more I've read about her, the more questions I'd want to ask.
 
 Marie was born Maria Skłodowska in Warsaw in eighteen sixty-seven, when Poland was controlled by the Russian Empire. Women weren't permitted to attend university there, so she and her sister joined a secret, illegal network of classes known as the Flying University, which moved from place to place to avoid the authorities. The sisters made a pact: Maria would work as a governess to fund her sister's medical studies in Paris, and then her sister would help her in return. Years later, Maria finally arrived at the Sorbonne. She was so poor that she lived in a tiny unheated attic, sometimes surviving on bread and tea, and once fainted from hunger in the library. Despite all this, she finished top of her class in physics.
 
@@ -9002,7 +9002,7 @@ My final question would be the hardest. Did she understand how dangerous her wor
 
 I think Marie Curie would tell me that curiosity is worth almost any sacrifice. I'm not sure I'd agree completely. But I'd love to hear her argue for it.`,
     questions: [
-      { q: "What does Hana think Marie Curie would say about curiosity?", options: ["*It's worth almost any sacrifice", "It's dangerous", "It's only for scientists"] },
+      { q: "What does Hannah think Marie Curie would say about curiosity?", options: ["*It's worth almost any sacrifice", "It's dangerous", "It's only for scientists"] },
       { q: "Why couldn't Maria study at a normal university in Warsaw?", options: ["*Women weren't allowed", "She had no money", "She didn't speak Polish"] },
       { q: "How did the sisters help each other?", options: ["*Each paid for the other's studies in turn", "They studied together", "They shared a job"] },
       { q: "What shows how poor Maria was in Paris?", options: ["*She once fainted from hunger", "She slept in the library", "She sold her books"] },
@@ -9013,7 +9013,7 @@ I think Marie Curie would tell me that curiosity is worth almost any sacrifice. 
       { q: "Which skill did Marie learn for her war work?", options: ["*Driving and fixing vehicles", "Flying", "Nursing"] },
       { q: "What shows how radioactive her work was?", options: ["*Her notebooks still have to be stored in special boxes", "Her house glows", "Her lab was destroyed"] },
       { q: "What was the name of Marie Curie's first discovered element connected to?", options: ["*Her home country", "Her husband", "Her university"] },
-      { q: "Does Hana agree completely with Marie's view of sacrifice?", options: ["*No, she isn't sure", "Yes, completely", "She doesn't say"] }
+      { q: "Does Hannah agree completely with Marie's view of sacrifice?", options: ["*No, she isn't sure", "Yes, completely", "She doesn't say"] }
     ],
     finish: [
       "Women weren't permitted to attend university there, so she and her sister joined | a secret, illegal network of classes known as the Flying University",
