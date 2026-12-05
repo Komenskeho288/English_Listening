@@ -62,6 +62,11 @@ a { color: var(--accent); }
 .tagline { color: var(--muted); margin: 6px 0 0; max-width: 56ch; }
 
 /* Filters */
+.search-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 18px; }
+.search-row input { flex: 1 1 260px; max-width: 520px; padding: 10px 14px; font: inherit; border: 1.5px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); }
+.search-row input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.card .snip { font-size: .9rem; color: var(--muted); background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 6px 10px; border-radius: 6px; }
+.card .snip mark { background: #ffe680; color: #15203a; padding: 0 2px; border-radius: 3px; }
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; align-items: center; }
 .label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
 .chip { border: 1px solid var(--line); background: var(--surface); padding: 6px 14px; border-radius: 999px; font-size: 0.9rem; }
@@ -504,6 +509,27 @@ if (SITE_.name) { $("#brand").textContent = SITE_.name; document.title = SITE_.n
 $("#tagline").textContent = SITE_.tagline || "";
 const LESSONS_ = window.LESSONS || [];
 let levelFilter = getPref("level", "All");
+let searchQ = "";
+/* ---------- search inside the texts ---------- */
+const fold = x => String(x || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’‘]/g, "'");
+const searchTerms = () => fold(searchQ).split(/[^a-z0-9'-]+/).map(t => t.replace(/^['-]+|['-]+$/g, "")).filter(t => t.length > 1);
+const SEARCH_CACHE = new Map();
+function searchText(l) {
+  if (!SEARCH_CACHE.has(l)) SEARCH_CACHE.set(l, " " + fold([l.title, l.topic, l.intro, l.text, (l.vocab || []).map(v => [].concat(v).join(" ")).join(" "), (l.grammar || []).join(" ")].join(" ")).replace(/[^a-z0-9'-]+/g, " ") + " ");
+  return SEARCH_CACHE.get(l);
+}
+const matchesSearch = (l, terms) => terms.every(t => searchText(l).includes(" " + t));
+function snippet(l, terms) {
+  const raw = String(l.text || "").replace(/\s+/g, " "), f = fold(raw);
+  let at = -1;
+  for (const t of terms) { const m = new RegExp("(^|[^a-z0-9])" + t.replace(/[-']/g, "\\$&")).exec(f); if (m) { at = m.index + m[1].length; break; } }
+  if (at < 0) return "";
+  const a = Math.max(0, raw.lastIndexOf(" ", Math.max(0, at - 60))), b = raw.indexOf(" ", Math.min(raw.length, at + 90));
+  let out = esc(raw.slice(a, b < 0 ? raw.length : b).trim());
+  terms.forEach(t => { out = out.replace(new RegExp("(^|[^A-Za-z0-9])(" + t.replace(/[-']/g, "\\$&") + "[A-Za-z0-9'’-]*)", "gi"), "$1<mark>$2</mark>"); });
+  return (a > 0 ? "… " : "") + out + (b > 0 && b < raw.length ? " …" : "");
+}
+
 /* Grammar filter: several tags can be chosen; a lesson must use all of them. */
 let grammarPicked = (() => { try { const v = JSON.parse(getPref("grammar2", "[]")); return Array.isArray(v) ? v : []; } catch (e) { return []; } })();
 /* Grammar tags are listed in teaching order; any other tag goes at the end. */
@@ -525,7 +551,7 @@ function groups() {
   return [...map.values()].map(g => g.sort(byLevel)).sort((a, b) => String(a[0].title).localeCompare(String(b[0].title), "en", { sensitivity: "base" }));
 }
 
-function renderLibrary() {
+function renderLibrary(keepScroll) {
   stopSpeaking();
   const progress = loadProgress();
   const levels = ["All", ...[...new Set(LESSONS_.map(l => l.level).filter(Boolean))].sort((a, b) => levelRank(a) - levelRank(b))];
@@ -535,11 +561,18 @@ function renderLibrary() {
   const maxPick = Math.max(1, grammars.length - 2); /* n tags: at most n - 1 at once */
   const levelOk = l => levelFilter === "All" || l.level === levelFilter;
   const hasAll = (l, picked) => picked.every(t => tagsOf(l).includes(t));
-  const fits = l => levelOk(l) && hasAll(l, grammarPicked);
+  const terms = searchTerms();
+  const fits = l => levelOk(l) && hasAll(l, grammarPicked) && matchesSearch(l, terms);
   /* A tag that would leave no lessons is shown greyed out. */
-  const wouldMatch = t => LESSONS_.some(l => levelOk(l) && hasAll(l, [...grammarPicked, t]));
+  const wouldMatch = t => LESSONS_.some(l => levelOk(l) && hasAll(l, [...grammarPicked, t]) && matchesSearch(l, terms));
   const all = groups(), list = all.filter(g => g.some(fits));
   app.innerHTML = `
+    <div class="search-row">
+      <label for="search" class="label">Search</label>
+      <input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="Find a topic or word inside the talks, e.g. London, dog, sleep" value="${esc(searchQ)}">
+      ${searchQ ? `<button class="btn small" id="search-clear" type="button">Clear</button>` : ""}
+      ${terms.length ? `<span class="small muted" style="flex-basis:100%">${list.length ? `${list.length} lesson${list.length === 1 ? "" : "s"} mention ${terms.map(t => "“" + esc(t) + "”").join(" + ")}.` : ""}</span>` : ""}
+    </div>
     ${levels.length > 2 ? `<div class="filters" role="group" aria-label="Choose your level">
       <span class="label">My level</span>
       ${levels.map(lv => `<button class="chip" id="lv-${esc(lv)}" data-level="${esc(lv)}" aria-pressed="${lv === levelFilter}">${esc(lv)}</button>`).join("")}
@@ -565,6 +598,7 @@ function renderLibrary() {
           <div class="meta"><span>${esc(first.topic || "")}</span></div>
           <h2><a class="card-link" href="#${esc(first.id)}"><span class="num">${all.indexOf(g) + 1}</span>${esc(first.title)}</a></h2>
           ${first.intro ? `<p>${esc(first.intro)}</p>` : ""}
+          ${terms.length && snippet(first, terms) ? `<p class="snip">${snippet(first, terms)}</p>` : ""}
           ${tagHtml(tagList(shown))}
           <div class="lvls">${shown.map(l => {
             const p = progress[l.id] || {};
@@ -572,7 +606,7 @@ function renderLibrary() {
             return `<a class="lvl" href="#${esc(l.id)}"${sc.length ? ` title="Your best: ${esc(sc.join(", "))}"` : ""}>${esc(l.level || "Start")}${sc.map(x => `<span class="sc">${esc(x)}</span>`).join("")}</a>`;
           }).join("")}</div>
         </div>`;
-      }).join("") || `<p class="empty">No lessons match these choices. Try removing a grammar point or choosing another level.</p>`}
+      }).join("") || `<p class="empty">No lessons match these choices. ${terms.length ? "Try another word, or check the spelling. " : ""}Try removing a grammar point or choosing another level.</p>`}
     </div>
     ${Object.keys(progress).length ? `<div class="reset-row"><span class="small">Your best scores are saved on this device only.</span><button id="reset-progress">Reset my progress</button></div>` : ""}`;
   const rp = $("#reset-progress");
@@ -581,6 +615,12 @@ function renderLibrary() {
     try { localStorage.removeItem(STORE_KEY); } catch (e) {}
     renderLibrary(); renderToc();
   };
+  const si = $("#search");
+  if (si) {
+    let tmr;
+    si.oninput = () => { clearTimeout(tmr); tmr = setTimeout(() => { const pos = si.selectionStart; searchQ = si.value; renderLibrary(true); const n = $("#search"); if (n) { n.focus(); try { n.setSelectionRange(pos, pos); } catch (e) {} } }, 250); };
+  }
+  $("#search-clear") && ($("#search-clear").onclick = () => { searchQ = ""; renderLibrary(true); $("#search") && $("#search").focus(); });
   $("#tags-toggle") && ($("#tags-toggle").onclick = () => { setPref("showtags", showTags() ? "off" : "on"); renderLibrary(); });
   app.querySelectorAll(".chip[data-level]").forEach(b => b.onclick = () => { levelFilter = b.dataset.level; setPref("level", levelFilter); renderLibrary(); renderToc(); });
   const saveGrammar = () => { setPref("grammar2", JSON.stringify(grammarPicked)); renderLibrary(); renderToc(); };
@@ -592,7 +632,7 @@ function renderLibrary() {
     saveGrammar();
   });
   $("#g-clear") && ($("#g-clear").onclick = () => { grammarPicked = []; saveGrammar(); });
-  window.scrollTo(0, 0);
+  if (!keepScroll) window.scrollTo(0, 0);
 }
 
 function stepHead(n, id, title) { return `<div class="step-title"><span class="step-num">${n}</span><h2 id="h-${id}">${title}</h2></div>`; }
