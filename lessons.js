@@ -58,14 +58,14 @@ var LESSONS = [
     level: "A1",
     topic: "Food",
     grammar: ["Imperatives", "Countability"],
-    intro: "Marco shows us how to make quesadillas.",
+    intro: "Nico shows us how to make quesadillas.",
     audio: "audio/uk/dish-i-can-cook-a1.mp3",
     audioUS: "audio/us/dish-i-can-cook-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.54 5.67 9.57 14.88 19.12 22.77 26.09 29.21 32.73 35.69 38.89 41.88 45.65 48.77 51.29 54.91",
-    audioCutsUS: "1.79 3.92 7.19 11.7 14.89 17.59 19.95 22 24.63 26.71 28.86 30.93 33.75 36 37.77 40.47",
-    text: `Hi, I'm Marco. I can cook quesadillas! They're from Mexico, and they're very easy.
+    audioCuts: "2.42 5.55 9.45 14.76 19 22.65 25.97 29.09 32.61 35.57 38.77 41.76 45.53 48.65 51.17 54.79",
+    audioCutsUS: "1.76 3.89 7.16 11.67 14.86 17.56 19.92 21.97 24.6 26.68 28.83 30.9 33.72 35.97 37.74 40.44",
+    text: `Hi, I'm Nico. I can cook quesadillas! They're from Mexico, and they're very easy.
 
 You need two tortillas, some cheese, a little butter and some ham. You can also add tomato or sweetcorn.
 
@@ -84,7 +84,7 @@ Cut it into four pieces. Eat it with salsa. It's my favourite snack after school
       { q: "How long do you cook it before you turn it over?", options: ["One minute", "*Two minutes", "Ten minutes"] },
       { q: "What happens to the cheese?", options: ["*It melts", "It burns", "Nothing"] },
       { q: "How many pieces do you cut it into?", options: ["Two", "*Four", "Eight"] },
-      { q: "When does Marco eat it?", options: ["For breakfast", "*After school", "At night"] }
+      { q: "When does Nico eat it?", options: ["For breakfast", "*After school", "At night"] }
     ],
     finish: [
       "They're from Mexico, and | they're very easy.",
@@ -101,13 +101,13 @@ Cut it into four pieces. Eat it with salsa. It's my favourite snack after school
     level: "A2",
     topic: "Food",
     grammar: ["Imperatives", "Countability", "Present Simple"],
-    intro: "Marco's step-by-step recipe for cheese and bean quesadillas.",
+    intro: "Nico's step-by-step recipe for cheese and bean quesadillas.",
     audio: "audio/uk/dish-i-can-cook-a2.mp3",
     audioUS: "audio/us/dish-i-can-cook-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.25 6.75 12.12 21.39 25.83 29.22 34.94 38.97 41.81 47.31 51.77 57.98 63.18 66.56",
-    audioCutsUS: "1.68 5.52 10.58 20.53 24.23 26.73 32.38 35.62 37.67 42.98 46.83 52.95 57.76 60.3",
-    text: `Hi, I'm Marco. My parents both work late, so on Wednesdays I cook dinner. My speciality is quesadillas, and today I'll tell you how to make them.
+    audioCuts: "2.28 6.78 12.15 21.42 25.86 29.25 34.97 39 41.84 47.34 51.8 58.01 63.21 66.59",
+    audioCutsUS: "1.69 5.53 10.59 20.54 24.24 26.74 32.39 35.63 37.68 42.99 46.84 52.96 57.77 60.31",
+    text: `Hi, I'm Nico. My parents both work late, so on Wednesdays I cook dinner. My speciality is quesadillas, and today I'll tell you how to make them.
 
 For two people, you need four flour tortillas, a can of beans, a red pepper, a small onion, a big handful of grated cheese and a little oil.
 
@@ -119,7 +119,7 @@ Cook it on a medium heat until the bottom is golden, then flip it over with a bi
 
 My little sister says it's better than a restaurant!`,
     questions: [
-      { q: "When does Marco cook dinner?", options: ["Every day", "*On Wednesdays", "At the weekend"] },
+      { q: "When does Nico cook dinner?", options: ["Every day", "*On Wednesdays", "At the weekend"] },
       { q: "Why does he cook?", options: ["He wants to be a chef", "*His parents both work late", "It's homework"] },
       { q: "How many tortillas do you need for two people?", options: ["Two", "*Four", "Six"] },
       { q: "What do you do with the pepper?", options: ["*Wash it and chop it", "Grate it", "Boil it"] },
@@ -147,14 +147,14 @@ My little sister says it's better than a restaurant!`,
     level: "B1",
     topic: "Food",
     grammar: ["Imperatives", "Past Simple", "Countability"],
-    intro: "Marco's quesadillas, with tips he learned the hard way.",
+    intro: "Nico's quesadillas, with tips he learned the hard way.",
     dictation: "1, 3, 5-8, 10-16, 18-21",
     audio: "audio/uk/dish-i-can-cook-b1.mp3",
     audioUS: "audio/us/dish-i-can-cook-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.25 8.9 15.49 24.67 29.25 34.44 39.87 44.8 51.73 55.52 60.29 65.96 72.31 76.7 82.56 87.88 93.7 98.23 103.61 109.47",
-    audioCutsUS: "1.68 8.12 14.62 24.48 28.52 33.23 38.48 43.02 50.12 53.15 57.38 62.92 68.89 72.71 78.42 83.64 89.5 93.77 98.74 104.42",
-    text: `Hi, I'm Marco. Last year, my parents started working late on Wednesdays, so we made a deal: I'd cook dinner once a week. My first attempts were a disaster, but now I've got a dish everyone loves: crispy quesadillas.
+    audioCuts: "2.28 8.93 15.52 24.7 29.28 34.47 39.9 44.83 51.76 55.55 60.32 65.99 72.34 76.73 82.59 87.91 93.73 98.26 103.64 109.5",
+    audioCutsUS: "1.69 8.13 14.63 24.49 28.53 33.24 38.49 43.03 50.13 53.16 57.39 62.93 68.9 72.72 78.43 83.65 89.51 93.78 98.75 104.43",
+    text: `Hi, I'm Nico. Last year, my parents started working late on Wednesdays, so we made a deal: I'd cook dinner once a week. My first attempts were a disaster, but now I've got a dish everyone loves: crispy quesadillas.
 
 You'll need flour tortillas, a tin of black beans, a red pepper, an onion, some sweetcorn, grated cheese, a pinch of cumin and a little oil.
 
@@ -168,18 +168,18 @@ You can also change the filling to suit what's in the fridge. My sister doesn't 
 
 Finally, cut each one into wedges and serve with salsa, guacamole or yoghurt. It takes about twenty minutes, and my family actually looks forward to Wednesdays now.`,
     questions: [
-      { q: "Why did Marco agree to make dinner once a week?", options: ["*His mum and dad now get home late on that day", "He wanted to become a chef", "His family wanted to try Mexican food"] },
-      { q: "How does Marco describe the first meals he made?", options: ["*They went badly wrong", "They were too spicy", "They took hours"] },
-      { q: "Which of these is NOT on Marco's list of ingredients?", options: ["Sweetcorn", "*Tomatoes", "A tin of beans"] },
+      { q: "Why did Nico agree to make dinner once a week?", options: ["*His mum and dad now get home late on that day", "He wanted to become a chef", "His family wanted to try Mexican food"] },
+      { q: "How does Nico describe the first meals he made?", options: ["*They went badly wrong", "They were too spicy", "They took hours"] },
+      { q: "Which of these is NOT on Nico's list of ingredients?", options: ["Sweetcorn", "*Tomatoes", "A tin of beans"] },
       { q: "What should the vegetables be like before you add the beans?", options: ["*Soft", "Brown and crispy", "Still raw"] },
       { q: "Why should you squash some of the beans?", options: ["*To stop the filling falling apart", "To make them cook faster", "To make the dish less spicy"] },
       { q: "What do you put in the pan with the first tortilla?", options: ["*Nothing, not even oil", "A spoonful of oil", "A little water"] },
       { q: "What goes on top of the filling before you fold the tortilla?", options: ["Salsa", "*Lots of cheese", "Yoghurt"] },
-      { q: "What mistake did Marco make the first time?", options: ["*He cooked them too fast, so the middle stayed cold", "He forgot to fold them", "He used too much cumin"] },
-      { q: "According to Marco, what do you need for a perfect result?", options: ["*To wait a bit and keep the heat medium", "A very hot pan", "A lot of oil"] },
+      { q: "What mistake did Nico make the first time?", options: ["*He cooked them too fast, so the middle stayed cold", "He forgot to fold them", "He used too much cumin"] },
+      { q: "According to Nico, what do you need for a perfect result?", options: ["*To wait a bit and keep the heat medium", "A very hot pan", "A lot of oil"] },
       { q: "How do you serve the quesadillas?", options: ["Whole, with rice", "*Cut into pieces, with a sauce or dip", "Cold, the next day"] },
       { q: "How long does the whole dish take?", options: ["About ten minutes", "*About twenty minutes", "About forty minutes"] },
-      { q: "What has changed in Marco's family?", options: ["*They're now happy when it's Wednesday", "His parents cook more", "They eat out on Wednesdays"] }
+      { q: "What has changed in Nico's family?", options: ["*They're now happy when it's Wednesday", "His parents cook more", "They eat out on Wednesdays"] }
     ],
     finish: [
       "My first attempts were a disaster, but | now I've got a dish everyone loves: crispy quesadillas.",
@@ -196,14 +196,14 @@ Finally, cut each one into wedges and serve with salsa, guacamole or yoghurt. It
     level: "B2",
     topic: "Food",
     grammar: ["Imperatives", "Past Simple", "Present Perfect", "Conditionals"],
-    intro: "Marco on learning to cook, from smoke alarms to his signature quesadillas.",
+    intro: "Nico on learning to cook, from smoke alarms to his signature quesadillas.",
     dictation: "1-5, 7, 9-13, 15, 17-23",
     audio: "audio/uk/dish-i-can-cook-b2.mp3",
     audioUS: "audio/us/dish-i-can-cook-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.25 6.93 13.71 18.46 28.13 41.89 46.31 55.87 61.52 70.34 75.27 83.56 87.09 92.93 102.57 105.59 112.74 121.43 125.33 131.43 136.03 140.06",
-    audioCutsUS: "1.68 5.73 12.72 17.18 27.59 42.4 46.38 56.35 61.77 71.53 76.03 84.81 87.39 92.97 103.71 105.75 113.28 123.07 126.44 132.29 136.24 139.81",
-    text: `Hi, I'm Marco. A year ago, the most complicated thing I could make was toast. Then both my parents started working late on Wednesdays, and we agreed that I'd be in charge of dinner that night. I'd like to say I was a natural, but the smoke alarm would disagree. After a few weeks of trial and error, though, I found a dish that works every time and that my whole family now requests: loaded bean and cheese quesadillas.
+    audioCuts: "2.28 6.96 13.74 18.49 28.16 41.92 46.34 55.9 61.55 70.37 75.3 83.59 87.12 92.96 102.6 105.62 112.77 121.46 125.36 131.46 136.06 140.09",
+    audioCutsUS: "1.69 5.74 12.73 17.19 27.6 42.41 46.39 56.36 61.78 71.54 76.04 84.82 87.4 92.98 103.72 105.76 113.29 123.08 126.45 132.3 136.25 139.82",
+    text: `Hi, I'm Nico. A year ago, the most complicated thing I could make was toast. Then both my parents started working late on Wednesdays, and we agreed that I'd be in charge of dinner that night. I'd like to say I was a natural, but the smoke alarm would disagree. After a few weeks of trial and error, though, I found a dish that works every time and that my whole family now requests: loaded bean and cheese quesadillas.
 
 For four people, you'll need eight flour tortillas, two tins of black beans, a red pepper, a red onion, a small tin of sweetcorn, a large handful of grated cheese, some cumin and smoked paprika, a lime, and a little olive oil.
 
@@ -217,18 +217,18 @@ Let it rest for a moment, then cut it into wedges with a sharp knife or a pizza 
 
 Cooking has given me more than one good recipe. It's taught me to plan ahead, stay calm when things go wrong, and enjoy the feeling of feeding people I care about.`,
     questions: [
-      { q: "Apart from cooking itself, what has Marco gained?", options: ["*Better organisation and calm under pressure", "A job in a restaurant", "More pocket money"] },
-      { q: "What does Marco suggest about his early attempts?", options: ["*They sometimes produced a lot of smoke", "They were surprisingly good", "His parents cooked them for him"] },
-      { q: "Why does Marco squeeze lime and taste the filling before assembling?", options: ["*Getting the flavour right at this point makes a big difference", "Lime stops the beans burning", "It makes the filling thicker"] },
+      { q: "Apart from cooking itself, what has Nico gained?", options: ["*Better organisation and calm under pressure", "A job in a restaurant", "More pocket money"] },
+      { q: "What does Nico suggest about his early attempts?", options: ["*They sometimes produced a lot of smoke", "They were surprisingly good", "His parents cooked them for him"] },
+      { q: "Why does Nico squeeze lime and taste the filling before assembling?", options: ["*Getting the flavour right at this point makes a big difference", "Lime stops the beans burning", "It makes the filling thicker"] },
       { q: "Which job should be done before the hob is switched on?", options: ["*Chopping, draining and grating", "Frying the onion", "Warming the tortillas"] },
       { q: "How do you know the spices have cooked enough?", options: ["*You can smell them", "They change colour", "They start to smoke"] },
       { q: "What is the purpose of crushing part of the beans?", options: ["*To make the mixture hold together", "To cook them faster", "To make it spicier"] },
       { q: "What is the risk of rushing the cooking of the quesadilla?", options: ["*The outside will be burnt but the inside won't be ready", "The tortilla will be soggy", "The filling will fall out"] },
-      { q: "How does Marco turn the quesadilla over?", options: ["*Using a plate and the pan together", "With two spatulas", "By tossing it in the air"] },
-      { q: "How many tortillas does Marco use for each quesadilla?", options: ["One, folded in half", "*Two, one on top of the other", "Three"] },
-      { q: "Why did Marco start cooking?", options: ["*His parents now work late one evening a week", "He wanted to become a chef", "He was bored at home"] },
-      { q: "Which ingredient is NOT in Marco's list?", options: ["Smoked paprika", "Sweetcorn", "*Tomatoes"] },
-      { q: "How does Marco's family feel about the dish now?", options: ["*They regularly ask for it", "They prefer takeaways", "They only eat it on special occasions"] }
+      { q: "How does Nico turn the quesadilla over?", options: ["*Using a plate and the pan together", "With two spatulas", "By tossing it in the air"] },
+      { q: "How many tortillas does Nico use for each quesadilla?", options: ["One, folded in half", "*Two, one on top of the other", "Three"] },
+      { q: "Why did Nico start cooking?", options: ["*His parents now work late one evening a week", "He wanted to become a chef", "He was bored at home"] },
+      { q: "Which ingredient is NOT in Nico's list?", options: ["Smoked paprika", "Sweetcorn", "*Tomatoes"] },
+      { q: "How does Nico's family feel about the dish now?", options: ["*They regularly ask for it", "They prefer takeaways", "They only eat it on special occasions"] }
     ],
     finish: [
       "I'd like to say I was a natural, but | the smoke alarm would disagree.",
@@ -247,14 +247,14 @@ Cooking has given me more than one good recipe. It's taught me to plan ahead, st
     level: "A1",
     topic: "Holidays",
     grammar: ["Past Simple"],
-    intro: "Emily's family holiday goes wrong again and again.",
+    intro: "Darcy's family holiday goes wrong again and again.",
     audio: "audio/uk/holiday-from-hell-a1.mp3",
     audioUS: "audio/us/holiday-from-hell-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.1 6.02 9.42 12.75 15.27 17.71 20.36 22.8 25.91 30.83 33.45 36.7 40.03 42.34",
-    audioCutsUS: "1.79 5.78 9.27 12.34 14.47 16.54 18.88 20.99 23.73 28.69 31.07 34.08 37.1 39.02",
-    text: `Hi, I'm Emily. Last summer, my family went on holiday to the seaside. It was a terrible holiday, but now it's funny!
+    audioCuts: "2.54 6.46 9.86 13.19 15.71 18.15 20.8 23.24 26.35 31.27 33.89 37.14 40.47 42.78",
+    audioCutsUS: "2.07 6.06 9.55 12.62 14.75 16.82 19.16 21.27 24.01 28.97 31.35 34.36 37.38 39.3",
+    text: `Hi, I'm Darcy. Last summer, my family went on holiday to the seaside. It was a terrible holiday, but now it's funny!
 
 On the first day, our car broke down. We waited for three hours. Then it started to rain. It rained for five days!
 
@@ -264,7 +264,7 @@ On the last day, it was sunny. We went to the beach and ate fish and chips. Then
 
 We laughed a lot. Next year, we want to stay in a hotel!`,
     questions: [
-      { q: "When did Emily's family go on holiday?", options: ["*Last summer", "Last winter", "Last month"] },
+      { q: "When did Darcy's family go on holiday?", options: ["*Last summer", "Last winter", "Last month"] },
       { q: "Where did they go?", options: ["To the mountains", "*To the seaside", "To a big city"] },
       { q: "What happened on the first day?", options: ["*Their car broke down", "They lost their bags", "They missed the train"] },
       { q: "How long did they wait?", options: ["One hour", "*Three hours", "Five hours"] },
@@ -272,7 +272,7 @@ We laughed a lot. Next year, we want to stay in a hotel!`,
       { q: "Where did they stay?", options: ["In a hotel", "*In a tent", "In a flat"] },
       { q: "What was full of water one night?", options: ["The car", "*The tent", "The kitchen"] },
       { q: "What was the weather like on the last day?", options: ["Rainy", "*Sunny", "Windy"] },
-      { q: "What did the seagull take?", options: ["Emily's ice cream", "*Dad's chips", "Her brother's hat"] },
+      { q: "What did the seagull take?", options: ["Darcy's ice cream", "*Dad's chips", "Her brother's hat"] },
       { q: "Where do they want to stay next year?", options: ["In a tent", "*In a hotel", "At home"] }
     ],
     finish: [
@@ -294,9 +294,9 @@ We laughed a lot. Next year, we want to stay in a hotel!`,
     audio: "audio/uk/holiday-from-hell-a2.mp3",
     audioUS: "audio/us/holiday-from-hell-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.86 5.7 7.71 11.17 17.16 20.11 24.66 29.44 34.96 38.01 41.17 44.06 49.23",
-    audioCutsUS: "1.67 5.67 7.37 10.84 16.87 19.8 24.21 29.08 34.87 37.9 40.87 43.48 48.82",
-    text: `Hi, I'm Emily. Every family has a holiday story they laugh about later. This is ours.
+    audioCuts: "2.22 6.06 8.07 11.53 17.52 20.47 25.02 29.8 35.32 38.37 41.53 44.42 49.59",
+    audioCutsUS: "1.95 5.95 7.65 11.12 17.15 20.08 24.49 29.36 35.15 38.18 41.15 43.76 49.1",
+    text: `Hi, I'm Darcy. Every family has a holiday story they laugh about later. This is ours.
 
 Last summer, we drove to a campsite by the sea. Halfway there, the car broke down, and we spent three hours at a petrol station eating crisps.
 
@@ -314,10 +314,10 @@ It was a disaster, but it's still our favourite holiday story.`,
       { q: "What was the weather like when they arrived?", options: ["Sunny", "*Rainy", "Snowy"] },
       { q: "What did Dad forget?", options: ["The food", "*One important part of the tent", "The car keys"] },
       { q: "What happened in the middle of the night?", options: ["*The tent fell down on top of them", "A dog came into the tent", "It started to snow"] },
-      { q: "What happened to Emily's brother?", options: ["He got lost", "*He fell into a rock pool", "He broke his arm"] },
-      { q: "What stung Emily?", options: ["A bee", "*A jellyfish", "A fish"] },
-      { q: "What did the seagull steal?", options: ["*Dad's lunch", "Emily's hat", "Mum's bag"] },
-      { q: "How does Emily feel about the holiday now?", options: ["She is still angry", "*It's their favourite holiday story", "She never wants to go camping again"] }
+      { q: "What happened to Darcy's brother?", options: ["He got lost", "*He fell into a rock pool", "He broke his arm"] },
+      { q: "What stung Darcy?", options: ["A bee", "*A jellyfish", "A fish"] },
+      { q: "What did the seagull steal?", options: ["*Dad's lunch", "Darcy's hat", "Mum's bag"] },
+      { q: "How does Darcy feel about the holiday now?", options: ["She is still angry", "*It's their favourite holiday story", "She never wants to go camping again"] }
     ],
     finish: [
       "Halfway there, the car broke down, and | we spent three hours at a petrol station eating crisps.",
@@ -334,14 +334,14 @@ It was a disaster, but it's still our favourite holiday story.`,
     level: "B1",
     topic: "Holidays",
     grammar: ["Past Simple", "Past Continuous", "Past Perfect"],
-    intro: "Emily tells the story of the worst, and funniest, holiday of her life.",
+    intro: "Darcy tells the story of the worst, and funniest, holiday of her life.",
     dictation: "1-10, 12, 16-20, 22",
     audio: "audio/uk/holiday-from-hell-b1.mp3",
     audioUS: "audio/us/holiday-from-hell-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.86 5.56 10.51 12.74 16.73 21.38 25.39 29.27 35 38.95 48.09 50.4 57.81 64.14 70.54 74.83 79.35 84.45 88.56 91.96 100.88",
-    audioCutsUS: "1.67 5.48 10.38 12.29 16.46 20.79 24.77 28.82 34.55 38.61 48.33 50.34 58.1 64.92 71.92 76.64 80.92 86.13 90.15 93.38 102.84",
-    text: `Hi, I'm Emily. My parents had promised us a relaxing week by the sea. What we got was the holiday from hell, and I've never laughed so much in my life.
+    audioCuts: "2.22 5.92 10.87 13.1 17.09 21.74 25.75 29.63 35.36 39.31 48.45 50.76 58.17 64.5 70.9 75.19 79.71 84.81 88.92 92.32 101.24",
+    audioCutsUS: "1.95 5.76 10.66 12.57 16.74 21.07 25.05 29.1 34.83 38.89 48.61 50.62 58.38 65.2 72.2 76.92 81.2 86.41 90.43 93.66 103.12",
+    text: `Hi, I'm Darcy. My parents had promised us a relaxing week by the sea. What we got was the holiday from hell, and I've never laughed so much in my life.
 
 It started badly. We had only been on the motorway for an hour when the car broke down. By the time a mechanic arrived, we had eaten every snack in the car.
 
@@ -357,17 +357,17 @@ On the final day, the sun finally appeared. We were sitting on the beach with fi
 
 Nothing went to plan, but it's the holiday we talk about most.`,
     questions: [
-      { q: "What kind of holiday did Emily's parents plan?", options: ["*A quiet, restful week on the coast", "An adventure holiday in the mountains", "A city break abroad"] },
+      { q: "What kind of holiday did Darcy's parents plan?", options: ["*A quiet, restful week on the coast", "An adventure holiday in the mountains", "A city break abroad"] },
       { q: "How far did they get before the first problem?", options: ["*They'd been driving for about an hour", "They'd just left the house", "They'd nearly reached the sea"] },
       { q: "Why were they hungry when help came?", options: ["*They had nothing left to eat", "They had forgotten the food at home", "A seagull had taken it"] },
-      { q: "Why did the tent fall down?", options: ["*Dad put it up without reading how to do it", "The wind was too strong", "Emily's brother kicked it"] },
+      { q: "Why did the tent fall down?", options: ["*Dad put it up without reading how to do it", "The wind was too strong", "Darcy's brother kicked it"] },
       { q: "What were they doing when the tent came down?", options: ["Eating dinner", "*Sleeping", "Playing cards"] },
       { q: "Why was Dad's seasickness funny?", options: ["*He had just said it never happened to him", "He was the captain", "He had taken a pill"] },
-      { q: "Who had an accident in the water near the rocks?", options: ["Emily", "*Emily's brother", "Dad"] },
+      { q: "Who had an accident in the water near the rocks?", options: ["Darcy", "*Darcy's brother", "Dad"] },
       { q: "What did Mum forget to bring?", options: ["*Something to charge her phone", "Her phone", "The tent instructions"] },
       { q: "What was the weather like on the last day?", options: ["Still raining", "*Sunny at last", "Very windy"] },
       { q: "What took Dad's food?", options: ["A dog", "*A large bird", "A wave"] },
-      { q: "How does Emily feel about the holiday now?", options: ["She'd prefer to forget it", "*It's the one the family remembers and laughs about", "She never wants to go camping again"] }
+      { q: "How does Darcy feel about the holiday now?", options: ["She'd prefer to forget it", "*It's the one the family remembers and laughs about", "She never wants to go camping again"] }
     ],
     finish: [
       "We had only been on the motorway for an hour | when the car broke down.",
@@ -384,14 +384,14 @@ Nothing went to plan, but it's the holiday we talk about most.`,
     level: "B2",
     topic: "Holidays",
     grammar: ["Past Simple", "Past Continuous", "Past Perfect", "Relative Clauses"],
-    intro: "Emily tells the full story of a camping trip where everything that could go wrong did.",
+    intro: "Darcy tells the full story of a camping trip where everything that could go wrong did.",
     dictation: "1-3, 6-11, 13-15, 19-21, 23-26",
     audio: "audio/uk/holiday-from-hell-b2.mp3",
     audioUS: "audio/us/holiday-from-hell-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.86 11.53 16.38 21.11 26.23 29.89 37.73 46.15 54.41 59.48 66.52 71.73 80.73 85.18 87.81 99.42 107.11 115.29 119.06 124.93 128.28 137.65 141.25 144.41 147.23",
-    audioCutsUS: "1.67 12 17 21.62 26.89 30.42 38.7 47.68 56.45 61.4 69.11 74.31 83.71 88.07 90.65 102.94 111 120.02 123.93 130.22 133.43 143.58 147.16 150.25 152.75",
-    text: `Hi, I'm Emily. Every family has one holiday that becomes legendary, the one that gets retold at every birthday and Christmas dinner until even the dog seems to know the punchline. In our family, it's the week we spent camping on the Cornish coast two summers ago. My parents had promised us peace, sunshine and "quality family time". What we got instead was a masterclass in everything that can possibly go wrong.
+    audioCuts: "2.22 11.89 16.74 21.47 26.59 30.25 38.09 46.51 54.77 59.84 66.88 72.09 81.09 85.54 88.17 99.78 107.47 115.65 119.42 125.29 128.64 138.01 141.61 144.77 147.59",
+    audioCutsUS: "1.95 12.28 17.28 21.9 27.17 30.7 38.98 47.96 56.73 61.68 69.39 74.59 83.99 88.35 90.93 103.22 111.28 120.3 124.21 130.5 133.71 143.86 147.44 150.53 153.03",
+    text: `Hi, I'm Darcy. Every family has one holiday that becomes legendary, the one that gets retold at every birthday and Christmas dinner until even the dog seems to know the punchline. In our family, it's the week we spent camping on the Cornish coast two summers ago. My parents had promised us peace, sunshine and "quality family time". What we got instead was a masterclass in everything that can possibly go wrong.
 
 The trouble started before we'd even left the motorway. We'd been driving for about an hour, singing along to my dad's terrible playlist, when a warning light started flashing on the dashboard. Dad, who had been insisting all morning that the car had "never been better", pulled onto the hard shoulder just as steam began pouring out of the bonnet. It took three hours for a mechanic to arrive, by which point my brother and I had eaten every single snack we'd packed for the entire week.
 
@@ -404,17 +404,17 @@ Then, on the final afternoon, the clouds disappeared. For the first time all wee
 Looking back, it was a disaster from start to finish. But it's also the holiday we laugh about most. Perfect holidays fade from memory. The ones where everything goes wrong become stories you keep forever.`,
     questions: [
       { q: "Why couldn't Mum post about the holiday online?", options: ["*Her phone had no power", "She had no signal", "She'd promised not to"] },
-      { q: "Why did the night in the car stay in Emily's memory?", options: ["*The car smelled of crisps", "It was freezing", "Dad snored all night"] },
+      { q: "Why did the night in the car stay in Darcy's memory?", options: ["*The car smelled of crisps", "It was freezing", "Dad snored all night"] },
       { q: "What is ironic about Dad's seasickness?", options: ["*He'd been bragging that it never happened to him", "He works on boats", "He'd taken medicine"] },
       { q: "How did the other family on the beach react to the seagull?", options: ["*They clapped", "They chased it", "They gave Dad their food"] },
       { q: "What was the first sign of trouble with the car?", options: ["*A light appeared on the dashboard", "A tyre burst", "The radio stopped working"] },
-      { q: "What does Emily suggest about Dad's confidence with the tent?", options: ["*It got smaller as the evening went on", "It was justified", "He asked for help immediately"] },
+      { q: "What does Darcy suggest about Dad's confidence with the tent?", options: ["*It got smaller as the evening went on", "It was justified", "He asked for help immediately"] },
       { q: "What caused the tent to fall down?", options: ["*Strong wind broke a pole", "Dad forgot a pole", "Someone tripped over a rope"] },
       { q: "Why had the snacks run out so early in the holiday?", options: ["*The children ate them during the long wait on the motorway", "Dad forgot to buy any", "A seagull stole them"] },
-      { q: "How did Emily's brother end up in a rock pool?", options: ["*He was taking a photo of a crab", "He was looking for shells", "He was pushed by Emily"] },
-      { q: "How long had Emily been swimming before she was stung?", options: ["*About ten minutes", "A whole afternoon", "An hour"] },
+      { q: "How did Darcy's brother end up in a rock pool?", options: ["*He was taking a photo of a crab", "He was looking for shells", "He was pushed by Darcy"] },
+      { q: "How long had Darcy been swimming before she was stung?", options: ["*About ten minutes", "A whole afternoon", "An hour"] },
       { q: "When did the weather finally improve?", options: ["*On the last afternoon", "In the middle of the week", "On the second day"] },
-      { q: "What point does Emily make about perfect holidays?", options: ["*They're easily forgotten", "They're boring", "They're impossible"] }
+      { q: "What point does Darcy make about perfect holidays?", options: ["*They're easily forgotten", "They're boring", "They're impossible"] }
     ],
     finish: [
       "In our family, it's the week we spent camping on the Cornish coast | two summers ago.",
@@ -433,14 +433,14 @@ Looking back, it was a disaster from start to finish. But it's also the holiday 
     level: "A1",
     topic: "Culture: Britain",
     grammar: ["Present Simple", "There is / There are"],
-    intro: "Ella tells us about her favourite British festivals.",
+    intro: "Tilly tells us about her favourite British festivals.",
     audio: "audio/uk/festivals-a1.mp3",
     audioUS: "audio/us/festivals-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.94 6.12 8.71 12.39 15.43 19.39 23.1 27.12 29.66 33.34 37.67 41.12 43.38 47.41 51.38",
-    audioCutsUS: "2.96 5.87 8.02 11.56 14.23 18.16 21.55 25.57 27.82 31.27 35.66 38.8 40.8 44.83 48.62",
-    text: `Hi, I'm Ella, and I live in England. There are lots of festivals in my country. Here are my favourites.
+    audioCuts: "3.13 6.31 8.9 12.58 15.62 19.58 23.29 27.31 29.85 33.53 37.86 41.31 43.57 47.6 51.57",
+    audioCutsUS: "3.01 5.92 8.07 11.61 14.28 18.21 21.6 25.62 27.87 31.32 35.71 38.85 40.85 44.88 48.67",
+    text: `Hi, I'm Tilly, and I live in England. There are lots of festivals in my country. Here are my favourites.
 
 In February or March, we have Pancake Day. We eat pancakes with lemon and sugar. In some towns, people run in pancake races!
 
@@ -452,9 +452,9 @@ Then it's Christmas. We eat turkey and Christmas pudding, and we pull crackers. 
 
 What festivals do you have in your country?`,
     questions: [
-      { q: "Where does Ella live?", options: ["*In England", "In Scotland", "In the USA"] },
+      { q: "Where does Tilly live?", options: ["*In England", "In Scotland", "In the USA"] },
       { q: "When is Pancake Day?", options: ["*In February or March", "In October", "In December"] },
-      { q: "What does Ella eat on her pancakes?", options: ["Chocolate", "*Lemon and sugar", "Jam"] },
+      { q: "What does Tilly eat on her pancakes?", options: ["Chocolate", "*Lemon and sugar", "Jam"] },
       { q: "What do people do in some towns?", options: ["*They run in pancake races", "They sing songs", "They dance in the street"] },
       { q: "When is Halloween?", options: ["*On the thirty-first of October", "On the fifth of November", "In March"] },
       { q: "What do children get at Halloween?", options: ["Presents", "*Sweets", "Money"] },
@@ -478,13 +478,13 @@ What festivals do you have in your country?`,
     level: "A2",
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Countability"],
-    intro: "From pancake races to fireworks: Ella's year in England.",
+    intro: "From pancake races to fireworks: Tilly's year in England.",
     audio: "audio/uk/festivals-a2.mp3",
     audioUS: "audio/us/festivals-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.67 6.37 10.04 16.96 19.55 24.16 27.12 31.73 36.93 41.66 44.02 49.91",
-    audioCutsUS: "3.73 6.11 9.71 16.92 19.41 24.05 26.73 31.24 36.59 41.41 43.61 49.87",
-    text: `Hi, I'm Ella, and I live in a small town in England. Our year is full of festivals.
+    audioCuts: "3.8 6.5 10.17 17.09 19.68 24.29 27.25 31.86 37.06 41.79 44.15 50.04",
+    audioCutsUS: "3.86 6.24 9.84 17.05 19.54 24.18 26.86 31.37 36.72 41.54 43.74 50",
+    text: `Hi, I'm Tilly, and I live in a small town in England. Our year is full of festivals.
 
 It starts with Pancake Day, in February or March. Everyone makes pancakes, and in some towns people run races with a frying pan and a pancake in their hands!
 
@@ -496,12 +496,12 @@ Finally, there's Christmas. On Christmas Day we eat a big lunch, and the next da
 
 Which festival in your country do you like best?`,
     questions: [
-      { q: "Where does Ella live?", options: ["*In a small town in England", "In London", "In Scotland"] },
+      { q: "Where does Tilly live?", options: ["*In a small town in England", "In London", "In Scotland"] },
       { q: "When is Pancake Day?", options: ["*In February or March", "In October", "In November"] },
       { q: "What do runners hold in pancake races?", options: ["*A frying pan and a pancake", "A plate of food", "A flag"] },
       { q: "What do children dress up as at Halloween?", options: ["*Witches and monsters", "Kings and queens", "Farm animals"] },
-      { q: "What does Ella's brother always do at Halloween?", options: ["He stays at home", "*He eats too many sweets", "He makes pancakes"] },
-      { q: "What is Ella's favourite festival?", options: ["Halloween", "Christmas", "*Bonfire Night"] },
+      { q: "What does Tilly's brother always do at Halloween?", options: ["He stays at home", "*He eats too many sweets", "He makes pancakes"] },
+      { q: "What is Tilly's favourite festival?", options: ["Halloween", "Christmas", "*Bonfire Night"] },
       { q: "What did Guy Fawkes try to do?", options: ["*Blow up Parliament", "Build a bonfire", "Become king"] },
       { q: "Did Guy Fawkes succeed?", options: ["Yes, he did", "*No, he didn't", "The talk doesn't say"] },
       { q: "How do people remember it now?", options: ["*With bonfires and fireworks", "With a big lunch", "With pancakes"] },
@@ -522,14 +522,14 @@ Which festival in your country do you like best?`,
     level: "B1",
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Comparatives & Superlatives"],
-    intro: "Ella explains the stories behind Pancake Day, Bonfire Night and Boxing Day.",
+    intro: "Tilly explains the stories behind Pancake Day, Bonfire Night and Boxing Day.",
     dictation: "1-7, 9-13, 15, 17, 20-22",
     audio: "audio/uk/festivals-b1.mp3",
     audioUS: "audio/us/festivals-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.76 7.65 11.46 16.71 22.36 29.11 33.23 39.89 45.69 49.01 53.61 59.45 63.77 75.31 78.18 87.52 91.19 99.91 107.34 112.87 116.42",
-    audioCutsUS: "1.54 7.75 11.47 16.8 22.61 29.91 34.02 41.16 47.09 50.2 54.77 61.27 65.6 78.25 80.98 90.66 94.34 103.81 111.7 117.23 120.73",
-    text: `Hi, I'm Ella. I live in England, and I think the British calendar is a lot more exciting than people expect.
+    audioCuts: "1.91 7.8 11.61 16.86 22.51 29.26 33.38 40.04 45.84 49.16 53.76 59.6 63.92 75.46 78.33 87.67 91.34 100.06 107.49 113.02 116.57",
+    audioCutsUS: "1.67 7.88 11.6 16.93 22.74 30.04 34.15 41.29 47.22 50.33 54.9 61.4 65.73 78.38 81.11 90.79 94.47 103.94 111.83 117.36 120.86",
+    text: `Hi, I'm Tilly. I live in England, and I think the British calendar is a lot more exciting than people expect.
 
 The first big event of the year for me is Pancake Day. It happens on a Tuesday in February or March, just before a period called Lent. Traditionally, people used up their eggs and milk before Lent, which is why we make pancakes. Some towns even hold pancake races, where runners have to flip a pancake in a frying pan as they run.
 
@@ -543,11 +543,11 @@ Scotland has its own big night too. Hogmanay, the Scottish New Year, is celebrat
 
 Festivals tell you a lot about a country's history. What do your festivals say about yours?`,
     questions: [
-      { q: "What surprises people about the British calendar, according to Ella?", options: ["*There's more going on than they think", "It has no public holidays", "Every festival is about food"] },
+      { q: "What surprises people about the British calendar, according to Tilly?", options: ["*There's more going on than they think", "It has no public holidays", "Every festival is about food"] },
       { q: "When can Pancake Day take place?", options: ["*Late winter or early spring", "In the summer holidays", "In November"] },
       { q: "What did people want to finish before Lent in the past?", options: ["*Their eggs and milk", "Their bread and cheese", "Their sweets"] },
       { q: "What makes a pancake race difficult?", options: ["*You have to toss a pancake while running", "You must eat a pancake first", "You run backwards"] },
-      { q: "Which event is Ella's favourite?", options: ["Pancake Day", "*The one in November", "Christmas"] },
+      { q: "Which event is Tilly's favourite?", options: ["Pancake Day", "*The one in November", "Christmas"] },
       { q: "What were Guy Fawkes and the other men trying to destroy?", options: ["The King's palace", "*The building where Parliament meets", "A church"] },
       { q: "What happened to their plan?", options: ["*It didn't work", "It worked", "Nobody knows"] },
       { q: "Which of these is NOT part of a British Christmas?", options: ["Crackers", "Paper hats", "*Pancake races"] },
@@ -555,7 +555,7 @@ Festivals tell you a lot about a country's history. What do your festivals say a
       { q: "Why do many people go walking on Boxing Day?", options: ["*They ate too much the day before", "It's a tradition from Guy Fawkes", "To see the fireworks"] },
       { q: "What happens in some villages at the start of May?", options: ["*People dance around a tall pole", "People chase a cheese", "People flip pancakes"] },
       { q: "What often happens in the Gloucestershire race?", options: ["*People fall over", "The cheese breaks", "Nobody finishes"] },
-      { q: "What does Ella ask the listeners at the end?", options: ["*What their own festivals show about their history", "Which British festival they like best", "If they want to visit England"] }
+      { q: "What does Tilly ask the listeners at the end?", options: ["*What their own festivals show about their history", "Which British festival they like best", "If they want to visit England"] }
     ],
     finish: [
       "It happens on a Tuesday in February or March, | just before a period called Lent.",
@@ -572,14 +572,14 @@ Festivals tell you a lot about a country's history. What do your festivals say a
     level: "B2",
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Past Simple", "Passive", "Relative Clauses"],
-    intro: "Ella takes us through Britain's calendar of festivals and explains the history behind them.",
+    intro: "Tilly takes us through Britain's calendar of festivals and explains the history behind them.",
     dictation: "1-3, 5-8, 10-13, 15-18, 20-23",
     audio: "audio/uk/festivals-b2.mp3",
     audioUS: "audio/us/festivals-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.25 16.55 19.84 38 42.97 49.79 54.63 61.7 67.49 71.16 77.3 84 89.7 96.88 101.35 112.44 119.84 129.66 133.68 144.54 151.58 160.15",
-    audioCutsUS: "4.5 17.8 21.03 40.84 45.77 53.1 58.27 65.73 71.76 75.4 81.86 88.96 94.76 102.59 107 118.55 126.3 136.88 140.87 152.81 160.33 169.35",
-    text: `Hi, I'm Ella, and I live in a market town in the south of England. People sometimes say that British culture is a bit grey and reserved, but if you spend a full year here, you'll discover a calendar packed with traditions, some of them deeply meaningful, others gloriously bizarre.
+    audioCuts: "4.41 16.71 20 38.16 43.13 49.95 54.79 61.86 67.65 71.32 77.46 84.16 89.86 97.04 101.51 112.6 120 129.82 133.84 144.7 151.74 160.31",
+    audioCutsUS: "4.53 17.83 21.06 40.87 45.8 53.13 58.3 65.76 71.79 75.43 81.89 88.99 94.79 102.62 107.03 118.58 126.33 136.91 140.9 152.84 160.36 169.38",
+    text: `Hi, I'm Tilly, and I live in a market town in the south of England. People sometimes say that British culture is a bit grey and reserved, but if you spend a full year here, you'll discover a calendar packed with traditions, some of them deeply meaningful, others gloriously bizarre.
 
 The year begins, of course, with New Year's Eve. In Scotland, it's called Hogmanay and it's arguably a bigger celebration than Christmas, with street parties, fireworks and a custom called "first-footing", where the first person to cross your threshold after midnight is supposed to bring luck, ideally a tall, dark stranger carrying coal or something to eat.
 
@@ -593,18 +593,18 @@ The year ends with Christmas, the biggest festival of all, complete with cracker
 
 What I've come to realise is that each of these festivals is a small window into history, revealing what people feared, celebrated and believed. So, what would a year of festivals in your country say about you?`,
     questions: [
-      { q: "What does Ella think about celebrating Guy Fawkes's plot?", options: ["*It's a slightly odd thing to celebrate", "It's the most important festival", "It should be stopped"] },
+      { q: "What does Tilly think about celebrating Guy Fawkes's plot?", options: ["*It's a slightly odd thing to celebrate", "It's the most important festival", "It should be stopped"] },
       { q: "What usually happens when organisers try to stop the cheese race?", options: ["*People hold it anyway", "It moves to a new town", "It's cancelled for years"] },
       { q: "Why do pancake races exist?", options: ["*They're linked to using up food before a time of fasting", "A king invented them", "They raise money for charity"] },
       { q: "In Scotland, who is the ideal first visitor after midnight?", options: ["*A tall, dark stranger bringing coal or food", "A child", "The oldest person in the family"] },
       { q: "How long do some people say the Buckinghamshire pancake race has existed?", options: ["*Hundreds of years", "Fifty years", "Ten years"] },
       { q: "What did Guy Fawkes and the others plan to use?", options: ["*Gunpowder hidden under Parliament", "Soldiers", "Fire"] },
-      { q: "Which of these is NOT part of a British Christmas, according to Ella?", options: ["Paper crowns", "The monarch on TV", "*A cheese race"] },
+      { q: "Which of these is NOT part of a British Christmas, according to Tilly?", options: ["Paper crowns", "The monarch on TV", "*A cheese race"] },
       { q: "What surprises people about Hogmanay?", options: ["*It can be a bigger celebration than Christmas", "It lasts a week", "It takes place in summer"] },
       { q: "What is put on top of some bonfires?", options: ["*A model of Guy Fawkes", "A pancake", "A crown"] },
       { q: "How do many people spend the day after Christmas?", options: ["*Walking or watching football", "Shopping", "Visiting church"] },
-      { q: "What opinion of British culture does Ella want to challenge?", options: ["*That it's dull and quiet", "That it's too religious", "That it's very old-fashioned"] },
-      { q: "What does Ella ask at the end?", options: ["*What your own country's festivals reveal about it", "Which British festival you'd visit", "Whether you like fireworks"] }
+      { q: "What opinion of British culture does Tilly want to challenge?", options: ["*That it's dull and quiet", "That it's too religious", "That it's very old-fashioned"] },
+      { q: "What does Tilly ask at the end?", options: ["*What your own country's festivals reveal about it", "Which British festival you'd visit", "Whether you like fireworks"] }
     ],
     finish: [
       "People sometimes say that British culture is a bit grey and reserved, but | if you spend a full year here, you'll discover a calendar packed with traditions",
@@ -623,14 +623,14 @@ What I've come to realise is that each of these festivals is a small window into
     level: "A1",
     topic: "The environment",
     grammar: ["Present Simple", "There is / There are"],
-    intro: "Ben tells us about clean energy.",
+    intro: "Theo tells us about clean energy.",
     audio: "audio/uk/alternative-energy-a1.mp3",
     audioUS: "audio/us/alternative-energy-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.37 7.17 11.71 16.41 20.11 23.55 26.77 30.29 33.98 37.76 42.43 45.72 50.79 54.55",
-    audioCutsUS: "1.61 5.7 9.59 13.76 16.58 19.03 21.49 24.25 26.86 29.55 33.49 35.94 40.23 42.95",
-    text: `Hi, I'm Ben. We need energy for lights, phones, computers and cars. A lot of our energy comes from coal, oil and gas. But they make the air dirty, and they make the planet warmer.
+    audioCuts: "2.42 7.22 11.76 16.46 20.16 23.6 26.82 30.34 34.03 37.81 42.48 45.77 50.84 54.6",
+    audioCutsUS: "1.69 5.78 9.67 13.84 16.66 19.11 21.57 24.33 26.94 29.63 33.57 36.02 40.31 43.03",
+    text: `Hi, I'm Theo. We need energy for lights, phones, computers and cars. A lot of our energy comes from coal, oil and gas. But they make the air dirty, and they make the planet warmer.
 
 There are cleaner ways to make energy. The sun gives us solar energy. We have solar panels on our roof. They make electricity for our house.
 
@@ -644,12 +644,12 @@ Clean energy is good for the planet. And the sun and the wind are free!`,
       { q: "Where does a lot of our energy come from?", options: ["*Coal, oil and gas", "The sun", "Water"] },
       { q: "What do coal, oil and gas do?", options: ["*Make the air dirty and the planet warmer", "Make the air clean", "Nothing"] },
       { q: "What does the sun give us?", options: ["Wind energy", "*Solar energy", "Water energy"] },
-      { q: "Where are Ben's solar panels?", options: ["In the garden", "*On the roof", "At school"] },
+      { q: "Where are Theo's solar panels?", options: ["In the garden", "*On the roof", "At school"] },
       { q: "What do the solar panels make?", options: ["Heat", "*Electricity", "Water"] },
       { q: "What turns in the wind?", options: ["*Wind turbines", "Solar panels", "Rivers"] },
-      { q: "How many wind turbines are near Ben's town?", options: ["Two", "*Twenty", "Two hundred"] },
+      { q: "How many wind turbines are near Theo's town?", options: ["Two", "*Twenty", "Two hundred"] },
       { q: "What else gives us energy?", options: ["*Water", "Sand", "Trees"] },
-      { q: "What does Ben say about the sun and the wind?", options: ["They're expensive", "*They're free", "They're dangerous"] }
+      { q: "What does Theo say about the sun and the wind?", options: ["They're expensive", "*They're free", "They're dangerous"] }
     ],
     finish: [
       "A lot of our energy comes | from coal, oil and gas.",
@@ -666,13 +666,13 @@ Clean energy is good for the planet. And the sun and the wind are free!`,
     level: "A2",
     topic: "The environment",
     grammar: ["Comparatives & Superlatives", "Present Perfect", "Passive"],
-    intro: "Ben compares fossil fuels with energy from the sun, wind, water and the Earth.",
+    intro: "Theo compares fossil fuels with energy from the sun, wind, water and the Earth.",
     audio: "audio/uk/alternative-energy-a2.mp3",
     audioUS: "audio/us/alternative-energy-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.2 9.33 15.81 21.73 24.75 29.82 34.15 39.4 45.79 51.14 58.06 61.52 65.98 71.22",
-    audioCutsUS: "1.53 8.79 15.3 21.28 23.68 28.52 31.91 37.34 44.09 49.01 55.91 58.42 62.5 67.25",
-    text: `Hi, I'm Ben. For more than two hundred years, most of the world's energy has come from fossil fuels: coal, oil and gas. They're called fossil fuels because they were made from plants and animals that lived millions of years ago. The problem is that when we burn them, they produce carbon dioxide, which warms the planet. They will also run out one day.
+    audioCuts: "2.21 9.34 15.82 21.74 24.76 29.83 34.16 39.41 45.8 51.15 58.07 61.53 65.99 71.23",
+    audioCutsUS: "1.61 8.87 15.38 21.36 23.76 28.6 31.99 37.42 44.17 49.09 55.99 58.5 62.58 67.33",
+    text: `Hi, I'm Theo. For more than two hundred years, most of the world's energy has come from fossil fuels: coal, oil and gas. They're called fossil fuels because they were made from plants and animals that lived millions of years ago. The problem is that when we burn them, they produce carbon dioxide, which warms the planet. They will also run out one day.
 
 That's why we need renewable energy, energy that doesn't run out.
 
@@ -685,7 +685,7 @@ Renewable energy isn't perfect. The sun doesn't shine at night, and the wind doe
       { q: "What do fossil fuels produce when we burn them?", options: ["Oxygen", "*Carbon dioxide", "Water"] },
       { q: "What is renewable energy?", options: ["*Energy that doesn't run out", "Very cheap energy", "Energy from coal"] },
       { q: "What do solar panels do?", options: ["*Turn sunlight into electricity", "Heat water only", "Make wind"] },
-      { q: "What does Ben say about solar panels today?", options: ["They're more expensive", "*They're much cheaper than a few years ago", "Nobody uses them"] },
+      { q: "What does Theo say about solar panels today?", options: ["They're more expensive", "*They're much cheaper than a few years ago", "Nobody uses them"] },
       { q: "Where are the biggest wind turbines built?", options: ["In cities", "*Out at sea", "In deserts"] },
       { q: "Why are they built there?", options: ["It's cheaper", "*The wind is stronger", "Nobody lives there"] },
       { q: "What is geothermal energy?", options: ["Energy from the sea", "*Heat from deep inside the Earth", "Energy from plants"] },
@@ -708,14 +708,14 @@ Renewable energy isn't perfect. The sun doesn't shine at night, and the wind doe
     level: "B1",
     topic: "The environment",
     grammar: ["Passive", "Present Perfect", "Comparatives & Superlatives"],
-    intro: "Ben compares renewable energy sources, their advantages and their challenges.",
+    intro: "Theo compares renewable energy sources, their advantages and their challenges.",
     dictation: "1-5, 7, 9-13, 16, 18-20, 22-23",
     audio: "audio/uk/alternative-energy-b1.mp3",
     audioUS: "audio/us/alternative-energy-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.2 9.61 17.21 22.42 26.25 34.59 38.31 47.45 50.72 55.17 62.37 67.88 70.78 79.55 87.11 89.9 97.9 103.6 109.23 116.03 123.38 126.84",
-    audioCutsUS: "1.54 9.43 17.46 22.36 25.5 34.26 37.18 47.82 50.33 54.11 61.42 66.58 68.68 78 85.89 87.97 96.43 101.58 107.01 113.88 121.42 123.9",
-    text: `Hi, I'm Ben. Our whole way of life runs on energy, and for the last two centuries, most of it has been supplied by fossil fuels. Burning coal, oil and gas releases carbon dioxide, the main cause of climate change, and their supplies are limited. So the race is on to switch to renewable sources, which won't run out.
+    audioCuts: "2.21 9.62 17.22 22.43 26.26 34.6 38.32 47.46 50.73 55.18 62.38 67.89 70.79 79.56 87.12 89.91 97.91 103.61 109.24 116.04 123.39 126.85",
+    audioCutsUS: "1.62 9.51 17.54 22.44 25.58 34.34 37.26 47.9 50.41 54.19 61.5 66.66 68.76 78.08 85.97 88.05 96.51 101.66 107.09 113.96 121.5 123.98",
+    text: `Hi, I'm Theo. Our whole way of life runs on energy, and for the last two centuries, most of it has been supplied by fossil fuels. Burning coal, oil and gas releases carbon dioxide, the main cause of climate change, and their supplies are limited. So the race is on to switch to renewable sources, which won't run out.
 
 Solar power is probably the most familiar. Photovoltaic panels convert sunlight directly into electricity, and their price has dropped dramatically over the last decade. Wind power is another big success story. Offshore wind farms, built out at sea where the wind is stronger and steadier, now supply a significant share of electricity in countries like the UK.
 
@@ -727,9 +727,9 @@ So how far have we come? In the UK, coal once produced most of the country's ele
 
 No single solution is perfect. But combining them gives us a realistic route to a cleaner future.`,
     questions: [
-      { q: "What two problems with fossil fuels does Ben mention?", options: ["*They cause climate change and won't last for ever", "They're dirty and noisy", "They're expensive and dangerous"] },
+      { q: "What two problems with fossil fuels does Theo mention?", options: ["*They cause climate change and won't last for ever", "They're dirty and noisy", "They're expensive and dangerous"] },
       { q: "What is the advantage of renewable sources?", options: ["*They won't run out", "They're free", "They work at night"] },
-      { q: "Which source does Ben say most people know best?", options: ["Wind", "*Solar", "Geothermal"] },
+      { q: "Which source does Theo say most people know best?", options: ["Wind", "*Solar", "Geothermal"] },
       { q: "What has happened to solar panels in the last ten years?", options: ["*They've become much cheaper", "They've become bigger", "They've become more expensive"] },
       { q: "Why are some wind farms built in the sea?", options: ["*The wind there blows harder and more evenly", "There's no space on land", "It's cheaper to build there"] },
       { q: "Which source has been used for more than a hundred years?", options: ["Solar", "*Hydroelectric", "Wave power"] },
@@ -738,7 +738,7 @@ No single solution is perfect. But combining them gives us a realistic route to 
       { q: "Which problem is linked to dams?", options: ["*They can damage nature and cover land with water", "They're too noisy", "They need a lot of sun"] },
       { q: "Why do some people dislike wind turbines?", options: ["*They think they look ugly", "They kill fish", "They're too expensive"] },
       { q: "Why are huge batteries being built?", options: ["*To keep energy for times with no sun or wind", "To power cars", "To replace dams"] },
-      { q: "What is Ben's conclusion?", options: ["*Using a mix of sources is the best way forward", "Solar power is the answer", "We'll always need coal"] }
+      { q: "What is Theo's conclusion?", options: ["*Using a mix of sources is the best way forward", "Solar power is the answer", "We'll always need coal"] }
     ],
     finish: [
       "Burning coal, oil and gas releases carbon dioxide, the main cause of climate change, and | their supplies are limited.",
@@ -755,14 +755,14 @@ No single solution is perfect. But combining them gives us a realistic route to 
     level: "B2",
     topic: "The environment",
     grammar: ["Passive", "Present Perfect", "Comparatives & Superlatives", "Relative Clauses"],
-    intro: "Ben weighs up the main renewable technologies and the obstacles to a clean energy system.",
+    intro: "Theo weighs up the main renewable technologies and the obstacles to a clean energy system.",
     dictation: "1, 3-5, 7-8, 11-12, 14-16, 18-21, 24-26, 28",
     audio: "audio/uk/alternative-energy-b2.mp3",
     audioUS: "audio/us/alternative-energy-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.2 13.34 19.73 22.23 30.07 32.34 38.77 44.17 58.98 68.6 71.56 80.53 88.19 91.64 101.16 110.7 118.57 122.16 129.43 136.89 146.8 151.02 160.22 165.08 166.97 176.5 179.71",
-    audioCutsUS: "1.54 13.66 19.96 21.84 29.86 31.6 37.95 42.71 58.36 68.72 70.79 80.61 88.48 91.13 101.45 111.67 119.6 122.34 129.94 137.62 148.35 151.76 161.31 165.66 167.19 177.35 179.79",
-    text: `Hi, I'm Ben. Every time you charge your phone, switch on a light or get on a bus, you're using energy, and for roughly the last two hundred years, most of that energy has been produced by burning fossil fuels. Coal, oil and natural gas powered the industrial revolution and transformed human life. But they come at a cost. Burning them releases carbon dioxide and other greenhouse gases, which are warming the planet, and they pollute the air we breathe. They're also finite. So the question isn't really whether we switch to alternative energy, but how quickly and how well.
+    audioCuts: "2.21 13.35 19.74 22.24 30.08 32.35 38.78 44.18 58.99 68.61 71.57 80.54 88.2 91.65 101.17 110.71 118.58 122.17 129.44 136.9 146.81 151.03 160.23 165.09 166.98 176.51 179.72",
+    audioCutsUS: "1.62 13.74 20.04 21.92 29.94 31.68 38.03 42.79 58.44 68.8 70.87 80.69 88.56 91.21 101.53 111.75 119.68 122.42 130.02 137.7 148.43 151.84 161.39 165.74 167.27 177.43 179.87",
+    text: `Hi, I'm Theo. Every time you charge your phone, switch on a light or get on a bus, you're using energy, and for roughly the last two hundred years, most of that energy has been produced by burning fossil fuels. Coal, oil and natural gas powered the industrial revolution and transformed human life. But they come at a cost. Burning them releases carbon dioxide and other greenhouse gases, which are warming the planet, and they pollute the air we breathe. They're also finite. So the question isn't really whether we switch to alternative energy, but how quickly and how well.
 
 Solar power is the fastest-growing source of electricity in the world. Photovoltaic panels convert sunlight directly into electricity, and the cost of producing them has fallen so dramatically, by around ninety percent in about a decade, that solar is now one of the cheapest ways to generate power in many countries. Panels can be installed on everything from rooftops to car parks, and in sunny regions, huge solar farms cover areas the size of small cities.
 
@@ -774,17 +774,17 @@ Nevertheless, there are real obstacles. The most obvious is intermittency: solar
 
 So, is a world powered entirely by clean energy realistic? Not overnight. But I'd argue that the combination of falling costs, improving storage and growing public support makes it more achievable now than at any point in history. The technology largely exists. What we need is the will to use it.`,
     questions: [
-      { q: "What does Ben see as the main thing that is missing?", options: ["*The determination to use what we have", "New inventions", "Money for research"] },
+      { q: "What does Theo see as the main thing that is missing?", options: ["*The determination to use what we have", "New inventions", "Money for research"] },
       { q: "What is the biggest technical problem with solar and wind power?", options: ["*They don't produce electricity all the time", "They're expensive", "They're dangerous"] },
       { q: "Why are big batteries built next to wind and solar farms?", options: ["*To keep energy for when it's needed", "To power the turbines", "To replace the panels"] },
-      { q: "Why does Ben say the question isn't \"whether\" to change?", options: ["*Fossil fuels will run out and are harming the planet", "Everyone already uses solar", "Governments have decided"] },
+      { q: "Why does Theo say the question isn't \"whether\" to change?", options: ["*Fossil fuels will run out and are harming the planet", "Everyone already uses solar", "Governments have decided"] },
       { q: "Which renewable source produces the most energy worldwide?", options: ["Wind", "Solar", "*Water power"] },
       { q: "What concern is linked to batteries?", options: ["*Getting the metals for them", "They're too heavy", "They explode"] },
       { q: "Why are many wind turbines built at sea?", options: ["*The wind there is stronger and steadier", "There's no space on land", "It's cheaper"] },
       { q: "What has made solar power so popular in recent years?", options: ["*It has become much cheaper", "It works at night", "Governments give it away"] },
       { q: "Where does geothermal energy come from?", options: ["*Heat under the ground", "The sun", "The sea"] },
       { q: "What makes tidal and wave power attractive?", options: ["*The sea moves in a way we can predict", "It's cheap", "It's already common"] },
-      { q: "How does Ben feel about a fully clean energy future?", options: ["*It's possible, but it won't happen immediately", "It's impossible", "It will happen next year"] },
+      { q: "How does Theo feel about a fully clean energy future?", options: ["*It's possible, but it won't happen immediately", "It's impossible", "It will happen next year"] },
       { q: "Which of these is NOT given as a problem with fossil fuels?", options: ["They warm the planet", "They pollute the air", "*They're too heavy to transport"] }
     ],
     finish: [
@@ -804,14 +804,14 @@ So, is a world powered entirely by clean energy realistic? Not overnight. But I'
     level: "A1",
     topic: "Biology",
     grammar: ["Present Simple", "Modal Verbs"],
-    intro: "Tom puts animals into groups. Is a bat a bird?",
+    intro: "Archie puts animals into groups. Is a bat a bird?",
     audio: "audio/uk/animal-groups-a1.mp3",
     audioUS: "audio/us/animal-groups-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.59 8.2 11.51 14.43 18.07 21.22 24.82 26.88 30.87 33.24 35.82 39.81 43.19 47.1 50.15 53.75 57.23 59.17 60.68 62.59",
-    audioCutsUS: "1.68 6.86 9.12 11.22 13.87 16.16 18.84 20.43 23.53 25.24 27.2 30.38 32.74 35.79 38.01 40.55 43.12 44.61 45.87 47.35",
-    text: `Hi, I'm Tom. I love animals, and today in biology we put animals in groups.
+    audioCuts: "2.6 8.21 11.52 14.44 18.08 21.23 24.83 26.89 30.88 33.25 35.83 39.82 43.2 47.11 50.16 53.76 57.24 59.18 60.69 62.6",
+    audioCutsUS: "1.81 6.99 9.25 11.35 14 16.29 18.97 20.56 23.66 25.37 27.33 30.51 32.87 35.92 38.14 40.68 43.25 44.74 46 47.48",
+    text: `Hi, I'm Archie. I love animals, and today in biology we put animals in groups.
 
 Mammals have hair or fur. Their babies drink milk. Dogs, cats and people are mammals. A whale is a mammal too!
 
@@ -825,7 +825,7 @@ Frogs are amphibians. They live in water and on land.
 
 My favourite animal is a bat. Is it a bird? No! It's a mammal. Can you guess why?`,
     questions: [
-      { q: "Which subject is Tom talking about?", options: ["Maths", "*Biology", "History"] },
+      { q: "Which subject is Archie talking about?", options: ["Maths", "*Biology", "History"] },
       { q: "What do mammals have?", options: ["Feathers", "*Hair or fur", "Fins"] },
       { q: "What do mammal babies drink?", options: ["Water", "*Milk", "Juice"] },
       { q: "Which animal is a mammal?", options: ["*A whale", "A snake", "A frog"] },
@@ -851,13 +851,13 @@ My favourite animal is a bat. Is it a bird? No! It's a mammal. Can you guess why
     level: "A2",
     topic: "Biology",
     grammar: ["Present Simple", "Modal Verbs"],
-    intro: "Tom explains how scientists sort animals into groups.",
+    intro: "Archie explains how scientists sort animals into groups.",
     audio: "audio/uk/animal-groups-a2.mp3",
     audioUS: "audio/us/animal-groups-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.39 7.6 10.19 14.66 17.84 22.15 27.01 31.32 34.09 37.47 41.66 46.56 52.39 56.72 62.11 65.48 68.42",
-    audioCutsUS: "1.57 6.56 8.5 12.46 14.94 18.64 23.23 26.76 28.75 31.3 34.59 38.72 44.25 47.98 53.02 55.48 57.76",
-    text: `Hi, I'm Tom. In biology this week, we learned how scientists put animals into groups. It's like a big puzzle!
+    audioCuts: "2.46 7.67 10.26 14.73 17.91 22.22 27.08 31.39 34.16 37.54 41.73 46.63 52.46 56.79 62.18 65.55 68.49",
+    audioCutsUS: "1.63 6.62 8.56 12.52 15 18.7 23.29 26.82 28.81 31.36 34.65 38.78 44.31 48.04 53.08 55.54 57.82",
+    text: `Hi, I'm Archie. In biology this week, we learned how scientists put animals into groups. It's like a big puzzle!
 
 First, there are animals with a backbone, called vertebrates. There are five main groups of them.
 
@@ -871,7 +871,7 @@ Animals without a backbone are called invertebrates. Insects, spiders and worms 
 
 My favourite surprise was the bat. It flies, but it isn't a bird. It's a mammal!`,
     questions: [
-      { q: "What did Tom learn about in biology?", options: ["*How scientists put animals into groups", "How to look after pets", "Where animals sleep"] },
+      { q: "What did Archie learn about in biology?", options: ["*How scientists put animals into groups", "How to look after pets", "Where animals sleep"] },
       { q: "What are animals with a backbone called?", options: ["*Vertebrates", "Invertebrates", "Insects"] },
       { q: "How many main groups of vertebrates are there?", options: ["Three", "*Five", "Seven"] },
       { q: "Which mammals live in the sea?", options: ["*Whales and dolphins", "Bats and mice", "Snakes and lizards"] },
@@ -897,14 +897,14 @@ My favourite surprise was the bat. It flies, but it isn't a bird. It's a mammal!
     level: "B1",
     topic: "Biology",
     grammar: ["Present Simple", "Modal Verbs"],
-    intro: "Why isn't a whale a fish? Tom explains animal classification.",
+    intro: "Why isn't a whale a fish? Archie explains animal classification.",
     dictation: "1-2, 4-6, 8-9, 12-13, 15-16, 18-19, 21-24",
     audio: "audio/uk/animal-groups-b1.mp3",
     audioUS: "audio/us/animal-groups-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.39 7.69 13.76 18.46 23.39 28.3 33.53 38.63 43.7 50.41 57.91 62.17 66.18 74.38 79.51 84.48 90.23 94.67 99.12 107.28 111.7 114.79 119.67",
-    audioCutsUS: "1.57 6.68 12.71 16.83 21.46 26.08 31.07 35.8 40.2 46.86 54.5 57.87 61.29 69.85 74.67 79.24 84.95 89.03 93.11 101.72 105.64 107.92 112.53",
-    text: `Hi, I'm Tom. If you've ever wondered why a whale isn't a fish, the answer is classification. It's how scientists sort living things into groups, and we've just studied it in biology.
+    audioCuts: "2.46 7.76 13.83 18.53 23.46 28.37 33.6 38.7 43.77 50.48 57.98 62.24 66.25 74.45 79.58 84.55 90.3 94.74 99.19 107.35 111.77 114.86 119.74",
+    audioCutsUS: "1.63 6.74 12.77 16.89 21.52 26.14 31.13 35.86 40.26 46.92 54.56 57.93 61.35 69.91 74.73 79.3 85.01 89.09 93.17 101.78 105.7 107.98 112.59",
+    text: `Hi, I'm Archie. If you've ever wondered why a whale isn't a fish, the answer is classification. It's how scientists sort living things into groups, and we've just studied it in biology.
 
 The first big question is whether an animal has a backbone. Animals with one are vertebrates, and they're divided into five groups. Mammals are warm-blooded, have hair or fur, and feed their babies milk. Birds are warm-blooded too, but they have feathers and lay eggs with hard shells. Fish live in water, breathe through gills and are usually covered in scales. Reptiles, such as snakes and tortoises, have dry, scaly skin. Amphibians, such as frogs and newts, usually begin life in water and later move onto land.
 
@@ -916,7 +916,7 @@ Of course, nature doesn't always fit neatly into boxes. The platypus, for exampl
 
 So why isn't a whale a fish? It breathes air with lungs, it's warm-blooded and it feeds its young on milk. In other words, it's a mammal that just happens to live in the sea.`,
     questions: [
-      { q: "Why did Tom learn about classification?", options: ["*It was a topic in his biology class", "He read about it in a book", "He saw a programme about whales"] },
+      { q: "Why did Archie learn about classification?", options: ["*It was a topic in his biology class", "He read about it in a book", "He saw a programme about whales"] },
       { q: "What do scientists ask first when they classify an animal?", options: ["*Does it have a backbone?", "Can it fly?", "Does it live in water?"] },
       { q: "Into how many groups are animals with a backbone divided?", options: ["Three", "*Five", "Seven"] },
       { q: "What do mammals and birds have in common?", options: ["They lay eggs", "*They're both warm-blooded", "They both have fur"] },
@@ -928,7 +928,7 @@ So why isn't a whale a fish? It breathes air with lungs, it's warm-blooded and i
       { q: "Why is the platypus strange?", options: ["*It has features of a mammal and of a bird", "It can live without water", "It has no backbone"] },
       { q: "How did some scientists first react to the platypus?", options: ["*They didn't believe it was real", "They were scared of it", "They called it a fish"] },
       { q: "Which of these does a whale NOT have?", options: ["Lungs", "Warm blood", "*Gills"] },
-      { q: "What is Tom's answer to his first question?", options: ["*A whale is a mammal living in the sea", "A whale is a very large fish", "Scientists aren't sure"] }
+      { q: "What is Archie's answer to his first question?", options: ["*A whale is a mammal living in the sea", "A whale is a very large fish", "Scientists aren't sure"] }
     ],
     finish: [
       "Animals with one are vertebrates, and | they're divided into five groups.",
@@ -945,14 +945,14 @@ So why isn't a whale a fish? It breathes air with lungs, it's warm-blooded and i
     level: "B2",
     topic: "Biology",
     grammar: ["Present Simple", "Passive", "Relative Clauses", "Present Perfect"],
-    intro: "Tom explains how scientists classify animals, and why some creatures break the rules.",
+    intro: "Archie explains how scientists classify animals, and why some creatures break the rules.",
     dictation: "1-5, 10-12, 14-19, 22-24, 27-28",
     audio: "audio/uk/animal-groups-b2.mp3",
     audioUS: "audio/us/animal-groups-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.39 9.66 13.73 21.16 27.93 37.83 47.38 51.16 60.2 67.8 73.81 82.53 86.92 91.43 96.34 101.83 106.44 113.6 121.9 125.08 134.16 139.62 143.5 149.33 159.02 171.22 174.58",
-    audioCutsUS: "1.57 8.97 12.34 20.21 26.91 37.55 47.84 50.73 60.27 68.26 74.28 83.47 87.34 91.32 95.86 101.2 105.25 112.7 120.95 123.31 133.13 138.42 141.38 147.04 157.02 170.32 172.87",
-    text: `Hi, I'm Tom. If I asked you to sort a whale, a shark, a bat and a penguin into groups, you might start with the obvious features. Two swim, one flies and one does a bit of both. But biologists would group them very differently, and understanding why is the key to how we classify life on Earth.
+    audioCuts: "2.46 9.73 13.8 21.23 28 37.9 47.45 51.23 60.27 67.87 73.88 82.6 86.99 91.5 96.41 101.9 106.51 113.67 121.97 125.15 134.23 139.69 143.57 149.4 159.09 171.29 174.65",
+    audioCutsUS: "1.63 9.03 12.4 20.27 26.97 37.61 47.9 50.79 60.33 68.32 74.34 83.53 87.4 91.38 95.92 101.26 105.31 112.76 121.01 123.37 133.19 138.48 141.44 147.1 157.08 170.38 172.93",
+    text: `Hi, I'm Archie. If I asked you to sort a whale, a shark, a bat and a penguin into groups, you might start with the obvious features. Two swim, one flies and one does a bit of both. But biologists would group them very differently, and understanding why is the key to how we classify life on Earth.
 
 Classification is essentially a system for organising the enormous variety of living things. Scientists estimate that there are millions of animal species, many still undiscovered, so without a shared system, it would be impossible to compare or study them. The modern approach was largely developed in the eighteenth century by a Swedish botanist, Carl Linnaeus, who gave every species a two-part Latin name. Humans, for example, are Homo sapiens. That might sound old-fashioned, but it means a scientist in Japan and one in Brazil can be certain they're talking about exactly the same animal.
 
@@ -966,18 +966,18 @@ Of course, nature loves to break the rules. The platypus has fur and produces mi
 
 That's what I love about biology. Every time we think we've organised nature neatly, it finds a way to surprise us.`,
     questions: [
-      { q: "Why are Latin names useful, according to Tom?", options: ["*Scientists in different countries know exactly which animal is meant", "They're easy to remember", "They're very old"] },
+      { q: "Why are Latin names useful, according to Archie?", options: ["*Scientists in different countries know exactly which animal is meant", "They're easy to remember", "They're very old"] },
       { q: "What do the whale and the bat have in common?", options: ["*They're both mammals", "They both live in water", "They both lay eggs"] },
       { q: "What is the penguin, according to biologists?", options: ["*A bird that swims instead of flying", "A mammal", "A fish"] },
       { q: "Which group includes most animal species?", options: ["*Animals without a backbone", "Mammals", "Birds"] },
       { q: "Why did some scientists think the first platypus was a trick?", options: ["*They thought parts of several animals had been joined", "It was too small", "It was found in Britain"] },
       { q: "What surprising fact has DNA shown?", options: ["*Birds come from dinosaurs", "Whales are fish", "Bats are birds"] },
       { q: "Which group do lizards and crocodiles belong to?", options: ["Amphibians", "*Reptiles", "Mammals"] },
-      { q: "What does Tom say about beetles?", options: ["*There are a huge number of different kinds", "They're vertebrates", "They're the oldest animals"] },
+      { q: "What does Archie say about beetles?", options: ["*There are a huge number of different kinds", "They're vertebrates", "They're the oldest animals"] },
       { q: "What could go wrong without a shared system?", options: ["*Scientists couldn't compare or study animals properly", "Animals would disappear", "Zoos would close"] },
       { q: "Which group usually begins life in water and later lives on land?", options: ["*Amphibians", "Reptiles", "Fish"] },
       { q: "When did Linnaeus develop his system?", options: ["*In the eighteenth century", "In the twentieth century", "In ancient times"] },
-      { q: "What is Tom's view of nature?", options: ["*It doesn't always follow our rules", "It's easy to organise", "It's best left to scientists"] }
+      { q: "What is Archie's view of nature?", options: ["*It doesn't always follow our rules", "It's easy to organise", "It's best left to scientists"] }
     ],
     finish: [
       "Two swim, one flies | and one does a bit of both.",
@@ -996,14 +996,14 @@ That's what I love about biology. Every time we think we've organised nature nea
     level: "A1",
     topic: "Culture: Britain",
     grammar: ["Present Simple"],
-    intro: "Hannah from Wales talks about the weather. It changes a lot!",
+    intro: "Erin from Wales talks about the weather. It changes a lot!",
     audio: "audio/uk/weather-a1.mp3",
     audioUS: "audio/us/weather-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "1.49 4.19 7.92 10.98 13.35 15.88 18.1 21.66 25.69 28.32 31.54 36.13 39.03",
-    audioCutsUS: "1.36 4.01 7.49 10.11 12.26 14.48 16.31 19.87 23.7 26.14 29.03 33.49 36.18",
-    text: `Hello! I'm Hannah, and I live in Wales. In Britain, we talk about the weather all the time!
+    audioCuts: "1.49 4.16 7.89 10.95 13.32 15.85 18.07 21.63 25.66 28.29 31.51 36.1 39",
+    audioCutsUS: "1.36 3.95 7.43 10.05 12.2 14.42 16.25 19.81 23.64 26.08 28.97 33.43 36.12",
+    text: `Hello! I'm Erin, and I live in Wales. In Britain, we talk about the weather all the time!
 
 The weather here changes a lot. In the morning, it's sunny. In the afternoon, it rains. Then it's windy!
 
@@ -1015,13 +1015,13 @@ When it rains, I read books, or I watch films with my brother. When it's sunny, 
 
 What's the weather like in your country today?`,
     questions: [
-      { q: "Where does Hannah live?", options: ["*In Wales", "In London", "In Scotland"] },
+      { q: "Where does Erin live?", options: ["*In Wales", "In London", "In Scotland"] },
       { q: "What do British people talk about all the time?", options: ["Food", "*The weather", "Football"] },
       { q: "What is the weather like in the morning?", options: ["*Sunny", "Rainy", "Snowy"] },
       { q: "What happens in the afternoon?", options: ["*It rains", "It snows", "It's very hot"] },
       { q: "What is summer like?", options: ["*Warm, but not very hot", "Very hot", "Cold"] },
       { q: "Does it often snow in winter?", options: ["Yes, it does", "*No, it doesn't", "It snows every day"] },
-      { q: "What is always in Hannah's bag?", options: ["*An umbrella", "A book", "A hat"] },
+      { q: "What is always in Erin's bag?", options: ["*An umbrella", "A book", "A hat"] },
       { q: "What does she do when it rains?", options: ["*She reads books or watches films", "She goes to the beach", "She plays football"] },
       { q: "Who does she watch films with?", options: ["Her sister", "*Her brother", "Her mum"] },
       { q: "Where do they go when it's sunny?", options: ["To the park", "*To the beach", "To the mountains"] }
@@ -1041,13 +1041,13 @@ What's the weather like in your country today?`,
     level: "A2",
     topic: "Culture: Britain",
     grammar: ["Present Simple"],
-    intro: "Why do British people always talk about the weather? Hannah explains.",
+    intro: "Why do British people always talk about the weather? Erin explains.",
     audio: "audio/uk/weather-a2.mp3",
     audioUS: "audio/us/weather-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.54 7.66 9.83 13.03 17.16 21.3 25.85 33.84 37.54 41.49 45.36 47.19",
-    audioCutsUS: "3.45 7.41 9.31 12.29 16.54 20.7 25.57 33.66 37.41 41.3 45.15 46.63",
-    text: `Hello, I'm Hannah, and I live by the sea in Wales. If you want to start a conversation in Britain, talk about the weather. Everybody does it!
+    audioCuts: "3.61 7.73 9.9 13.1 17.23 21.37 25.92 33.91 37.61 41.56 45.43 47.26",
+    audioCutsUS: "3.53 7.49 9.39 12.37 16.62 20.78 25.65 33.74 37.49 41.38 45.23 46.71",
+    text: `Hello, I'm Erin, and I live by the sea in Wales. If you want to start a conversation in Britain, talk about the weather. Everybody does it!
 
 That's because our weather changes so quickly. You can have sunshine, rain and strong wind in the same afternoon. My mum says you should always carry sunglasses and an umbrella.
 
@@ -1057,7 +1057,7 @@ It rains more in the west, where I live, than in the east. That's because the ra
 
 Some people say the weather is the worst thing about Britain. I don't agree. The rain makes everything green, and when the sun comes out, the beaches here are beautiful.`,
     questions: [
-      { q: "Where does Hannah live?", options: ["*By the sea in Wales", "In a city in England", "In the mountains in Scotland"] },
+      { q: "Where does Erin live?", options: ["*By the sea in Wales", "In a city in England", "In the mountains in Scotland"] },
       { q: "What is a good way to start a conversation in Britain?", options: ["*Talk about the weather", "Talk about food", "Ask about school"] },
       { q: "Why do British people talk about the weather?", options: ["*It changes so quickly", "It's always sunny", "It never rains"] },
       { q: "What should you always carry, according to her mum?", options: ["*Sunglasses and an umbrella", "A coat and a hat", "A map"] },
@@ -1065,7 +1065,7 @@ Some people say the weather is the worst thing about Britain. I don't agree. The
       { q: "What sometimes happens when it snows?", options: ["*Schools close", "Shops close", "Trains go faster"] },
       { q: "Where does it rain more?", options: ["In the east", "*In the west", "In the south"] },
       { q: "Where do the rain clouds come from?", options: ["*The Atlantic Ocean", "The mountains", "The cities"] },
-      { q: "Does Hannah think the weather is the worst thing about Britain?", options: ["Yes, she does", "*No, she doesn't", "She isn't sure"] },
+      { q: "Does Erin think the weather is the worst thing about Britain?", options: ["Yes, she does", "*No, she doesn't", "She isn't sure"] },
       { q: "What does the rain do?", options: ["*It makes everything green", "It makes the beaches dirty", "It makes people sad"] }
     ],
     finish: [
@@ -1083,14 +1083,14 @@ Some people say the weather is the worst thing about Britain. I don't agree. The
     level: "B1",
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Comparatives & Superlatives"],
-    intro: "Hannah explains what the ocean has to do with British weather.",
+    intro: "Erin explains what the ocean has to do with British weather.",
     dictation: "1-4, 6-11, 13-16, 18-20",
     audio: "audio/uk/weather-b1.mp3",
     audioUS: "audio/us/weather-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.78 9.05 11.61 16.16 24.23 30.73 33.36 38.4 45.18 51.4 54.74 64.17 70.23 76.42 80.83 84.26 93.8 98.2 103.75",
-    audioCutsUS: "1.61 9.08 11.47 16 24.98 31.84 34.38 39.26 46.43 53.31 56.52 66.5 72.94 79.14 83.99 87.53 97.87 102.16 107.7",
-    text: `Hi, I'm Hannah. I live on the coast in Wales, and like most British people, I spend a ridiculous amount of time talking about the weather.
+    audioCuts: "1.92 9.19 11.75 16.3 24.37 30.87 33.5 38.54 45.32 51.54 54.88 64.31 70.37 76.56 80.97 84.4 93.94 98.34 103.89",
+    audioCutsUS: "1.67 9.14 11.53 16.06 25.04 31.9 34.44 39.32 46.49 53.37 56.58 66.56 73 79.2 84.05 87.59 97.93 102.22 107.76",
+    text: `Hi, I'm Erin. I live on the coast in Wales, and like most British people, I spend a ridiculous amount of time talking about the weather.
 
 There's a good reason for it, though. Britain is an island, and the weather is shaped by the Atlantic Ocean. Warm, wet air blows in from the west, which is why places like Wales and western Scotland get far more rain than the east of England. It also means the weather can change several times in a single day, so forecasts are never quite certain.
 
@@ -1104,7 +1104,7 @@ British weather also has its own vocabulary. People complain about "drizzle", a 
 
 So when British people say, lovely day, isn't it? they aren't really talking about the weather. It's simply the easiest way to start a friendly conversation.`,
     questions: [
-      { q: "What does Hannah say about herself and other British people?", options: ["*They talk about the weather far too much", "They hate the rain", "They love the snow"] },
+      { q: "What does Erin say about herself and other British people?", options: ["*They talk about the weather far too much", "They hate the rain", "They love the snow"] },
       { q: "What is Britain's weather mostly controlled by?", options: ["*The sea to the west", "The mountains", "The wind from Europe"] },
       { q: "Which part of Britain is drier?", options: ["Wales", "Western Scotland", "*The east of England"] },
       { q: "Why can't weather forecasts be fully trusted?", options: ["*Conditions can change a lot in one day", "The forecasters make mistakes", "There are too many islands"] },
@@ -1113,7 +1113,7 @@ So when British people say, lovely day, isn't it? they aren't really talking abo
       { q: "How has summer weather changed lately?", options: ["It's become wetter", "*Very hot spells happen more often", "It's become shorter"] },
       { q: "What is drizzle like?", options: ["*Light rain that seems to float", "A short, heavy storm", "Wet snow"] },
       { q: "What does \"a bit nippy\" mean?", options: ["*A bit cold", "A bit wet", "A bit windy"] },
-      { q: "What does Hannah say about the word \"freezing\"?", options: ["*People use it even when it's not very cold", "People only use it below zero", "It's an old word"] },
+      { q: "What does Erin say about the word \"freezing\"?", options: ["*People use it even when it's not very cold", "People only use it below zero", "It's an old word"] },
       { q: "Why do British people really say \"lovely day, isn't it?\"", options: ["*To be friendly and start chatting", "To complain about the rain", "Because the weather is usually lovely"] }
     ],
     finish: [
@@ -1131,14 +1131,14 @@ So when British people say, lovely day, isn't it? they aren't really talking abo
     level: "B2",
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Present Perfect", "Comparatives & Superlatives", "Passive"],
-    intro: "Hannah explains why the British talk about the weather so much, and what's changing.",
+    intro: "Erin explains why the British talk about the weather so much, and what's changing.",
     dictation: "1-2, 4-6, 8, 10, 13-14, 17-18, 21-22, 24-29",
     audio: "audio/uk/weather-b2.mp3",
     audioUS: "audio/us/weather-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.53 10.2 16.09 24.45 30.44 37.17 44.83 51.88 60.29 64.06 72.89 79.62 85.84 90.35 101.23 113.5 116.33 124.47 129.75 132.94 140.76 143.03 149.44 152.58 157.17 162.63 164.15 166.85",
-    audioCutsUS: "4.7 10.4 16.57 25.14 31.57 38.72 47.08 54.93 64.08 67.89 77.61 84.69 91.49 96.27 107.99 121.52 124.08 132.62 137.75 140.82 147.03 148.81 158.15 161.36 166.05 171.54 172.89 175.4",
-    text: `Hi, I'm Hannah, and I live in a small town on the west coast of Wales. If you've ever spent time with British people, you'll have noticed that we talk about the weather constantly. We discuss it with neighbours, shop assistants, bus drivers and complete strangers at bus stops. Visitors sometimes find this baffling, even a little boring, so I'd like to explain why it happens, and why it's actually rather clever.
+    audioCuts: "4.62 10.29 16.18 24.54 30.53 37.26 44.92 51.97 60.38 64.15 72.98 79.71 85.93 90.44 101.32 113.59 116.42 124.56 129.84 133.03 140.85 143.12 149.53 152.67 157.26 162.72 164.24 166.94",
+    audioCutsUS: "4.74 10.44 16.61 25.18 31.61 38.76 47.12 54.97 64.12 67.93 77.65 84.73 91.53 96.31 108.03 121.56 124.12 132.66 137.79 140.86 147.07 148.85 158.19 161.4 166.09 171.58 172.93 175.44",
+    text: `Hi, I'm Erin, and I live in a small town on the west coast of Wales. If you've ever spent time with British people, you'll have noticed that we talk about the weather constantly. We discuss it with neighbours, shop assistants, bus drivers and complete strangers at bus stops. Visitors sometimes find this baffling, even a little boring, so I'd like to explain why it happens, and why it's actually rather clever.
 
 First, there's a genuine reason for our obsession: British weather is extraordinarily changeable. Britain sits on the edge of the Atlantic Ocean, in the path of a stream of weather systems moving in from the west. Warm, moist air from the ocean regularly collides with colder air from the north, producing rain, wind and rapid changes. It's entirely possible to experience bright sunshine, a sudden downpour and a hailstorm within a single afternoon. As a result, forecasts are less reliable than in more stable climates, and people learn to carry an umbrella and sunglasses at the same time.
 
@@ -1154,7 +1154,7 @@ So, if a British person ever tells you it's "a bit nippy", don't just reply "yes
     questions: [
       { q: "What happens if you disagree with someone's comment about the weather?", options: ["*You might seem rude", "You'll start an argument", "Nothing"] },
       { q: "Why did British houses struggle in the recent heat?", options: ["*They were built to keep warmth inside", "They had no windows", "They were too old"] },
-      { q: "What does Hannah's town have a reputation for?", options: ["*Light, endless rain", "Snow", "Strong winds"] },
+      { q: "What does Erin's town have a reputation for?", options: ["*Light, endless rain", "Snow", "Strong winds"] },
       { q: "Why might people from colder countries laugh at Britain?", options: ["*A little snow causes big problems", "British people wear coats in summer", "It never snows"] },
       { q: "Why are parts of eastern England dry?", options: ["*The clouds have lost their rain before they arrive", "They're near Europe", "They're very high"] },
       { q: "What does weather talk allow people to do, according to experts?", options: ["*Be friendly without being too personal", "Learn about science", "Complain politely"] },
@@ -1162,8 +1162,8 @@ So, if a British person ever tells you it's "a bit nippy", don't just reply "yes
       { q: "What should you do if someone says \"it's a bit nippy\"?", options: ["*Join the conversation", "Just say \"yes\"", "Offer them a coat"] },
       { q: "Why are British weather forecasts less reliable?", options: ["*The weather changes very quickly", "There aren't enough experts", "The equipment is old"] },
       { q: "Where does the moist air that brings rain come from?", options: ["*The ocean to the west", "Europe", "The Arctic"] },
-      { q: "Who does Hannah say British people talk to about the weather?", options: ["*Almost anyone, including strangers", "Only their family", "Only their friends"] },
-      { q: "Why does Hannah think weather talk is \"clever\"?", options: ["*It helps people connect", "It helps predict the weather", "It saves time"] }
+      { q: "Who does Erin say British people talk to about the weather?", options: ["*Almost anyone, including strangers", "Only their family", "Only their friends"] },
+      { q: "Why does Erin think weather talk is \"clever\"?", options: ["*It helps people connect", "It helps predict the weather", "It saves time"] }
     ],
     finish: [
       "We discuss it with neighbours, shop assistants, bus drivers | and complete strangers at bus stops.",
@@ -1182,14 +1182,14 @@ So, if a British person ever tells you it's "a bit nippy", don't just reply "yes
     level: "A1",
     topic: "Holidays",
     grammar: ["Present Simple", "There is / There are"],
-    intro: "Oliver from the Czech Republic and his friend Elín from Iceland talk about Christmas.",
+    intro: "Reggie from the Czech Republic and his friend Elín from Iceland talk about Christmas.",
     audio: "audio/uk/christmas-world-a1.mp3",
     audioUS: "audio/us/christmas-world-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
     audioCuts: "2.21 6.02 8.79 13.55 17.72 22.54 26.14 31.68 34.93 38.4 41.72 46.07 49.71 52.99",
-    audioCutsUS: "1.68 4.74 6.87 11.14 14.24 18.7 21.38 26.34 28.79 31.4 34.02 37.54 40.19 42.71",
-    text: `Hi, I'm Oliver. I'm twelve, and I live in the Czech Republic. I love Christmas!
+    audioCutsUS: "1.62 4.68 6.81 11.08 14.18 18.64 21.32 26.28 28.73 31.34 33.96 37.48 40.13 42.65",
+    text: `Hi, I'm Reggie. I'm twelve, and I live in the Czech Republic. I love Christmas!
 
 In my country, the big day is the twenty-fourth of December. In the evening, we eat fish and potato salad. Then a little bell rings, and we open our presents under the tree.
 
@@ -1199,16 +1199,16 @@ On Christmas Eve, people in Iceland give books. Then they read in bed and eat ch
 
 One day, I want to visit Iceland at Christmas and see the snow and the northern lights.`,
     questions: [
-      { q: "Where does Oliver live?", options: ["*In the Czech Republic", "In Iceland", "In England"] },
-      { q: "When is the big day in Oliver's country?", options: ["*On the twenty-fourth of December", "On the twenty-fifth of December", "On the first of January"] },
-      { q: "What does Oliver's family eat in the evening?", options: ["*Fish and potato salad", "Turkey", "Pizza"] },
+      { q: "Where does Reggie live?", options: ["*In the Czech Republic", "In Iceland", "In England"] },
+      { q: "When is the big day in Reggie's country?", options: ["*On the twenty-fourth of December", "On the twenty-fifth of December", "On the first of January"] },
+      { q: "What does Reggie's family eat in the evening?", options: ["*Fish and potato salad", "Turkey", "Pizza"] },
       { q: "What happens before they open presents?", options: ["*A little bell rings", "They sing a song", "They go to bed"] },
       { q: "Where does Elín live?", options: ["*In Iceland", "In Norway", "In the Czech Republic"] },
       { q: "How many Yule Lads are there?", options: ["Three", "Ten", "*Thirteen"] },
       { q: "Where do children put a shoe?", options: ["Under the tree", "*In the window", "By the door"] },
       { q: "What do bad children get?", options: ["Nothing", "*A potato", "A book"] },
       { q: "What do people in Iceland give on Christmas Eve?", options: ["*Books", "Shoes", "Fish"] },
-      { q: "What does Oliver want to see in Iceland?", options: ["*The snow and the northern lights", "The sea", "A volcano"] }
+      { q: "What does Reggie want to see in Iceland?", options: ["*The snow and the northern lights", "The sea", "A volcano"] }
     ],
     finish: [
       "In the evening, | we eat fish and potato salad.",
@@ -1225,13 +1225,13 @@ One day, I want to visit Iceland at Christmas and see the snow and the northern 
     level: "A2",
     topic: "Holidays",
     grammar: ["Present Simple", "Present Perfect", "Modal Verbs"],
-    intro: "Oliver compares Czech Christmas with his friend Elín's Icelandic one.",
+    intro: "Reggie compares Czech Christmas with his friend Elín's Icelandic one.",
     audio: "audio/uk/christmas-world-a2.mp3",
     audioUS: "audio/us/christmas-world-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "3.66 6.79 12.08 15.32 20.68 26.48 32.66 34.86 39.32 42.74 46.15 50.86 53.78 58.69 66.97",
-    audioCutsUS: "3.19 5.55 10.71 13.42 18.76 24.75 31.51 33.36 37.53 40.28 43.12 47.49 49.79 54.4 63.51",
-    text: `Hi, I'm Oliver, and I'm from the Czech Republic. My friend Elín is from Iceland. We met on a school exchange last year, and last week we talked about Christmas. Our traditions are very different!
+    audioCutsUS: "3.25 5.61 10.77 13.48 18.82 24.81 31.57 33.42 37.59 40.34 43.18 47.55 49.85 54.46 63.57",
+    text: `Hi, I'm Reggie, and I'm from the Czech Republic. My friend Elín is from Iceland. We met on a school exchange last year, and last week we talked about Christmas. Our traditions are very different!
 
 In my country, we celebrate on Christmas Eve, the twenty-fourth of December. Many families buy a live carp a few days before, and it swims in the bath until dinner. Some people don't eat anything all day, because the old story says they'll see a golden pig in the evening. I've never seen it! Our presents come from Baby Jesus, not Father Christmas.
 
@@ -1239,16 +1239,16 @@ In Iceland, Christmas is longer. For thirteen nights, the Yule Lads visit. They'
 
 The most unusual tradition I know is in Japan, where lots of families eat fried chicken from a fast-food restaurant at Christmas. One day, I'd love to see the giant lanterns in the Philippines.`,
     questions: [
-      { q: "How did Oliver and Elín meet?", options: ["*On a school exchange", "On holiday", "Online"] },
+      { q: "How did Reggie and Elín meet?", options: ["*On a school exchange", "On holiday", "Online"] },
       { q: "Where does the carp swim before dinner?", options: ["*In the bath", "In a lake", "In the kitchen sink"] },
       { q: "Why don't some people eat all day?", options: ["*To see a golden pig in the evening", "Because they're ill", "To save money"] },
-      { q: "Has Oliver seen the golden pig?", options: ["Yes, every year", "*No, never", "Yes, once"] },
+      { q: "Has Reggie seen the golden pig?", options: ["Yes, every year", "*No, never", "Yes, once"] },
       { q: "Who brings presents in the Czech Republic?", options: ["Father Christmas", "*Baby Jesus", "The Yule Lads"] },
       { q: "How many nights do the Yule Lads visit?", options: ["Three", "Seven", "*Thirteen"] },
       { q: "Which is the name of a Yule Lad?", options: ["*Spoon Licker", "Cake Eater", "Snow Maker"] },
       { q: "Who does the Yule Cat eat, according to the story?", options: ["*People who don't get new clothes", "Naughty children", "People who eat fish"] },
       { q: "What do lots of families in Japan eat at Christmas?", options: ["Fish", "*Fried chicken", "Turkey"] },
-      { q: "What would Oliver love to see in the Philippines?", options: ["*Giant lanterns", "Big Christmas trees", "Snow"] }
+      { q: "What would Reggie love to see in the Philippines?", options: ["*Giant lanterns", "Big Christmas trees", "Snow"] }
     ],
     finish: [
       "We met on a school exchange last year, | and last week we talked about Christmas.",
@@ -1265,14 +1265,14 @@ The most unusual tradition I know is in Japan, where lots of families eat fried 
     level: "B1",
     topic: "Holidays",
     grammar: ["Present Simple", "Relative Clauses", "Conditionals"],
-    intro: "Oliver and his Icelandic friend Elín swap Christmas traditions, from carp in the bath to the Yule Cat.",
+    intro: "Reggie and his Icelandic friend Elín swap Christmas traditions, from carp in the bath to the Yule Cat.",
     dictation: "1-9, 11-13, 15, 17, 19-21",
     audio: "audio/uk/christmas-world-b1.mp3",
     audioUS: "audio/us/christmas-world-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.55 11.38 16.95 21.42 27.31 33.29 38.41 42.31 47.27 54.42 58.58 65.31 71.14 77.81 82.81 90.13 93.68 102.58 108.4 112.68",
-    audioCutsUS: "4.23 11.16 16.66 20.53 26.38 32.44 37.58 40.73 45.37 52.92 56.15 63.01 68.73 75.59 80.23 87.74 90.56 100.36 105.99 109.82",
-    text: `Hi, I'm Oliver, and I live in a small town in the Czech Republic. Last year, I met Elín, a girl from Iceland, on a school exchange, and we still video call every week. In December, we compared our Christmas traditions, and we both ended up laughing.
+    audioCuts: "4.74 11.57 17.14 21.61 27.5 33.48 38.6 42.5 47.46 54.61 58.77 65.5 71.33 78 83 90.32 93.87 102.77 108.59 112.87",
+    audioCutsUS: "4.31 11.24 16.74 20.61 26.46 32.52 37.66 40.81 45.45 53 56.23 63.09 68.81 75.67 80.31 87.82 90.64 100.44 106.07 109.9",
+    text: `Hi, I'm Reggie, and I live in a small town in the Czech Republic. Last year, I met Elín, a girl from Iceland, on a school exchange, and we still video call every week. In December, we compared our Christmas traditions, and we both ended up laughing.
 
 In my family, the most important day is Christmas Eve. A few days before, Dad buys a live carp, which swims in our bath until it's time to cook it. During the day, some people don't eat at all, hoping to see a golden pig on the wall in the evening. After dinner, my sister and I wait in another room until we hear a little bell. That means Baby Jesus has brought the presents.
 
@@ -1284,8 +1284,8 @@ We also discovered some traditions we'd love to borrow from each other. In Icela
 
 If I could see one tradition with my own eyes, it would be the Giant Lantern Festival in the Philippines, where huge lanterns flash with thousands of lights.`,
     questions: [
-      { q: "How do Oliver and Elín keep in touch?", options: ["They write letters", "*They talk on video once a week", "They visit each other every month"] },
-      { q: "What does Oliver's father bring home before Christmas?", options: ["*A fish that is still alive", "A Christmas tree", "A golden pig"] },
+      { q: "How do Reggie and Elín keep in touch?", options: ["They write letters", "*They talk on video once a week", "They visit each other every month"] },
+      { q: "What does Reggie's father bring home before Christmas?", options: ["*A fish that is still alive", "A Christmas tree", "A golden pig"] },
       { q: "Why do some Czech people go hungry on Christmas Eve?", options: ["*They hope for a special sight in the evening", "They're saving room for dinner", "It's a religious rule"] },
       { q: "What happens just before the children get their presents?", options: ["*They hear a bell", "They sing a carol", "They eat the carp"] },
       { q: "How did Elín feel about the carp?", options: ["Amused", "*Very surprised", "Jealous"] },
@@ -1294,7 +1294,7 @@ If I could see one tradition with my own eyes, it would be the Giant Lantern Fes
       { q: "What do the Yule Lads' names tell you?", options: ["*What naughty thing each one does", "Where they live", "How old they are"] },
       { q: "Who is in danger from the Yule Cat, according to the story?", options: ["*People without new clothes", "Children who don't sleep", "Anyone who eats meat"] },
       { q: "What happens in Caracas on Christmas morning?", options: ["*People skate along streets closed to cars", "People swim in the sea", "People light lanterns"] },
-      { q: "What would Oliver most like to see?", options: ["Roller-skating in Venezuela", "*A festival of lights in the Philippines", "The Yule Lads in Iceland"] }
+      { q: "What would Reggie most like to see?", options: ["Roller-skating in Venezuela", "*A festival of lights in the Philippines", "The Yule Lads in Iceland"] }
     ],
     finish: [
       "A few days before, Dad buys a live carp, | which swims in our bath until it's time to cook it.",
@@ -1311,14 +1311,14 @@ If I could see one tradition with my own eyes, it would be the Giant Lantern Fes
     level: "B2",
     topic: "Holidays",
     grammar: ["Present Simple", "Passive", "Conditionals", "Relative Clauses"],
-    intro: "Oliver and his Icelandic friend Elín compare Christmas customs and go hunting for the world's strangest traditions.",
+    intro: "Reggie and his Icelandic friend Elín compare Christmas customs and go hunting for the world's strangest traditions.",
     dictation: "1-4, 6-8, 11-14, 16-17, 19-20, 22-23, 25, 27",
     audio: "audio/uk/christmas-world-b2.mp3",
     audioUS: "audio/us/christmas-world-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.71 11.77 18.66 24.76 27.5 35.6 43.21 51.25 56.04 68.91 78.65 84.05 88.06 97.93 106.39 113.85 121.81 128.5 137.76 142.16 153.98 162.85 170.77 177.57 182.32 186.07",
-    audioCutsUS: "4.35 11.86 18.91 24.83 26.85 35.3 43.46 51.84 56.49 71.23 81.85 87.01 90.21 100.87 109.78 117.35 125.69 132.68 142.39 146.26 159.07 168.51 177.04 183.86 188.06 191.07",
-    text: `Hi, I'm Oliver, and I live in a small town in the Czech Republic. Last spring, our school took part in an exchange with a school in Reykjavík, and I was paired with a girl called Elín. We've stayed in touch ever since, and in December we decided to compare how our families celebrate Christmas. Within about five minutes, we'd both decided that the other's country was completely mad.
+    audioCuts: "4.91 11.97 18.86 24.96 27.7 35.8 43.41 51.45 56.24 69.11 78.85 84.25 88.26 98.13 106.59 114.05 122.01 128.7 137.96 142.36 154.18 163.05 170.97 177.77 182.52 186.27",
+    audioCutsUS: "4.38 11.89 18.94 24.86 26.88 35.33 43.49 51.87 56.52 71.26 81.88 87.04 90.24 100.9 109.81 117.38 125.72 132.71 142.42 146.29 159.1 168.54 177.07 183.89 188.09 191.1",
+    text: `Hi, I'm Reggie, and I live in a small town in the Czech Republic. Last spring, our school took part in an exchange with a school in Reykjavík, and I was paired with a girl called Elín. We've stayed in touch ever since, and in December we decided to compare how our families celebrate Christmas. Within about five minutes, we'd both decided that the other's country was completely mad.
 
 Let me start with mine. In the Czech Republic, the main celebration takes place on Christmas Eve, the twenty-fourth of December, rather than on Christmas Day. Many families still buy a live carp a few days beforehand, and it's kept swimming in the bath until it's time to prepare dinner. In our house, this causes a crisis every year, because my little sister names the fish and then refuses to let anyone cook it. Some years, the carp has ended up being released into the river instead. Dinner is usually fried carp or schnitzel with potato salad, and some people fast all day in the hope of seeing a golden piglet appear on the wall, a reward that, as far as I know, nobody has ever actually received.
 
@@ -1330,14 +1330,14 @@ Together, we searched for the strangest customs elsewhere. In Japan, where Chris
 
 If I could witness one tradition with my own eyes, it would be the Giant Lantern Festival in San Fernando, in the Philippines. The lanterns are several metres wide and covered with thousands of lights that flash in patterns to music. Elín, meanwhile, says she wants to come to my house next December. She claims it's to experience Czech traditions. I suspect she just wants to meet the carp.`,
     questions: [
-      { q: "What does Oliver suggest about the golden piglet?", options: ["*Nobody has actually seen it", "Many children see it", "It only appears in the bath"] },
-      { q: "Why might Elín want to visit Oliver next Christmas, in his opinion?", options: ["*She's curious about the fish", "She wants to see the bell", "She wants Czech presents"] },
+      { q: "What does Reggie suggest about the golden piglet?", options: ["*Nobody has actually seen it", "Many children see it", "It only appears in the bath"] },
+      { q: "Why might Elín want to visit Reggie next Christmas, in his opinion?", options: ["*She's curious about the fish", "She wants to see the bell", "She wants Czech presents"] },
       { q: "What does Elín say is the best night of the year?", options: ["*Christmas Eve, spent reading", "The night the first Yule Lad comes", "New Year's Eve"] },
       { q: "Why was the Yule Cat story probably invented?", options: ["*To make workers finish their jobs before the holidays", "To sell new clothes", "To scare naughty children"] },
       { q: "How did Elín react when she heard about the carp?", options: ["*She laughed so much she couldn't hold her phone", "She was disgusted", "She didn't believe him"] },
       { q: "What do the Yule Lads' names describe?", options: ["*The naughty thing each one does", "Where they live", "What they give children"] },
       { q: "Why is Christmas fried chicken popular in Japan?", options: ["*Clever marketing", "It's an old Japanese tradition", "Turkey is too expensive"] },
-      { q: "How did Oliver and Elín meet?", options: ["*Their schools organised an exchange", "Online", "On holiday in Iceland"] },
+      { q: "How did Reggie and Elín meet?", options: ["*Their schools organised an exchange", "Online", "On holiday in Iceland"] },
       { q: "What is unusual about the main Czech celebration?", options: ["*It happens the day before Christmas Day", "It happens in January", "It lasts thirteen days"] },
       { q: "What signal tells Czech children that presents have arrived?", options: ["*The sound of a bell", "A knock on the door", "A song on the radio"] },
       { q: "What makes the lanterns in San Fernando special?", options: ["*They're huge and their lights flash to music", "They float on water", "They're made of paper"] },
@@ -1541,14 +1541,14 @@ As teenagers, we can't change global energy policy on our own, but our choices a
     level: "A1",
     topic: "Holidays",
     grammar: ["Present Simple"],
-    intro: "Olivia tells us about Easter in her family.",
+    intro: "Phoebe tells us about Easter in her family.",
     audio: "audio/uk/easter-a1.mp3",
     audioUS: "audio/us/easter-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "3.21 6.45 9.55 12.02 16.62 19.12 22.4 26.44 31.82 35.16 38.52 41.36",
-    audioCutsUS: "3.25 6.29 9 11.07 15.59 17.79 20.95 25 30.4 33.61 36.81 39.22",
-    text: `Hi, I'm Olivia, and I live in England. My favourite time in spring is Easter.
+    audioCuts: "3.43 6.67 9.77 12.24 16.84 19.34 22.62 26.66 32.04 35.38 38.74 41.58",
+    audioCutsUS: "3.81 6.85 9.56 11.63 16.15 18.35 21.51 25.56 30.96 34.17 37.37 39.78",
+    text: `Hi, I'm Phoebe, and I live in England. My favourite time in spring is Easter.
 
 Easter is in March or April. It's always on a Sunday. Many people go to church, and families eat a big lunch together. We usually eat lamb.
 
@@ -1558,14 +1558,14 @@ On Sunday morning, my little brother and I look for chocolate eggs in the garden
 
 Easter is a happy time. It's the start of spring, and the days are longer.`,
     questions: [
-      { q: "Where does Olivia live?", options: ["In Scotland", "*In England", "In America"] },
+      { q: "Where does Phoebe live?", options: ["In Scotland", "*In England", "In America"] },
       { q: "When is Easter?", options: ["*In March or April", "In May", "In December"] },
       { q: "What day is Easter always on?", options: ["Saturday", "*Sunday", "Monday"] },
-      { q: "What does Olivia's family usually eat for lunch?", options: ["Turkey", "*Lamb", "Fish"] },
+      { q: "What does Phoebe's family usually eat for lunch?", options: ["Turkey", "*Lamb", "Fish"] },
       { q: "When do they eat hot cross buns?", options: ["*On Friday", "On Sunday", "On Monday"] },
       { q: "What is inside hot cross buns?", options: ["Chocolate", "*Fruit", "Cheese"] },
       { q: "What is on the top of a hot cross bun?", options: ["A flower", "*A cross", "An egg"] },
-      { q: "What do Olivia and her brother look for?", options: ["*Chocolate eggs", "Rabbits", "Flowers"] },
+      { q: "What do Phoebe and her brother look for?", options: ["*Chocolate eggs", "Rabbits", "Flowers"] },
       { q: "Where do her parents hide the eggs?", options: ["In the kitchen", "*Under the plants and trees", "In the car"] },
       { q: "What is Easter the start of?", options: ["Summer", "*Spring", "The school year"] }
     ],
@@ -1584,13 +1584,13 @@ Easter is a happy time. It's the start of spring, and the days are longer.`,
     level: "A2",
     topic: "Holidays",
     grammar: ["Present Simple", "Past Simple"],
-    intro: "Why Easter moves every year, and Olivia's favourite traditions.",
+    intro: "Why Easter moves every year, and Phoebe's favourite traditions.",
     audio: "audio/uk/easter-a2.mp3",
     audioUS: "audio/us/easter-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2 7.99 11.84 19.12 23.54 30.64 33.97 36.88 41.23 46.55 49.83 53.65",
-    audioCutsUS: "1.82 8.03 11.81 19.39 23.91 31.2 34.37 36.96 41.44 47.04 50.24 54.14",
-    text: `Hi, I'm Olivia. In Britain, Easter is one of my favourite holidays, partly because we get two weeks off school!
+    audioCuts: "2.27 8.26 12.11 19.39 23.81 30.91 34.24 37.15 41.5 46.82 50.1 53.92",
+    audioCutsUS: "2.13 8.34 12.12 19.7 24.22 31.51 34.68 37.27 41.75 47.35 50.55 54.45",
+    text: `Hi, I'm Phoebe. In Britain, Easter is one of my favourite holidays, partly because we get two weeks off school!
 
 Did you know that Easter doesn't have the same date every year? It's always on the first Sunday after the first full moon of spring, so it can be any time between late March and late April.
 
@@ -1600,7 +1600,7 @@ But there are many other traditions too. People eat hot cross buns, which are sp
 
 My favourite part is the Easter egg hunt in our garden. My grandparents hide the eggs, and my cousins and I race to find them first.`,
     questions: [
-      { q: "Why does Olivia like Easter?", options: ["*She gets two weeks off school", "It's her birthday", "It snows"] },
+      { q: "Why does Phoebe like Easter?", options: ["*She gets two weeks off school", "It's her birthday", "It snows"] },
       { q: "When is Easter?", options: ["*The first Sunday after the first full moon of spring", "The first Sunday in April", "The same day every year"] },
       { q: "Between which months can it be?", options: ["February and March", "*Late March and late April", "May and June"] },
       { q: "What do Christians remember on Good Friday?", options: ["*The death of Jesus", "The birth of Jesus", "The start of spring"] },
@@ -1608,8 +1608,8 @@ My favourite part is the Easter egg hunt in our garden. My grandparents hide the
       { q: "When do lots of people go to church?", options: ["*Early in the morning", "At night", "At lunchtime"] },
       { q: "What are hot cross buns?", options: ["Chocolate cakes", "*Spicy buns with raisins", "Biscuits"] },
       { q: "What do children do with hard-boiled eggs?", options: ["Eat them for breakfast", "*Paint them and roll them down hills", "Give them to teachers"] },
-      { q: "Who hides the eggs in Olivia's garden?", options: ["Her parents", "*Her grandparents", "Her brother"] },
-      { q: "What do Olivia and her cousins do?", options: ["*Race to find the eggs first", "Paint the eggs", "Make a cake"] }
+      { q: "Who hides the eggs in Phoebe's garden?", options: ["Her parents", "*Her grandparents", "Her brother"] },
+      { q: "What do Phoebe and her cousins do?", options: ["*Race to find the eggs first", "Paint the eggs", "Make a cake"] }
     ],
     finish: [
       "Did you know that Easter | doesn't have the same date every year?",
@@ -1626,14 +1626,14 @@ My favourite part is the Easter egg hunt in our garden. My grandparents hide the
     level: "B1",
     topic: "Holidays",
     grammar: ["Present Simple", "Past Simple", "Comparatives & Superlatives"],
-    intro: "Olivia looks at where Easter traditions come from.",
+    intro: "Phoebe looks at where Easter traditions come from.",
     dictation: "1-8, 10-14, 16-19",
     audio: "audio/uk/easter-b1.mp3",
     audioUS: "audio/us/easter-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2 11.51 15.5 21.63 29.78 38.98 44.18 48.15 60.73 66.73 71.67 79.51 85.39 89.34 99.2 105.33 114.12 118",
-    audioCutsUS: "1.83 11.78 15.76 22.24 31.18 41.06 46.54 50.73 64.09 70.52 75.54 83.75 89.98 94.11 104.59 111.11 120.37 124.39",
-    text: `Hi, I'm Olivia. Most people know Easter as a holiday full of chocolate, but when I started looking into it, I discovered it's much older and more interesting than I'd expected.
+    audioCuts: "2.27 11.78 15.77 21.9 30.05 39.25 44.45 48.42 61 67 71.94 79.78 85.66 89.61 99.47 105.6 114.39 118.27",
+    audioCutsUS: "2.14 12.09 16.07 22.55 31.49 41.37 46.85 51.04 64.4 70.83 75.85 84.06 90.29 94.42 104.9 111.42 120.68 124.7",
+    text: `Hi, I'm Phoebe. Most people know Easter as a holiday full of chocolate, but when I started looking into it, I discovered it's much older and more interesting than I'd expected.
 
 For Christians, it's the most important festival of the year. The week before Easter is a serious time, as people remember the death of Jesus on Good Friday. Then the mood changes completely on Easter Sunday, which celebrates his resurrection with church services, singing and a big family meal. Traditionally, many people also gave up certain foods, like eggs and meat, for forty days beforehand, so the Easter feast was a real celebration.
 
@@ -1647,7 +1647,7 @@ Easter traditions around Europe can be wonderfully different. In the Czech Repub
 
 So when you're eating your chocolate egg, remember you're part of a very old tradition.`,
     questions: [
-      { q: "What did Olivia find out when she researched Easter?", options: ["*It has a longer and richer history than she thought", "It was invented by chocolate companies", "It's only celebrated in Britain"] },
+      { q: "What did Phoebe find out when she researched Easter?", options: ["*It has a longer and richer history than she thought", "It was invented by chocolate companies", "It's only celebrated in Britain"] },
       { q: "How do Christians feel in the days before Easter Sunday?", options: ["Excited and happy", "*Serious and thoughtful", "Tired and hungry"] },
       { q: "What happened on Good Friday, according to Christian belief?", options: ["*Jesus died", "Jesus was born", "Jesus came back to life"] },
       { q: "Which of these is NOT mentioned as part of Easter Sunday?", options: ["Singing", "A large meal with the family", "*Giving presents"] },
@@ -1655,10 +1655,10 @@ So when you're eating your chocolate egg, remember you're part of a very old tra
       { q: "Why isn't Easter on the same date every year?", options: ["*It depends on the full moon in spring", "The church changes it", "It follows the school holidays"] },
       { q: "What is the winner of an egg-rolling race?", options: ["*The egg that travels furthest and doesn't break", "The fastest child", "The best-decorated egg"] },
       { q: "What is special about hot cross buns?", options: ["*They're sweet, spiced and have a cross on top", "They're filled with chocolate", "They're shaped like eggs"] },
-      { q: "What surprised Olivia most?", options: ["*Some Easter symbols may be older than Christianity", "Easter used to be in winter", "Rabbits were once eaten at Easter"] },
+      { q: "What surprised Phoebe most?", options: ["*Some Easter symbols may be older than Christianity", "Easter used to be in winter", "Rabbits were once eaten at Easter"] },
       { q: "What did eggs and rabbits stand for long ago?", options: ["*The start of new life", "Good luck for the harvest", "Wealth"] },
       { q: "What might the name Easter come from?", options: ["*An old goddess of spring", "An old word for egg", "A Christian saint"] },
-      { q: "What does Olivia want you to remember?", options: ["*Your chocolate egg connects you to a very old custom", "Chocolate is bad for you", "Easter is a religious holiday only"] }
+      { q: "What does Phoebe want you to remember?", options: ["*Your chocolate egg connects you to a very old custom", "Chocolate is bad for you", "Easter is a religious holiday only"] }
     ],
     finish: [
       "The week before Easter is a serious time, | as people remember the death of Jesus on Good Friday.",
@@ -1675,14 +1675,14 @@ So when you're eating your chocolate egg, remember you're part of a very old tra
     level: "B2",
     topic: "Holidays",
     grammar: ["Present Simple", "Passive", "Past Simple", "Relative Clauses"],
-    intro: "Olivia explores the religious meaning, ancient roots and quirky customs of Easter.",
+    intro: "Phoebe explores the religious meaning, ancient roots and quirky customs of Easter.",
     dictation: "1-5, 7-11, 13-16, 19-23",
     audio: "audio/uk/easter-b2.mp3",
     audioUS: "audio/us/easter-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2 8.67 19.44 25.98 35.27 44.01 47.48 55.14 62.93 66.8 71.33 77.28 82.61 89.19 99.64 104.09 114.91 125.35 129.71 137.5 147.12 156.31",
-    audioCutsUS: "1.83 8.85 20.09 27 36.75 46.26 49.54 57.81 65.97 69.94 74.45 80.64 85.98 93 104.2 108.63 120.44 131.89 136.37 144.57 154.94 165.06",
-    text: `Hi, I'm Olivia. For most of my childhood, Easter meant two things: a few days off school and an alarming quantity of chocolate. It wasn't until I did a project on it that I realised how layered this festival is, combining Christian belief, ancient spring customs and some very British eccentricities.
+    audioCuts: "2.27 8.94 19.71 26.25 35.54 44.28 47.75 55.41 63.2 67.07 71.6 77.55 82.88 89.46 99.91 104.36 115.18 125.62 129.98 137.77 147.39 156.58",
+    audioCutsUS: "2.14 9.16 20.4 27.31 37.06 46.57 49.85 58.12 66.28 70.25 74.76 80.95 86.29 93.31 104.51 108.94 120.75 132.2 136.68 144.88 155.25 165.37",
+    text: `Hi, I'm Phoebe. For most of my childhood, Easter meant two things: a few days off school and an alarming quantity of chocolate. It wasn't until I did a project on it that I realised how layered this festival is, combining Christian belief, ancient spring customs and some very British eccentricities.
 
 For Christians, Easter is the most important event in the calendar, even more significant than Christmas. It commemorates the death of Jesus by crucifixion on Good Friday and, according to Christian belief, his resurrection on the third day, Easter Sunday. The week leading up to it, known as Holy Week, is a solemn time in many churches, with services that retrace the final days of Jesus's life. On Easter Sunday, the mood changes completely. Bells ring, churches are filled with flowers, and some congregations hold services outdoors at dawn to welcome the sunrise.
 
@@ -1696,8 +1696,8 @@ Then there are the customs that make British Easter so distinctive. Hot cross bu
 
 Whatever you believe, I find it fascinating that a single weekend can carry so many layers of meaning, from deep faith to ancient spring rituals to a slightly ridiculous race of eggs down a hill.`,
     questions: [
-      { q: "Why did Olivia realise Easter was more complex than she thought?", options: ["*She researched it for school", "Her grandmother told her", "She went to church"] },
-      { q: "What does Olivia say about the chickens during Lent?", options: ["*They kept laying eggs, so there were lots afterwards", "They were eaten at Easter", "They were given away"] },
+      { q: "Why did Phoebe realise Easter was more complex than she thought?", options: ["*She researched it for school", "Her grandmother told her", "She went to church"] },
+      { q: "What does Phoebe say about the chickens during Lent?", options: ["*They kept laying eggs, so there were lots afterwards", "They were eaten at Easter", "They were given away"] },
       { q: "How is Easter's date worked out?", options: ["*Using the moon and the spring equinox", "The church votes", "It's always the same Sunday in April"] },
       { q: "What is the mood like in churches on Easter Sunday compared to the week before?", options: ["*Much happier", "Just as serious", "Quieter"] },
       { q: "What is uncertain about the goddess Eostre?", options: ["*Whether many people actually worshipped her", "Whether she was Greek", "Whether she had a rabbit"] },
@@ -1707,7 +1707,7 @@ Whatever you believe, I find it fascinating that a single weekend can carry so m
       { q: "What happens in many churches during Holy Week?", options: ["*Services remember Jesus's last days", "Children hunt for eggs", "People eat hot cross buns"] },
       { q: "What were Christians traditionally expected to do during Lent?", options: ["*Go without certain foods", "Give presents", "Travel to church every day"] },
       { q: "What is inside a hot cross bun?", options: ["*Spices and dried fruit", "Chocolate", "Cream"] },
-      { q: "How does Olivia feel about the egg race?", options: ["*It's a bit silly but she likes it", "It's dangerous", "It's the most religious part"] }
+      { q: "How does Phoebe feel about the egg race?", options: ["*It's a bit silly but she likes it", "It's dangerous", "It's the most religious part"] }
     ],
     finish: [
       "It wasn't until I did a project on it that I realised how layered this festival is, | combining Christian belief, ancient spring customs and some very British eccentricities.",
@@ -1726,14 +1726,14 @@ Whatever you believe, I find it fascinating that a single weekend can carry so m
     level: "A1",
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Comparatives & Superlatives"],
-    intro: "Harry describes his family and his home near London.",
+    intro: "Rhys describes his family and his home near London.",
     audio: "audio/uk/british-families-a1.mp3",
     audioUS: "audio/us/british-families-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.56 6.7 11.23 16.73 20.46 23.91 26.78 30.81 33.62 36.85 41.29 44.88 50.26",
+    audioCuts: "2.51 6.65 11.18 16.68 20.41 23.86 26.73 30.76 33.57 36.8 41.24 44.83 50.21",
     audioCutsUS: "1.63 4.92 8.65 13.63 16.39 18.98 21.13 24.28 26.32 28.71 32.24 35.23 40.23",
-    text: `Hi, I'm Harry. I live with my family in a town near London. Our house has three bedrooms and a small garden.
+    text: `Hi, I'm Rhys. I live with my family in a town near London. Our house has three bedrooms and a small garden.
 
 There are four people in my house: my mum, my dad, my sister and me. We also have a dog called Biscuit.
 
@@ -1743,15 +1743,15 @@ My grandparents live by the sea, far from us. We visit them in the summer holida
 
 Many families in Britain are like my family, but some are different. All families are special.`,
     questions: [
-      { q: "Where does Harry live?", options: ["In London", "*In a town near London", "By the sea"] },
+      { q: "Where does Rhys live?", options: ["In London", "*In a town near London", "By the sea"] },
       { q: "How many bedrooms has his house got?", options: ["Two", "*Three", "Four"] },
       { q: "How many people are there in his house?", options: ["Three", "*Four", "Five"] },
-      { q: "What is the dog called?", options: ["Buddy", "*Biscuit", "Bella"] },
+      { q: "What is the dog called?", options: ["Rolo", "*Biscuit", "Pickle"] },
       { q: "How old is his big brother?", options: ["Eighteen", "*Twenty-two", "Twenty-five"] },
       { q: "Where does his brother live now?", options: ["With his parents", "*In a flat in London", "By the sea"] },
       { q: "Who does his brother live with?", options: ["His girlfriend", "*Two friends", "His grandparents"] },
-      { q: "Why is Harry happy?", options: ["*He has his brother's bigger bedroom now", "He has a new dog", "He has a new bike"] },
-      { q: "Where do his grandparents live?", options: ["Near Harry", "*By the sea", "In London"] },
+      { q: "Why is Rhys happy?", options: ["*He has his brother's bigger bedroom now", "He has a new dog", "He has a new bike"] },
+      { q: "Where do his grandparents live?", options: ["Near Rhys", "*By the sea", "In London"] },
       { q: "When do they visit them?", options: ["At Christmas", "*In the summer holidays", "Every weekend"] }
     ],
     finish: [
@@ -1773,9 +1773,9 @@ Many families in Britain are like my family, but some are different. All familie
     audio: "audio/uk/british-families-a2.mp3",
     audioUS: "audio/us/british-families-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.33 8.41 11.46 16.21 19.93 23.77 29.52 32.62 37.05 42.84 46.14 52.37 56.01 59.31 66.3",
-    audioCutsUS: "1.54 7.38 9.63 13.94 16.85 19.91 25.33 27.59 31.59 37.27 39.98 46.25 49.12 51.78 58.75",
-    text: `Hi, I'm Harry. I live in a suburb of London, and people say my family is a typical British family. But what does "typical" mean?
+    audioCuts: "2.31 8.39 11.44 16.19 19.91 23.75 29.5 32.6 37.03 42.82 46.12 52.35 55.99 59.29 66.28",
+    audioCutsUS: "1.52 7.36 9.61 13.92 16.83 19.89 25.31 27.57 31.57 37.25 39.96 46.23 49.1 51.76 58.73",
+    text: `Hi, I'm Rhys. I live in a suburb of London, and people say my family is a typical British family. But what does "typical" mean?
 
 We live in a house with a garden, like many families in Britain. Downstairs, there's a living room and a kitchen. Upstairs, there are three bedrooms and a bathroom. We moved here when I was five, because my parents wanted a bigger garden for our dog.
 
@@ -1785,17 +1785,17 @@ When my grandad retired, he and my grandma moved to a small house by the sea in 
 
 But not every family is like mine. In Britain, many children live with one parent, or with a stepmum or stepdad and step-brothers and sisters. There isn't one typical family anymore, and I think that's fine.`,
     questions: [
-      { q: "Where does Harry live?", options: ["*In a suburb of London", "In the centre of London", "In Scotland"] },
+      { q: "Where does Rhys live?", options: ["*In a suburb of London", "In the centre of London", "In Scotland"] },
       { q: "What do many British families live in?", options: ["*A house with a garden", "A flat", "A farm"] },
-      { q: "When did Harry's family move to their house?", options: ["When he was born", "*When he was five", "Last year"] },
+      { q: "When did Rhys's family move to their house?", options: ["When he was born", "*When he was five", "Last year"] },
       { q: "Why did they move?", options: ["*His parents wanted a bigger garden", "They wanted to be near school", "Their old house was cold"] },
-      { q: "Where did Harry's dad grow up?", options: ["In Liverpool", "*In Scotland", "In Wales"] },
+      { q: "Where did Rhys's dad grow up?", options: ["In Liverpool", "*In Scotland", "In Wales"] },
       { q: "Why did his parents move to London?", options: ["*For work", "For school", "For their family"] },
       { q: "How often do they see their aunts, uncles and cousins?", options: ["Every week", "*A few times a year", "Never"] },
       { q: "Where did his grandparents move when his grandad retired?", options: ["*To Cornwall, by the sea", "To London", "To Spain"] },
       { q: "What do lots of older people in Britain do?", options: ["*Move to the sea when they retire", "Live with their children", "Go back to work"] },
       { q: "Who do many children in Britain live with?", options: ["*One parent, or a stepmum or stepdad", "Their grandparents", "Their friends"] },
-      { q: "What does Harry think about different families?", options: ["*That's fine", "It's a problem", "It's sad"] }
+      { q: "What does Rhys think about different families?", options: ["*That's fine", "It's a problem", "It's sad"] }
     ],
     finish: [
       "I live in a suburb of London, and | people say my family is a typical British family.",
@@ -1812,14 +1812,14 @@ But not every family is like mine. In Britain, many children live with one paren
     level: "B1",
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Past Simple", "Conditionals"],
-    intro: "Harry on family life in Britain, from suburbs to scattered relatives.",
+    intro: "Rhys on family life in Britain, from suburbs to scattered relatives.",
     dictation: "1, 3-9, 11, 13-20",
     audio: "audio/uk/british-families-b1.mp3",
     audioUS: "audio/us/british-families-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.68 14.91 18.84 24.01 31.73 36.97 42.19 46.76 52.12 61.69 64.88 73.67 77.03 82.55 88.42 94.62 100.75 104.94 109.18",
-    audioCutsUS: "4.11 15.27 18.62 23.17 31.16 36.01 40.82 44.98 49.98 60.17 62.57 72.25 74.73 80.09 85.78 92.23 98.28 102.02 105.52",
-    text: `Hi, I'm Harry, and I live in a suburb in south-east London. If you asked someone to describe a typical British family, they'd probably describe mine: two parents, two children, a dog and a semi-detached house with a small garden. But I'm not sure that picture is accurate anymore.
+    audioCuts: "4.91 15.14 19.07 24.24 31.96 37.2 42.42 46.99 52.35 61.92 65.11 73.9 77.26 82.78 88.65 94.85 100.98 105.17 109.41",
+    audioCutsUS: "4.16 15.32 18.67 23.22 31.21 36.06 40.87 45.03 50.03 60.22 62.62 72.3 74.78 80.14 85.83 92.28 98.33 102.07 105.57",
+    text: `Hi, I'm Rhys, and I live in a suburb in south-east London. If you asked someone to describe a typical British family, they'd probably describe mine: two parents, two children, a dog and a semi-detached house with a small garden. But I'm not sure that picture is accurate anymore.
 
 What is true is that families in Britain often live far apart. My parents both moved to London after university to find jobs, my dad from Scotland and my mum from Liverpool. As a result, I only see my cousins at weddings, funerals and Christmas. That's very common here, because people often move to wherever the work is.
 
@@ -1831,17 +1831,17 @@ Family meals are changing too. When my grandparents were young, families ate din
 
 And of course, many families look nothing like mine. Single-parent families and stepfamilies are very common, so there really isn't one typical British family anymore.`,
     questions: [
-      { q: "What kind of area does Harry live in?", options: ["*Just outside the centre of a big city", "In the countryside", "In the city centre"] },
-      { q: "Why does Harry think his family might be called typical?", options: ["*It matches the picture many people have", "Most British families have a dog", "His parents say so"] },
-      { q: "Why did Harry's parents come to London?", options: ["*To work", "To study", "To be near family"] },
-      { q: "Where do Harry's parents come from?", options: ["Both from London", "*One from Scotland and one from Liverpool", "Both from Cornwall"] },
-      { q: "How often does Harry see his cousins?", options: ["*Only on big family occasions", "Every holiday", "Every month"] },
-      { q: "Who does Harry's brother live with?", options: ["His girlfriend", "*Some friends", "Harry's grandparents"] },
+      { q: "What kind of area does Rhys live in?", options: ["*Just outside the centre of a big city", "In the countryside", "In the city centre"] },
+      { q: "Why does Rhys think his family might be called typical?", options: ["*It matches the picture many people have", "Most British families have a dog", "His parents say so"] },
+      { q: "Why did Rhys's parents come to London?", options: ["*To work", "To study", "To be near family"] },
+      { q: "Where do Rhys's parents come from?", options: ["Both from London", "*One from Scotland and one from Liverpool", "Both from Cornwall"] },
+      { q: "How often does Rhys see his cousins?", options: ["*Only on big family occasions", "Every holiday", "Every month"] },
+      { q: "Who does Rhys's brother live with?", options: ["His girlfriend", "*Some friends", "Rhys's grandparents"] },
       { q: "In Britain, what do many people think of a thirty-year-old living with their parents?", options: ["*It's a bit strange", "It's normal", "It's sensible"] },
       { q: "What is making young people stay at home longer?", options: ["*Housing is getting more expensive", "They don't want to cook", "Universities are closer"] },
-      { q: "Why did Harry's grandparents choose Cornwall?", options: ["*They wanted to live by the sea", "Their family lives there", "It's cheap"] },
-      { q: "What does Harry say about his other grandma's situation?", options: ["*It's quite common in Britain", "It's very unusual", "It's only for very rich people"] },
-      { q: "What is Harry's final point?", options: ["*British families come in many different forms", "Most families are like his", "Stepfamilies are rare"] }
+      { q: "Why did Rhys's grandparents choose Cornwall?", options: ["*They wanted to live by the sea", "Their family lives there", "It's cheap"] },
+      { q: "What does Rhys say about his other grandma's situation?", options: ["*It's quite common in Britain", "It's very unusual", "It's only for very rich people"] },
+      { q: "What is Rhys's final point?", options: ["*British families come in many different forms", "Most families are like his", "Stepfamilies are rare"] }
     ],
     finish: [
       "But I'm not sure that picture | is accurate anymore.",
@@ -1858,14 +1858,14 @@ And of course, many families look nothing like mine. Single-parent families and 
     level: "B2",
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Past Perfect", "Present Continuous", "Passive"],
-    intro: "Harry questions the idea of a \"typical\" British family and looks at how family life is changing.",
+    intro: "Rhys questions the idea of a \"typical\" British family and looks at how family life is changing.",
     dictation: "1-2, 4-8, 10-12, 14-18, 20-21, 23-24",
     audio: "audio/uk/british-families-b2.mp3",
     audioUS: "audio/us/british-families-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.33 7.77 23.44 29.97 34.83 39.09 47.34 52.38 60.17 68.41 76.78 81.09 84.53 87.39 98.89 102.51 111.82 116.59 125.51 130.58 138.88 151.58 158.87",
-    audioCutsUS: "1.54 6.73 23.32 29.83 34.33 38.04 46.54 51.11 59.37 67.7 76.58 80.36 82.89 84.95 97.71 100.66 110.81 114.84 123.91 128.56 137.22 150.93 158.59",
-    text: `Hi, I'm Harry. For a school project, we were asked to describe a typical family in our country. My teacher laughed when she read my first draft, because I'd simply described my own family: two parents, an older brother, a younger sister, a slightly overweight dog called Biscuit and a semi-detached house in a London suburb, with a garden that's mostly used for drying washing. It turns out that "typical" is far more complicated than I'd assumed, so I did some research.
+    audioCuts: "2.31 7.75 23.42 29.95 34.81 39.07 47.32 52.36 60.15 68.39 76.76 81.07 84.51 87.37 98.87 102.49 111.8 116.57 125.49 130.56 138.86 151.56 158.85",
+    audioCutsUS: "1.52 6.71 23.3 29.81 34.31 38.02 46.52 51.09 59.35 67.68 76.56 80.34 82.87 84.93 97.69 100.64 110.79 114.82 123.89 128.54 137.2 150.91 158.57",
+    text: `Hi, I'm Rhys. For a school project, we were asked to describe a typical family in our country. My teacher laughed when she read my first draft, because I'd simply described my own family: two parents, an older brother, a younger sister, a slightly overweight dog called Biscuit and a semi-detached house in a London suburb, with a garden that's mostly used for drying washing. It turns out that "typical" is far more complicated than I'd assumed, so I did some research.
 
 Let's start with what my family does have in common with many others. In Britain, relatives often live a long way apart. My dad grew up near Glasgow and my mum in Liverpool, and like many graduates, they both moved to London because that's where the jobs were. The result is that my extended family is scattered across the country. I see my cousins two or three times a year, usually at large, noisy gatherings where everyone asks how tall I've got. In many other countries, it would be normal for aunts, uncles and grandparents to live in the same town, or even the same building.
 
@@ -1877,18 +1877,18 @@ The biggest discovery, though, was how varied British families now are. A signif
 
 So my final project concluded that there's no such thing as a typical British family anymore, if there ever was. My teacher gave me a good mark, though she pointed out that I'd forgotten to mention the dog in the second draft.`,
     questions: [
-      { q: "What did Harry first assume about a \"typical\" family?", options: ["*It would look like his own", "It would be very big", "It wouldn't exist"] },
-      { q: "Why is Harry's extended family spread around Britain?", options: ["*His parents moved for work", "They argued", "They like travelling"] },
-      { q: "How does Harry's experience differ from family life in many other countries?", options: ["*Relatives don't live close to each other", "Families are smaller", "Grandparents work longer"] },
-      { q: "What happened to Harry's brother at eighteen?", options: ["*He left home and didn't move back", "He went abroad", "He moved in with his grandparents"] },
+      { q: "What did Rhys first assume about a \"typical\" family?", options: ["*It would look like his own", "It would be very big", "It wouldn't exist"] },
+      { q: "Why is Rhys's extended family spread around Britain?", options: ["*His parents moved for work", "They argued", "They like travelling"] },
+      { q: "How does Rhys's experience differ from family life in many other countries?", options: ["*Relatives don't live close to each other", "Families are smaller", "Grandparents work longer"] },
+      { q: "What happened to Rhys's brother at eighteen?", options: ["*He left home and didn't move back", "He went abroad", "He moved in with his grandparents"] },
       { q: "Why are some adults in their thirties still living with their parents?", options: ["*They can't afford their own home", "They want to look after their parents", "It's a British tradition"] },
-      { q: "What did Harry's grandparents on his mum's side do after retiring?", options: ["*Moved to the coast", "Moved in with Harry's family", "Moved abroad"] },
-      { q: "What does Harry say about elderly people in care homes?", options: ["*It's common in Britain but surprising in some cultures", "It's very rare in Britain", "It's illegal in some countries"] },
-      { q: "Which type of family does Harry NOT mention?", options: ["Stepfamilies", "Grandparents raising grandchildren", "*Families who live on boats"] },
-      { q: "What is Biscuit?", options: ["*The family dog", "Harry's brother's nickname", "The name of their house"] },
+      { q: "What did Rhys's grandparents on his mum's side do after retiring?", options: ["*Moved to the coast", "Moved in with Rhys's family", "Moved abroad"] },
+      { q: "What does Rhys say about elderly people in care homes?", options: ["*It's common in Britain but surprising in some cultures", "It's very rare in Britain", "It's illegal in some countries"] },
+      { q: "Which type of family does Rhys NOT mention?", options: ["Stepfamilies", "Grandparents raising grandchildren", "*Families who live on boats"] },
+      { q: "What is Biscuit?", options: ["*The family dog", "Rhys's brother's nickname", "The name of their house"] },
       { q: "Where is it normal for three generations to live together?", options: ["*In some communities in Britain", "In most British homes", "Only in the countryside"] },
-      { q: "What was Harry's final conclusion?", options: ["*There's no one typical British family", "His family is the typical one", "Most families have one parent"] },
-      { q: "What was missing from the second version of Harry's project?", options: ["*The dog", "His grandparents", "The pictures"] }
+      { q: "What was Rhys's final conclusion?", options: ["*There's no one typical British family", "His family is the typical one", "Most families have one parent"] },
+      { q: "What was missing from the second version of Rhys's project?", options: ["*The dog", "His grandparents", "The pictures"] }
     ],
     finish: [
       "It turns out that \"typical\" is far more complicated | than I'd assumed, so I did some research.",
@@ -2266,14 +2266,14 @@ So which side am I on? Neither entirely. Slow food can be expensive and time-con
     level: "A1",
     topic: "Feelings",
     grammar: ["Present Simple", "Present Continuous"],
-    intro: "Oscar is afraid of spiders, but he's getting better.",
+    intro: "Rufus is afraid of spiders, but he's getting better.",
     audio: "audio/uk/fear-a1.mp3",
     audioUS: "audio/us/fear-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.46 5.86 8.96 13.39 17.3 23.7 27.44 30.13 33.45 37.15 40.03 43.15 47 51.48",
-    audioCutsUS: "1.78 4.34 6.48 10.25 13.38 19.61 22.48 24.45 26.89 29.52 31.76 34.1 37.04 41.2",
-    text: `Hi, I'm Oscar. Everybody is afraid of something. I'm afraid of spiders!
+    audioCuts: "2.72 6.12 9.22 13.65 17.56 23.96 27.7 30.39 33.71 37.41 40.29 43.41 47.26 51.74",
+    audioCutsUS: "1.8 4.36 6.5 10.27 13.4 19.63 22.5 24.47 26.91 29.54 31.78 34.12 37.06 41.22",
+    text: `Hi, I'm Rufus. Everybody is afraid of something. I'm afraid of spiders!
 
 When I see a spider, my heart beats very fast. My hands are cold, and I want to run away. It's silly, because most spiders in my country are very small, and they can't hurt people.
 
@@ -2281,7 +2281,7 @@ My sister isn't afraid of spiders. She's afraid of the dark. She sleeps with a s
 
 Now I'm trying to be brave. I look at pictures of spiders every day. Last week, I watched a spider in the garden for one minute. I didn't run away!`,
     questions: [
-      { q: "What is Oscar afraid of?", options: ["Dogs", "*Spiders", "The dark"] },
+      { q: "What is Rufus afraid of?", options: ["Dogs", "*Spiders", "The dark"] },
       { q: "What does his heart do?", options: ["*It beats very fast", "It stops", "Nothing"] },
       { q: "How are his hands?", options: ["Hot", "*Cold", "Wet"] },
       { q: "What does he want to do?", options: ["*Run away", "Shout", "Cry"] },
@@ -2289,7 +2289,7 @@ Now I'm trying to be brave. I look at pictures of spiders every day. Last week, 
       { q: "What is his sister afraid of?", options: ["Spiders", "*The dark", "Water"] },
       { q: "How does she sleep?", options: ["*With a small light on", "With her mum", "With the TV on"] },
       { q: "What is his dad afraid of?", options: ["Dogs", "*High places", "Spiders"] },
-      { q: "What does Oscar look at every day?", options: ["*Pictures of spiders", "Films", "His sister"] },
+      { q: "What does Rufus look at every day?", options: ["*Pictures of spiders", "Films", "His sister"] },
       { q: "What did he do last week?", options: ["*He watched a spider for one minute", "He touched a spider", "He bought a spider"] }
     ],
     finish: [
@@ -2307,13 +2307,13 @@ Now I'm trying to be brave. I look at pictures of spiders every day. Last week, 
     level: "A2",
     topic: "Feelings",
     grammar: ["Present Simple", "Past Simple"],
-    intro: "What happens in our body when we're scared, and how Oscar beat his fear.",
+    intro: "What happens in our body when we're scared, and how Rufus beat his fear.",
     audio: "audio/uk/fear-a2.mp3",
     audioUS: "audio/us/fear-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.16 5.28 9.4 11.55 15.27 19.95 25.14 31.3 36.85 40.88 43.81 48.07 51.98 58.83 63.21",
-    audioCutsUS: "1.67 4.04 7.42 8.95 11.79 15.71 20.58 26.64 31.88 35.12 37.14 40.68 43.89 50.72 54.5",
-    text: `Hi, I'm Oscar. Today I want to talk about fear. Everyone feels afraid sometimes, and that's normal. Fear helps us. It tells us when something is dangerous.
+    audioCuts: "2.28 5.4 9.52 11.67 15.39 20.07 25.26 31.42 36.97 41 43.93 48.19 52.1 58.95 63.33",
+    audioCutsUS: "1.72 4.09 7.47 9 11.84 15.76 20.63 26.69 31.93 35.17 37.19 40.73 43.94 50.77 54.55",
+    text: `Hi, I'm Rufus. Today I want to talk about fear. Everyone feels afraid sometimes, and that's normal. Fear helps us. It tells us when something is dangerous.
 
 When we're scared, our body gets ready to fight or run away. Our heart beats faster, we breathe quickly, and our muscles get ready to move. This happened to our ancestors when they saw a wild animal, and it still happens to us today.
 
@@ -2328,12 +2328,12 @@ I'm still not a fan of spiders, but they don't control my life anymore.`,
       { q: "What happens to our heart?", options: ["It slows down", "*It beats faster", "It stops"] },
       { q: "When did this happen to our ancestors?", options: ["*When they saw a wild animal", "When they were hungry", "At night"] },
       { q: "What is a phobia?", options: ["A small fear", "*A very strong fear", "A kind of spider"] },
-      { q: "What did Oscar do when he saw a spider?", options: ["*He screamed and ran out of the room", "He caught it", "He laughed"] },
+      { q: "What did Rufus do when he saw a spider?", options: ["*He screamed and ran out of the room", "He caught it", "He laughed"] },
       { q: "When did he decide to do something about it?", options: ["Last week", "*Last year", "Five years ago"] },
       { q: "What did he do first?", options: ["Visited the zoo", "*Looked at photos", "Touched a spider"] },
       { q: "Where did he finally go?", options: ["*The insect house at the zoo", "A forest", "A museum"] },
       { q: "Who showed him a big spider?", options: ["His teacher", "*A keeper", "His friend"] },
-      { q: "How does Oscar feel about spiders now?", options: ["He loves them", "*He's still not a fan, but they don't control his life", "He's more afraid"] }
+      { q: "How does Rufus feel about spiders now?", options: ["He loves them", "*He's still not a fan, but they don't control his life", "He's more afraid"] }
     ],
     finish: [
       "Everyone feels afraid sometimes, and | that's normal.",
@@ -2355,9 +2355,9 @@ I'm still not a fan of spiders, but they don't control my life anymore.`,
     audio: "audio/uk/fear-b1.mp3",
     audioUS: "audio/us/fear-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.16 7.9 12.42 22.79 29.51 36.49 41.52 46.31 52.13 56.62 61.05 69 76.63 82.11 91.42 98.22 105.99 112.98 116.02",
-    audioCutsUS: "1.67 6.96 11.17 22.38 28.97 35.76 40.46 44.77 50.22 54.29 58.3 66.7 74.43 79.6 89.2 96.31 104.39 111.37 113.46",
-    text: `Hi, I'm Oscar. Fear has a bad reputation, but without it, humans probably wouldn't have survived. It's the body's alarm system, and it's very good at its job.
+    audioCuts: "2.28 8.02 12.54 22.91 29.63 36.61 41.64 46.43 52.25 56.74 61.17 69.12 76.75 82.23 91.54 98.34 106.11 113.1 116.14",
+    audioCutsUS: "1.72 7.01 11.22 22.43 29.02 35.81 40.51 44.82 50.27 54.34 58.35 66.75 74.48 79.65 89.25 96.36 104.44 111.42 113.51",
+    text: `Hi, I'm Rufus. Fear has a bad reputation, but without it, humans probably wouldn't have survived. It's the body's alarm system, and it's very good at its job.
 
 When your brain senses danger, a small area deep inside it, called the amygdala, reacts in a fraction of a second, even before you've consciously realised what's happening. It triggers the release of adrenaline, which makes your heart race, your breathing speed up and your muscles tense. This is known as the "fight or flight" response, and it prepared our ancestors to escape from predators.
 
@@ -2369,17 +2369,17 @@ Scientists have also discovered that some fears are easier to learn than others.
 
 So fear isn't the enemy. It just sometimes needs retraining.`,
     questions: [
-      { q: "Why does Oscar think fear is useful?", options: ["*It has helped people stay alive", "It makes life exciting", "It helps you learn"] },
+      { q: "Why does Rufus think fear is useful?", options: ["*It has helped people stay alive", "It makes life exciting", "It helps you learn"] },
       { q: "What happens before you're aware of danger?", options: ["*A part of your brain has already reacted", "You start to sweat", "You run away"] },
       { q: "Where in the body is the amygdala?", options: ["In the heart", "*Deep in the brain", "In the muscles"] },
       { q: "Which of these does adrenaline NOT cause?", options: ["Faster breathing", "A fast heartbeat", "*Sleepiness"] },
       { q: "Why did our ancestors need the \"fight or flight\" response?", options: ["*To get away from dangerous animals", "To catch food", "To protect their homes"] },
       { q: "What's the problem with the body's alarm system?", options: ["*It can react when nothing is really dangerous", "It's too slow", "It stops working when we get older"] },
       { q: "When is a fear called a phobia?", options: ["*When it's much stronger than the situation needs", "When lots of people have it", "When it's about animals"] },
-      { q: "What was Oscar afraid of?", options: ["Heights", "Small rooms", "*Spiders"] },
+      { q: "What was Rufus afraid of?", options: ["Heights", "Small rooms", "*Spiders"] },
       { q: "What did his fear stop him doing?", options: ["*Going to bed without searching his room", "Going outside", "Visiting the zoo"] },
       { q: "Why do psychologists suggest small steps?", options: ["*So the brain learns there's no danger", "Because it's cheaper", "So you don't get bored"] },
-      { q: "How long did it take Oscar to beat his fear?", options: ["A few days", "*Several months", "Years"] }
+      { q: "How long did it take Rufus to beat his fear?", options: ["A few days", "*Several months", "Years"] }
     ],
     finish: [
       "It's the body's alarm system, and | it's very good at its job.",
@@ -2396,14 +2396,14 @@ So fear isn't the enemy. It just sometimes needs retraining.`,
     level: "B2",
     topic: "Feelings",
     grammar: ["Present Simple", "Passive", "Present Perfect", "Conditionals"],
-    intro: "Oscar explores the science of fear, the difference between fear and anxiety, and how phobias are treated.",
+    intro: "Rufus explores the science of fear, the difference between fear and anxiety, and how phobias are treated.",
     dictation: "1-2, 5-6, 8, 10, 12-16, 18, 20-22, 24-25, 27-28",
     audio: "audio/uk/fear-b2.mp3",
     audioUS: "audio/us/fear-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.16 5.59 7.52 12.73 22.02 24.63 35.45 42.23 47.98 53.67 61.63 66.88 70.67 75.92 81.03 87.06 96.68 101.56 112.8 117.96 122.89 127.87 138.59 146.28 152.93 155.69 159.71",
-    audioCutsUS: "1.67 4.39 5.88 10.95 21.16 22.98 34.93 42.02 47.55 53 60.98 65.91 68.95 73.75 78.77 84.81 95.38 99.73 111.39 116.31 120.94 125.42 136.94 145.01 151.81 153.88 157.34",
-    text: `Hi, I'm Oscar. If you could switch off fear forever, would you? It's tempting. No more nerves before exams, no more heart-pounding moments in the dark. But after doing a project on fear for science, I'm convinced it would be a terrible idea, because fear is one of the main reasons our species is still here.
+    audioCuts: "2.28 5.71 7.64 12.85 22.14 24.75 35.57 42.35 48.1 53.79 61.75 67 70.79 76.04 81.15 87.18 96.8 101.68 112.92 118.08 123.01 127.99 138.71 146.4 153.05 155.81 159.83",
+    audioCutsUS: "1.72 4.44 5.93 11 21.21 23.03 34.98 42.07 47.6 53.05 61.03 65.96 69 73.8 78.82 84.86 95.43 99.78 111.44 116.36 120.99 125.47 136.99 145.06 151.86 153.93 157.39",
+    text: `Hi, I'm Rufus. If you could switch off fear forever, would you? It's tempting. No more nerves before exams, no more heart-pounding moments in the dark. But after doing a project on fear for science, I'm convinced it would be a terrible idea, because fear is one of the main reasons our species is still here.
 
 Here's what happens. When your senses pick up something potentially dangerous, like a sudden movement or a loud noise, the information reaches a small, almond-shaped part of the brain called the amygdala. It reacts incredibly quickly, often before the thinking part of your brain has even worked out what's going on. That's why you can jump back from a stick on the path before realising it isn't a snake. The amygdala signals for stress hormones, especially adrenaline, to be released. Your heart beats faster to pump blood to your muscles, your breathing quickens, your pupils widen, and digestion is put on hold. Your whole body is prepared for what's known as "fight, flight or freeze".
 
@@ -2415,18 +2415,18 @@ The encouraging part is that phobias respond well to treatment. One of the most 
 
 I followed a version of this myself, and now I can calmly carry a spider out of the house in a glass. I'm not saying I enjoy it. But I've learned that courage isn't the absence of fear. It's deciding that something else matters more.`,
     questions: [
-      { q: "What is Oscar's definition of courage?", options: ["*Choosing to act because something matters more than your fear", "Never being afraid", "Taking big risks"] },
+      { q: "What is Rufus's definition of courage?", options: ["*Choosing to act because something matters more than your fear", "Never being afraid", "Taking big risks"] },
       { q: "Which of these is a reaction to something that might happen in the future?", options: ["Fear", "*Anxiety", "A phobia"] },
-      { q: "What does Oscar mean when he says our alarm system \"hasn't been updated\"?", options: ["*It reacts to modern situations as if they were deadly", "It's getting weaker", "It only works with animals"] },
+      { q: "What does Rufus mean when he says our alarm system \"hasn't been updated\"?", options: ["*It reacts to modern situations as if they were deadly", "It's getting weaker", "It only works with animals"] },
       { q: "Why might you react to a stick on the path before you know what it is?", options: ["*One part of the brain responds before you can think", "Your eyes see better than your brain", "You've seen snakes before"] },
       { q: "Which of these does NOT happen when you're afraid?", options: ["Your pupils get bigger", "Your heart beats faster", "*You feel hungry"] },
       { q: "Why did fast reactions matter for early humans?", options: ["*People who escaped danger lived to have children", "They had to hunt every day", "They had no weapons"] },
       { q: "What can Oscar now do that he couldn't before?", options: ["*Take a spider outside calmly", "Speak in public", "Climb high places"] },
-      { q: "Where did Oscar's fear of spiders stop him going?", options: ["*Into the shed in the garden", "Into his bedroom", "Into the forest"] },
+      { q: "Where did Rufus's fear of spiders stop him going?", options: ["*Into the shed in the garden", "Into his bedroom", "Into the forest"] },
       { q: "What is the first step in exposure therapy?", options: ["*Something easy, such as a picture", "The real thing", "Talking about your childhood"] },
       { q: "Which fear is thought to be extremely common?", options: ["*Speaking in front of people", "Fear of birds", "Fear of water"] },
       { q: "What makes a fear a phobia?", options: ["*It's extreme and doesn't make sense", "It's about animals", "It lasts a long time"] },
-      { q: "Why does Oscar say switching off fear would be a mistake?", options: ["*Fear has helped humans survive", "Life would be boring", "Exams would be harder"] }
+      { q: "Why does Rufus say switching off fear would be a mistake?", options: ["*Fear has helped humans survive", "Life would be boring", "Exams would be harder"] }
     ],
     finish: [
       "It's tempting. | No more nerves before exams, no more heart-pounding moments in the dark.",
@@ -2452,9 +2452,9 @@ I followed a version of this myself, and now I can calmly carry a spider out of 
     audioUS: "audio/us/around-town-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "3.02 5 7.95 10.52 12.62 15.35 18.05 20.46 23.71 26.41 29.89 31.91 36.13 38.44 41.01 43.66 47.22",
-    audioCutsUS: "2.99 4.58 7.55 9.78 11.65 14.04 16.28 18.34 21.34 23.63 26.93 28.61 32.73 34.68 37.01 39.36 42.7",
-    text: `Hi, I'm Ellie, and I live in Millbrook. Look at the map. My friend Tom is at the train station. He wants to go to the cinema. Let's help him!
+    audioCuts: "3.02 5 8.13 10.7 12.8 15.53 18.23 20.64 23.89 26.59 30.07 32.09 36.31 38.62 41.19 43.84 47.4",
+    audioCutsUS: "2.99 4.58 7.57 9.8 11.67 14.06 16.3 18.36 21.36 23.65 26.95 28.63 32.75 34.7 37.03 39.38 42.72",
+    text: `Hi, I'm Ellie, and I live in Millbrook. Look at the map. My friend Archie is at the train station. He wants to go to the cinema. Let's help him!
 
 Come out of the train station. Turn left into Park Road. Walk along Park Road. The church and the café are on your left. The park is on your right.
 
@@ -2462,9 +2462,9 @@ At the corner, turn right into Church Street. Go straight on. The park is on you
 
 Cross High Street. The cinema is on your left. It's opposite the bakery.
 
-It's easy, and it only takes five minutes. Enjoy the film, Tom!`,
+It's easy, and it only takes five minutes. Enjoy the film, Archie!`,
     questions: [
-      { q: "Where is Tom?", options: ["At school", "*At the train station", "At the café"] },
+      { q: "Where is Archie?", options: ["At school", "*At the train station", "At the café"] },
       { q: "Where does he want to go?", options: ["The museum", "*The cinema", "The park"] },
       { q: "Which road do you turn into first?", options: ["High Street", "*Park Road", "River Lane"] },
       { q: "Do you turn left or right into Park Road?", options: ["Right", "*Left", "You don't turn"] },
@@ -2496,11 +2496,11 @@ It's easy, and it only takes five minutes. Enjoy the film, Tom!`,
     audio: "audio/uk/around-town-a2.mp3",
     audioUS: "audio/us/around-town-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.79 4.82 9.55 12.19 14.89 16.73 20.35 23.39 27.61 30.15 32.88 34.88 38.26 42.38 47.59 50.72 53.7 56.23 58.41",
-    audioCutsUS: "1.54 4.49 9.21 11.8 14.44 15.99 19.39 22.18 26.41 28.66 31.1 32.75 36.05 40.01 44.98 48.05 50.93 53.16 54.96",
-    text: `Hi, I'm Ellie. My cousin Sam is visiting me in Millbrook. He's just arrived at the bus station, and I'm waiting for him at the library. Here's the message I'm sending him. Look at the map and follow the route.
+    audioCuts: "1.79 5.05 9.78 12.42 15.12 17.08 20.7 23.74 27.96 30.5 33.23 35.23 38.61 42.73 47.94 51.07 54.05 56.58 58.76",
+    audioCutsUS: "1.54 4.64 9.36 11.95 14.59 16.23 19.63 22.42 26.65 28.9 31.34 32.99 36.29 40.25 45.22 48.29 51.17 53.4 55.2",
+    text: `Hi, I'm Ellie. My cousin Joel is visiting me in Millbrook. He's just arrived at the bus station, and I'm waiting for him at the library. Here's the message I'm sending him. Look at the map and follow the route.
 
-"Hi Sam! When you come out of the bus station, you're in Market Street. Turn right and walk to the end of the street. You'll see the hospital in front of you, on the other side of the road.
+"Hi Joel! When you come out of the bus station, you're in Market Street. Turn right and walk to the end of the street. You'll see the hospital in front of you, on the other side of the road.
 
 Turn left into High Street. Walk past the bank and the museum. They're on your right. On your left, you'll see a pharmacy and a cinema.
 
@@ -2508,11 +2508,11 @@ Cross Church Street and keep going straight along High Street. Now the park is o
 
 At the end of the park, cross Station Road. The library is on the corner, on your right. It's opposite the supermarket. I'm waiting outside. Don't get lost!"`,
     questions: [
-      { q: "Where has Sam just arrived?", options: ["At the train station", "*At the bus station", "At the school"] },
+      { q: "Where has Joel just arrived?", options: ["At the train station", "*At the bus station", "At the school"] },
       { q: "Where is Ellie waiting?", options: ["At the café", "*At the library", "At the park"] },
       { q: "Which street are you in when you come out of the bus station?", options: ["High Street", "*Market Street", "Church Street"] },
       { q: "Which way do you turn first?", options: ["Left", "*Right", "You go straight on"] },
-      { q: "What will Sam see in front of him at the end of Market Street?", options: ["The school", "*The hospital", "The bank"] },
+      { q: "What will Joel see in front of him at the end of Market Street?", options: ["The school", "*The hospital", "The bank"] },
       { q: "Which street do you turn into next?", options: ["Park Road", "*High Street", "River Lane"] },
       { q: "What is on your right after you turn?", options: ["*The bank and the museum", "The cinema", "The bakery"] },
       { q: "What do you see on your left?", options: ["*A pharmacy and a cinema", "A church", "A school"] },
@@ -2632,14 +2632,14 @@ In the end, she chose the river route, and told me afterwards that it was the mo
     level: "A1",
     topic: "Holidays",
     grammar: ["Present Simple"],
-    intro: "Freya tells us about Halloween in Scotland.",
+    intro: "Willow tells us about Halloween in Scotland.",
     audio: "audio/uk/halloween-a1.mp3",
     audioUS: "audio/us/halloween-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "3.35 6.29 9.44 13.19 17.3 20.69 24.14 28.73 31.54 35.69 38.41 41.9 46.16",
-    audioCutsUS: "3.27 5.91 8.67 12.38 16.3 19.58 23 27.56 30.07 34.2 36.46 39.88 43.95",
-    text: `Hi, I'm Freya, and I live in Scotland. My favourite holiday is Halloween. It's on the thirty-first of October.
+    audioCuts: "3.26 6.2 9.35 13.1 17.21 20.6 24.05 28.64 31.45 35.6 38.32 41.81 46.07",
+    audioCutsUS: "3.07 5.71 8.47 12.18 16.1 19.38 22.8 27.36 29.87 34 36.26 39.68 43.75",
+    text: `Hi, I'm Willow, and I live in Scotland. My favourite holiday is Halloween. It's on the thirty-first of October.
 
 On Halloween, children wear scary costumes. This year, I'm a witch, and my brother is a vampire.
 
@@ -2649,10 +2649,10 @@ At home, we make lanterns. We cut faces into pumpkins and put candles inside. Th
 
 We also play a game called apple bobbing. Apples are in a bowl of water, and you catch them with your mouth. It's very wet and very funny!`,
     questions: [
-      { q: "Where does Freya live?", options: ["In England", "*In Scotland", "In Ireland"] },
+      { q: "Where does Willow live?", options: ["In England", "*In Scotland", "In Ireland"] },
       { q: "When is Halloween?", options: ["*On the thirty-first of October", "On the first of November", "In December"] },
       { q: "What do children wear?", options: ["*Scary costumes", "School uniforms", "Swimsuits"] },
-      { q: "What is Freya this year?", options: ["A ghost", "*A witch", "A cat"] },
+      { q: "What is Willow this year?", options: ["A ghost", "*A witch", "A cat"] },
       { q: "What is her brother?", options: ["A witch", "*A vampire", "A skeleton"] },
       { q: "What do children in Scotland do before they get sweets?", options: ["*Sing a song or tell a joke", "Dance", "Pay money"] },
       { q: "What do they make at home?", options: ["Cakes", "*Lanterns", "Masks"] },
@@ -2679,9 +2679,9 @@ We also play a game called apple bobbing. Apples are in a bowl of water, and you
     audio: "audio/uk/halloween-a2.mp3",
     audioUS: "audio/us/halloween-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.98 11.26 15.85 19.84 24.91 29.34 32.89 34.91 38.79 45.49 48.62 50.9 56.79 60.03",
-    audioCutsUS: "3.07 11.78 16.39 20.14 25.29 29.88 33.3 34.94 38.79 46.13 48.95 50.91 57.28 60.4",
-    text: `Hi, I'm Freya, and I live in Scotland. Most people think Halloween comes from America, but it actually started here, in Scotland and Ireland, more than two thousand years ago.
+    audioCuts: "3.01 11.29 15.88 19.87 24.94 29.37 32.92 34.94 38.82 45.52 48.65 50.93 56.82 60.06",
+    audioCutsUS: "2.91 11.62 16.23 19.98 25.13 29.72 33.14 34.78 38.63 45.97 48.79 50.75 57.12 60.24",
+    text: `Hi, I'm Willow, and I live in Scotland. Most people think Halloween comes from America, but it actually started here, in Scotland and Ireland, more than two thousand years ago.
 
 The Celts celebrated a festival called Samhain at the end of October. It was the end of summer and the start of the dark, cold winter. People believed that on this night, the spirits of the dead came back to visit the living. To frighten bad spirits, people wore masks and lit big fires.
 
@@ -2717,14 +2717,14 @@ Other countries have their own celebrations. In Mexico, for example, families re
     level: "B1",
     topic: "Holidays",
     grammar: ["Past Simple", "Passive"],
-    intro: "Freya traces Halloween from an ancient Celtic festival to a global celebration.",
+    intro: "Willow traces Halloween from an ancient Celtic festival to a global celebration.",
     dictation: "1-4, 6-9, 11-19",
     audio: "audio/uk/halloween-b1.mp3",
     audioUS: "audio/us/halloween-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.93 8.29 13.18 21.59 29.32 36.29 42.87 48.34 54.43 64.18 67.67 76.39 80.47 83.72 89.75 94.34 98.91 103.84",
-    audioCutsUS: "2.97 8.58 13.8 22.54 31.12 38.48 45.12 50.8 57.09 68.01 71.61 80.7 84.89 88.08 94.13 98.44 103.08 107.69",
-    text: `Hi, I'm Freya, and I'm from Scotland. Every October, I hear people complain that Halloween is just an American import. As a Scot, I find that quite funny, because its roots are much closer to home.
+    audioCuts: "2.98 8.34 13.23 21.64 29.37 36.34 42.92 48.39 54.48 64.23 67.72 76.44 80.52 83.77 89.8 94.39 98.96 103.89",
+    audioCutsUS: "2.94 8.55 13.77 22.51 31.09 38.45 45.09 50.77 57.06 67.98 71.58 80.67 84.86 88.05 94.1 98.41 103.05 107.66",
+    text: `Hi, I'm Willow, and I'm from Scotland. Every October, I hear people complain that Halloween is just an American import. As a Scot, I find that quite funny, because its roots are much closer to home.
 
 Over two thousand years ago, the Celts in Scotland, Ireland and other parts of northern Europe celebrated a festival called Samhain. It marked the end of the harvest and the beginning of winter, which they saw as a time when the boundary between the living and the dead became thin. To protect themselves from wandering spirits, people lit bonfires and wore disguises so they wouldn't be recognised.
 
@@ -2736,7 +2736,7 @@ In Scotland, the old customs didn't disappear. When my grandad was a boy, childr
 
 Today, Halloween is celebrated around the world in very different ways. In some American cities, children trick-or-treat at shops instead of houses. Halloween has travelled a long way, but it started right here.`,
     questions: [
-      { q: "Why does Freya find some people's complaints about Halloween funny?", options: ["*It actually began in places like Scotland", "She doesn't like Halloween", "Americans don't celebrate it"] },
+      { q: "Why does Willow find some people's complaints about Halloween funny?", options: ["*It actually began in places like Scotland", "She doesn't like Halloween", "Americans don't celebrate it"] },
       { q: "How old is the festival that Halloween came from?", options: ["About two hundred years", "*More than two thousand years", "About five hundred years"] },
       { q: "When did people celebrate Samhain?", options: ["*When the crops had been gathered and winter was starting", "In the middle of summer", "At the start of spring"] },
       { q: "What did the Celts believe could happen at Samhain?", options: ["*The dead could come close to the living", "Witches could fly", "Crops would grow faster"] },
@@ -2746,7 +2746,7 @@ Today, Halloween is celebrated around the world in very different ways. In some 
       { q: "What were Halloween lanterns made of before pumpkins?", options: ["*Turnips", "Paper", "Apples"] },
       { q: "What did children have to do when they went guising?", options: ["*Entertain people to get sweets", "Play a trick on people", "Wear a white sheet"] },
       { q: "What is different about Halloween in some American cities?", options: ["*Children visit shops instead of homes", "Children don't wear costumes", "Only adults celebrate it"] },
-      { q: "What is Freya's main point?", options: ["*Halloween has spread worldwide, but it began near her home", "Halloween is better in America", "Halloween should only be celebrated in Scotland"] }
+      { q: "What is Willow's main point?", options: ["*Halloween has spread worldwide, but it began near her home", "Halloween is better in America", "Halloween should only be celebrated in Scotland"] }
     ],
     finish: [
       "It marked the end of the harvest and the beginning of winter, | which they saw as a time when the boundary between the living and the dead became thin.",
@@ -2763,14 +2763,14 @@ Today, Halloween is celebrated around the world in very different ways. In some 
     level: "B2",
     topic: "Holidays",
     grammar: ["Past Simple", "Passive", "Past Perfect", "Relative Clauses"],
-    intro: "Freya on the ancient roots, the journey and the many faces of Halloween around the world.",
+    intro: "Willow on the ancient roots, the journey and the many faces of Halloween around the world.",
     dictation: "1-9, 11-15, 17-19, 21-22",
     audio: "audio/uk/halloween-b2.mp3",
     audioUS: "audio/us/halloween-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.84 10.99 18.8 24.96 34.55 41.27 48.27 52.9 61.73 72.92 77.28 81.21 90.25 97.8 105.06 116.75 121.23 125.81 128.66 141.08 145.05",
-    audioCutsUS: "3.73 11.3 19.67 26.09 36.16 43.08 50.73 55.4 64.7 76.33 80.94 84.98 94.67 102.77 110.27 123.52 127.96 132.72 135.44 148.56 152.61",
-    text: `Hi, I'm Freya, and I live just outside Edinburgh. Every autumn, someone tells me that Halloween is a commercial American holiday that has been forced on the rest of the world. I understand why people think that, given the giant inflatable pumpkins and the mountains of plastic costumes in the shops. But as a Scot, I always feel the need to point out that the story actually begins much closer to home.
+    audioCuts: "3.79 10.94 18.75 24.91 34.5 41.22 48.22 52.85 61.68 72.87 77.23 81.16 90.2 97.75 105.01 116.7 121.18 125.76 128.61 141.03 145",
+    audioCutsUS: "3.63 11.2 19.57 25.99 36.06 42.98 50.63 55.3 64.6 76.23 80.84 84.88 94.57 102.67 110.17 123.42 127.86 132.62 135.34 148.46 152.51",
+    text: `Hi, I'm Willow, and I live just outside Edinburgh. Every autumn, someone tells me that Halloween is a commercial American holiday that has been forced on the rest of the world. I understand why people think that, given the giant inflatable pumpkins and the mountains of plastic costumes in the shops. But as a Scot, I always feel the need to point out that the story actually begins much closer to home.
 
 More than two thousand years ago, Celtic communities in what is now Ireland, Scotland and parts of northern Europe celebrated Samhain, pronounced "sow-in". It took place at the end of October, when the harvest had been gathered and the long, dark winter was about to begin. The Celts believed that, on this night, the barrier between the world of the living and the world of the dead became unusually thin. Spirits were thought to wander freely, some of them friendly, others less so. Huge bonfires were lit, and people disguised themselves in animal skins or masks, partly so that harmful spirits wouldn't recognise them.
 
@@ -2782,7 +2782,7 @@ Today, the festival is celebrated in remarkably different ways. In Edinburgh, th
 
 So, yes, the plastic skeletons may be made far away. But when you carve a pumpkin this October, you're continuing a tradition that started around Celtic bonfires thousands of years ago.`,
     questions: [
-      { q: "Why does Freya understand people who think Halloween is American?", options: ["*The shops are full of commercial Halloween products", "Americans invented costumes", "It's mostly celebrated in America"] },
+      { q: "Why does Willow understand people who think Halloween is American?", options: ["*The shops are full of commercial Halloween products", "Americans invented costumes", "It's mostly celebrated in America"] },
       { q: "Why did pumpkins replace turnips?", options: ["*They were common in America and easier to carve", "They tasted better", "They glowed brighter"] },
       { q: "Which celebration is often mixed up with Halloween?", options: ["*The Day of the Dead", "All Saints' Day", "Samhain"] },
       { q: "Why was the end of October important to the Celts?", options: ["*Farming had finished and winter was beginning", "It was the start of spring", "It was the longest day"] },
@@ -2793,7 +2793,7 @@ So, yes, the plastic skeletons may be made far away. But when you carve a pumpki
       { q: "What was put inside a carved turnip?", options: ["*A hot coal or a candle", "Sweets", "A small toy"] },
       { q: "What happens in Dublin today?", options: ["*A parade", "A fire festival", "A turnip competition"] },
       { q: "What do families do for the Day of the Dead?", options: ["*Make altars to remember relatives", "Wear scary costumes", "Light bonfires"] },
-      { q: "Where does Freya live?", options: ["*Near Edinburgh", "In Dublin", "In Glasgow"] }
+      { q: "Where does Willow live?", options: ["*Near Edinburgh", "In Dublin", "In Glasgow"] }
     ],
     finish: [
       "I understand why people think that, | given the giant inflatable pumpkins and the mountains of plastic costumes in the shops.",
@@ -2812,14 +2812,14 @@ So, yes, the plastic skeletons may be made far away. But when you carve a pumpki
     level: "A1",
     topic: "Food",
     grammar: ["Present Simple", "Countability"],
-    intro: "Hannah tells us how she eats healthily.",
+    intro: "Erin tells us how she eats healthily.",
     audio: "audio/uk/healthy-diet-a1.mp3",
     audioUS: "audio/us/healthy-diet-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.04 6.2 9.67 13.62 18.14 22.43 26.1 28.57 31.31 35.04 39.33",
-    audioCutsUS: "1.69 5.63 8.98 12.92 17.46 21.63 25.14 27.33 29.68 33.45 37.58",
-    text: `Hi, I'm Hannah. I want to be healthy and strong, so I try to eat well.
+    audioCuts: "2.1 6.26 9.73 13.68 18.2 22.49 26.16 28.63 31.37 35.1 39.39",
+    audioCutsUS: "1.73 5.67 9.02 12.96 17.5 21.67 25.18 27.37 29.72 33.49 37.62",
+    text: `Hi, I'm Erin. I want to be healthy and strong, so I try to eat well.
 
 For breakfast, I have porridge with a banana. At school, I eat a sandwich, an apple and some carrots. In the evening, we have fish or chicken with vegetables and rice.
 
@@ -2829,7 +2829,7 @@ I drink a lot of water. I don't drink cola, because it has a lot of sugar.
 
 I love chocolate, but I only eat a little at the weekend. Healthy food is good for my body and my brain.`,
     questions: [
-      { q: "Why does Hannah try to eat well?", options: ["*She wants to be healthy and strong", "Her mum tells her", "She's a doctor"] },
+      { q: "Why does Erin try to eat well?", options: ["*She wants to be healthy and strong", "Her mum tells her", "She's a doctor"] },
       { q: "What does she have for breakfast?", options: ["Toast and jam", "*Porridge with a banana", "Eggs"] },
       { q: "What does she eat at school?", options: ["Pizza", "*A sandwich, an apple and some carrots", "Chips"] },
       { q: "What do they have in the evening?", options: ["*Fish or chicken with vegetables and rice", "Burgers", "Pasta"] },
@@ -2855,13 +2855,13 @@ I love chocolate, but I only eat a little at the weekend. Healthy food is good f
     level: "A2",
     topic: "Food",
     grammar: ["Modal Verbs", "Countability", "Present Simple"],
-    intro: "What a balanced plate looks like, explained by Hannah.",
+    intro: "What a balanced plate looks like, explained by Erin.",
     audio: "audio/uk/healthy-diet-a2.mp3",
     audioUS: "audio/us/healthy-diet-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.79 6.71 9.46 11.7 14.05 17.32 20.78 26.03 28.37 31.7 37.23 41.76 46.85 51.6 53.79 57.05 60.08",
-    audioCutsUS: "1.61 6.64 9.1 10.97 12.92 16.03 19.48 24.89 26.91 30.29 36.2 40.95 46.05 50.93 52.8 55.67 58.35",
-    text: `Hi, I'm Hannah. In our biology class, we learned about a healthy diet, and I was surprised. It isn't about eating only salad! It's about balance.
+    audioCuts: "1.93 6.85 9.6 11.84 14.19 17.46 20.92 26.17 28.51 31.84 37.37 41.9 46.99 51.74 53.93 57.19 60.22",
+    audioCutsUS: "1.67 6.7 9.16 11.03 12.98 16.09 19.54 24.95 26.97 30.35 36.26 41.01 46.11 50.99 52.86 55.73 58.41",
+    text: `Hi, I'm Erin. In our biology class, we learned about a healthy diet, and I was surprised. It isn't about eating only salad! It's about balance.
 
 Imagine your plate. About a third of it should be fruit and vegetables. Doctors say we should eat at least five portions a day. Another third should be starchy food, like bread, rice, pasta or potatoes. These give us energy.
 
@@ -2873,15 +2873,15 @@ Don't forget water! We need about six to eight glasses a day.
 
 I still have pizza with my friends. But now I know what my body needs.`,
     questions: [
-      { q: "Where did Hannah learn about a healthy diet?", options: ["*In biology class", "From a book", "From her mum"] },
-      { q: "What surprised Hannah?", options: ["*A healthy diet is about balance", "Salad is unhealthy", "Pizza is healthy"] },
+      { q: "Where did Erin learn about a healthy diet?", options: ["*In biology class", "From a book", "From her mum"] },
+      { q: "What surprised Erin?", options: ["*A healthy diet is about balance", "Salad is unhealthy", "Pizza is healthy"] },
       { q: "How much of your plate should be fruit and vegetables?", options: ["Half", "*About a third", "A quarter"] },
       { q: "How many portions of fruit and vegetables should we eat a day?", options: ["Two", "*At least five", "Ten"] },
       { q: "What do starchy foods give us?", options: ["*Energy", "Protein", "Water"] },
       { q: "Which of these is a starchy food?", options: ["Fish", "*Rice", "Cheese"] },
       { q: "What does protein help our bodies do?", options: ["*Grow and repair themselves", "Sleep", "Think faster"] },
       { q: "What is dairy good for?", options: ["*Bones and teeth", "Hair", "Eyes"] },
-      { q: "What does Hannah say about a can of cola?", options: ["*It has more sugar than you should have in a whole day", "It's healthy", "It has no sugar"] },
+      { q: "What does Erin say about a can of cola?", options: ["*It has more sugar than you should have in a whole day", "It's healthy", "It has no sugar"] },
       { q: "How many glasses of water do we need a day?", options: ["Two or three", "*Six to eight", "Fifteen"] }
     ],
     finish: [
@@ -2899,14 +2899,14 @@ I still have pizza with my friends. But now I know what my body needs.`,
     level: "B1",
     topic: "Food",
     grammar: ["Modal Verbs", "Countability", "Present Simple"],
-    intro: "Hannah separates food myths from facts.",
+    intro: "Erin separates food myths from facts.",
     dictation: "1-5, 7-9, 12-20",
     audio: "audio/uk/healthy-diet-b1.mp3",
     audioUS: "audio/us/healthy-diet-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.78 7.28 11.71 17.27 20.7 29 37.17 44.44 48.98 56.6 66.5 70.81 79.41 85.18 89.12 94.68 96.73 102.93 105.49",
-    audioCutsUS: "1.61 7.24 11.76 17.44 20.82 29.55 38.09 46.04 50.77 58.94 69.44 73.68 83.15 89.2 93.11 98.57 100.29 106.62 108.94",
-    text: `Hi, I'm Hannah. There's so much confusing advice about food online that it's hard to know what to believe. One video says carbs are evil, another says eggs are dangerous. So for a school project, I looked at what doctors and nutritionists actually recommend.
+    audioCuts: "1.92 7.42 11.85 17.41 20.84 29.14 37.31 44.58 49.12 56.74 66.64 70.95 79.55 85.32 89.26 94.82 96.87 103.07 105.63",
+    audioCutsUS: "1.67 7.3 11.82 17.5 20.88 29.61 38.15 46.1 50.83 59 69.5 73.74 83.21 89.26 93.17 98.63 100.35 106.68 109",
+    text: `Hi, I'm Erin. There's so much confusing advice about food online that it's hard to know what to believe. One video says carbs are evil, another says eggs are dangerous. So for a school project, I looked at what doctors and nutritionists actually recommend.
 
 The main message is balance, not banning things. Official guidelines suggest that fruit and vegetables should make up over a third of what we eat, ideally at least five different portions a day. Another third or so should be starchy foods like wholegrain bread, rice, pasta or potatoes, which provide slow-release energy. The rest should come from protein, such as beans, fish, eggs and meat, plus some dairy or alternatives for calcium.
 
@@ -2918,8 +2918,8 @@ Labels on food packaging can help, if you know how to read them. In the UK, many
 
 My conclusion? Eat a variety of real food, drink water, and enjoy treats occasionally without feeling guilty. A doughnut won't ruin your health. A diet of doughnuts might.`,
     questions: [
-      { q: "What did Hannah notice about food advice on the internet?", options: ["*It often says opposite things", "It's always correct", "It's mostly about sport"] },
-      { q: "Whose advice did Hannah decide to trust?", options: ["Influencers", "*Health experts", "Her parents"] },
+      { q: "What did Erin notice about food advice on the internet?", options: ["*It often says opposite things", "It's always correct", "It's mostly about sport"] },
+      { q: "Whose advice did Erin decide to trust?", options: ["Influencers", "*Health experts", "Her parents"] },
       { q: "What is the most important idea in the guidelines?", options: ["*Eating a mix of everything in the right amounts", "Cutting out carbs", "Eating only fresh food"] },
       { q: "How many different portions of fruit and vegetables should we eat a day?", options: ["*Five or more", "Two or three", "Ten"] },
       { q: "Why are foods like rice and pasta useful?", options: ["*They give you energy for a long time", "They're full of calcium", "They're low in sugar"] },
@@ -2927,8 +2927,8 @@ My conclusion? Eat a variety of real food, drink water, and enjoy treats occasio
       { q: "Why do teenagers need extra calcium and iron?", options: ["*Their bodies are still growing", "They do more sport than adults", "They sleep less"] },
       { q: "What can happen if you don't eat in the morning?", options: ["*You might find it hard to focus", "You'll lose weight", "You'll sleep better"] },
       { q: "Where does a lot of hidden sugar come from?", options: ["Fruit", "*Fizzy drinks and ready meals", "Bread"] },
-      { q: "What does Hannah say about treats?", options: ["*It's fine to have them sometimes", "You should never have them", "Only at weekends"] },
-      { q: "What is Hannah's point about doughnuts?", options: ["*Eating one is fine, but eating lots regularly isn't", "They're the worst food there is", "They're good for energy"] }
+      { q: "What does Erin say about treats?", options: ["*It's fine to have them sometimes", "You should never have them", "Only at weekends"] },
+      { q: "What is Erin's point about doughnuts?", options: ["*Eating one is fine, but eating lots regularly isn't", "They're the worst food there is", "They're good for energy"] }
     ],
     finish: [
       "One video says carbs are evil, | another says eggs are dangerous.",
@@ -2945,14 +2945,14 @@ My conclusion? Eat a variety of real food, drink water, and enjoy treats occasio
     level: "B2",
     topic: "Food",
     grammar: ["Modal Verbs", "Countability", "Present Perfect", "Comparatives & Superlatives"],
-    intro: "Hannah cuts through diet trends and explains what a healthy teenage diet really involves.",
+    intro: "Erin cuts through diet trends and explains what a healthy teenage diet really involves.",
     dictation: "1-3, 5-6, 8-9, 11-15, 17-20, 23-25",
     audio: "audio/uk/healthy-diet-b2.mp3",
     audioUS: "audio/us/healthy-diet-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.79 8.08 16.61 23.61 32.51 37.62 41.27 44.35 49.21 59.45 67.98 78.67 81.28 87.06 95 101.81 109.84 113.68 117 120.61 131.83 135.53 140.95 147.97",
-    audioCutsUS: "1.61 7.95 16.98 24.45 34.07 39.46 43.12 45.93 50.95 61.71 70.75 82.31 84.74 90.87 99.81 107.17 115.42 119.17 122.38 125.56 137.78 141.46 147.07 154.6",
-    text: `Hi, I'm Hannah. If you spend any time on social media, you'll have noticed that everyone seems to be an expert on food. In a single evening, I can be told that bread is poison, that fruit contains too much sugar, and that I should be drinking celery juice every morning. It's exhausting, and honestly, a bit worrying, because a lot of that advice is aimed at teenagers who are still growing. So, for a school project, I decided to ignore the influencers and look at what health organisations and qualified nutritionists actually say.
+    audioCuts: "1.93 8.22 16.75 23.75 32.65 37.76 41.41 44.49 49.35 59.59 68.12 78.81 81.42 87.2 95.14 101.95 109.98 113.82 117.14 120.75 131.97 135.67 141.09 148.11",
+    audioCutsUS: "1.67 8.01 17.04 24.51 34.13 39.52 43.18 45.99 51.01 61.77 70.81 82.37 84.8 90.93 99.87 107.23 115.48 119.23 122.44 125.62 137.84 141.52 147.13 154.66",
+    text: `Hi, I'm Erin. If you spend any time on social media, you'll have noticed that everyone seems to be an expert on food. In a single evening, I can be told that bread is poison, that fruit contains too much sugar, and that I should be drinking celery juice every morning. It's exhausting, and honestly, a bit worrying, because a lot of that advice is aimed at teenagers who are still growing. So, for a school project, I decided to ignore the influencers and look at what health organisations and qualified nutritionists actually say.
 
 The first thing that struck me was how unexciting the evidence-based advice is. There's no miracle ingredient and no forbidden food. The key idea is balance and variety. In the UK, official guidance shows this as a plate divided into sections. Fruit and vegetables should make up just over a third of everything we eat, and the more colours and types the better, because different plants provide different vitamins, minerals and fibre. Another large section is for starchy carbohydrates, ideally wholegrain versions, which release energy slowly and keep you full for longer. The rest is made up of protein foods, such as beans, lentils, fish, eggs and meat, and dairy or fortified alternatives, with only small amounts of oils and spreads.
 
@@ -2962,18 +2962,18 @@ What surprised me most was where the real problems lie. For most people, it isn'
 
 Finally, I learned that a healthy diet also means a healthy relationship with food. Labelling foods as good or bad and feeling guilty about eating can be more damaging than the occasional slice of cake. So my conclusion is simple: eat a wide variety of mostly unprocessed food, drink plenty of water, don't skip meals, and enjoy treats without turning them into a big deal.`,
     questions: [
-      { q: "Why did Hannah decide not to trust influencers?", options: ["*Their advice is contradictory and not reliable", "They're too old", "They only talk about sport"] },
-      { q: "What did Hannah find surprising about real expert advice?", options: ["*It's quite boring", "It's very strict", "It changes every year"] },
+      { q: "Why did Erin decide not to trust influencers?", options: ["*Their advice is contradictory and not reliable", "They're too old", "They only talk about sport"] },
+      { q: "What did Erin find surprising about real expert advice?", options: ["*It's quite boring", "It's very strict", "It changes every year"] },
       { q: "Why is it important to eat a variety of plants?", options: ["*Each one gives us different nutrients", "They're cheap", "They're tasty"] },
       { q: "Which of these is a reason to choose wholegrain foods?", options: ["*You stay full for a long time", "They contain more sugar", "They're easier to cook"] },
       { q: "What period of life involves faster growth than the teenage years?", options: ["*Being a baby", "Early adulthood", "Childhood"] },
-      { q: "What can low iron cause, according to Hannah?", options: ["*Tiredness and poor concentration", "Weak bones", "Bad teeth"] },
+      { q: "What can low iron cause, according to Erin?", options: ["*Tiredness and poor concentration", "Weak bones", "Bad teeth"] },
       { q: "Why is vitamin D important for teenagers?", options: ["*It helps build strong bones", "It gives energy", "It helps sleep"] },
       { q: "What is the main problem with most people's diets?", options: ["*Too much hidden sugar and salt", "Not enough superfoods", "Too much fruit"] },
-      { q: "Which of these does Hannah NOT mention as containing a lot of salt?", options: ["Breakfast cereals", "Sauces", "*Fruit juice"] },
-      { q: "How has the project changed Hannah's behaviour?", options: ["*She reads food labels", "She drinks celery juice", "She doesn't eat bread"] },
-      { q: "What does Hannah say about feeling guilty about food?", options: ["*It can do more harm than an occasional treat", "It helps you eat better", "It's normal and useful"] },
-      { q: "Which of these is part of Hannah's final advice?", options: ["*Don't miss meals", "Never eat cake", "Avoid all carbohydrates"] }
+      { q: "Which of these does Erin NOT mention as containing a lot of salt?", options: ["Breakfast cereals", "Sauces", "*Fruit juice"] },
+      { q: "How has the project changed Erin's behaviour?", options: ["*She reads food labels", "She drinks celery juice", "She doesn't eat bread"] },
+      { q: "What does Erin say about feeling guilty about food?", options: ["*It can do more harm than an occasional treat", "It helps you eat better", "It's normal and useful"] },
+      { q: "Which of these is part of Erin's final advice?", options: ["*Don't miss meals", "Never eat cake", "Avoid all carbohydrates"] }
     ],
     finish: [
       "It's exhausting, and honestly, a bit worrying, because | a lot of that advice is aimed at teenagers who are still growing.",
@@ -2992,14 +2992,14 @@ Finally, I learned that a healthy diet also means a healthy relationship with fo
     level: "A1",
     topic: "Culture: Britain",
     grammar: ["Present Simple", "Past Simple", "There is / There are"],
-    intro: "Grace shows us statues of famous British people.",
+    intro: "Bethany shows us statues of famous British people.",
     audio: "audio/uk/heroes-a1.mp3",
     audioUS: "audio/us/heroes-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "3.08 7.42 11.19 14.71 17.09 20.32 24.73 26.62 30.3 34.18 37.36 40.86",
-    audioCutsUS: "3.07 7.19 10.8 14.17 16.23 19.22 23.52 25.16 28.58 32.35 35.39 38.69",
-    text: `Hi, I'm Grace, and I live in London. In my city, there are lots of statues of famous people.
+    audioCuts: "3.28 7.62 11.39 14.91 17.29 20.52 24.93 26.82 30.5 34.38 37.56 41.06",
+    audioCutsUS: "3.05 7.17 10.78 14.15 16.21 19.2 23.5 25.14 28.56 32.33 35.37 38.67",
+    text: `Hi, I'm Bethany, and I live in London. In my city, there are lots of statues of famous people.
 
 In Trafalgar Square, there's a very tall column. At the top, there's a statue of Admiral Nelson. He was a hero at sea. He won a big battle, but he died in it.
 
@@ -3009,7 +3009,7 @@ On some houses, there are blue plaques. They tell you that a famous person lived
 
 Who are the heroes in your country?`,
     questions: [
-      { q: "Where does Grace live?", options: ["In Liverpool", "*In London", "In Bristol"] },
+      { q: "Where does Bethany live?", options: ["In Liverpool", "*In London", "In Bristol"] },
       { q: "What is in Trafalgar Square?", options: ["A big wheel", "*A very tall column", "A palace"] },
       { q: "Whose statue is at the top?", options: ["Boudica", "*Admiral Nelson", "Queen Victoria"] },
       { q: "Where was Nelson a hero?", options: ["On land", "*At sea", "In the air"] },
@@ -3035,13 +3035,13 @@ Who are the heroes in your country?`,
     level: "A2",
     topic: "Culture: Britain",
     grammar: ["Past Simple", "Passive", "Relative Clauses"],
-    intro: "Grace on statues, plaques and places named after famous Britons.",
+    intro: "Bethany on statues, plaques and places named after famous Britons.",
     audio: "audio/uk/heroes-a2.mp3",
     audioUS: "audio/us/heroes-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.89 10.94 16.38 23.53 29.69 33.33 37.5 40.9 43.96 49.19 58.11 61.02",
-    audioCutsUS: "1.68 11.33 17 24.59 30.95 34.77 38.65 41.73 44.68 50.02 59.57 62.3",
-    text: `Hi, I'm Grace. Every country has its heroes and heroines, and in Britain, you can see them everywhere: in statues, on buildings and even in the names of airports.
+    audioCuts: "2.06 11.11 16.55 23.7 29.86 33.5 37.67 41.07 44.13 49.36 58.28 61.19",
+    audioCutsUS: "1.79 11.44 17.11 24.7 31.06 34.88 38.76 41.84 44.79 50.13 59.68 62.41",
+    text: `Hi, I'm Bethany. Every country has its heroes and heroines, and in Britain, you can see them everywhere: in statues, on buildings and even in the names of airports.
 
 The most famous statue in London is at the top of Nelson's Column, in Trafalgar Square. Admiral Nelson defeated the French navy at the Battle of Trafalgar in eighteen oh five, but he was killed during the battle.
 
@@ -3077,14 +3077,14 @@ And look out for blue plaques on houses. They show where famous writers, scienti
     level: "B1",
     topic: "Culture: Britain",
     grammar: ["Passive", "Past Simple", "Relative Clauses"],
-    intro: "Grace on how Britain remembers its heroes, and who gets left out.",
+    intro: "Bethany on how Britain remembers its heroes, and who gets left out.",
     dictation: "1-3, 5-6, 8-9, 11-20",
     audio: "audio/uk/heroes-b1.mp3",
     audioUS: "audio/us/heroes-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.89 7.64 12.35 26.04 34.55 37.71 49.33 57.58 59.95 69.2 72.7 80.23 85.25 91.94 97.42 100.88 104.37 108.59 110.8",
-    audioCutsUS: "1.68 7.61 12.62 27.26 36.56 39.77 52.44 61.12 63.31 73 76.67 84.6 89.61 96.6 102.36 105.8 109.12 113.2 115.03",
-    text: `Hi, I'm Grace. Walk around any British town, and you'll be surrounded by heroes, even if you don't notice them. They're on columns, on banknotes and on the walls of ordinary houses.
+    audioCuts: "2.06 7.81 12.52 26.21 34.72 37.88 49.5 57.75 60.12 69.37 72.87 80.4 85.42 92.11 97.59 101.05 104.54 108.76 110.97",
+    audioCutsUS: "1.79 7.72 12.73 27.37 36.67 39.88 52.55 61.23 63.42 73.11 76.78 84.71 89.72 96.71 102.47 105.91 109.23 113.31 115.14",
+    text: `Hi, I'm Bethany. Walk around any British town, and you'll be surrounded by heroes, even if you don't notice them. They're on columns, on banknotes and on the walls of ordinary houses.
 
 The most famous example is Nelson's Column in London's Trafalgar Square, built to honour Admiral Horatio Nelson, who defeated the French and Spanish fleets in eighteen oh five but was killed by a sniper's bullet during the battle. Not far away stands a dramatic statue of Boudica, the warrior queen who led a rebellion against Roman rule nearly two thousand years ago.
 
@@ -3096,8 +3096,8 @@ Some heroes are remembered in more unusual ways. In Edinburgh, there's a statue 
 
 However, people have started asking who's missing. Most statues show men, often soldiers or politicians. That's slowly changing. In twenty eighteen, a statue of the campaigner Millicent Fawcett became the first of a woman in Parliament Square.`,
     questions: [
-      { q: "What is Grace's point about British towns?", options: ["*Heroes are everywhere, even if you don't see them", "There aren't enough statues", "Most heroes are forgotten"] },
-      { q: "Which of these is NOT a place where Grace says you find heroes?", options: ["On banknotes", "On houses", "*On T-shirts"] },
+      { q: "What is Bethany's point about British towns?", options: ["*Heroes are everywhere, even if you don't see them", "There aren't enough statues", "Most heroes are forgotten"] },
+      { q: "Which of these is NOT a place where Bethany says you find heroes?", options: ["On banknotes", "On houses", "*On T-shirts"] },
       { q: "What happened to Nelson at the battle he won?", options: ["*He was shot and died", "He was badly injured but survived", "He was taken prisoner"] },
       { q: "Who did Boudica fight against?", options: ["The French", "*The Romans", "The Spanish"] },
       { q: "How long ago did Boudica live?", options: ["About five hundred years ago", "*Almost two thousand years ago", "About two hundred years ago"] },
@@ -3123,14 +3123,14 @@ However, people have started asking who's missing. Most statues show men, often 
     level: "B2",
     topic: "Culture: Britain",
     grammar: ["Passive", "Past Simple", "Present Perfect", "Relative Clauses"],
-    intro: "Grace asks who Britain chooses to celebrate in stone, and why that's changing.",
+    intro: "Bethany asks who Britain chooses to celebrate in stone, and why that's changing.",
     dictation: "1-7, 9-12, 16-17, 19, 21-25",
     audio: "audio/uk/heroes-b2.mp3",
     audioUS: "audio/us/heroes-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.9 9.16 17.53 21.02 28.2 38.68 45.49 52.75 61.58 73.54 82.86 85.86 88.72 99.83 110.62 117.52 120.25 131.59 138.65 142.82 149.96 158.88 162.72 167.47",
-    audioCutsUS: "1.68 9.18 18.12 21.46 29.07 40.45 47.52 55.31 64.97 77.39 87.42 90.06 92.53 104.77 116.38 123.51 125.99 137.9 145.22 149.46 156.81 166.39 170.21 174.78",
-    text: `Hi, I'm Grace. For a history project last term, I spent a Saturday walking around central London with a notebook, counting statues. By lunchtime, I'd noticed something that's hard to unsee: the people we choose to put on pedestals say as much about us as they do about them.
+    audioCuts: "2.07 9.33 17.7 21.19 28.37 38.85 45.66 52.92 61.75 73.71 83.03 86.03 88.89 100 110.79 117.69 120.42 131.76 138.82 142.99 150.13 159.05 162.89 167.64",
+    audioCutsUS: "1.79 9.29 18.23 21.57 29.18 40.56 47.63 55.42 65.08 77.5 87.53 90.17 92.64 104.88 116.49 123.62 126.1 138.01 145.33 149.57 156.92 166.5 170.32 174.89",
+    text: `Hi, I'm Bethany. For a history project last term, I spent a Saturday walking around central London with a notebook, counting statues. By lunchtime, I'd noticed something that's hard to unsee: the people we choose to put on pedestals say as much about us as they do about them.
 
 The obvious starting point is Trafalgar Square. Towering above it is Nelson's Column, completed in the eighteen forties to commemorate Admiral Horatio Nelson. In eighteen oh five, off the coast of Spain, his fleet defeated the combined French and Spanish navies at the Battle of Trafalgar, ending any serious threat of a French invasion. Nelson himself was fatally wounded during the battle, which turned him into a national legend almost overnight. The column, guarded by four enormous bronze lions, was designed to send a clear message about British naval power.
 
@@ -3142,7 +3142,7 @@ But here's what my notebook showed. The overwhelming majority of statues in Lond
 
 Personally, I don't think the answer is to erase history. But I do think we should keep asking who deserves to be remembered, and why. After all, every statue was once a decision.`,
     questions: [
-      { q: "What does Grace mean by \"every statue was once a decision\"?", options: ["*Someone chose who deserves to be remembered", "Statues are expensive", "Statues are moved often"] },
+      { q: "What does Bethany mean by \"every statue was once a decision\"?", options: ["*Someone chose who deserves to be remembered", "Statues are expensive", "Statues are moved often"] },
       { q: "Why did Boudica fight the Romans?", options: ["*Roman officials had treated her very badly", "She wanted more land", "She was paid to"] },
       { q: "What happened to Nelson in his most famous battle?", options: ["*He won but died", "He lost but survived", "He was captured"] },
       { q: "What is unusual about the women shown in many London statues?", options: ["*They're often queens or symbols, not real achievers", "They're all scientists", "They're very small"] },
@@ -3152,8 +3152,8 @@ Personally, I don't think the answer is to erase history. But I do think we shou
       { q: "Which town did Boudica's rebellion destroy?", options: ["*An early version of London", "Rome", "Liverpool"] },
       { q: "What was Nelson's Column meant to show?", options: ["*That Britain was strong at sea", "That Nelson was rich", "That London was old"] },
       { q: "Why did Millicent Fawcett deserve her statue?", options: ["*She fought for women to be able to vote", "She was a queen", "She built a bridge"] },
-      { q: "Why are blue plaques special for Grace?", options: ["*They link history to real places people lived", "They're new", "They're bright"] },
-      { q: "What is Grace's view of removing statues?", options: ["*We shouldn't wipe out history, but we should question it", "All old statues should go", "Nothing should change"] }
+      { q: "Why are blue plaques special for Bethany?", options: ["*They link history to real places people lived", "They're new", "They're bright"] },
+      { q: "What is Bethany's view of removing statues?", options: ["*We shouldn't wipe out history, but we should question it", "All old statues should go", "Nothing should change"] }
     ],
     finish: [
       "By lunchtime, I'd noticed something that's hard to unsee: | the people we choose to put on pedestals say as much about us as they do about them.",
@@ -3172,14 +3172,14 @@ Personally, I don't think the answer is to erase history. But I do think we shou
     level: "A1",
     topic: "Films",
     grammar: ["Present Simple"],
-    intro: "Ben's four favourite British film characters.",
+    intro: "Theo's four favourite British film characters.",
     audio: "audio/uk/british-film-a1.mp3",
     audioUS: "audio/us/british-film-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.37 5.53 9.02 12.78 16.6 20.09 23.76 26.12 30.46 33.92 37.99 41.99 46.13 48.7 52.5 55.78",
-    audioCutsUS: "1.61 3.6 6.09 9.01 11.81 14.51 17.08 18.9 22.66 25.21 28.54 31.66 34.9 36.94 40.12 42.44",
-    text: `Hi, I'm Ben. I love British films. Here are my favourite characters.
+    audioCuts: "2.42 5.58 9.07 12.83 16.65 20.14 23.81 26.17 30.51 33.97 38.04 42.04 46.18 48.75 52.55 55.83",
+    audioCutsUS: "1.69 3.68 6.17 9.09 11.89 14.59 17.16 18.98 22.74 25.29 28.62 31.74 34.98 37.02 40.2 42.52",
+    text: `Hi, I'm Theo. I love British films. Here are my favourite characters.
 
 James Bond is a secret agent. He has fast cars and cool gadgets. His number is double-oh-seven.
 
@@ -3191,7 +3191,7 @@ Wallace and Gromit are a man and his dog. Wallace is an inventor. Gromit is very
 
 Who is your favourite film hero?`,
     questions: [
-      { q: "What does Ben love?", options: ["American films", "*British films", "Cartoons"] },
+      { q: "What does Theo love?", options: ["American films", "*British films", "Cartoons"] },
       { q: "What is James Bond's job?", options: ["A detective", "*A secret agent", "A teacher"] },
       { q: "What does James Bond have?", options: ["*Fast cars and cool gadgets", "A dog", "A magic wand"] },
       { q: "What is Sherlock Holmes?", options: ["A wizard", "*A detective", "An inventor"] },
@@ -3221,9 +3221,9 @@ Who is your favourite film hero?`,
     audio: "audio/uk/british-film-a2.mp3",
     audioUS: "audio/us/british-film-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.2 8.8 15.44 21.5 24.79 29.48 36.88 42.37 46.91 50.64 54.03 60.24 67.11",
-    audioCutsUS: "1.53 8.14 14.72 20.44 22.89 26.89 34.49 39.36 43.26 46.3 48.86 54.77 61.68",
-    text: `Hi, I'm Ben. Some of the most famous film characters in the world are British, and lots of them started life in books.
+    audioCuts: "2.21 8.81 15.45 21.51 24.8 29.49 36.89 42.38 46.92 50.65 54.04 60.25 67.12",
+    audioCutsUS: "1.61 8.22 14.8 20.52 22.97 26.97 34.57 39.44 43.34 46.38 48.94 54.85 61.76",
+    text: `Hi, I'm Theo. Some of the most famous film characters in the world are British, and lots of them started life in books.
 
 James Bond, the secret agent, first appeared in a novel by Ian Fleming in the nineteen fifties. Ten years later, he was in his first film, and since then, several actors have played him.
 
@@ -3259,14 +3259,14 @@ My favourites, though, are Wallace and Gromit. Nick Park created them as a stude
     level: "B1",
     topic: "Films",
     grammar: ["Present Perfect", "Past Simple"],
-    intro: "Ben asks why British characters have conquered cinema.",
+    intro: "Theo asks why British characters have conquered cinema.",
     dictation: "1-3, 5-6, 8-10, 12-20",
     audio: "audio/uk/british-film-b1.mp3",
     audioUS: "audio/us/british-film-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.2 10.19 12.69 21.95 29.39 32.66 41.4 47.72 54.8 58.2 67.59 75.35 80.75 87.36 91.27 99.84 107.27 114.87 118.8",
-    audioCutsUS: "1.54 9.93 11.82 21.93 29.62 32.01 41.51 47.72 54.56 57.08 67.14 75.14 79.94 86.46 89.62 98.78 106.3 114.61 117.94",
-    text: `Hi, I'm Ben. Hollywood might make the most films, but if you look at the most famous characters in cinema, a surprising number of them are British.
+    audioCuts: "2.21 10.2 12.7 21.96 29.4 32.67 41.41 47.73 54.81 58.21 67.6 75.36 80.76 87.37 91.28 99.85 107.28 114.88 118.81",
+    audioCutsUS: "1.62 10.01 11.9 22.01 29.7 32.09 41.59 47.8 54.64 57.16 67.22 75.22 80.02 86.54 89.7 98.86 106.38 114.69 118.02",
+    text: `Hi, I'm Theo. Hollywood might make the most films, but if you look at the most famous characters in cinema, a surprising number of them are British.
 
 Take James Bond. Ian Fleming created the stylish secret agent in a novel in the early nineteen fifties, and the film series has now been running for more than sixty years. Each new actor has given Bond a slightly different personality, which is probably why he's never gone out of fashion.
 
@@ -3282,9 +3282,9 @@ My personal favourites are Wallace and Gromit, the absent-minded inventor and hi
 
 What these heroes have in common, I think, is a mix of cleverness and very British humour.`,
     questions: [
-      { q: "What surprises Ben about famous film characters?", options: ["*Many of them come from Britain", "Most of them are American", "Most of them are animals"] },
+      { q: "What surprises Theo about famous film characters?", options: ["*Many of them come from Britain", "Most of them are American", "Most of them are animals"] },
       { q: "Where did James Bond first appear?", options: ["In a film", "*In a book", "In a TV series"] },
-      { q: "What has helped Bond stay popular, according to Ben?", options: ["*Different actors have played him in different ways", "The films never change", "The stories are short"] },
+      { q: "What has helped Bond stay popular, according to Theo?", options: ["*Different actors have played him in different ways", "The films never change", "The stories are short"] },
       { q: "Which character is older, Bond or Sherlock Holmes?", options: ["Bond", "*Sherlock Holmes", "They're the same age"] },
       { q: "What is special about Sherlock Holmes on screen?", options: ["*He's been in more films than nearly any other character", "He has never been in a film", "He's always played by the same actor"] },
       { q: "How has Holmes been changed for today's audiences?", options: ["*He's been shown solving crimes with a phone", "He's become a wizard", "He's become a woman"] },
@@ -3293,7 +3293,7 @@ What these heroes have in common, I think, is a mix of cleverness and very Briti
       { q: "What are Wallace and Gromit made of?", options: ["*Plasticine", "Paper", "Wood"] },
       { q: "Which of these describes Gromit?", options: ["*He never speaks, but he's very clever", "He talks too much", "He's a forgetful inventor"] },
       { q: "Why do Wallace and Gromit films take so long to make?", options: ["*Every frame is moved by hand", "The actors are slow", "There's a lot of music"] },
-      { q: "What does Ben think these characters share?", options: ["*They're clever and funny in a British way", "They're all detectives", "They're all children"] }
+      { q: "What does Theo think these characters share?", options: ["*They're clever and funny in a British way", "They're all detectives", "They're all children"] }
     ],
     finish: [
       "Hollywood might make the most films, but | if you look at the most famous characters in cinema, a surprising number of them are British.",
@@ -3310,14 +3310,14 @@ What these heroes have in common, I think, is a mix of cleverness and very Briti
     level: "B2",
     topic: "Films",
     grammar: ["Present Perfect", "Past Simple", "Passive", "Relative Clauses"],
-    intro: "Ben explores why British characters have conquered world cinema.",
+    intro: "Theo explores why British characters have conquered world cinema.",
     dictation: "1-2, 5-8, 11-13, 15-16, 18-21, 23-26",
     audio: "audio/uk/british-film-b2.mp3",
     audioUS: "audio/us/british-film-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.1 11.14 22.34 25.6 28.66 36.63 43.11 50.56 60.68 66.88 70.17 76.49 85.83 100.12 103.75 112.67 123.78 132.6 141.88 151.95 155.85 160.71 164.25 170.91 178.43",
-    audioCutsUS: "3.24 10.55 23.06 25.53 27.78 36.18 42.91 50.58 61.37 67.53 69.98 76.39 86.67 102.19 105.11 114.25 126.39 135.66 145.9 156.84 160.25 164.58 167.53 174.25 182.09",
-    text: `Hi, I'm Ben, and I'm slightly obsessed with films. One evening, I made a list of the most famous fictional characters in cinema history, and I noticed something odd. Hollywood dominates the global film industry, yet a remarkable number of the names on my list were British: a spy, a detective, a boy wizard, and an inventor with a very clever dog. So I decided to find out why.
+    audioCuts: "4.35 11.39 22.59 25.85 28.91 36.88 43.36 50.81 60.93 67.13 70.42 76.74 86.08 100.37 104 112.92 124.03 132.85 142.13 152.2 156.1 160.96 164.5 171.16 178.68",
+    audioCutsUS: "3.32 10.63 23.14 25.61 27.86 36.26 42.99 50.66 61.45 67.61 70.06 76.47 86.75 102.27 105.19 114.33 126.47 135.74 145.98 156.92 160.33 164.66 167.61 174.33 182.17",
+    text: `Hi, I'm Theo, and I'm slightly obsessed with films. One evening, I made a list of the most famous fictional characters in cinema history, and I noticed something odd. Hollywood dominates the global film industry, yet a remarkable number of the names on my list were British: a spy, a detective, a boy wizard, and an inventor with a very clever dog. So I decided to find out why.
 
 Let's start with James Bond. The character was created by Ian Fleming, a former naval intelligence officer who drew on his own wartime experiences. The first novel was published in nineteen fifty-three, and the first film followed about a decade later. Since then, the series has become one of the longest-running in cinema history, with a succession of actors playing the role. Each has reshaped the character to fit his era, from the smooth, confident Bond of the nineteen sixties to the darker, more emotionally damaged version of recent films. That ability to reinvent himself is arguably why Bond has never gone out of fashion.
 
@@ -3332,15 +3332,15 @@ So what do these characters have in common? I think it's a particular combinatio
       { q: "What made Sherlock Holmes's methods new at the time?", options: ["*He used close observation and logic", "He used science laboratories", "He used fingerprints"] },
       { q: "How long after the first Bond novel did the first Bond film appear?", options: ["*About ten years", "About a year", "About fifty years"] },
       { q: "How has Bond changed in recent films?", options: ["*He's darker and more troubled", "He's funnier", "He's younger"] },
-      { q: "Why does Ben think Bond has stayed popular?", options: ["*He changes with the times", "He never changes", "He has the best gadgets"] },
+      { q: "Why does Theo think Bond has stayed popular?", options: ["*He changes with the times", "He never changes", "He has the best gadgets"] },
       { q: "Who was Ian Fleming?", options: ["*A writer who had worked in naval intelligence", "An actor", "A film director"] },
       { q: "What did Wallace and Gromit's creator do before he was famous?", options: ["*He started on them as a student", "He worked in Hollywood", "He was a teacher"] },
       { q: "What is Gromit like compared with Wallace?", options: ["*Quieter and cleverer", "Louder and sillier", "Younger and lazier"] },
       { q: "Why does stop-motion take so long?", options: ["*The models are moved a little for every single photograph", "The computers are slow", "The actors need many takes"] },
       { q: "What happened to Harry Potter before it was published?", options: ["*Several publishers turned it down", "It was a film", "It was a TV show"] },
       { q: "How did the Harry Potter films affect Britain's film industry?", options: ["*They helped make London studios very busy", "They closed many studios", "They moved filming to America"] },
-      { q: "What surprised Ben about the most famous film characters?", options: ["*So many came from Britain", "They were all detectives", "They were all American"] },
-      { q: "What does Ben say these characters share?", options: ["*Intelligence and quiet humour", "Physical strength", "Magic"] }
+      { q: "What surprised Theo about the most famous film characters?", options: ["*So many came from Britain", "They were all detectives", "They were all American"] },
+      { q: "What does Theo say these characters share?", options: ["*Intelligence and quiet humour", "Physical strength", "Magic"] }
     ],
     finish: [
       "Hollywood dominates the global film industry, | yet a remarkable number of the names on my list were British",
@@ -3731,14 +3731,14 @@ So the next time you walk through a forest, remember that you're walking on top 
     level: "A1",
     topic: "Growing up",
     grammar: ["Past Simple", "Present Simple"],
-    intro: "Mark is new at school. He says he loves football, but he doesn't.",
+    intro: "Jasper is new at school. He says he loves football, but he doesn't.",
     audio: "audio/uk/just-be-yourself-a1.mp3",
     audioUS: "audio/us/just-be-yourself-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.13 4.42 7.72 10.89 14.5 17.77 20.21 23.56 26.23 29.14 33.12 36.18 39.08 42.85 46.64 49.42 53.07 56.45 59.64",
-    audioCutsUS: "1.53 3.23 5.61 8.12 10.91 13.27 15.09 17.69 19.65 21.71 24.88 27.13 29.18 32.25 35.03 37.05 39.9 42.31 44.69",
-    text: `Hi, I'm Mark. I'm thirteen. Last year, I went to a new school. I didn't have any friends there.
+    audioCuts: "2.23 4.52 7.82 10.99 14.6 17.87 20.31 23.66 26.33 29.24 33.22 36.28 39.18 42.95 46.74 49.52 53.17 56.55 59.74",
+    audioCutsUS: "1.67 3.37 5.75 8.26 11.05 13.41 15.23 17.83 19.79 21.85 25.02 27.27 29.32 32.39 35.17 37.19 40.04 42.45 44.83",
+    text: `Hi, I'm Jasper. I'm thirteen. Last year, I went to a new school. I didn't have any friends there.
 
 The boys in my class love football. I said, I love football too! But it wasn't true. I don't like football very much.
 
@@ -3748,11 +3748,11 @@ One day, my sketchbook fell on the floor. A girl in my class looked at my drawin
 
 Now I have lots of friends. We draw together after school. It's good to be you!`,
     questions: [
-      { q: "How old is Mark?", options: ["Twelve", "*Thirteen", "Fourteen"] },
+      { q: "How old is Jasper?", options: ["Twelve", "*Thirteen", "Fourteen"] },
       { q: "When did he go to a new school?", options: ["*Last year", "Last week", "Today"] },
       { q: "What do the boys in his class love?", options: ["Drawing", "*Football", "Music"] },
-      { q: "Does Mark like football very much?", options: ["Yes, he does", "*No, he doesn't", "He doesn't know"] },
-      { q: "What does Mark love?", options: ["*Drawing", "Swimming", "Singing"] },
+      { q: "Does Jasper like football very much?", options: ["Yes, he does", "*No, he doesn't", "He doesn't know"] },
+      { q: "What does Jasper love?", options: ["*Drawing", "Swimming", "Singing"] },
       { q: "What can his animals do?", options: ["Swim and sing", "*Fly, and they are very strong", "Talk and dance"] },
       { q: "Where were his drawings?", options: ["*In his bag", "On the wall", "At home"] },
       { q: "What fell on the floor?", options: ["His phone", "*His sketchbook", "His bag"] },
@@ -3774,13 +3774,13 @@ Now I have lots of friends. We draw together after school. It's good to be you!`
     level: "A2",
     topic: "Growing up",
     grammar: ["Past Simple", "Reported Speech"],
-    intro: "Mark hides his comics at his new school. Then his sketchbook falls on the floor.",
+    intro: "Jasper hides his comics at his new school. Then his sketchbook falls on the floor.",
     audio: "audio/uk/just-be-yourself-a2.mp3",
     audioUS: "audio/us/just-be-yourself-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.23 6.06 9.8 13.3 16.5 21.4 23.86 26.85 31.05 33.82 37.13 41.19 44.45 46.96 49.2 54.58 59.74",
-    audioCutsUS: "2.44 4.53 7.43 10.21 12.96 17.63 19.57 21.65 25.23 27.33 29.86 33.29 36.13 38.02 39.77 44.89 49.76",
-    text: `People often say, just be yourself. But it isn't always easy. My name is Mark, and this is my story.
+    audioCuts: "3.23 6.06 10.12 13.62 16.82 21.72 24.18 27.17 31.37 34.14 37.45 41.51 44.77 47.28 49.52 54.9 60.06",
+    audioCutsUS: "2.44 4.53 7.61 10.39 13.14 17.81 19.75 21.83 25.41 27.51 30.04 33.47 36.31 38.2 39.95 45.07 49.94",
+    text: `People often say, just be yourself. But it isn't always easy. My name is Jasper, and this is my story.
 
 Last year, I started at a new school. I wanted the other students to like me. Most of the boys in my class loved football, so I said I loved it too. But it wasn't true.
 
@@ -3790,10 +3790,10 @@ One day in class, my sketchbook fell on the floor. A girl picked it up and looke
 
 Now lots of people like my comics, and we have a comic club after school. Being yourself is scary at first, but it's easier than pretending.`,
     questions: [
-      { q: "When did Mark start at a new school?", options: ["*Last year", "Last month", "Two years ago"] },
-      { q: "What did Mark want?", options: ["*The other students to like him", "To be the best at football", "To change school again"] },
+      { q: "When did Jasper start at a new school?", options: ["*Last year", "Last month", "Two years ago"] },
+      { q: "What did Jasper want?", options: ["*The other students to like him", "To be the best at football", "To change school again"] },
       { q: "What did most of the boys love?", options: ["Drawing", "*Football", "Music"] },
-      { q: "What does Mark really love?", options: ["*Drawing", "Football", "Computer games"] },
+      { q: "What does Jasper really love?", options: ["*Drawing", "Football", "Computer games"] },
       { q: "What are his comics about?", options: ["*Funny animals with superpowers", "Football players", "His teachers"] },
       { q: "Why didn't he show his comics to anyone?", options: ["*He was afraid people would laugh", "They weren't finished", "His teacher said no"] },
       { q: "Where did his sketchbook fall?", options: ["*On the floor in class", "On the bus", "In the park"] },
@@ -3816,14 +3816,14 @@ Now lots of people like my comics, and we have a comic club after school. Being 
     level: "B1",
     topic: "Growing up",
     grammar: ["Past Simple", "Reported Speech"],
-    intro: "Mark pretends to love football at his new school. Then his secret falls on the floor.",
+    intro: "Jasper pretends to love football at his new school. Then his secret falls on the floor.",
     dictation: "1-3, 6-8, 12, 14-15, 19-20, 25-30",
     audio: "audio/uk/just-be-yourself-b1.mp3",
     audioUS: "audio/us/just-be-yourself-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.99 7.17 10.85 15.6 20.79 24.08 27.98 32.1 37.21 41.93 46.22 48.81 52.71 56.39 59.9 64.58 69.12 75.31 78.59 82.42 88.46 93.66 100.43 104.89 107.06 111.01 115.01 119.5 122.86",
-    audioCutsUS: "3.42 6.02 8.91 13.47 18.44 21.2 24.39 28.11 33.02 37.54 41.42 43.26 46.8 49.86 52.65 56.83 61.25 67.82 70.57 73.75 80.09 85.39 92.24 96.31 98.12 101.5 105.03 109.05 111.44",
-    text: `People often tell teenagers to just be themselves. It sounds easy, but I don't think it is. My name is Mark, and here is my story.
+    audioCuts: "3.99 7.17 11.12 15.87 21.06 24.35 28.25 32.37 37.48 42.2 46.49 49.08 52.98 56.66 60.17 64.85 69.59 75.78 79.06 82.89 88.93 94.13 100.9 105.36 107.53 111.48 115.48 119.97 123.33",
+    audioCutsUS: "3.42 6.02 9.06 13.62 18.59 21.35 24.54 28.26 33.17 37.69 41.57 43.41 46.95 50.01 52.8 56.98 61.62 68.19 70.94 74.12 80.46 85.76 92.61 96.68 98.49 101.87 105.4 109.42 111.81",
+    text: `People often tell teenagers to just be themselves. It sounds easy, but I don't think it is. My name is Jasper, and here is my story.
 
 When I started at a new school last year, I really wanted to fit in. Most of the boys in my class loved football, so I pretended to love it too. I watched matches I didn't care about.
 
@@ -3831,7 +3831,7 @@ The truth is, I'm much more interested in drawing. I draw comics about strange a
 
 Then one day, during a boring lesson, my sketchbook fell on the floor. A girl from my class picked it up and started looking through it. I wanted to disappear. But instead of laughing, she said my comics were brilliant. She asked me to draw one for her little brother.
 
-I also noticed something surprising. Two of the football fans in my class secretly loved drawing too. One of them, Tom, had been hiding a notebook full of cars and robots. He told me he'd been too embarrassed to show anyone, because he thought people expected him to be "sporty". So I wasn't the only one pretending.
+I also noticed something surprising. Two of the football fans in my class secretly loved drawing too. One of them, Archie, had been hiding a notebook full of cars and robots. He told me he'd been too embarrassed to show anyone, because he thought people expected him to be "sporty". So I wasn't the only one pretending.
 
 That evening, I told my mum what had happened. She said she had done the same thing at my age, pretending to like a band just because her friends did. She told me that the people worth having as friends would like me for who I really was. I wasn't sure she was right, but the next morning I took my sketchbook out at lunch and started drawing at the table. A few people looked over my shoulder and asked what I was drawing. Nobody laughed.
 
@@ -3839,19 +3839,19 @@ Soon, other people wanted to see my drawings too. Now we even have a small comic
 
 I still watch football sometimes, but only when I want to. Being yourself is scary at first. But it's much less tiring than pretending.`,
     questions: [
-      { q: "What does Mark think about the advice \"just be yourself\"?", options: ["*It's harder than it sounds", "It's silly", "It's the best advice"] },
-      { q: "Why did Mark watch football matches?", options: ["*He wanted the other boys to like him", "He loved football", "His dad made him"] },
-      { q: "What does Mark really love doing?", options: ["Playing football", "*Making comics", "Reading"] },
-      { q: "Where did Mark hide his sketchbook?", options: ["*In his bag", "Under his bed", "In his locker"] },
-      { q: "How did the girl see his drawings?", options: ["*She found his sketchbook on the floor", "He showed her", "Tom told her"] },
-      { q: "How did Mark feel at that moment?", options: ["*Very embarrassed", "Proud", "Angry"] },
+      { q: "What does Jasper think about the advice \"just be yourself\"?", options: ["*It's harder than it sounds", "It's silly", "It's the best advice"] },
+      { q: "Why did Jasper watch football matches?", options: ["*He wanted the other boys to like him", "He loved football", "His dad made him"] },
+      { q: "What does Jasper really love doing?", options: ["Playing football", "*Making comics", "Reading"] },
+      { q: "Where did Jasper hide his sketchbook?", options: ["*In his bag", "Under his bed", "In his locker"] },
+      { q: "How did the girl see his drawings?", options: ["*She found his sketchbook on the floor", "He showed her", "Archie told her"] },
+      { q: "How did Jasper feel at that moment?", options: ["*Very embarrassed", "Proud", "Angry"] },
       { q: "What did the girl think of his comics?", options: ["They were funny", "*They were great", "They were strange"] },
       { q: "Who did the girl want a comic for?", options: ["Herself", "*Her younger brother", "Her teacher"] },
-      { q: "What did Tom like drawing?", options: ["*Cars and robots", "Animals", "Football players"] },
-      { q: "Why did Tom keep his drawings secret?", options: ["*He thought others saw him as a sports person", "He was bad at drawing", "His parents didn't like it"] },
-      { q: "What did Mark realise about Tom?", options: ["*Tom had been pretending too", "Tom didn't like him", "Tom was a better artist"] },
+      { q: "What did Archie like drawing?", options: ["*Cars and robots", "Animals", "Football players"] },
+      { q: "Why did Archie keep his drawings secret?", options: ["*He thought others saw him as a sports person", "He was bad at drawing", "His parents didn't like it"] },
+      { q: "What did Jasper realise about Archie?", options: ["*Archie had been pretending too", "Archie didn't like him", "Archie was a better artist"] },
       { q: "What did the students start?", options: ["*A comic club", "A football team", "A school magazine"] },
-      { q: "What has Mark learned?", options: ["*Pretending is more tiring than being yourself", "Football is boring", "You should never change schools"] }
+      { q: "What has Jasper learned?", options: ["*Pretending is more tiring than being yourself", "Football is boring", "You should never change schools"] }
     ],
     finish: [
       "When I started at a new school last year, | I really wanted to fit in.",
@@ -3868,14 +3868,14 @@ I still watch football sometimes, but only when I want to. Being yourself is sca
     level: "B2",
     topic: "Growing up",
     grammar: ["Past Simple", "Past Perfect", "Past Continuous", "Conditionals"],
-    intro: "Mark looks back on a year of pretending, and asks what \"being yourself\" really means.",
+    intro: "Jasper looks back on a year of pretending, and asks what \"being yourself\" really means.",
     dictation: "1-3, 5, 8, 10-11, 14, 16, 18-21, 26-27, 29-30, 32, 34",
     audio: "audio/uk/just-be-yourself-b2.mp3",
     audioUS: "audio/us/just-be-yourself-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "6.16 11.92 17.08 21.35 26.98 34.7 44.81 47.43 50 56.88 61.55 70.51 75.07 80.79 89.28 95.46 98.55 102.26 107.31 109.21 114.39 117.94 123.33 131.75 138.96 144.34 149.97 155.18 157.83 162.58 166.72 171.79 174.69",
-    audioCutsUS: "5.87 11.43 16.18 19.85 25.34 34.19 45.34 47.06 48.92 56 59.67 69.5 73.55 79.02 88.41 94.5 96.7 99.74 104.47 106.07 110.98 113.69 119.09 128.4 136.12 141.2 146.62 151.64 153.65 158.1 161.58 166.8 168.8",
-    text: `My name is Mark, and I've always found the advice "just be yourself" slightly irritating. Adults say it as if it were the simplest thing in the world, like tying your shoelaces. But when you're a teenager, you're still working out who "yourself" actually is. And even if you know, showing it can feel like a risk.
+    audioCuts: "6.4 12.16 17.32 21.59 27.22 34.94 45.05 47.67 50.24 57.12 61.79 70.75 75.31 81.03 89.52 95.7 98.79 102.5 107.55 109.45 114.63 118.18 123.57 131.99 139.2 144.58 150.21 155.42 158.07 162.82 166.96 172.03 174.93",
+    audioCutsUS: "6.15 11.71 16.46 20.13 25.62 34.47 45.62 47.34 49.2 56.28 59.95 69.78 73.83 79.3 88.69 94.78 96.98 100.02 104.75 106.35 111.26 113.97 119.37 128.68 136.4 141.48 146.9 151.92 153.93 158.38 161.86 167.08 169.08",
+    text: `My name is Jasper, and I've always found the advice "just be yourself" slightly irritating. Adults say it as if it were the simplest thing in the world, like tying your shoelaces. But when you're a teenager, you're still working out who "yourself" actually is. And even if you know, showing it can feel like a risk.
 
 When I moved to a new school last year, I made a decision on the very first day. Most of the boys in my class were obsessed with football, so I became obsessed with football too, or at least I pretended to be. I memorised players' names and transfer fees, watched matches I found painfully dull and nodded enthusiastically at conversations I didn't really follow. It worked, in a way. People accepted me. But I came home every evening feeling exhausted, as though I'd spent the whole day acting in a play.
 
@@ -3889,18 +3889,18 @@ Today, we run a comic club after school, with about ten regular members. I still
 
 So, what have I learned? I don't think being yourself means ignoring what other people think. That's impossible, and probably not even healthy. For me, it means not wasting energy hiding the things that make you happy. Pretending is tiring. Being honest is frightening at first, but it gets easier, and it's the only way to find people who like you for who you really are.`,
     questions: [
-      { q: "How did Mark feel at the end of each school day at first?", options: ["*Worn out from pretending", "Happy to be accepted", "Lonely and bored"] },
-      { q: "What did Mark's comic hedgehog do?", options: ["*Control the weather", "Play football", "Fly"] },
-      { q: "Why does Mark think \"just be yourself\" is hard advice for teenagers?", options: ["*They may not yet know who they are", "They don't listen to adults", "It's too simple"] },
-      { q: "What did Mark do to appear interested in football?", options: ["*He learned facts about players and money", "He joined the school team", "He bought a football shirt"] },
-      { q: "What was the reaction to Mark's drawings once people knew?", options: ["*Many people wanted to see them", "People laughed", "Nobody cared"] },
-      { q: "What did Mark and some of the football fans have in common?", options: ["*They were all hiding their love of drawing", "They all hated football", "They all wanted to leave the school"] },
-      { q: "How did Mark feel when Eliza picked up his sketchbook?", options: ["*Deeply embarrassed", "Proud", "Angry"] },
-      { q: "What does Mark say about ignoring other people's opinions?", options: ["*It isn't possible or even good for you", "It's the key to happiness", "It's easy"] },
-      { q: "In which lesson did Mark's secret come out?", options: ["Art", "*Geography", "Maths"] },
-      { q: "What does Mark now do with football?", options: ["*Watches it sometimes, when he chooses", "Never watches it", "Plays in a team"] },
-      { q: "What does Mark think being yourself means?", options: ["*Not hiding what makes you happy", "Doing what you want all the time", "Ignoring others"] },
-      { q: "How does Mark describe being honest about yourself?", options: ["*Scary at first, then easier", "Always easy", "Never worth it"] }
+      { q: "How did Jasper feel at the end of each school day at first?", options: ["*Worn out from pretending", "Happy to be accepted", "Lonely and bored"] },
+      { q: "What did Jasper's comic hedgehog do?", options: ["*Control the weather", "Play football", "Fly"] },
+      { q: "Why does Jasper think \"just be yourself\" is hard advice for teenagers?", options: ["*They may not yet know who they are", "They don't listen to adults", "It's too simple"] },
+      { q: "What did Jasper do to appear interested in football?", options: ["*He learned facts about players and money", "He joined the school team", "He bought a football shirt"] },
+      { q: "What was the reaction to Jasper's drawings once people knew?", options: ["*Many people wanted to see them", "People laughed", "Nobody cared"] },
+      { q: "What did Jasper and some of the football fans have in common?", options: ["*They were all hiding their love of drawing", "They all hated football", "They all wanted to leave the school"] },
+      { q: "How did Jasper feel when Eliza picked up his sketchbook?", options: ["*Deeply embarrassed", "Proud", "Angry"] },
+      { q: "What does Jasper say about ignoring other people's opinions?", options: ["*It isn't possible or even good for you", "It's the key to happiness", "It's easy"] },
+      { q: "In which lesson did Jasper's secret come out?", options: ["Art", "*Geography", "Maths"] },
+      { q: "What does Jasper now do with football?", options: ["*Watches it sometimes, when he chooses", "Never watches it", "Plays in a team"] },
+      { q: "What does Jasper think being yourself means?", options: ["*Not hiding what makes you happy", "Doing what you want all the time", "Ignoring others"] },
+      { q: "How does Jasper describe being honest about yourself?", options: ["*Scary at first, then easier", "Always easy", "Never worth it"] }
     ],
     finish: [
       "Adults say it as if it were the simplest thing in the world, | like tying your shoelaces.",
@@ -4104,32 +4104,32 @@ I want to be clear about one thing, though. This isn't about being perfect or ma
     level: "A1",
     topic: "Media studies",
     grammar: ["Past Simple"],
-    intro: "Sam and his friends make a short film. The star is his dog!",
+    intro: "Joel and his friends make a short film. The star is his dog!",
     audio: "audio/uk/making-a-film-a1.mp3",
     audioUS: "audio/us/making-a-film-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.58 7.25 9.98 13.02 15.96 19.82 22.93 26.61 29.87 33.12 35.99 39.66 44.31 46.64 49.93 53.67",
-    audioCutsUS: "1.67 5.87 7.77 9.92 11.98 15.1 17.16 20.05 22.41 24.77 26.81 29.45 33.36 35.21 37.72 40.64",
-    text: `Hi, I'm Sam. For a school project, my friends and I made a short film. It was really fun!
+    audioCuts: "2.5 7.17 9.9 12.94 15.88 19.74 22.85 26.53 29.79 33.1 35.97 39.64 44.29 46.62 49.91 53.65",
+    audioCutsUS: "1.71 5.91 7.81 9.96 12.02 15.14 17.2 20.09 22.45 24.83 26.87 29.51 33.42 35.27 37.78 40.7",
+    text: `Hi, I'm Joel. For a school project, my friends and I made a short film. It was really fun!
 
 First, we had an idea. Our film is about a dog. The dog finds a lost phone in the park.
 
 Then we wrote the story. We drew pictures of every scene, too.
 
-We used my phone to film. My dog, Max, was the star! But he didn't listen to us. We filmed one scene ten times!
+We used my phone to film. My dog, Scout, was the star! But he didn't listen to us. We filmed one scene ten times!
 
 After that, we put the scenes together on the computer. We added music.
 
 Our film is three minutes long. Our class watched it, and everybody laughed. I want to make another film!`,
     questions: [
-      { q: "Why did Sam make a film?", options: ["*For a school project", "For his birthday", "For a competition"] },
-      { q: "Who made the film with Sam?", options: ["His family", "*His friends", "His teacher"] },
+      { q: "Why did Joel make a film?", options: ["*For a school project", "For his birthday", "For a competition"] },
+      { q: "Who made the film with Joel?", options: ["His family", "*His friends", "His teacher"] },
       { q: "What is the film about?", options: ["A cat", "*A dog", "A phone shop"] },
       { q: "What does the dog find?", options: ["A ball", "*A lost phone", "A bag"] },
       { q: "What did they draw?", options: ["*Pictures of every scene", "A poster", "A map"] },
-      { q: "What did they use to film?", options: ["A big camera", "*Sam's phone", "A computer"] },
-      { q: "What is the dog's name?", options: ["Sam", "*Max", "Ben"] },
+      { q: "What did they use to film?", options: ["A big camera", "*Joel's phone", "A computer"] },
+      { q: "What is the dog's name?", options: ["Joel", "*Scout", "Theo"] },
       { q: "How many times did they film one scene?", options: ["Two", "Five", "*Ten"] },
       { q: "What did they add on the computer?", options: ["*Music", "Photos", "Words"] },
       { q: "How long is the film?", options: ["One minute", "*Three minutes", "Ten minutes"] }
@@ -4137,7 +4137,7 @@ Our film is three minutes long. Our class watched it, and everybody laughed. I w
     finish: [
       "For a school project, my friends and I | made a short film.",
       "The dog finds a lost phone | in the park.",
-      "My dog, Max, | was the star!",
+      "My dog, Scout, | was the star!",
       "After that, we put the scenes together | on the computer.",
       "Our class watched it, and | everybody laughed."
     ]
@@ -4149,28 +4149,28 @@ Our film is three minutes long. Our class watched it, and everybody laughed. I w
     level: "A2",
     topic: "Media studies",
     grammar: ["Past Simple"],
-    intro: "Sam thought making a film would be easy. He was wrong!",
+    intro: "Joel thought making a film would be easy. He was wrong!",
     audio: "audio/uk/making-a-film-a2.mp3",
     audioUS: "audio/us/making-a-film-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.35 7.85 10.34 12.43 15.47 20.52 24.03 28.75 32.03 37.52 40.87 44.02 48.97 53.16 56.62",
-    audioCutsUS: "1.54 6.71 8.53 10.11 12.27 17 19.89 24.21 26.79 32.27 34.89 37.22 41.77 45.41 48.09",
-    text: `Hi, I'm Sam. Last term, our media studies teacher asked us to make a short film in groups. I thought it would be easy. I was wrong!
+    audioCuts: "2.24 7.74 10.23 12.32 15.36 20.41 23.92 28.64 31.92 37.67 41.02 44.17 49.12 53.46 56.92",
+    audioCutsUS: "1.57 6.74 8.56 10.14 12.3 17.03 19.92 24.24 26.82 32.45 35.07 37.4 41.95 45.8 48.48",
+    text: `Hi, I'm Joel. Last term, our media studies teacher asked us to make a short film in groups. I thought it would be easy. I was wrong!
 
 First, we needed an idea. We chose a comedy about a dog that steals things from people in the park. Then we wrote a script and drew a storyboard. A storyboard is like a comic, with a picture for every scene.
 
-We filmed everything on my phone. My dog, Max, played the main character, but he didn't understand that he was in a film. One scene took us almost an hour!
+We filmed everything on my phone. My dog, Scout, played the main character, but he didn't understand that he was in a film. One scene took us almost an hour!
 
 Editing was the longest part. We cut the boring bits, added music and put the title at the start.
 
-When our class watched the film, everyone laughed at Max. Our teacher said the camera work was great. Next time, though, I think we'll choose an actor who listens to us!`,
+When our class watched the film, everyone laughed at Scout. Our teacher said the camera work was great. Next time, though, I think we'll choose an actor who listens to us!`,
     questions: [
-      { q: "Who asked them to make a film?", options: ["*Their media studies teacher", "Sam's parents", "A friend"] },
-      { q: "What did Sam think at first?", options: ["*It would be easy", "It would be boring", "It would take a year"] },
+      { q: "Who asked them to make a film?", options: ["*Their media studies teacher", "Joel's parents", "A friend"] },
+      { q: "What did Joel think at first?", options: ["*It would be easy", "It would be boring", "It would take a year"] },
       { q: "What kind of film did they make?", options: ["A horror film", "*A comedy", "A film about nature"] },
       { q: "What does the dog in the film do?", options: ["*It steals things from people", "It finds a lost child", "It wins a race"] },
       { q: "What is a storyboard like?", options: ["*A comic, with a picture for every scene", "A list of actors", "A short video"] },
-      { q: "What did they film on?", options: ["A school camera", "*Sam's phone", "A laptop"] },
+      { q: "What did they film on?", options: ["A school camera", "*Joel's phone", "A laptop"] },
       { q: "How long did one scene take?", options: ["Five minutes", "*Almost an hour", "Two days"] },
       { q: "Which part took the longest?", options: ["Writing", "Filming", "*Editing"] },
       { q: "What did the teacher say?", options: ["*The camera work was great", "The film was too long", "The music was too loud"] },
@@ -4181,7 +4181,7 @@ When our class watched the film, everyone laughed at Max. Our teacher said the c
       "Then we wrote a script | and drew a storyboard.",
       "We filmed everything | on my phone.",
       "Editing was | the longest part.",
-      "When our class watched the film, | everyone laughed at Max."
+      "When our class watched the film, | everyone laughed at Scout."
     ]
   },
 
@@ -4191,18 +4191,18 @@ When our class watched the film, everyone laughed at Max. Our teacher said the c
     level: "B1",
     topic: "Media studies",
     grammar: ["Past Simple", "Comparatives & Superlatives"],
-    intro: "Sam explains how his group made a short film, step by step.",
+    intro: "Joel explains how his group made a short film, step by step.",
     dictation: "1, 5-10, 12-21",
     audio: "audio/uk/making-a-film-b1.mp3",
     audioUS: "audio/us/making-a-film-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.35 10.56 18.57 26.78 31.28 33.9 39.19 45.3 49.84 55.45 63.29 65.8 72.56 78.12 81.31 86.89 93.08 98.2 103.15 107",
-    audioCutsUS: "1.54 10.19 18.37 27.34 31.35 33.27 38.44 44.41 48.36 53.95 61.93 63.73 70.27 75.48 77.95 83.17 89.33 94.06 98.5 101.47",
-    text: `Hi, I'm Sam. In media studies this term, we had to make a short film in groups, and I learned that making films is a lot harder than watching them.
+    audioCuts: "2.24 10.45 18.46 26.67 31.17 33.79 39.08 45.43 49.97 55.58 63.42 65.93 72.69 78.25 81.44 87.02 93.21 98.33 103.28 107.13",
+    audioCutsUS: "1.57 10.22 18.4 27.37 31.38 33.3 38.47 44.58 48.53 54.12 62.1 63.9 70.44 75.65 78.12 83.34 89.5 94.23 98.67 101.64",
+    text: `Hi, I'm Joel. In media studies this term, we had to make a short film in groups, and I learned that making films is a lot harder than watching them.
 
 Every film starts with an idea, and ours was a comedy about a dog who secretly steals people's sandwiches in the park. Once we had the idea, we wrote a short script and made a storyboard, which is a series of simple drawings showing what each shot will look like. It sounds like extra work, but it saved us hours later.
 
-We filmed on a phone. The trick is to keep it steady and to film each scene from a few different angles. My dog, Max, was the star, and he refused to follow the script, so we had to be patient.
+We filmed on a phone. The trick is to keep it steady and to film each scene from a few different angles. My dog, Scout, was the star, and he refused to follow the script, so we had to be patient.
 
 Sound turned out to be just as important as the pictures. In our first version, you could hardly hear the actors because of the wind and the traffic. So we filmed some scenes again indoors, and we recorded the dialogue separately with the phone held close to the speaker's mouth.
 
@@ -4212,18 +4212,18 @@ Before the final version, we showed it to a group of younger students as a test.
 
 The best moment was watching it with the class. Hearing people laugh at the right moments made all the hard work worth it.`,
     questions: [
-      { q: "What did Sam discover?", options: ["*Making a film is much harder than he thought", "Films are boring", "Phones are bad for filming"] },
+      { q: "What did Joel discover?", options: ["*Making a film is much harder than he thought", "Films are boring", "Phones are bad for filming"] },
       { q: "Who was the \"thief\" in their film?", options: ["A boy", "*A dog", "A bird"] },
       { q: "What did they make before filming?", options: ["*A script and a set of drawings for each shot", "A poster", "A trailer"] },
       { q: "Why was the storyboard worth doing?", options: ["*It helped them work much faster later", "It looked nice", "The teacher gave extra marks"] },
       { q: "What did they film with?", options: ["*A phone", "A camera from school", "A drone"] },
-      { q: "What advice does Sam give about filming?", options: ["*Don't move the camera and film each scene in several ways", "Film everything in one go", "Always film outside"] },
-      { q: "Why was filming with Max difficult?", options: ["*He didn't do what they planned", "He was scared of the camera", "He ran away"] },
+      { q: "What advice does Joel give about filming?", options: ["*Don't move the camera and film each scene in several ways", "Film everything in one go", "Always film outside"] },
+      { q: "Why was filming with Scout difficult?", options: ["*He didn't do what they planned", "He was scared of the camera", "He ran away"] },
       { q: "What was wrong with the sound at first?", options: ["*Outside noise made the actors hard to hear", "The music was too loud", "There was no sound at all"] },
       { q: "How did they fix the sound?", options: ["*They recorded the speech again, close up", "They added subtitles", "They bought a microphone"] },
       { q: "Which of these did they NOT do while editing?", options: ["Add music", "Remove boring bits", "*Add new actors"] },
-      { q: "What was Sam's favourite part?", options: ["*Seeing the class enjoy the film", "Filming Max", "Writing the script"] },
-      { q: "How did Sam know the film worked?", options: ["*People laughed where they were supposed to", "The teacher said so", "It won a prize"] }
+      { q: "What was Joel's favourite part?", options: ["*Seeing the class enjoy the film", "Filming Scout", "Writing the script"] },
+      { q: "How did Joel know the film worked?", options: ["*People laughed where they were supposed to", "The teacher said so", "It won a prize"] }
     ],
     finish: [
       "Every film starts with an idea, and ours was a comedy | about a dog who secretly steals people's sandwiches in the park.",
@@ -4240,20 +4240,20 @@ The best moment was watching it with the class. Hearing people laugh at the righ
     level: "B2",
     topic: "Media studies",
     grammar: ["Past Simple", "Passive", "Modal Verbs", "Relative Clauses"],
-    intro: "Sam takes us behind the scenes of a school film project, from script to screening.",
+    intro: "Joel takes us behind the scenes of a school film project, from script to screening.",
     dictation: "1, 3, 6-8, 12-14, 19, 21-24, 26-28, 31-33",
     audio: "audio/uk/making-a-film-b2.mp3",
     audioUS: "audio/us/making-a-film-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.35 11.37 15.34 18.82 21.36 27.4 34.27 42.19 47.05 49.9 60.38 65.94 74.27 79.05 84.86 88.28 93.51 104.56 108.45 112.03 116.34 119.76 124.92 130.43 136.43 142.31 146.72 154.12 160.93 168.6 171.79 177.65",
-    audioCutsUS: "1.54 11 14.35 17.01 18.74 24.59 31.57 40.14 44.62 46.6 57.66 63.11 72.42 76.75 82.22 84.75 89.67 101.36 104.58 107.4 111.12 113.69 118.5 123.84 129.65 135.31 139.13 146.54 153.3 161.55 163.87 169.56",
-    text: `Hi, I'm Sam. This term in media studies, our class was split into groups and given a challenge: produce a short film of no more than five minutes in six weeks. I assumed it would be the easiest project of the year. After all, I'd watched hundreds of films. How hard could it be? By the end, I had a completely new respect for everyone whose name appears in the credits.
+    audioCuts: "2.24 11.26 15.23 18.71 21.25 27.29 34.16 42.08 46.94 49.79 60.27 65.83 74.16 78.94 84.75 88.17 93.4 104.45 108.51 112.09 116.4 119.82 124.98 130.49 136.49 142.37 146.78 154.18 160.99 168.66 171.85 177.71",
+    audioCutsUS: "1.57 11.03 14.38 17.04 18.77 24.62 31.6 40.17 44.65 46.63 57.69 63.14 72.45 76.78 82.25 84.78 89.7 101.39 104.7 107.52 111.24 113.81 118.62 123.96 129.77 135.43 139.25 146.66 153.42 161.67 163.99 169.68",
+    text: `Hi, I'm Joel. This term in media studies, our class was split into groups and given a challenge: produce a short film of no more than five minutes in six weeks. I assumed it would be the easiest project of the year. After all, I'd watched hundreds of films. How hard could it be? By the end, I had a completely new respect for everyone whose name appears in the credits.
 
 Filmmaking is usually divided into three stages: pre-production, production and post-production. Our teacher warned us that the first stage would decide whether the whole project succeeded or failed, and she was absolutely right.
 
 Pre-production is everything that happens before you start filming. First, we needed an idea. After a long and slightly heated argument, we settled on a comedy about a dog who secretly steals people's sandwiches in the park while his owner remains completely unaware. Then we wrote a script, which went through about five drafts, each one shorter than the last. Next, we created a storyboard, a sequence of simple sketches showing what each shot would look like, from which angle, and how long it would last. It seemed tedious at the time, but it turned out to be invaluable. On the day of filming, we knew exactly what we needed and didn't waste time arguing.
 
-Production is the filming itself. We didn't have professional equipment, just a smartphone and a small tripod. We learned some basic techniques, like filming each scene from several angles so that we'd have choices when editing, using wide shots to show the location and close-ups to show emotion. The biggest challenge was our star, my dog Max. He had no interest in following the script. In one scene, he was supposed to grab a sandwich and run. Instead, he lay down and fell asleep. It took us nineteen attempts and an entire packet of ham to get it right.
+Production is the filming itself. We didn't have professional equipment, just a smartphone and a small tripod. We learned some basic techniques, like filming each scene from several angles so that we'd have choices when editing, using wide shots to show the location and close-ups to show emotion. The biggest challenge was our star, my dog Scout. He had no interest in following the script. In one scene, he was supposed to grab a sandwich and run. Instead, he lay down and fell asleep. It took us nineteen attempts and an entire packet of ham to get it right.
 
 We also learned, the hard way, that sound is just as important as the image. When we watched our first recordings, the dialogue was almost drowned out by wind and traffic. We had to reshoot several scenes and record the speech separately, closer to the actors.
 
@@ -4261,18 +4261,18 @@ Post-production was where the film really came together. During editing, we cut 
 
 Finally, there was the screening. Sitting in a dark classroom while thirty people watched something we'd made was nerve-racking. But when they laughed at exactly the right moments, especially at the sleeping dog, which we'd decided to keep in, every frustrating hour suddenly felt worthwhile.`,
     questions: [
-      { q: "How did Sam feel about filmmakers after the project?", options: ["*He respected them much more", "He thought it was easy", "He wanted to be one"] },
+      { q: "How did Joel feel about filmmakers after the project?", options: ["*He respected them much more", "He thought it was easy", "He wanted to be one"] },
       { q: "Why was the storyboard so useful on filming day?", options: ["*Everyone knew exactly what to film", "It was beautiful", "The teacher checked it"] },
       { q: "What did they have to give the dog to get the sandwich scene right?", options: ["*Lots of ham", "A new toy", "A sandwich"] },
-      { q: "Why did they have to reshoot several scenes?", options: ["*You couldn't hear the speech properly", "It was too dark", "Max ran away"] },
+      { q: "Why did they have to reshoot several scenes?", options: ["*You couldn't hear the speech properly", "It was too dark", "Scout ran away"] },
       { q: "What hard decision did they have to make while editing?", options: ["*Removing shots they liked", "Choosing the music", "Changing the title"] },
       { q: "How did the group choose the idea for their film?", options: ["*After a long argument", "The teacher chose it", "They voted online"] },
       { q: "What did they use wide shots for?", options: ["*To show where the scene takes place", "To show feelings", "To save time"] },
       { q: "What equipment did they have?", options: ["*A phone and a tripod", "A professional camera", "A drone and microphones"] },
-      { q: "What was funny about Max in one scene?", options: ["*He fell asleep instead of running", "He ate the script", "He barked at the camera"] },
-      { q: "Why did they keep the sleeping dog in the film?", options: ["*It made people laugh", "It was the only shot", "Max is Sam's dog"] },
+      { q: "What was funny about Scout in one scene?", options: ["*He fell asleep instead of running", "He ate the script", "He barked at the camera"] },
+      { q: "Why did they keep the sleeping dog in the film?", options: ["*It made people laugh", "It was the only shot", "Scout is Joel's dog"] },
       { q: "What happened to the script as they worked on it?", options: ["*It got shorter", "It got longer", "It stayed the same"] },
-      { q: "How did Sam feel when the class laughed?", options: ["*All the hard work felt worth it", "Embarrassed", "Disappointed"] }
+      { q: "How did Joel feel when the class laughed?", options: ["*All the hard work felt worth it", "Embarrassed", "Disappointed"] }
     ],
     finish: [
       "By the end, I had a completely new respect | for everyone whose name appears in the credits.",
@@ -4481,14 +4481,14 @@ Most importantly, though, British food has been transformed by immigration. Curr
     level: "A1",
     topic: "Pets",
     grammar: ["Present Simple"],
-    intro: "Amelia's birthday present is a cat with no fur.",
+    intro: "Mabel's birthday present is a cat with no fur.",
     audio: "audio/uk/birthday-present-a1.mp3",
     audioUS: "audio/us/birthday-present-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.18 6.25 9.69 12.18 15.23 17.9 20.14 24.68 27.74 32.28 36.84 39.84 42.77",
-    audioCutsUS: "1.95 5.95 9.23 11.35 13.96 16.14 18.07 22.52 25.38 29.71 34.12 36.9 39.48",
-    text: `Hi, I'm Amelia. My best birthday present ever is my cat, Noodle.
+    audioCuts: "2.6 6.67 10.11 12.6 15.65 18.32 20.56 25.1 28.16 32.7 37.26 40.26 43.19",
+    audioCutsUS: "2.28 6.28 9.56 11.68 14.29 16.47 18.4 22.85 25.71 30.04 34.45 37.23 39.81",
+    text: `Hi, I'm Mabel. My best birthday present ever is my cat, Noodle.
 
 I love cats, but I'm allergic to cats. Cat hair makes me sneeze. So my parents found a special cat. Noodle is a sphynx cat. She has no fur!
 
@@ -4498,16 +4498,16 @@ She doesn't like the cold, so she wears a little jumper in winter. She sleeps in
 
 I don't sneeze very much now. Noodle is my best friend.`,
     questions: [
-      { q: "What is Amelia's best birthday present?", options: ["A dog", "*A cat", "A bike"] },
+      { q: "What is Mabel's best birthday present?", options: ["A dog", "*A cat", "A bike"] },
       { q: "What is the cat's name?", options: ["Nala", "*Noodle", "Nugget"] },
-      { q: "What is Amelia's problem?", options: ["*She's allergic to cats", "She's scared of cats", "She has no time"] },
+      { q: "What is Mabel's problem?", options: ["*She's allergic to cats", "She's scared of cats", "She has no time"] },
       { q: "What does cat hair make her do?", options: ["Cry", "*Sneeze", "Laugh"] },
       { q: "What kind of cat is Noodle?", options: ["*A sphynx cat", "A Persian cat", "A black cat"] },
       { q: "What is special about Noodle?", options: ["She's very big", "*She has no fur", "She can swim"] },
       { q: "What is her skin like?", options: ["Hard and cold", "*Soft and warm", "Wet"] },
       { q: "What colour are her eyes?", options: ["Green", "*Blue", "Brown"] },
       { q: "What does Noodle wear in winter?", options: ["A hat", "*A little jumper", "Socks"] },
-      { q: "Where does she sleep?", options: ["In the kitchen", "*In Amelia's bed", "In the garden"] }
+      { q: "Where does she sleep?", options: ["In the kitchen", "*In Mabel's bed", "In the garden"] }
     ],
     finish: [
       "I love cats, but | I'm allergic to cats.",
@@ -4524,13 +4524,13 @@ I don't sneeze very much now. Noodle is my best friend.`,
     level: "A2",
     topic: "Pets",
     grammar: ["Present Simple", "Past Simple"],
-    intro: "How Amelia got a pet even though she's allergic.",
+    intro: "How Mabel got a pet even though she's allergic.",
     audio: "audio/uk/birthday-present-a2.mp3",
     audioUS: "audio/us/birthday-present-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.02 5.11 8.3 13.95 17.64 21.39 24.61 29.83 31.66 35.26 41.16 43.29 46.76 49.42 54.29 58.69 61.5",
-    audioCutsUS: "1.82 4.93 7.95 13.87 17.36 20.8 23.9 29.24 30.86 34.33 40.59 42.45 45.94 48.19 53.16 57.48 60.34",
-    text: `Hi, I'm Amelia. For years, I wanted a cat more than anything. There was just one problem: I'm allergic. When I visit my aunt and her two fluffy cats, my eyes get red and I can't stop sneezing.
+    audioCuts: "2.32 5.41 8.6 14.25 17.94 21.69 24.91 30.13 31.96 35.56 41.46 43.59 47.06 49.72 54.59 58.99 61.8",
+    audioCutsUS: "2.08 5.19 8.21 14.13 17.62 21.06 24.16 29.5 31.12 34.59 40.85 42.71 46.2 48.45 53.42 57.74 60.6",
+    text: `Hi, I'm Mabel. For years, I wanted a cat more than anything. There was just one problem: I'm allergic. When I visit my aunt and her two fluffy cats, my eyes get red and I can't stop sneezing.
 
 So on my twelfth birthday, I didn't expect a pet. But my parents gave me a small box with a note inside. It said, "Your present is waiting in the kitchen." And there she was: a tiny sphynx kitten with no fur, big ears and wrinkly skin. I screamed!
 
@@ -4540,18 +4540,18 @@ Noodle needs special care. Because she has no fur, her skin gets oily, so I give
 
 She follows me everywhere, like a dog. She's the best present I've ever had.`,
     questions: [
-      { q: "What did Amelia want for years?", options: ["A dog", "*A cat", "A horse"] },
+      { q: "What did Mabel want for years?", options: ["A dog", "*A cat", "A horse"] },
       { q: "What happens at her aunt's house?", options: ["*Her eyes get red and she sneezes", "She feels sick", "She sleeps badly"] },
       { q: "How old was she on that birthday?", options: ["Ten", "*Twelve", "Fourteen"] },
       { q: "What was in the small box?", options: ["A kitten", "*A note", "A key"] },
       { q: "Where was the present waiting?", options: ["In the garden", "*In the kitchen", "In her bedroom"] },
       { q: "What did the kitten have?", options: ["Long fur", "*No fur, big ears and wrinkly skin", "Black spots"] },
-      { q: "What did Amelia do?", options: ["She cried", "*She screamed", "She ran away"] },
+      { q: "What did Mabel do?", options: ["She cried", "*She screamed", "She ran away"] },
       { q: "What is true about sphynx cats?", options: ["*They aren't completely allergy-free", "Nobody is allergic to them", "They never sneeze"] },
-      { q: "How often does Amelia bath Noodle?", options: ["Every day", "*Every week", "Never"] },
+      { q: "How often does Mabel bath Noodle?", options: ["Every day", "*Every week", "Never"] },
       { q: "Why does Noodle need a bath?", options: ["*Her skin gets oily", "She likes water", "She plays in mud"] },
       { q: "Why does Noodle have jumpers?", options: ["They look funny", "*She gets cold easily", "For photos"] },
-      { q: "What does Noodle do, like a dog?", options: ["Barks", "*Follows Amelia everywhere", "Plays with a ball"] }
+      { q: "What does Noodle do, like a dog?", options: ["Barks", "*Follows Mabel everywhere", "Plays with a ball"] }
     ],
     finish: [
       "When I visit my aunt and her two fluffy cats, | my eyes get red and I can't stop sneezing.",
@@ -4568,14 +4568,14 @@ She follows me everywhere, like a dog. She's the best present I've ever had.`,
     level: "B1",
     topic: "Pets",
     grammar: ["Past Simple", "Present Simple"],
-    intro: "Amelia on her hairless cat and the research behind the surprise.",
+    intro: "Mabel on her hairless cat and the research behind the surprise.",
     dictation: "1-3, 5, 7-8, 10-15, 17-21",
     audio: "audio/uk/birthday-present-b1.mp3",
     audioUS: "audio/us/birthday-present-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.01 5.97 10.33 17.54 21.81 29.15 33.02 36.83 45.87 51.56 57.2 59.94 65.11 69.39 72.88 81.12 85.84 91.62 98.73 103.42",
-    audioCutsUS: "1.82 5.47 9.81 17.46 21.59 29.14 32.9 36.69 46.41 52.2 58.09 60.65 65.95 70.37 73.72 82.43 87.45 93.74 101.27 106.05",
-    text: `Hi, I'm Amelia. Ever since I was little, I've begged my parents for a cat. The answer was always no, and not because they didn't like animals. I'm allergic, and one afternoon at a friend's house with a long-haired cat once left me with swollen eyes for two days.
+    audioCuts: "2.31 6.27 10.63 17.84 22.11 29.45 33.32 37.13 46.17 51.86 57.5 60.24 65.41 69.69 73.18 81.42 86.14 91.92 99.03 103.72",
+    audioCutsUS: "2.08 5.73 10.07 17.72 21.85 29.4 33.16 36.95 46.67 52.46 58.35 60.91 66.21 70.63 73.98 82.69 87.71 94 101.53 106.31",
+    text: `Hi, I'm Mabel. Ever since I was little, I've begged my parents for a cat. The answer was always no, and not because they didn't like animals. I'm allergic, and one afternoon at a friend's house with a long-haired cat once left me with swollen eyes for two days.
 
 So when I turned twelve, a pet was the last thing I expected. Instead, my parents handed me an envelope with a photo of a strange, wrinkly creature and the words "She's waiting for you." It was a sphynx kitten, a breed with almost no fur.
 
@@ -4587,16 +4587,16 @@ Noodle also has a very strong personality. She meows loudly every morning at six
 
 Every time she curls up on my lap, I realise it wasn't just a present. It was a lot of love and planning.`,
     questions: [
-      { q: "What did Amelia's parents always say when she asked for a cat?", options: ["*No", "Maybe next year", "Only if she paid for it"] },
-      { q: "Why couldn't Amelia have a cat?", options: ["*Cats make her ill", "Her parents don't like animals", "Their flat was too small"] },
-      { q: "What happened after Amelia visited a friend's cat?", options: ["*Her eyes were puffy for a couple of days", "She got a rash all over her body", "She had to go to hospital"] },
-      { q: "How did Amelia find out about her present?", options: ["*She got an envelope with a picture inside", "She found a kitten in a box", "Her friend told her"] },
+      { q: "What did Mabel's parents always say when she asked for a cat?", options: ["*No", "Maybe next year", "Only if she paid for it"] },
+      { q: "Why couldn't Mabel have a cat?", options: ["*Cats make her ill", "Her parents don't like animals", "Their flat was too small"] },
+      { q: "What happened after Mabel visited a friend's cat?", options: ["*Her eyes were puffy for a couple of days", "She got a rash all over her body", "She had to go to hospital"] },
+      { q: "How did Mabel find out about her present?", options: ["*She got an envelope with a picture inside", "She found a kitten in a box", "Her friend told her"] },
       { q: "What was special about the kitten?", options: ["*It had hardly any hair", "It was very big", "It was very old"] },
       { q: "What really causes cat allergies?", options: ["*Something in a cat's spit and skin", "The cat's fur itself", "What the cat eats"] },
-      { q: "How did the family check that Amelia would be OK?", options: ["*She visited a sphynx before they bought one", "She saw a doctor", "She borrowed a cat for a week"] },
+      { q: "How did the family check that Mabel would be OK?", options: ["*She visited a sphynx before they bought one", "She saw a doctor", "She borrowed a cat for a week"] },
       { q: "Which of these does Noodle NOT need?", options: ["A bath every week", "Warm clothes in winter", "*Her fur cut regularly"] },
-      { q: "How does Noodle behave with Amelia?", options: ["*She stays close to her all the time", "She hides from her", "She ignores her"] },
-      { q: "What does Amelia understand now about the present?", options: ["*Her parents had thought about it very carefully", "It was very expensive", "It was a surprise for her parents too"] }
+      { q: "How does Noodle behave with Mabel?", options: ["*She stays close to her all the time", "She hides from her", "She ignores her"] },
+      { q: "What does Mabel understand now about the present?", options: ["*Her parents had thought about it very carefully", "It was very expensive", "It was a surprise for her parents too"] }
     ],
     finish: [
       "The answer was always no, and | not because they didn't like animals.",
@@ -4613,14 +4613,14 @@ Every time she curls up on my lap, I realise it wasn't just a present. It was a 
     level: "B2",
     topic: "Pets",
     grammar: ["Past Perfect", "Past Simple", "Present Perfect"],
-    intro: "Amelia tells the story of a carefully planned surprise and the realities of owning a hairless cat.",
+    intro: "Mabel tells the story of a carefully planned surprise and the realities of owning a hairless cat.",
     dictation: "1-4, 6, 8-10, 12-16, 21, 24, 26-29",
     audio: "audio/uk/birthday-present-b2.mp3",
     audioUS: "audio/us/birthday-present-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "5.62 8.01 13.75 17.23 23.06 25.62 32.02 37.94 42.59 45.85 52.88 56.31 61.84 65.47 69.53 74.9 79.78 88.95 96.31 98.47 102.65 111 113.97 120.17 124.76 128.85 133.93 138.44",
-    audioCutsUS: "6.11 8.19 14.12 17.66 23.91 26.38 32.92 38.73 43.23 46.66 54 57.17 62.76 66.25 70.33 75.88 80.52 89.86 97.59 99.45 103.75 112.57 115.31 121.64 126.31 130.43 135.72 140.21",
-    text: `Hi, I'm Amelia, and I'd like to tell you about the best birthday present I've ever received. It wasn't a phone or a trip. It was a slightly odd-looking, very demanding and completely wonderful cat called Noodle.
+    audioCuts: "5.93 8.32 14.06 17.54 23.37 25.93 32.33 38.25 42.9 46.16 53.19 56.62 62.15 65.78 69.84 75.21 80.09 89.26 96.62 98.78 102.96 111.31 114.28 120.48 125.07 129.16 134.24 138.75",
+    audioCutsUS: "6.38 8.46 14.39 17.93 24.18 26.65 33.19 39 43.5 46.93 54.27 57.44 63.03 66.52 70.6 76.15 80.79 90.13 97.86 99.72 104.02 112.84 115.58 121.91 126.58 130.7 135.99 140.48",
+    text: `Hi, I'm Mabel, and I'd like to tell you about the best birthday present I've ever received. It wasn't a phone or a trip. It was a slightly odd-looking, very demanding and completely wonderful cat called Noodle.
 
 For as long as I can remember, I'd wanted a cat. I'd collected cat posters, watched cat videos for hours and even named imaginary cats. The problem was that I'm allergic. Whenever I'd visited friends with cats, I'd ended up with itchy, streaming eyes and a constant sneeze. My parents had made it clear that a pet just wasn't possible, and eventually I'd stopped asking.
 
@@ -4634,18 +4634,18 @@ In return, she's the most affectionate animal I've ever met. She greets me at th
 
 Looking back, what makes this the best present isn't just Noodle herself. It's knowing that my parents had found a way to make the impossible possible, simply because they'd listened to what I wanted.`,
     questions: [
-      { q: "How did Amelia's parents check she could live with a sphynx?", options: ["*They took her to see kittens without telling her why", "They asked a doctor for a test", "They borrowed a cat for a week"] },
+      { q: "How did Mabel's parents check she could live with a sphynx?", options: ["*They took her to see kittens without telling her why", "They asked a doctor for a test", "They borrowed a cat for a week"] },
       { q: "Why does Noodle wear jumpers?", options: ["*She gets cold easily", "They look funny", "To protect her skin from dirt"] },
-      { q: "How did Amelia react when she understood the present?", options: ["*She couldn't speak at first and then cried", "She laughed and shouted", "She didn't believe it"] },
-      { q: "What does Amelia say about her parents' attitude to pets before the present?", options: ["*They'd said clearly it was impossible", "They'd promised her a dog", "They'd never discussed it"] },
+      { q: "How did Mabel react when she understood the present?", options: ["*She couldn't speak at first and then cried", "She laughed and shouted", "She didn't believe it"] },
+      { q: "What does Mabel say about her parents' attitude to pets before the present?", options: ["*They'd said clearly it was impossible", "They'd promised her a dog", "They'd never discussed it"] },
       { q: "Why is a sphynx not completely safe for people with allergies?", options: ["*It still makes the substance people react to", "It has a little fur", "It sheds skin"] },
       { q: "How do cats usually spread the allergy-causing substance?", options: ["*By licking their fur, which then falls around the house", "By sneezing", "Through their food"] },
       { q: "What surprising danger does Noodle face in summer?", options: ["*Sunburn", "Overheating in the house", "Losing weight"] },
       { q: "Which of these is NOT part of looking after Noodle?", options: ["Washing her every week", "Cleaning her ears", "*Brushing her fur"] },
-      { q: "What does Noodle do when Amelia comes home?", options: ["*Comes to meet her", "Hides", "Ignores her"] },
-      { q: "What did Amelia think of her twelfth birthday before she opened the envelope?", options: ["*She didn't expect anything special", "She knew she'd get a cat", "She was hoping for a phone"] },
+      { q: "What does Noodle do when Mabel comes home?", options: ["*Comes to meet her", "Hides", "Ignores her"] },
+      { q: "What did Mabel think of her twelfth birthday before she opened the envelope?", options: ["*She didn't expect anything special", "She knew she'd get a cat", "She was hoping for a phone"] },
       { q: "Why does Noodle need so much food?", options: ["*Staying warm uses a lot of energy", "She's still growing", "She plays all day"] },
-      { q: "What does Amelia value most about the present?", options: ["*That her parents listened and found a solution", "That the cat was expensive", "That it was a surprise"] }
+      { q: "What does Mabel value most about the present?", options: ["*That her parents listened and found a solution", "That the cat was expensive", "That it was a surprise"] }
     ],
     finish: [
       "For as long as I can remember, | I'd wanted a cat.",
@@ -4664,29 +4664,29 @@ Looking back, what makes this the best present isn't just Noodle herself. It's k
     level: "A1",
     topic: "Friends",
     grammar: ["Present Simple"],
-    intro: "Tessa tells us about her best friend, Lily.",
+    intro: "Tessa tells us about her best friend, Hazel.",
     audio: "audio/uk/my-best-friend-a1.mp3",
     audioUS: "audio/us/my-best-friend-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.7 3.91 9.18 11.97 14.45 17.58 21.5 24.7 27.97 31.83 35.63 38.45 42.08 44.93 48.42 51.47 54.07",
-    audioCutsUS: "1.4 3.33 8.9 11.44 13.69 16.6 20.5 23.59 26.55 30.4 34.18 36.96 40.65 43.19 46.46 49.34 51.6",
+    audioCuts: "1.7 3.91 9.18 12.15 14.63 17.94 21.86 25.06 28.33 32.55 36.35 39.35 42.98 45.99 49.48 52.53 55.13",
+    audioCutsUS: "1.4 3.33 8.9 11.5 13.75 16.9 20.8 23.89 26.85 30.94 34.72 37.7 41.39 44.11 47.38 50.26 52.52",
     text: `Hello! My name is Tessa. I am twelve years old, and I live in a small town with my mum, my dad and my brother.
 
-My best friend is called Lily. She is in my class at school. Lily has long red hair and green eyes. She is very funny, and she always helps me with maths.
+My best friend is called Hazel. She is in my class at school. Hazel has long red hair and green eyes. She is very funny, and she always helps me with maths.
 
-After school, we often go to the park. We sit on a bench, eat ice cream and talk. Lily likes chocolate ice cream, but I like strawberry.
+After school, we often go to the park. We sit on a bench, eat ice cream and talk. Hazel likes chocolate ice cream, but I like strawberry.
 
-At the weekend, we sometimes make videos together. Lily sings, and I play the piano. Our videos are not very good, but we laugh a lot!
+At the weekend, we sometimes make videos together. Hazel sings, and I play the piano. Our videos are not very good, but we laugh a lot!
 
-Lily has a cat called Pepper. Pepper is black and white, and he sleeps all day. I don't have a pet, but I want a dog.
+Hazel has a cat called Pepper. Pepper is black and white, and he sleeps all day. I don't have a pet, but I want a dog.
 
 Who is your best friend? What do you do together?`,
     questions: [
       { q: "How old is Tessa?", options: ["Ten", "*Twelve", "Fourteen"] },
       { q: "Where does Tessa live?", options: ["In a big city", "*In a small town", "In a village by the sea"] },
-      { q: "Who is Lily?", options: ["Her sister", "*Her best friend", "Her teacher"] },
-      { q: "What colour is Lily's hair?", options: ["Brown", "Black", "*Red"] },
-      { q: "What does Lily help Tessa with?", options: ["English", "*Maths", "Music"] },
+      { q: "Who is Hazel?", options: ["Her sister", "*Her best friend", "Her teacher"] },
+      { q: "What colour is Hazel's hair?", options: ["Brown", "Black", "*Red"] },
+      { q: "What does Hazel help Tessa with?", options: ["English", "*Maths", "Music"] },
       { q: "Where do they go after school?", options: ["*To the park", "To the cinema", "To the shops"] },
       { q: "What ice cream does Tessa like?", options: ["Chocolate", "*Strawberry", "Vanilla"] },
       { q: "What does Tessa do in their videos?", options: ["She sings", "She dances", "*She plays the piano"] },
@@ -4696,7 +4696,7 @@ Who is your best friend? What do you do together?`,
     finish: [
       "She is very funny, and | she always helps me with maths.",
       "After school, | we often go to the park.",
-      "Lily likes chocolate ice cream, | but I like strawberry.",
+      "Hazel likes chocolate ice cream, | but I like strawberry.",
       "Our videos are not very good, | but we laugh a lot!",
       "I don't have a pet, | but I want a dog."
     ]
@@ -4708,29 +4708,29 @@ Who is your best friend? What do you do together?`,
     level: "A2",
     topic: "Friends",
     grammar: ["Present Simple", "Past Simple"],
-    intro: "Tessa tells us how she met her best friend, Lily.",
+    intro: "Tessa tells us how she met her best friend, Hazel.",
     audio: "audio/uk/my-best-friend-a2.mp3",
     audioUS: "audio/us/my-best-friend-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.65 3.76 8.31 10.79 15.75 19.06 23.56 26.66 30.96 34.92 38.59 41.27 44.71 48.41 51.57 53.6",
-    audioCutsUS: "1.35 3.18 8.01 10.23 15.22 18.5 23.05 26.1 30.35 34.28 37.84 40.42 43.9 47.4 50.56 52.38",
+    audioCuts: "1.65 3.76 8.31 10.95 15.91 19.46 23.96 27.06 31.36 35.64 39.31 42.19 45.63 49.58 52.74 54.77",
+    audioCutsUS: "1.35 3.18 8.01 10.33 15.32 18.85 23.4 26.45 30.7 34.89 38.45 41.3 44.78 48.5 51.66 53.48",
     text: `Hello! My name is Tessa. I'm twelve, and I live in a small town with my parents and my older brother.
 
-My best friend is Lily. We met on our first day at school, when we were both lost and couldn't find our classroom. Lily has long red hair, and she's very funny. She's also really good at maths, and she often helps me with my homework.
+My best friend is Hazel. We met on our first day at school, when we were both lost and couldn't find our classroom. Hazel has long red hair, and she's very funny. She's also really good at maths, and she often helps me with my homework.
 
-After school, we usually go to the park. We sit on our favourite bench, eat ice cream and talk about everything. Lily always chooses chocolate, but I prefer strawberry.
+After school, we usually go to the park. We sit on our favourite bench, eat ice cream and talk about everything. Hazel always chooses chocolate, but I prefer strawberry.
 
-At the weekend, we sometimes make music videos. Lily sings and I play the piano. Our videos aren't very good, but we laugh so much!
+At the weekend, we sometimes make music videos. Hazel sings and I play the piano. Our videos aren't very good, but we laugh so much!
 
-Lily has a lazy black and white cat called Pepper. I'd love a pet too, but my mum says no.
+Hazel has a lazy black and white cat called Pepper. I'd love a pet too, but my mum says no.
 
 What about you? Who is your best friend?`,
     questions: [
       { q: "Who does Tessa live with?", options: ["*Her parents and her older brother", "Her grandmother", "Her mum and her sister"] },
-      { q: "When did Tessa and Lily meet?", options: ["*On their first day at school", "On holiday", "At a birthday party"] },
+      { q: "When did Tessa and Hazel meet?", options: ["*On their first day at school", "On holiday", "At a birthday party"] },
       { q: "What was the problem that day?", options: ["It was raining", "*They couldn't find their classroom", "They were late"] },
-      { q: "What is Lily really good at?", options: ["English", "*Maths", "Sport"] },
-      { q: "Where do they usually go after school?", options: ["To the cinema", "*To the park", "To Lily's house"] },
+      { q: "What is Hazel really good at?", options: ["English", "*Maths", "Sport"] },
+      { q: "Where do they usually go after school?", options: ["To the cinema", "*To the park", "To Hazel's house"] },
       { q: "What do they eat there?", options: ["Pizza", "*Ice cream", "Sandwiches"] },
       { q: "Which ice cream does Tessa prefer?", options: ["Chocolate", "*Strawberry", "Vanilla"] },
       { q: "What do they make at the weekend?", options: ["Cakes", "*Music videos", "Comics"] },
@@ -4740,7 +4740,7 @@ What about you? Who is your best friend?`,
     finish: [
       "We met on our first day | at school",
       "She's also really good at maths, and | she often helps me with my homework.",
-      "Lily always chooses chocolate, but | I prefer strawberry.",
+      "Hazel always chooses chocolate, but | I prefer strawberry.",
       "Our videos aren't very good, but | we laugh so much!",
       "I'd love a pet too, but | my mum says no."
     ]
@@ -4752,24 +4752,24 @@ What about you? Who is your best friend?`,
     level: "B1",
     topic: "Friends",
     grammar: ["Present Simple", "Past Simple", "Relative Clauses"],
-    intro: "Tessa explains what makes Lily such a good friend.",
+    intro: "Tessa explains what makes Hazel such a good friend.",
     dictation: "1-3, 5-8, 10-11, 13, 15, 17, 21-25",
     audio: "audio/uk/my-best-friend-b1.mp3",
     audioUS: "audio/us/my-best-friend-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.9 5.71 8.9 14.23 17.18 20.67 25.03 28.9 34.18 38.69 43.37 49.74 52.3 61.27 64.61 69.69 72.45 77.57 82.52 87.29 90.33 95 98.47 101.74",
-    audioCutsUS: "1.65 5.58 8.45 14.04 16.73 20.31 24.63 28.34 33.6 38.3 42.86 49.4 51.79 61.31 64.46 69.61 72.04 77.08 82.18 86.99 89.88 94.64 97.77 100.83",
-    text: `Hi, I'm Tessa. I'm twelve, and I want to tell you about my best friend, Lily.
+    audioCuts: "1.9 5.94 9.13 14.46 17.41 20.9 25.41 29.28 34.56 39.07 43.75 50.15 52.71 61.68 65.23 70.31 73.22 78.34 83.29 88.06 91.1 95.77 99.24 102.51",
+    audioCutsUS: "1.65 5.69 8.56 14.15 16.84 20.42 24.93 28.64 33.9 38.6 43.16 49.75 52.14 61.66 64.94 70.09 72.63 77.67 82.77 87.58 90.47 95.23 98.36 101.42",
+    text: `Hi, I'm Tessa. I'm twelve, and I want to tell you about my best friend, Hazel.
 
 We met in a slightly embarrassing way. On our first day at secondary school, we both got lost and ended up in the teachers' kitchen. A teacher found us eating biscuits there! We laughed so much that we've been friends ever since.
 
-Lily is the kind of person who makes everyone feel comfortable. She's incredibly patient, especially with me and maths. Whenever I'm stuck on a problem, she explains it again without making me feel stupid.
+Hazel is the kind of person who makes everyone feel comfortable. She's incredibly patient, especially with me and maths. Whenever I'm stuck on a problem, she explains it again without making me feel stupid.
 
 After school, we usually head to the park and sit on our favourite bench. We can talk for hours about anything, from music to our weird dreams.
 
-Last year, Lily's family moved to the other side of town, and I was terrified that our friendship would end. But we found ways to stay close. We video call while doing homework, and every Saturday we take the bus to meet halfway, at a little café that serves the best hot chocolate in town.
+Last year, Hazel's family moved to the other side of town, and I was terrified that our friendship would end. But we found ways to stay close. We video call while doing homework, and every Saturday we take the bus to meet halfway, at a little café that serves the best hot chocolate in town.
 
-Lily also helped me through a difficult time. When my grandad was in hospital last spring, I didn't feel like talking to anyone. Lily didn't push me to explain. She just came round with my favourite snacks and sat with me while we watched silly films. Later, when I was ready to talk, she listened for a long time without interrupting. That's when I understood that friendship isn't only about having fun together.
+Hazel also helped me through a difficult time. When my grandad was in hospital last spring, I didn't feel like talking to anyone. Hazel didn't push me to explain. She just came round with my favourite snacks and sat with me while we watched silly films. Later, when I was ready to talk, she listened for a long time without interrupting. That's when I understood that friendship isn't only about having fun together.
 
 Of course, we don't agree on everything. She thinks chocolate ice cream is the best, and I'm sure strawberry is better. We once argued about it for a whole afternoon.
 
@@ -4777,11 +4777,11 @@ A good friend isn't someone who's perfect. It's someone who makes ordinary days 
     questions: [
       { q: "Why is the way the girls met a bit embarrassing?", options: ["*They were found in a room they shouldn't have been in", "They fell over in the corridor", "They arrived late for a lesson"] },
       { q: "What were the girls doing when they were found?", options: ["*Having a snack", "Making tea", "Hiding from a teacher"] },
-      { q: "What does Lily do for other people?", options: ["*She helps them feel relaxed", "She makes them laugh", "She gives them presents"] },
-      { q: "Which school subject does Lily help Tessa with?", options: ["English", "*Maths", "Science"] },
-      { q: "How does Lily make Tessa feel when she helps her?", options: ["*Not stupid at all", "A bit silly", "Bored"] },
+      { q: "What does Hazel do for other people?", options: ["*She helps them feel relaxed", "She makes them laugh", "She gives them presents"] },
+      { q: "Which school subject does Hazel help Tessa with?", options: ["English", "*Maths", "Science"] },
+      { q: "How does Hazel make Tessa feel when she helps her?", options: ["*Not stupid at all", "A bit silly", "Bored"] },
       { q: "What do the girls do on their favourite bench?", options: ["*Talk for a long time", "Do their homework", "Eat ice cream"] },
-      { q: "Why was Tessa scared last year?", options: ["*She thought she might lose her friend", "Lily was ill", "She changed schools"] },
+      { q: "Why was Tessa scared last year?", options: ["*She thought she might lose her friend", "Hazel was ill", "She changed schools"] },
       { q: "How do the girls stay in touch during the week?", options: ["*They do homework together on video", "They write letters", "They meet every day"] },
       { q: "Why do they meet halfway on Saturdays?", options: ["*It's fair for both of them", "The café is near school", "Their parents work there"] },
       { q: "What is the café famous for, according to Tessa?", options: ["*Its hot chocolate", "Its cakes", "Its ice cream"] },
@@ -4803,36 +4803,36 @@ A good friend isn't someone who's perfect. It's someone who makes ordinary days 
     level: "B2",
     topic: "Friends",
     grammar: ["Past Simple", "Present Perfect", "Present Simple", "Comparatives & Superlatives"],
-    intro: "Tessa reflects on her friendship with Lily and what makes a friendship last.",
+    intro: "Tessa reflects on her friendship with Hazel and what makes a friendship last.",
     dictation: "1-5, 9, 11-16, 18, 20, 24-25, 27, 31-32",
     audio: "audio/uk/my-best-friend-b2.mp3",
     audioUS: "audio/us/my-best-friend-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.92 5.99 9.89 16.68 19.88 23.76 28.53 36.59 38.63 47.35 50.25 55.84 58.74 61.47 65.67 70.06 77.63 84.05 90.43 98.3 101.48 104.57 107.1 114.87 121.04 128.61 130.76 141.6 145.61 148.98 153.92",
-    audioCutsUS: "1.73 5.71 9.61 16.97 19.9 23.8 28.68 37.14 38.91 48.61 51.36 57.58 60.28 62.78 67.12 71.43 79.44 86.44 93.05 101.5 104.4 107.19 109.34 117.69 124.03 131.83 133.7 145.46 149.3 152.63 157.59",
+    audioCuts: "1.92 5.99 9.89 16.68 19.88 23.76 28.53 36.59 38.67 47.39 50.29 55.88 58.78 61.65 65.85 70.35 77.92 84.34 90.72 98.59 101.77 104.86 107.39 115.16 121.43 129 131.15 141.99 146 149.37 154.31",
+    audioCutsUS: "1.73 5.71 9.61 16.97 19.9 23.8 28.68 37.14 39.02 48.72 51.47 57.69 60.39 63.08 67.42 71.89 79.9 86.9 93.51 101.96 104.86 107.65 109.8 118.15 124.61 132.41 134.28 146.04 149.88 153.21 158.17",
     text: `Hi, I'm Tessa. They say you can't choose your family, but you can choose your friends. In my case, though, I'm not sure I chose my best friend at all. I think it was more of an accident, involving a wrong turn, a staff kitchen and a packet of chocolate biscuits.
 
-It was our first day at secondary school. The building was enormous, and the corridors all looked the same. I'd been sent to find a classroom on the second floor and got hopelessly lost. I opened a door, hoping for the best, and found myself in the teachers' kitchen, where another girl, equally lost, was already standing. Her name was Lily. We were so relieved not to be alone that we sat down to work out where we were, and somehow ended up eating a few biscuits from an open packet on the table. That's exactly when a teacher walked in. She was more amused than angry, but we were mortified, and we laughed about it for the rest of the week. We've been inseparable ever since.
+It was our first day at secondary school. The building was enormous, and the corridors all looked the same. I'd been sent to find a classroom on the second floor and got hopelessly lost. I opened a door, hoping for the best, and found myself in the teachers' kitchen, where another girl, equally lost, was already standing. Her name was Hazel. We were so relieved not to be alone that we sat down to work out where we were, and somehow ended up eating a few biscuits from an open packet on the table. That's exactly when a teacher walked in. She was more amused than angry, but we were mortified, and we laughed about it for the rest of the week. We've been inseparable ever since.
 
-Lily and I are very different. I'm loud, impatient and tend to say whatever comes into my head. Lily is calm and thoughtful, and she listens far more than she talks. She has an amazing ability to make people feel comfortable, whether it's a nervous new student or someone's elderly grandmother. She's also unbelievably patient, especially with me and maths, a subject I've struggled with for years. She never makes me feel stupid when I don't understand something; she just finds another way to explain it.
+Hazel and I are very different. I'm loud, impatient and tend to say whatever comes into my head. Hazel is calm and thoughtful, and she listens far more than she talks. She has an amazing ability to make people feel comfortable, whether it's a nervous new student or someone's elderly grandmother. She's also unbelievably patient, especially with me and maths, a subject I've struggled with for years. She never makes me feel stupid when I don't understand something; she just finds another way to explain it.
 
 People sometimes assume that best friends agree about everything, but we argue all the time, mostly about unimportant things. Is chocolate ice cream better than strawberry? Should you read the last page of a book first? Are cats smarter than dogs? Our record is a debate that lasted an entire afternoon and was only resolved when we both forgot what we'd been arguing about.
 
-The real test of our friendship came last year, when Lily's family moved to the other side of the city. It meant changing buses twice to reach her, and I was genuinely afraid we'd drift apart, as I'd seen happen to other friends. But we made an effort. We video call while doing homework, we send each other ridiculous voice messages, and every Saturday we meet halfway at a tiny café that does the best hot chocolate in town.
+The real test of our friendship came last year, when Hazel's family moved to the other side of the city. It meant changing buses twice to reach her, and I was genuinely afraid we'd drift apart, as I'd seen happen to other friends. But we made an effort. We video call while doing homework, we send each other ridiculous voice messages, and every Saturday we meet halfway at a tiny café that does the best hot chocolate in town.
 
 What I've learned is that friendships don't survive on their own. Like anything valuable, they need looking after. A true friend isn't someone who's perfect, or someone who always agrees with you. It's someone who knows all your flaws and still chooses to spend their Saturday with you.`,
     questions: [
       { q: "What does Tessa think friendships need to survive?", options: ["*Effort and care", "Luck", "Living close together"] },
       { q: "Why did the two girls stay in the kitchen?", options: ["*They were relieved to find someone else who was lost", "They were hungry", "A teacher told them to wait"] },
       { q: "How did the girls feel when the teacher found them?", options: ["*Very embarrassed", "Not bothered", "Frightened"] },
-      { q: "What is the main difference between the girls?", options: ["*Tessa speaks without thinking, Lily listens", "Lily is louder", "Tessa is more patient"] },
+      { q: "What is the main difference between the girls?", options: ["*Tessa speaks without thinking, Hazel listens", "Hazel is louder", "Tessa is more patient"] },
       { q: "Which of these did the girls NOT argue about, according to Tessa?", options: ["Ice cream", "Cats and dogs", "*Football teams"] },
-      { q: "How did the girls' longest argument end?", options: ["*Neither of them could remember what it was about", "Lily agreed with Tessa", "They asked a teacher"] },
-      { q: "Why is it difficult for Tessa to visit Lily now?", options: ["*It involves two changes of bus", "Lily lives abroad", "Lily's parents don't allow visits"] },
-      { q: "Why was Tessa worried when Lily moved?", options: ["*She'd seen other friendships fade", "Lily was angry with her", "Lily found a new friend"] },
+      { q: "How did the girls' longest argument end?", options: ["*Neither of them could remember what it was about", "Hazel agreed with Tessa", "They asked a teacher"] },
+      { q: "Why is it difficult for Tessa to visit Hazel now?", options: ["*It involves two changes of bus", "Hazel lives abroad", "Hazel's parents don't allow visits"] },
+      { q: "Why was Tessa worried when Hazel moved?", options: ["*She'd seen other friendships fade", "Hazel was angry with her", "Hazel found a new friend"] },
       { q: "Which of these do the girls NOT do to stay in touch?", options: ["Video call", "Send silly voice messages", "*Write letters"] },
-      { q: "What kind of people does Lily make feel comfortable?", options: ["*All kinds, from new students to old people", "Only her close friends", "Only children"] },
-      { q: "Why does Tessa appreciate Lily's help with maths?", options: ["*She never makes Tessa feel stupid", "She gives her answers", "She's a maths teacher's daughter"] },
+      { q: "What kind of people does Hazel make feel comfortable?", options: ["*All kinds, from new students to old people", "Only her close friends", "Only children"] },
+      { q: "Why does Tessa appreciate Hazel's help with maths?", options: ["*She never makes Tessa feel stupid", "She gives her answers", "She's a maths teacher's daughter"] },
       { q: "What is Tessa's definition of a true friend?", options: ["*Someone who accepts your faults and still wants to be with you", "Someone who never argues", "Someone who lives nearby"] }
     ],
     finish: [
@@ -4852,14 +4852,14 @@ What I've learned is that friendships don't survive on their own. Like anything 
     level: "A1",
     topic: "Food",
     grammar: ["Countability", "Present Simple", "Past Simple"],
-    intro: "Grace's grandma makes a very special soup.",
+    intro: "Bethany's grandma makes a very special soup.",
     audio: "audio/uk/comfort-food-a1.mp3",
     audioUS: "audio/us/comfort-food-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.08 5.08 8.21 11.55 15.46 18.91 21.37 24.61 27.96 30.75 33.53 36.06 38.91",
-    audioCutsUS: "1.83 4.38 6.83 9.77 13.68 17 19.12 22.12 25.24 27.68 30.12 32.36 34.91",
-    text: `Hi, I'm Grace. My comfort food is chicken soup. I eat it when I'm sad or ill.
+    audioCuts: "2.17 5.17 8.3 11.64 15.55 19 21.46 24.7 28.05 30.84 33.62 36.15 39",
+    audioCutsUS: "1.89 4.44 6.89 9.83 13.74 17.06 19.18 22.18 25.3 27.74 30.18 32.42 34.97",
+    text: `Hi, I'm Bethany. My comfort food is chicken soup. I eat it when I'm sad or ill.
 
 My grandma makes the best chicken soup. There are some carrots, some potatoes and some chicken in it. There isn't any rice, and there aren't any onions. I don't like onions!
 
@@ -4867,16 +4867,16 @@ Last winter, I was ill for a week. I stayed in bed, and I didn't go to school. M
 
 What is your comfort food?`,
     questions: [
-      { q: "What is Grace's comfort food?", options: ["Pizza", "*Chicken soup", "Chocolate cake"] },
+      { q: "What is Bethany's comfort food?", options: ["Pizza", "*Chicken soup", "Chocolate cake"] },
       { q: "When does she eat it?", options: ["*When she's sad or ill", "On her birthday", "Every morning"] },
       { q: "Who makes the best soup?", options: ["Her mum", "*Her grandma", "Her dad"] },
       { q: "What is in the soup?", options: ["*Carrots, potatoes and chicken", "Rice and fish", "Onions and beans"] },
       { q: "Is there any rice in the soup?", options: ["Yes, there is", "*No, there isn't", "Sometimes"] },
-      { q: "Why aren't there any onions?", options: ["*Grace doesn't like onions", "They are expensive", "Grandma forgot them"] },
-      { q: "When was Grace ill?", options: ["Last summer", "*Last winter", "Last week"] },
+      { q: "Why aren't there any onions?", options: ["*Bethany doesn't like onions", "They are expensive", "Grandma forgot them"] },
+      { q: "When was Bethany ill?", options: ["Last summer", "*Last winter", "Last week"] },
       { q: "How long was she ill?", options: ["One day", "*A week", "A month"] },
       { q: "What was the soup like?", options: ["Cold", "*Hot and delicious", "Too salty"] },
-      { q: "How did Grace feel the next day?", options: ["Worse", "*Better", "Tired"] }
+      { q: "How did Bethany feel the next day?", options: ["Worse", "*Better", "Tired"] }
     ],
     finish: [
       "I eat it | when I'm sad or ill.",
@@ -4893,13 +4893,13 @@ What is your comfort food?`,
     level: "A2",
     topic: "Food",
     grammar: ["Countability", "Present Simple", "Past Simple"],
-    intro: "Grace explains why her grandma's soup makes her feel better.",
+    intro: "Bethany explains why her grandma's soup makes her feel better.",
     audio: "audio/uk/comfort-food-a2.mp3",
     audioUS: "audio/us/comfort-food-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.89 6.94 9.86 12.46 19.64 24.09 28.98 32.15 35.88 39.88 45.41 49.95",
-    audioCutsUS: "1.68 6.58 9.31 11.49 19.18 23.59 28.42 31.35 34.87 38.84 44.27 48.66",
-    text: `Hi, I'm Grace. Everyone has a comfort food, something that makes them feel better on a bad day. Mine is my grandma's chicken soup.
+    audioCuts: "2.06 7.11 10.03 12.63 19.81 24.26 29.15 32.32 36.05 40.05 45.58 50.12",
+    audioCutsUS: "1.79 6.69 9.42 11.6 19.29 23.7 28.53 31.46 34.98 38.95 44.38 48.77",
+    text: `Hi, I'm Bethany. Everyone has a comfort food, something that makes them feel better on a bad day. Mine is my grandma's chicken soup.
 
 She doesn't use a recipe. She just puts some chicken, some carrots, some celery and a few potatoes in a big pot, and she cooks it slowly for hours. She never adds any spicy food, because she says soup should be gentle. If there isn't any fresh bread in the house, she always sends someone to buy some.
 
@@ -4912,11 +4912,11 @@ I don't know if the soup made me better, but I felt happier immediately. Now, wh
       { q: "How does she cook the soup?", options: ["*Slowly for hours", "Quickly", "In the oven"] },
       { q: "Why doesn't she add anything spicy?", options: ["She doesn't like it", "*She says soup should be gentle", "It's too expensive"] },
       { q: "What does she do if there isn't any fresh bread?", options: ["*She sends someone to buy some", "She makes some", "She uses old bread"] },
-      { q: "What was wrong with Grace last winter?", options: ["She broke her leg", "*She had a terrible cold", "She was sad"] },
+      { q: "What was wrong with Bethany last winter?", options: ["She broke her leg", "*She had a terrible cold", "She was sad"] },
       { q: "How long couldn't she go to school?", options: ["Two days", "*A week", "A month"] },
       { q: "When did Grandma arrive?", options: ["On the first day", "*On the second day", "At the weekend"] },
-      { q: "What did Grandma do while Grace was eating?", options: ["She cooked more soup", "*She told her stories", "She watched TV"] },
-      { q: "What happens when Grace smells chicken soup now?", options: ["She feels ill", "*She thinks of her grandma", "She gets hungry"] }
+      { q: "What did Grandma do while Bethany was eating?", options: ["She cooked more soup", "*She told her stories", "She watched TV"] },
+      { q: "What happens when Bethany smells chicken soup now?", options: ["She feels ill", "*She thinks of her grandma", "She gets hungry"] }
     ],
     finish: [
       "Everyone has a comfort food, | something that makes them feel better on a bad day.",
@@ -4933,14 +4933,14 @@ I don't know if the soup made me better, but I felt happier immediately. Now, wh
     level: "B1",
     topic: "Food",
     grammar: ["Countability", "Present Simple", "Past Simple"],
-    intro: "For Grace, comfort food is about memories, not taste.",
+    intro: "For Bethany, comfort food is about memories, not taste.",
     dictation: "1-4, 7-10, 12-13, 15-16, 19-21, 23-24",
     audio: "audio/uk/comfort-food-b1.mp3",
     audioUS: "audio/us/comfort-food-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.89 4.94 9.05 11.93 20.3 25.89 31.13 34.91 39.59 42.65 49.72 54.85 59.26 65.08 69.6 73.2 79.52 86.3 90.77 94.63 97.91 104.08 106.38",
-    audioCutsUS: "1.68 4.44 8.48 11.19 20.23 26.36 31.64 35.37 40.25 43.06 50.09 54.98 59.58 65.49 69.97 73.39 80.2 87.54 92.09 95.8 98.81 105.4 107.3",
-    text: `Hi, I'm Grace. Comfort food isn't really about taste. It's about memories, and mine is my grandma's chicken soup.
+    audioCuts: "2.06 5.11 9.22 12.1 20.47 26.06 31.3 35.08 39.76 42.82 49.89 55.02 59.43 65.25 69.77 73.37 79.69 86.54 91.01 94.87 98.15 104.32 106.62",
+    audioCutsUS: "1.79 4.55 8.59 11.3 20.34 26.47 31.75 35.48 40.36 43.17 50.2 55.09 59.69 65.6 70.08 73.5 80.31 87.72 92.27 95.98 98.99 105.58 107.48",
+    text: `Hi, I'm Bethany. Comfort food isn't really about taste. It's about memories, and mine is my grandma's chicken soup.
 
 Grandma has never owned a cookbook. She simply throws some chicken, a handful of carrots, some celery and a few potatoes into an enormous pot and lets it simmer all afternoon. She refuses to add any spices, because, in her opinion, a good soup shouldn't need any help. And if anyone dares to serve it without some fresh bread, she's genuinely offended.
 
@@ -4948,22 +4948,22 @@ Last winter, I finally asked Grandma to teach me. Standing next to her in the ki
 
 The soup became important to me two winters ago, when I caught a nasty flu. I was stuck in bed for over a week, bored and feeling sorry for myself. On the second evening, Grandma turned up with a pot so heavy that Dad had to carry it upstairs. While I ate, she told me stories I'd never heard about her own childhood.
 
-Everyone in my class has a different comfort food. My friend Priya's is her dad's dal, a thick lentil curry that he makes with lots of garlic and ginger. For Tom, it's a plate of beans on toast with too much butter, which is what his mum always made after football matches. Ours have one thing in common: none of them are fancy or expensive. They're simple meals that somebody cooked for us when we needed it. Maybe that's why we never get tired of them.
+Everyone in my class has a different comfort food. My friend Priya's is her dad's dal, a thick lentil curry that he makes with lots of garlic and ginger. For Archie, it's a plate of beans on toast with too much butter, which is what his mum always made after football matches. Ours have one thing in common: none of them are fancy or expensive. They're simple meals that somebody cooked for us when we needed it. Maybe that's why we never get tired of them.
 
 Some people believe hot soup helps you recover from a cold, but I'm not sure that's why I got better. I think it was the company. That's what comfort food really is.`,
     questions: [
-      { q: "What makes comfort food special for Grace?", options: ["*The memories that come with it", "Its flavour", "It's healthy"] },
+      { q: "What makes comfort food special for Bethany?", options: ["*The memories that come with it", "Its flavour", "It's healthy"] },
       { q: "How does Grandma cook?", options: ["*Without a recipe book", "From an old family book", "From videos online"] },
       { q: "Which vegetable is NOT in Grandma's soup?", options: ["Carrots", "Celery", "*Onions"] },
       { q: "Why doesn't Grandma use spices?", options: ["*She believes good soup doesn't need them", "She doesn't like them", "They're too expensive"] },
       { q: "What does Grandma insist on?", options: ["*Bread with the soup", "Eating it in silence", "Using a small pot"] },
-      { q: "When did Grace start learning to cook the soup?", options: ["*Last winter", "Two winters ago", "Last summer"] },
+      { q: "When did Bethany start learning to cook the soup?", options: ["*Last winter", "Two winters ago", "Last summer"] },
       { q: "How does Grandma know how much to add?", options: ["*She adds things until it looks right", "She weighs everything", "She uses cups"] },
-      { q: "How long was Grace ill with flu?", options: ["Two days", "*More than a week", "A month"] },
-      { q: "When did Grandma bring the soup?", options: ["*On Grace's second evening in bed", "On the first day", "When Grace was better"] },
-      { q: "What did Grace learn about Grandma?", options: ["*Things about her life as a child", "Her secret recipe", "That she was a nurse"] },
-      { q: "What does Grace think made her better?", options: ["*Having Grandma there", "The hot soup", "Medicine"] },
-      { q: "Who did Grace cook for?", options: ["*Her brother, when he was ill", "Her grandma", "Her parents"] }
+      { q: "How long was Bethany ill with flu?", options: ["Two days", "*More than a week", "A month"] },
+      { q: "When did Grandma bring the soup?", options: ["*On Bethany's second evening in bed", "On the first day", "When Bethany was better"] },
+      { q: "What did Bethany learn about Grandma?", options: ["*Things about her life as a child", "Her secret recipe", "That she was a nurse"] },
+      { q: "What does Bethany think made her better?", options: ["*Having Grandma there", "The hot soup", "Medicine"] },
+      { q: "Who did Bethany cook for?", options: ["*Her brother, when he was ill", "Her grandma", "Her parents"] }
     ],
     finish: [
       "Comfort food isn't really about taste. | It's about memories",
@@ -4980,14 +4980,14 @@ Some people believe hot soup helps you recover from a cold, but I'm not sure tha
     level: "B2",
     topic: "Food",
     grammar: ["Present Simple", "Past Simple", "Modal Verbs", "Comparatives & Superlatives"],
-    intro: "Grace explores why some foods make us feel better, through her grandma's soup.",
+    intro: "Bethany explores why some foods make us feel better, through her grandma's soup.",
     dictation: "1-2, 4-7, 10-12, 14, 16-17, 19, 23-24, 26-29",
     audio: "audio/uk/comfort-food-b2.mp3",
     audioUS: "audio/us/comfort-food-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.89 7.69 13.04 15.79 24.77 27.45 32.51 44.83 50.33 53.31 58.76 64.44 68.4 74.45 84.42 89.25 92.56 102.28 107.67 114.91 117.77 127.28 131.56 139.72 142.91 148.37 152.62 156.62",
-    audioCutsUS: "1.68 7.54 13.61 16.16 25.42 27.96 33.02 46.29 51.94 54.83 60.34 66.01 70.34 76.5 87.28 92 95.03 105.41 111.1 118.62 121.52 131.62 136.09 144.53 147.57 152.75 156.88 160.66",
-    text: `Hi, I'm Grace. Everyone has a comfort food, something they crave when they're tired, sad, ill or homesick. For some people, it's a bowl of pasta, for others, it's chocolate or a particular takeaway. Mine is my grandma's chicken soup. But I've recently started wondering why certain foods have such a powerful effect on us, and the answer turns out to be more interesting than I expected.
+    audioCuts: "2.06 7.86 13.21 15.96 24.94 27.62 32.68 45 50.5 53.48 58.93 64.61 68.57 74.62 84.59 89.42 92.73 102.45 107.84 115.08 117.94 127.45 131.73 139.89 143.08 148.54 152.79 156.79",
+    audioCutsUS: "1.79 7.65 13.72 16.27 25.53 28.07 33.13 46.4 52.05 54.94 60.45 66.12 70.45 76.61 87.39 92.11 95.14 105.52 111.21 118.73 121.63 131.73 136.2 144.64 147.68 152.86 156.99 160.77",
+    text: `Hi, I'm Bethany. Everyone has a comfort food, something they crave when they're tired, sad, ill or homesick. For some people, it's a bowl of pasta, for others, it's chocolate or a particular takeaway. Mine is my grandma's chicken soup. But I've recently started wondering why certain foods have such a powerful effect on us, and the answer turns out to be more interesting than I expected.
 
 First, let me describe the soup. My grandma has never owned a cookbook, and she doesn't believe in measuring anything. She puts a whole chicken into the biggest pot I've ever seen, adds carrots, celery, onions and potatoes, covers everything with water and leaves it to simmer gently for hours, until the whole house smells of it. She refuses to add spices, insisting that good ingredients don't need disguising. The only thing she's strict about is the bread. Serving it without a thick slice of fresh bread is, in her eyes, practically a crime.
 
@@ -5000,17 +5000,17 @@ Last winter, I finally asked Grandma to teach me the recipe. It was a funny expe
 I think that's when I understood what comfort food really is. It's a way of passing care from one person to another, one bowl at a time.`,
     questions: [
       { q: "According to psychologists, why does comfort food make us feel better?", options: ["*It reminds us of being looked after", "It contains special chemicals", "It's always sweet"] },
-      { q: "What does Grace remember most about her week with flu?", options: ["*The evening Grandma came with soup", "Being bored", "The medicine"] },
+      { q: "What does Bethany remember most about her week with flu?", options: ["*The evening Grandma came with soup", "Being bored", "The medicine"] },
       { q: "What is Grandma's attitude to spices?", options: ["*Good food doesn't need them", "She uses lots", "She can't find them"] },
       { q: "What made learning the recipe difficult?", options: ["*Grandma doesn't measure anything", "Grandma speaks too fast", "The recipe is secret"] },
-      { q: "What story did Grandma tell Grace?", options: ["*Being stuck on a barn roof with her sister", "Her first day at school", "How she met Grandad"] },
+      { q: "What story did Grandma tell Bethany?", options: ["*Being stuck on a barn roof with her sister", "Her first day at school", "How she met Grandad"] },
       { q: "How does Grandma feel about serving soup without bread?", options: ["*It's almost unforgivable", "It's fine", "It's healthier"] },
       { q: "When are people most likely to want comfort food, according to research?", options: ["*When they feel lonely or under pressure", "When they're celebrating", "When they're bored"] },
       { q: "What do scientists say about soup and illness?", options: ["*It can help but doesn't cure anything", "It cures colds", "It makes illness worse"] },
-      { q: "How did Grace's brother react to her soup?", options: ["*He ate all of it", "He didn't like it", "He asked for Grandma's"] },
-      { q: "How does Grace compare her soup with Grandma's?", options: ["*It's not quite as good", "It's better", "It's exactly the same"] },
+      { q: "How did Bethany's brother react to her soup?", options: ["*He ate all of it", "He didn't like it", "He asked for Grandma's"] },
+      { q: "How does Bethany compare her soup with Grandma's?", options: ["*It's not quite as good", "It's better", "It's exactly the same"] },
       { q: "How long does Grandma cook the soup?", options: ["*Several hours", "Twenty minutes", "All night"] },
-      { q: "What does Grace finally understand about comfort food?", options: ["*It passes love from one person to another", "It's unhealthy", "It's only for when you're ill"] }
+      { q: "What does Bethany finally understand about comfort food?", options: ["*It passes love from one person to another", "It's unhealthy", "It's only for when you're ill"] }
     ],
     finish: [
       "She puts a whole chicken into the biggest pot I've ever seen, | adds carrots, celery, onions and potatoes",
@@ -5029,14 +5029,14 @@ I think that's when I understood what comfort food really is. It's a way of pass
     level: "A1",
     topic: "The future",
     grammar: ["Present Simple", "Past Simple"],
-    intro: "Nina loves animals. What does she want to be?",
+    intro: "Lydia loves animals. What does she want to be?",
     audio: "audio/uk/my-dream-job-a1.mp3",
     audioUS: "audio/us/my-dream-job-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "1.76 3.46 5.48 7.68 10.7 13.15 16.52 19.91 22.25 25 27.19 30.22 33.31 36.02 38.73 41.15 44.4",
-    audioCutsUS: "1.27 2.81 4.54 6.46 9.32 11.42 14.63 18.01 19.96 22.4 24.25 27.14 29.91 32.41 34.77 36.83 40.02",
-    text: `Hi! I'm Nina. I'm thirteen. I love animals. I have a dog, two cats and a fish! I want to be a vet.
+    audioCuts: "1.76 3.47 5.49 7.69 10.71 13.16 16.53 19.92 22.26 25.01 27.2 30.23 33.32 36.03 38.74 41.16 44.41",
+    audioCutsUS: "1.27 2.89 4.62 6.54 9.4 11.5 14.71 18.09 20.04 22.48 24.33 27.22 29.99 32.49 34.85 36.91 40.1",
+    text: `Hi! I'm Lydia. I'm thirteen. I love animals. I have a dog, two cats and a fish! I want to be a vet.
 
 In the summer, I helped at an animal home. I cleaned the cages, and I washed the bowls. It was hard work.
 
@@ -5046,8 +5046,8 @@ A vet must study a lot. I study every day. My favourite subject is biology.
 
 What do you want to be?`,
     questions: [
-      { q: "How old is Nina?", options: ["Twelve", "*Thirteen", "Fifteen"] },
-      { q: "How many cats does Nina have?", options: ["One", "*Two", "Three"] },
+      { q: "How old is Lydia?", options: ["Twelve", "*Thirteen", "Fifteen"] },
+      { q: "How many cats does Lydia have?", options: ["One", "*Two", "Three"] },
       { q: "What does she want to be?", options: ["A teacher", "*A vet", "A singer"] },
       { q: "When did she help at an animal home?", options: ["In the winter", "*In the summer", "At the weekend"] },
       { q: "What did she wash?", options: ["The dogs", "*The bowls", "The car"] },
@@ -5055,7 +5055,7 @@ What do you want to be?`,
       { q: "What came one day?", options: ["A big dog", "*A little cat", "A fish"] },
       { q: "What was wrong with the cat?", options: ["*She had a bad leg", "She was hungry", "She was cold"] },
       { q: "What could the cat do three weeks later?", options: ["*Run and play", "Only sleep", "Only eat"] },
-      { q: "What is Nina's favourite subject?", options: ["Maths", "*Biology", "English"] }
+      { q: "What is Lydia's favourite subject?", options: ["Maths", "*Biology", "English"] }
     ],
     finish: [
       "I have a dog, | two cats and a fish!",
@@ -5072,13 +5072,13 @@ What do you want to be?`,
     level: "A2",
     topic: "The future",
     grammar: ["Past Simple", "Modal Verbs"],
-    intro: "Nina wants to be a vet. A summer at an animal shelter teaches her a lot.",
+    intro: "Lydia wants to be a vet. A summer at an animal shelter teaches her a lot.",
     audio: "audio/uk/my-dream-job-a2.mp3",
     audioUS: "audio/us/my-dream-job-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.32 6.33 10.27 14.34 17.3 22.08 25.15 28.89 31.66 34.52 36.64 39.62 44.11 48.05 50.98",
-    audioCutsUS: "4.48 6.21 10.13 14.11 16.66 21.66 24.59 28.25 30.69 33.3 35.11 37.9 42.29 46.27 48.79",
-    text: `When people ask me about my dream job, I always say the same thing. I want to be a vet. My name is Nina, I'm thirteen, and I love animals.
+    audioCuts: "4.32 6.33 10.3 14.37 17.33 22.11 25.18 28.92 31.69 34.55 36.67 39.65 44.14 48.08 51.01",
+    audioCutsUS: "4.48 6.21 10.15 14.13 16.68 21.68 24.61 28.27 30.71 33.32 35.13 37.92 42.31 46.29 48.81",
+    text: `When people ask me about my dream job, I always say the same thing. I want to be a vet. My name is Lydia, I'm thirteen, and I love animals.
 
 Last summer, I helped at an animal shelter near my house. I thought I would play with puppies all day. But I mostly cleaned cages, washed bowls and carried heavy bags of food. It was hard work, and some days were sad.
 
@@ -5086,19 +5086,19 @@ Then one day, a small cat arrived with a hurt leg. I held her while the vet look
 
 I know it isn't easy to become a vet. You have to study for a long time, and I need to be better at chemistry. Some people say computers will do many jobs in the future. But can a computer help a scared dog? I don't think so!`,
     questions: [
-      { q: "What is Nina's dream job?", options: ["*A vet", "A doctor", "A teacher"] },
-      { q: "How old is Nina?", options: ["*Thirteen", "Twelve", "Fifteen"] },
+      { q: "What is Lydia's dream job?", options: ["*A vet", "A doctor", "A teacher"] },
+      { q: "How old is Lydia?", options: ["*Thirteen", "Twelve", "Fifteen"] },
       { q: "Where did she help last summer?", options: ["*At an animal shelter", "At a zoo", "At a hospital"] },
       { q: "What did she think she would do there?", options: ["*Play with puppies all day", "Clean cages", "Walk dogs"] },
       { q: "How was the work?", options: ["Easy", "*Hard", "Boring"] },
       { q: "What arrived one day?", options: ["A big dog", "*A small cat with a hurt leg", "A rabbit"] },
-      { q: "What did Nina do?", options: ["*She held the cat", "She took the cat home", "She gave the cat food"] },
+      { q: "What did Lydia do?", options: ["*She held the cat", "She took the cat home", "She gave the cat food"] },
       { q: "What happened a few weeks later?", options: ["*The cat could run again", "The cat went to a new home", "The cat was still ill"] },
-      { q: "What does Nina need to be better at?", options: ["Maths", "English", "*Chemistry"] },
-      { q: "What does Nina think?", options: ["*A computer can't help a scared dog", "Computers will do all jobs", "Vets don't need to study"] }
+      { q: "What does Lydia need to be better at?", options: ["Maths", "English", "*Chemistry"] },
+      { q: "What does Lydia think?", options: ["*A computer can't help a scared dog", "Computers will do all jobs", "Vets don't need to study"] }
     ],
     finish: [
-      "My name is Nina, I'm thirteen, and | I love animals.",
+      "My name is Lydia, I'm thirteen, and | I love animals.",
       "Last summer, I helped at an animal shelter | near my house.",
       "It was hard work, and | some days were sad.",
       "I held her while | the vet looked at it.",
@@ -5112,14 +5112,14 @@ I know it isn't easy to become a vet. You have to study for a long time, and I n
     level: "B1",
     topic: "The future",
     grammar: ["Past Simple", "Future"],
-    intro: "Nina has always wanted to be a vet. Will computers do that job one day?",
+    intro: "Lydia has always wanted to be a vet. Will computers do that job one day?",
     dictation: "1-2, 4-5, 7-8, 10-12, 19-26",
     audio: "audio/uk/my-dream-job-b1.mp3",
     audioUS: "audio/us/my-dream-job-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.53 6.49 11.77 16.09 19.27 24.29 27.99 30.79 36.11 39.33 41.97 46.01 53.71 59.95 65.11 71.87 76.91 82.16 85.58 88.3 90.65 95.07 99.13 103.87 105.89",
-    audioCutsUS: "4.42 6.19 11.79 16.05 18.89 24.07 27.52 30.05 35.53 38.65 41.01 45.14 52.95 59.44 64.94 72.06 77.27 82.74 85.98 88.3 90.38 94.79 98.87 103.68 105.44",
-    text: `Every time an adult asks me what I want to be, I give the same answer. I want to be a vet. My name is Nina, I'm thirteen, and I've loved animals for as long as I can remember.
+    audioCuts: "4.53 6.49 11.87 16.19 19.37 24.39 28.09 30.89 36.21 39.43 42.07 46.11 53.81 60.05 65.21 71.97 77.01 82.26 85.68 88.4 90.75 95.17 99.23 103.97 105.99",
+    audioCutsUS: "4.42 6.19 11.99 16.25 19.09 24.27 27.72 30.25 35.73 38.85 41.21 45.34 53.15 59.64 65.14 72.26 77.47 82.94 86.18 88.5 90.58 94.99 99.07 103.88 105.64",
+    text: `Every time an adult asks me what I want to be, I give the same answer. I want to be a vet. My name is Lydia, I'm thirteen, and I've loved animals for as long as I can remember.
 
 Last summer, I volunteered at an animal shelter near my home. I thought I'd spend all day playing with puppies. In fact, I mostly cleaned cages, washed bowls and carried heavy bags of food. It was hard work, and some days it was really sad.
 
@@ -5133,17 +5133,17 @@ I know it won't be easy. Vets have to study for years, and I need to get much be
 
 What about you? Do you know what you want to be?`,
     questions: [
-      { q: "What does Nina say whenever adults ask about her future?", options: ["*Always the same thing", "She doesn't know yet", "Something different each time"] },
-      { q: "What did Nina expect the shelter to be like?", options: ["*Lots of fun with young dogs", "Very sad", "Very quiet"] },
-      { q: "What was Nina's work at the shelter really like?", options: ["*Mostly cleaning and carrying", "Mostly walking dogs", "Mostly helping the vet"] },
-      { q: "How does Nina describe some days at the shelter?", options: ["Boring", "*Upsetting", "Relaxing"] },
+      { q: "What does Lydia say whenever adults ask about her future?", options: ["*Always the same thing", "She doesn't know yet", "Something different each time"] },
+      { q: "What did Lydia expect the shelter to be like?", options: ["*Lots of fun with young dogs", "Very sad", "Very quiet"] },
+      { q: "What was Lydia's work at the shelter really like?", options: ["*Mostly cleaning and carrying", "Mostly walking dogs", "Mostly helping the vet"] },
+      { q: "How does Lydia describe some days at the shelter?", options: ["Boring", "*Upsetting", "Relaxing"] },
       { q: "What was wrong with the little cat?", options: ["*It had a hurt leg", "It was very hungry", "It couldn't see"] },
-      { q: "What did Nina do to help the cat?", options: ["*She held it still for the vet", "She took it home", "She gave it medicine"] },
+      { q: "What did Lydia do to help the cat?", options: ["*She held it still for the vet", "She took it home", "She gave it medicine"] },
       { q: "What happened to the cat in the end?", options: ["*It got better", "It went to a new family", "It stayed at the shelter"] },
-      { q: "Which of these does Nina NOT mention as a place where vets work?", options: ["In towns", "On farms", "*In zoos abroad"] },
-      { q: "What kind of animals does Nina hope to treat in the future?", options: ["*Wild animals", "Pets", "Horses"] },
-      { q: "What does Nina need to improve at school?", options: ["Biology", "Maths", "*Chemistry"] },
-      { q: "What does Nina say about computers?", options: ["*They can't comfort a scared animal", "They will do vets' jobs", "They're useful for vets"] }
+      { q: "Which of these does Lydia NOT mention as a place where vets work?", options: ["In towns", "On farms", "*In zoos abroad"] },
+      { q: "What kind of animals does Lydia hope to treat in the future?", options: ["*Wild animals", "Pets", "Horses"] },
+      { q: "What does Lydia need to improve at school?", options: ["Biology", "Maths", "*Chemistry"] },
+      { q: "What does Lydia say about computers?", options: ["*They can't comfort a scared animal", "They will do vets' jobs", "They're useful for vets"] }
     ],
     finish: [
       "I've loved animals | for as long as I can remember.",
@@ -5160,14 +5160,14 @@ What about you? Do you know what you want to be?`,
     level: "B2",
     topic: "The future",
     grammar: ["Present Perfect", "Past Simple", "Modal Verbs", "Future"],
-    intro: "Nina describes the reality behind her dream of becoming a vet.",
+    intro: "Lydia describes the reality behind her dream of becoming a vet.",
     dictation: "1, 4-7, 12-18, 20, 22, 26-27, 29, 31-32",
     audio: "audio/uk/my-dream-job-b2.mp3",
     audioUS: "audio/us/my-dream-job-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "9.8 12.64 20.1 26.61 31.92 36.32 39.9 48.23 53.48 56.06 59.11 62.16 67.77 72.79 75.38 81.75 87.38 93.61 100.64 105.97 115.06 119.14 123.78 129.66 139.47 142.44 148.83 153.45 159.79 162.85 165.63",
-    audioCutsUS: "10.24 12.92 20.79 27.5 32.83 37.38 41.2 50.09 55.33 57.62 60.38 63.5 69.14 74.23 76.64 83.2 89.46 96.17 103.59 109.1 118.64 122.78 127.45 133.53 144.06 146.83 153.12 157.91 164.62 167.58 170.03",
-    text: `Every time an adult asks me what I want to be when I grow up, I give exactly the same answer, and I've been giving it since I was about five: I want to be a vet. My name is Nina, and I'm thirteen. For most of my life, I imagined my future job as a sort of endless cuddle, surrounded by grateful puppies and kittens. Last summer, I discovered how different the reality is, and, oddly, it made me want the job even more.
+    audioCuts: "9.8 12.7 20.16 26.67 31.98 36.38 39.96 48.29 53.54 56.12 59.17 62.22 67.83 72.85 75.44 81.81 87.44 93.67 100.7 106.03 115.12 119.2 123.84 129.72 139.53 142.5 148.89 153.51 159.85 162.91 165.69",
+    audioCutsUS: "10.24 12.97 20.84 27.55 32.88 37.43 41.25 50.14 55.38 57.67 60.43 63.55 69.19 74.28 76.69 83.25 89.51 96.22 103.64 109.15 118.69 122.83 127.5 133.58 144.11 146.88 153.17 157.96 164.67 167.63 170.08",
+    text: `Every time an adult asks me what I want to be when I grow up, I give exactly the same answer, and I've been giving it since I was about five: I want to be a vet. My name is Lydia, and I'm thirteen. For most of my life, I imagined my future job as a sort of endless cuddle, surrounded by grateful puppies and kittens. Last summer, I discovered how different the reality is, and, oddly, it made me want the job even more.
 
 I spent four weeks volunteering at an animal shelter not far from where I live. On my first morning, I turned up expecting to play with dogs all day. Instead, I was handed a pair of rubber gloves and a mop. Most of my time was spent cleaning cages, scrubbing food bowls, carrying heavy sacks of dry food and doing endless loads of washing. Some of the animals had been abandoned or badly treated, and they were frightened of people. A few were too ill to be saved. There were days when I came home and cried.
 
@@ -5181,18 +5181,18 @@ People sometimes tell me that technology will take over many jobs in the future,
 
 So my answer hasn't changed. It's just become more realistic.`,
     questions: [
-      { q: "What did the shelter experience do to Nina's ambition?", options: ["*It made it stronger", "It made her change her mind", "It made her less sure"] },
-      { q: "What did Nina find hardest at the shelter?", options: ["*Animals that couldn't be saved", "Getting up early", "Cleaning"] },
-      { q: "What did Nina expect to do at the shelter?", options: ["*Spend her time playing", "Help with operations", "Answer phones"] },
+      { q: "What did the shelter experience do to Lydia's ambition?", options: ["*It made it stronger", "It made her change her mind", "It made her less sure"] },
+      { q: "What did Lydia find hardest at the shelter?", options: ["*Animals that couldn't be saved", "Getting up early", "Cleaning"] },
+      { q: "What did Lydia expect to do at the shelter?", options: ["*Spend her time playing", "Help with operations", "Answer phones"] },
       { q: "How did the grey cat get hurt?", options: ["*A car hit it", "Another cat attacked it", "It fell from a tree"] },
-      { q: "How did both Nina and the cat feel during the examination?", options: ["*Both were shaking with nerves", "The cat was calm", "Nina was calm"] },
-      { q: "What has surprised Nina about chemistry?", options: ["*She enjoys the extra lessons", "It's easy", "She's the best in her class"] },
+      { q: "How did both Lydia and the cat feel during the examination?", options: ["*Both were shaking with nerves", "The cat was calm", "Lydia was calm"] },
+      { q: "What has surprised Lydia about chemistry?", options: ["*She enjoys the extra lessons", "It's easy", "She's the best in her class"] },
       { q: "Why is becoming a vet difficult?", options: ["*University places are hard to get and the course is long", "Vets earn very little", "There are too many vets"] },
       { q: "What kind of vet work involves a lot of driving?", options: ["*Working with farm animals", "Working in a zoo", "Doing research"] },
-      { q: "Which area of veterinary work does Nina dream of?", options: ["*Protecting animals in danger of extinction", "Treating pets in a town", "Working with horses"] },
-      { q: "What does Nina think AI can't do?", options: ["*Comfort frightened animals and worried families", "Help diagnose illness", "Do research"] },
-      { q: "How long has Nina wanted to be a vet?", options: ["*Since she was very young", "Since last summer", "Since she started chemistry"] },
-      { q: "What has changed about Nina's dream?", options: ["*She sees it more realistically", "She wants a different job", "She's given up"] }
+      { q: "Which area of veterinary work does Lydia dream of?", options: ["*Protecting animals in danger of extinction", "Treating pets in a town", "Working with horses"] },
+      { q: "What does Lydia think AI can't do?", options: ["*Comfort frightened animals and worried families", "Help diagnose illness", "Do research"] },
+      { q: "How long has Lydia wanted to be a vet?", options: ["*Since she was very young", "Since last summer", "Since she started chemistry"] },
+      { q: "What has changed about Lydia's dream?", options: ["*She sees it more realistically", "She wants a different job", "She's given up"] }
     ],
     finish: [
       "Last summer, I discovered how different the reality is, and, oddly, | it made me want the job even more.",
@@ -5211,14 +5211,14 @@ So my answer hasn't changed. It's just become more realistic.`,
     level: "A1",
     topic: "Family",
     grammar: ["Present Simple"],
-    intro: "Jacob talks about his favourite TV family, the Simpsons.",
+    intro: "Jonah talks about his favourite TV family, the Simpsons.",
     audio: "audio/uk/my-family-a1.mp3",
     audioUS: "audio/us/my-family-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.47 6.9 11.5 15.06 17.57 21.93 25.83 28.88 32.13 35.55 38.76 41.21 44.93 47.22 51.44 54.31 58.07",
-    audioCutsUS: "1.77 5 8.75 11.48 13.39 16.88 19.95 22.01 24.39 26.69 28.93 30.67 33.39 35.15 38.51 40.66 43.26",
-    text: `Hi, I'm Jacob. My favourite TV family is the Simpsons. They're yellow, and they live in a town called Springfield.
+    audioCuts: "2.3 6.73 11.33 14.89 17.4 21.76 25.66 28.71 31.96 35.38 38.59 41.04 44.76 47.05 51.27 54.14 57.9",
+    audioCutsUS: "1.7 4.93 8.68 11.41 13.32 16.81 19.88 21.94 24.32 26.62 28.86 30.6 33.32 35.08 38.44 40.59 43.19",
+    text: `Hi, I'm Jonah. My favourite TV family is the Simpsons. They're yellow, and they live in a town called Springfield.
 
 There are five people in the family. Homer is the dad. He works at a power station, and he loves doughnuts. He's lazy, but he loves his family.
 
@@ -5228,7 +5228,7 @@ They have three children. Bart is ten. He's naughty, and he likes skateboarding.
 
 They also have a dog and a cat. The Simpsons aren't perfect, but they're very funny!`,
     questions: [
-      { q: "What is Jacob's favourite TV family?", options: ["*The Simpsons", "The Addams Family", "The Griffins"] },
+      { q: "What is Jonah's favourite TV family?", options: ["*The Simpsons", "The Addams Family", "The Griffins"] },
       { q: "What colour are the Simpsons?", options: ["Green", "*Yellow", "Blue"] },
       { q: "Where do they live?", options: ["*In Springfield", "In London", "In New York"] },
       { q: "How many people are in the family?", options: ["Four", "*Five", "Six"] },
@@ -5254,19 +5254,19 @@ They also have a dog and a cat. The Simpsons aren't perfect, but they're very fu
     level: "A2",
     topic: "Family",
     grammar: ["Present Simple", "Comparatives & Superlatives"],
-    intro: "Jacob compares two famous TV families with his own.",
+    intro: "Jonah compares two famous TV families with his own.",
     audio: "audio/uk/my-family-a2.mp3",
     audioUS: "audio/us/my-family-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.16 8.31 10.94 17.57 21.07 27.72 31.48 34.72 41.03 44.17 52.21 57 61.58 66.64 70.48",
-    audioCutsUS: "1.63 7.44 9.38 15.89 18.63 25.44 28.28 30.61 36.55 38.77 46.9 51.3 55.35 59.96 62.99",
-    text: `Hi, I'm Jacob. People often say there's no such thing as a normal family, and TV families prove it.
+    audioCuts: "2.1 8.25 10.88 17.51 21.01 27.66 31.42 34.66 40.97 44.11 52.15 56.94 61.52 66.66 70.5",
+    audioCutsUS: "1.55 7.36 9.3 15.81 18.55 25.36 28.2 30.53 36.47 38.69 46.82 51.22 55.27 60.21 63.24",
+    text: `Hi, I'm Jonah. People often say there's no such thing as a normal family, and TV families prove it.
 
 Take the Simpsons. Homer, the dad, is lazy and makes lots of mistakes, but he always tries to do the right thing in the end. Marge, the mum, keeps everyone together. Bart, their son, is always in trouble, and Lisa, his younger sister, is the cleverest person in the house. And there's baby Maggie, who never speaks.
 
 Then there's the Addams Family. They live in a dark, spooky house, they love thunderstorms, and their daughter Wednesday never smiles. Most people think they're strange. But here's the thing: the parents, Gomez and Morticia, love each other and their children more than any other TV family I know.
 
-My own family isn't on TV, but it's a bit unusual too. My parents are divorced, so I have two homes and two bedrooms. My dad's girlfriend has a son, Max, who's like a little brother to me.
+My own family isn't on TV, but it's a bit unusual too. My parents are divorced, so I have two homes and two bedrooms. My dad's girlfriend has a son, Barney, who's like a little brother to me.
 
 I think a family isn't about being normal. It's about people who care about you.`,
     questions: [
@@ -5277,10 +5277,10 @@ I think a family isn't about being normal. It's about people who care about you.
       { q: "What does Maggie never do?", options: ["Sleep", "*Speak", "Cry"] },
       { q: "Where does the Addams Family live?", options: ["*In a dark, spooky house", "In a flat", "In Springfield"] },
       { q: "What does Wednesday never do?", options: ["Speak", "*Smile", "Sleep"] },
-      { q: "What does Jacob say about Gomez and Morticia?", options: ["*They love each other and their children very much", "They argue a lot", "They're very strict"] },
-      { q: "Why does Jacob have two homes?", options: ["*His parents are divorced", "His family is rich", "He goes to boarding school"] },
-      { q: "Who is Max?", options: ["His cousin", "*His dad's girlfriend's son", "His best friend"] },
-      { q: "What is a family about, according to Jacob?", options: ["Being normal", "*People who care about you", "Living in one house"] }
+      { q: "What does Jonah say about Gomez and Morticia?", options: ["*They love each other and their children very much", "They argue a lot", "They're very strict"] },
+      { q: "Why does Jonah have two homes?", options: ["*His parents are divorced", "His family is rich", "He goes to boarding school"] },
+      { q: "Who is Barney?", options: ["His cousin", "*His dad's girlfriend's son", "His best friend"] },
+      { q: "What is a family about, according to Jonah?", options: ["Being normal", "*People who care about you", "Living in one house"] }
     ],
     finish: [
       "People often say there's no such thing as a normal family, and | TV families prove it.",
@@ -5297,38 +5297,38 @@ I think a family isn't about being normal. It's about people who care about you.
     level: "B1",
     topic: "Family",
     grammar: ["Present Simple", "Past Simple", "Present Perfect"],
-    intro: "Jacob describes his patchwork family and why it works.",
+    intro: "Jonah describes his patchwork family and why it works.",
     dictation: "1-4, 7-13, 15, 17-21",
     audio: "audio/uk/my-family-b1.mp3",
     audioUS: "audio/us/my-family-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.07 7.32 11.22 14.58 21.06 27.62 32.14 36.36 41.04 45.03 50.63 55.74 59.79 67.53 71.46 78.93 85.06 90.12 94.94 100.07",
-    audioCutsUS: "1.65 6.96 10.41 13.21 19.78 26.69 30.62 34.4 38.97 42.58 48.24 53.39 57.17 65.63 68.88 76.91 83.16 88.35 93 98.37",
-    text: `Hi, I'm Jacob. When teachers ask us to draw a family tree, mine always needs extra paper. It isn't a simple tree; it's more like a forest.
+    audioCuts: "2.05 7.3 11.2 14.56 21.04 27.6 32.6 36.82 41.5 45.99 51.59 56.7 60.75 68.77 72.7 80.75 86.88 91.94 96.76 101.89",
+    audioCutsUS: "1.58 6.89 10.34 13.14 19.71 26.62 30.99 34.77 39.34 43.46 49.12 54.27 58.05 66.71 69.96 78.44 84.69 89.88 94.53 99.9",
+    text: `Hi, I'm Jonah. When teachers ask us to draw a family tree, mine always needs extra paper. It isn't a simple tree; it's more like a forest.
 
 My parents divorced when I was seven. I was upset at the time, of course, but they made sure I knew it wasn't my fault and that they both still loved me. Now I live with my mum during the week and spend weekends with my dad, who lives about twenty minutes away.
 
-Two years ago, my mum remarried, so I have a stepdad, Paul. He isn't trying to replace my dad, which I really appreciate. He's just another adult on my side, and he makes amazing pancakes. Paul has a daughter, Emma, so I also have a stepsister. We argued a lot at first, but now we're a team, especially when we want to stay up late.
+Two years ago, my mum remarried, so I have a stepdad, Curtis. He isn't trying to replace my dad, which I really appreciate. He's just another adult on my side, and he makes amazing pancakes. Curtis has a daughter, Harriet, so I also have a stepsister. We argued a lot at first, but now we're a team, especially when we want to stay up late.
 
-Then there's my grandma, who's a widow; my grandad died before I was born. She lives nearby and collects me from school on Wednesdays. And I have a godmother, Lucy, my mum's best friend, who always remembers my birthday and sends me postcards from her travels.
+Then there's my grandma, who's a widow; my grandad died before I was born. She lives nearby and collects me from school on Wednesdays. And I have a godmother, Pippa, my mum's best friend, who always remembers my birthday and sends me postcards from her travels.
 
-Family occasions are an adventure in our house. At Christmas, I have two celebrations, one with Mum, Paul and Emma on Christmas Eve and another with Dad on Christmas Day. Last year, Mum and Dad both came to my school concert and sat together, which made me really happy. My birthday parties have become huge, because there are so many people to invite. Sometimes I forget who's related to whom, but Grandma always knows. She says our family isn't complicated; it just has a lot of love to share.
+Family occasions are an adventure in our house. At Christmas, I have two celebrations, one with Mum, Curtis and Harriet on Christmas Eve and another with Dad on Christmas Day. Last year, Mum and Dad both came to my school concert and sat together, which made me really happy. My birthday parties have become huge, because there are so many people to invite. Sometimes I forget who's related to whom, but Grandma always knows. She says our family isn't complicated; it just has a lot of love to share.
 
 It's complicated, but I've realised that more family means more people who've got your back.`,
     questions: [
-      { q: "What does Jacob compare his family to?", options: ["*A forest", "A tree", "A team"] },
-      { q: "How old was Jacob when his parents separated?", options: ["Five", "*Seven", "Nine"] },
-      { q: "How did Jacob's parents help him?", options: ["*They told him he wasn't to blame", "They bought him a dog", "They moved to a new town"] },
-      { q: "Where does Jacob live from Monday to Friday?", options: ["*With his mum", "With his dad", "With his grandma"] },
-      { q: "How far away does Jacob's dad live?", options: ["*About twenty minutes away", "In another country", "Next door"] },
-      { q: "What does Jacob like about his stepdad?", options: ["*He doesn't try to take his dad's place", "He's very strict", "He plays football with him"] },
-      { q: "What is Paul good at?", options: ["Fixing bikes", "*Making pancakes", "Telling jokes"] },
-      { q: "How do Jacob and Emma get on now?", options: ["*They work together", "They still argue a lot", "They don't talk"] },
-      { q: "Why does Jacob's grandma live alone?", options: ["*Her husband died", "She's divorced", "She likes it"] },
-      { q: "What does Jacob's grandma do for him every week?", options: ["*She picks him up from school", "She cooks for him", "She helps with homework"] },
-      { q: "Who is Lucy?", options: ["*His mum's best friend", "His aunt", "His stepsister"] },
-      { q: "How does Lucy keep in touch?", options: ["*She sends cards from places she visits", "She calls every day", "She visits every weekend"] },
-      { q: "What is Jacob's view of his family now?", options: ["*Having more family means more support", "It's too complicated", "He wishes it was simpler"] }
+      { q: "What does Jonah compare his family to?", options: ["*A forest", "A tree", "A team"] },
+      { q: "How old was Jonah when his parents separated?", options: ["Five", "*Seven", "Nine"] },
+      { q: "How did Jonah's parents help him?", options: ["*They told him he wasn't to blame", "They bought him a dog", "They moved to a new town"] },
+      { q: "Where does Jonah live from Monday to Friday?", options: ["*With his mum", "With his dad", "With his grandma"] },
+      { q: "How far away does Jonah's dad live?", options: ["*About twenty minutes away", "In another country", "Next door"] },
+      { q: "What does Jonah like about his stepdad?", options: ["*He doesn't try to take his dad's place", "He's very strict", "He plays football with him"] },
+      { q: "What is Curtis good at?", options: ["Fixing bikes", "*Making pancakes", "Telling jokes"] },
+      { q: "How do Jonah and Harriet get on now?", options: ["*They work together", "They still argue a lot", "They don't talk"] },
+      { q: "Why does Jonah's grandma live alone?", options: ["*Her husband died", "She's divorced", "She likes it"] },
+      { q: "What does Jonah's grandma do for him every week?", options: ["*She picks him up from school", "She cooks for him", "She helps with homework"] },
+      { q: "Who is Pippa?", options: ["*His mum's best friend", "His aunt", "His stepsister"] },
+      { q: "How does Pippa keep in touch?", options: ["*She sends cards from places she visits", "She calls every day", "She visits every weekend"] },
+      { q: "What is Jonah's view of his family now?", options: ["*Having more family means more support", "It's too complicated", "He wishes it was simpler"] }
     ],
     finish: [
       "It isn't a simple tree; | it's more like a forest.",
@@ -5345,37 +5345,37 @@ It's complicated, but I've realised that more family means more people who've go
     level: "B2",
     topic: "Family",
     grammar: ["Past Simple", "Present Perfect", "Past Perfect", "Reported Speech"],
-    intro: "Jacob reflects on growing up in a blended family and what he's learned about belonging.",
+    intro: "Jonah reflects on growing up in a blended family and what he's learned about belonging.",
     dictation: "1, 4-5, 8, 11-12, 14-17, 19-20, 22, 24, 26-28, 30-31",
     audio: "audio/uk/my-family-b2.mp3",
     audioUS: "audio/us/my-family-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.15 8.81 15.81 18.84 21.76 29.24 39.79 42.35 48.43 52.65 57.78 61.12 65.85 71.7 76.27 81.3 84.73 92.83 96.56 100.84 105.81 110.4 113.54 120.13 125.99 131.06 136.42 142.84 145.8 150.56",
-    audioCutsUS: "1.64 8.31 15.23 17.32 19.47 27.28 38.69 40.56 46.68 50.22 54.9 57.37 61.56 67.16 71.17 75.8 78.48 86.79 89.9 93.82 98.32 102.1 104.32 111.06 116.96 121.78 127.16 133.82 135.88 140.17",
-    text: `Hi, I'm Jacob. A few years ago, if you'd asked me to describe my family, I'd have mumbled something and changed the subject. These days, I quite enjoy explaining it, mostly because people's faces when I get to the end are priceless.
+    audioCuts: "2.04 8.7 15.7 18.73 21.65 29.13 39.68 42.24 48.32 52.54 57.67 61.01 65.74 71.59 76.45 81.48 84.91 93.01 96.74 101.38 106.35 110.94 114.08 120.67 126.53 131.92 137.28 143.7 146.66 151.42",
+    audioCutsUS: "1.57 8.24 15.16 17.25 19.4 27.21 38.62 40.49 46.61 50.15 54.83 57.3 61.49 67.09 71.48 76.11 78.79 87.1 90.21 94.29 98.79 102.57 104.79 111.53 117.43 122.36 127.74 134.4 136.46 140.75",
+    text: `Hi, I'm Jonah. A few years ago, if you'd asked me to describe my family, I'd have mumbled something and changed the subject. These days, I quite enjoy explaining it, mostly because people's faces when I get to the end are priceless.
 
 Let's start with my parents. They divorced when I was seven. I remember feeling as if the floor had disappeared, and for a while, I secretly believed I must have done something to cause it. What helped most was that they sat me down together, more than once, and told me clearly that it wasn't my fault, that they'd both always be my parents, and that I wouldn't have to choose between them. They've kept that promise. They still come to my school events together, and they've never once criticised each other in front of me. I know not everyone is that lucky, and I'm grateful.
 
 These days, I spend weekdays with my mum and weekends with my dad. Having two homes has its downsides. I've lost count of the times I've left my PE kit at the wrong house. But it also means two bedrooms, two sets of traditions and, at Christmas, two dinners.
 
-Two years ago, my mum married Paul, so I gained a stepdad. I was suspicious of him at first, and I'll admit I wasn't always polite. But he never tried to act like my father. Instead, he just quietly showed up: helping with maths, driving me to football, making ridiculous amounts of pancakes on Sundays. Somewhere along the way, I started to trust him. He also brought his daughter, Emma, who's a year younger than me. We fought constantly for the first six months, mainly about the bathroom. Now she's the person I'd call first if something went wrong.
+Two years ago, my mum married Curtis, so I gained a stepdad. I was suspicious of him at first, and I'll admit I wasn't always polite. But he never tried to act like my father. Instead, he just quietly showed up: helping with maths, driving me to football, making ridiculous amounts of pancakes on Sundays. Somewhere along the way, I started to trust him. He also brought his daughter, Harriet, who's a year younger than me. We fought constantly for the first six months, mainly about the bathroom. Now she's the person I'd call first if something went wrong.
 
-Then there's the wider family. My grandma, my mum's mum, was widowed before I was born, and she's one of the strongest people I know. She collects me from school every Wednesday and has opinions about absolutely everything. And there's my godmother, Lucy, my mum's best friend since primary school. She isn't related to me at all, yet she's been at every birthday I've ever had.
+Then there's the wider family. My grandma, my mum's mum, was widowed before I was born, and she's one of the strongest people I know. She collects me from school every Wednesday and has opinions about absolutely everything. And there's my godmother, Pippa, my mum's best friend since primary school. She isn't related to me at all, yet she's been at every birthday I've ever had.
 
 If I've learned anything, it's that family isn't defined by blood or by who lives under one roof. It's defined by who turns up. Divorce changed the shape of my family, but it didn't make it smaller. If anything, it made it bigger, louder and, most days, better.`,
     questions: [
-      { q: "What does Jacob say was the most helpful thing his parents did?", options: ["*They explained more than once that it wasn't his fault", "They bought him presents", "They moved him to a new school"] },
-      { q: "What has Jacob's experience taught him about his parents?", options: ["*He's lucky they treat each other respectfully", "They argue all the time", "They should have stayed together"] },
+      { q: "What does Jonah say was the most helpful thing his parents did?", options: ["*They explained more than once that it wasn't his fault", "They bought him presents", "They moved him to a new school"] },
+      { q: "What has Jonah's experience taught him about his parents?", options: ["*He's lucky they treat each other respectfully", "They argue all the time", "They should have stayed together"] },
       { q: "Which of these is an advantage of having two homes?", options: ["*Two Christmas dinners", "Not having a PE kit", "Less homework"] },
-      { q: "Why does Jacob mention the bathroom?", options: ["*It's what he and Emma argued about", "It's his favourite room", "Paul built it"] },
-      { q: "Who would Jacob contact first in a crisis now?", options: ["*Emma", "Paul", "His dad"] },
-      { q: "What does Jacob say about Lucy?", options: ["*She isn't family by blood, but she's always there", "She's his aunt", "She lives with them"] },
-      { q: "How did Paul behave when he joined the family?", options: ["*He didn't try to replace Jacob's dad", "He was very strict", "He tried to be Jacob's father"] },
-      { q: "What does Jacob admit about his early behaviour towards Paul?", options: ["*He was sometimes rude", "He was always polite", "He refused to speak"] },
-      { q: "How does Jacob describe his grandma?", options: ["*Strong and full of opinions", "Quiet and shy", "Strict and cold"] },
-      { q: "What did the divorce do to Jacob's family, in his view?", options: ["*Made it bigger", "Made it smaller", "Broke it"] },
-      { q: "Why does Jacob now like explaining his family?", options: ["*He enjoys people's surprised reactions", "It's his school project", "He's proud of his parents"] },
-      { q: "When do Jacob's parents still appear together?", options: ["*At his school events", "At Christmas", "At weekends"] }
+      { q: "Why does Jonah mention the bathroom?", options: ["*It's what he and Harriet argued about", "It's his favourite room", "Curtis built it"] },
+      { q: "Who would Jonah contact first in a crisis now?", options: ["*Harriet", "Curtis", "His dad"] },
+      { q: "What does Jonah say about Pippa?", options: ["*She isn't family by blood, but she's always there", "She's his aunt", "She lives with them"] },
+      { q: "How did Curtis behave when he joined the family?", options: ["*He didn't try to replace Jonah's dad", "He was very strict", "He tried to be Jonah's father"] },
+      { q: "What does Jonah admit about his early behaviour towards Curtis?", options: ["*He was sometimes rude", "He was always polite", "He refused to speak"] },
+      { q: "How does Jonah describe his grandma?", options: ["*Strong and full of opinions", "Quiet and shy", "Strict and cold"] },
+      { q: "What did the divorce do to Jonah's family, in his view?", options: ["*Made it bigger", "Made it smaller", "Broke it"] },
+      { q: "Why does Jonah now like explaining his family?", options: ["*He enjoys people's surprised reactions", "It's his school project", "He's proud of his parents"] },
+      { q: "When do Jonah's parents still appear together?", options: ["*At his school events", "At Christmas", "At weekends"] }
     ],
     finish: [
       "These days, I quite enjoy explaining it, | mostly because people's faces when I get to the end are priceless.",
@@ -5394,14 +5394,14 @@ If I've learned anything, it's that family isn't defined by blood or by who live
     level: "A1",
     topic: "Books",
     grammar: ["Present Simple"],
-    intro: "Chloe tells us about a book called Wonder.",
+    intro: "Imogen tells us about a book called Wonder.",
     audio: "audio/uk/favourite-book-a1.mp3",
     audioUS: "audio/us/favourite-book-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.1 4.66 7.54 10.2 13.88 16.16 18.95 21.93 24.72 27.45 30.09 33.29 35.81 38.87 41.34",
-    audioCutsUS: "1.72 4.04 6.65 8.96 12.56 14.63 17.14 19.73 22.31 24.77 27.12 30.24 32.42 35.2 37.3",
-    text: `Hi, I'm Chloe. My favourite book is Wonder. It's about a boy called Auggie.
+    audioCuts: "2.22 4.78 7.66 10.32 14 16.28 19.07 22.05 24.84 27.57 30.21 33.41 35.93 38.99 41.46",
+    audioCutsUS: "1.82 4.14 6.75 9.06 12.66 14.73 17.24 19.83 22.41 24.87 27.22 30.34 32.52 35.3 37.4",
+    text: `Hi, I'm Imogen. My favourite book is Wonder. It's about a boy called Auggie.
 
 Auggie is ten years old. His face is different from other children's faces. He doesn't go to school. He learns at home with his mum.
 
@@ -5411,16 +5411,16 @@ The book is sad, but it's also funny. I read it in three days! I think everyone 
 
 What's your favourite book?`,
     questions: [
-      { q: "What is Chloe's favourite book?", options: ["Matilda", "*Wonder", "Harry Potter"] },
-      { q: "Who is the book about?", options: ["*A boy called Auggie", "A girl called Chloe", "A dog"] },
+      { q: "What is Imogen's favourite book?", options: ["Matilda", "*Wonder", "Harry Potter"] },
+      { q: "Who is the book about?", options: ["*A boy called Auggie", "A girl called Imogen", "A dog"] },
       { q: "How old is Auggie?", options: ["Eight", "*Ten", "Twelve"] },
       { q: "What is different about Auggie?", options: ["His hair", "*His face", "His voice"] },
       { q: "Where does Auggie learn at first?", options: ["At school", "*At home with his mum", "At his grandma's house"] },
       { q: "What happens then?", options: ["*He starts at a new school", "He moves to a new country", "He gets a dog"] },
       { q: "What are some children like?", options: ["*Unkind to him", "Very quiet", "Afraid of him"] },
-      { q: "Who is Auggie's best friend?", options: ["Julian", "*Jack", "Chloe"] },
-      { q: "How long did Chloe take to read the book?", options: ["One day", "*Three days", "Three weeks"] },
-      { q: "What does Chloe say we can learn from Auggie?", options: ["*Be kind to people", "Work hard at school", "Read more books"] }
+      { q: "Who is Auggie's best friend?", options: ["Julian", "*Jack", "Imogen"] },
+      { q: "How long did Imogen take to read the book?", options: ["One day", "*Three days", "Three weeks"] },
+      { q: "What does Imogen say we can learn from Auggie?", options: ["*Be kind to people", "Work hard at school", "Read more books"] }
     ],
     finish: [
       "My favourite book is Wonder. | It's about a boy called Auggie.",
@@ -5437,13 +5437,13 @@ What's your favourite book?`,
     level: "A2",
     topic: "Books",
     grammar: ["Present Simple", "Past Simple"],
-    intro: "Why Chloe still thinks about the book Wonder.",
+    intro: "Why Imogen still thinks about the book Wonder.",
     audio: "audio/uk/favourite-book-a2.mp3",
     audioUS: "audio/us/favourite-book-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.95 4.33 8.03 12.75 17.94 21 25.47 30.56 36.95 41.63 45.49 48.2",
-    audioCutsUS: "1.65 3.8 7.03 11.52 16.98 19.91 24.41 29.47 36.22 41.13 44.81 47.18",
-    text: `Hi, I'm Chloe. My favourite book is Wonder. I read it last summer, and I still think about it.
+    audioCuts: "2.13 4.51 8.21 12.93 18.12 21.18 25.65 30.74 37.13 41.81 45.67 48.38",
+    audioCutsUS: "1.76 3.91 7.14 11.63 17.09 20.02 24.52 29.58 36.33 41.24 44.92 47.29",
+    text: `Hi, I'm Imogen. My favourite book is Wonder. I read it last summer, and I still think about it.
 
 The book is about Auggie Pullman, a ten-year-old boy from New York. Auggie was born with a face that looks very different, and he's had lots of operations. Because of this, he has always studied at home. But now his parents want him to go to a real school for the first time.
 
@@ -5453,7 +5453,7 @@ What I like most is that different chapters are told by different characters. So
 
 The message of the book is simple. If you can choose between being right and being kind, choose kind.`,
     questions: [
-      { q: "When did Chloe read Wonder?", options: ["*Last summer", "Last week", "Two years ago"] },
+      { q: "When did Imogen read Wonder?", options: ["*Last summer", "Last week", "Two years ago"] },
       { q: "Where is Auggie from?", options: ["London", "*New York", "Chicago"] },
       { q: "How old is Auggie?", options: ["*Ten", "Twelve", "Fourteen"] },
       { q: "What has Auggie had lots of?", options: ["Holidays", "*Operations", "Pets"] },
@@ -5461,7 +5461,7 @@ The message of the book is simple. If you can choose between being right and bei
       { q: "What do his parents want?", options: ["*Him to go to a real school", "Him to move house", "Him to stay at home"] },
       { q: "What do some students do?", options: ["*They stare at him", "They help him with homework", "They ignore Julian"] },
       { q: "Who is really mean?", options: ["Jack", "*Julian", "Summer"] },
-      { q: "What does Chloe like most about the book?", options: ["*Different chapters are told by different characters", "It's very short", "It has pictures"] },
+      { q: "What does Imogen like most about the book?", options: ["*Different chapters are told by different characters", "It's very short", "It has pictures"] },
       { q: "What is the message of the book?", options: ["*Choose kind", "Always be right", "Study hard"] }
     ],
     finish: [
@@ -5479,14 +5479,14 @@ The message of the book is simple. If you can choose between being right and bei
     level: "B1",
     topic: "Books",
     grammar: ["Present Simple", "Past Simple"],
-    intro: "Chloe explains why Wonder is the book she recommends to everyone.",
+    intro: "Imogen explains why Wonder is the book she recommends to everyone.",
     dictation: "1-2, 5-7, 9-17, 19-21",
     audio: "audio/uk/favourite-book-b1.mp3",
     audioUS: "audio/us/favourite-book-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.94 6.53 15.17 23.1 26.46 29.85 35.52 43.92 46.99 52.45 56.98 62.77 67.18 72.08 78.49 84.39 87.84 96.66 100.59 105.45",
-    audioCutsUS: "1.63 6.21 15.59 23.79 27.07 30.14 36.23 44.8 47.88 53.34 57.98 63.76 68.17 73.02 79.78 85.85 89.23 98.25 102.14 106.78",
-    text: `Hi, I'm Chloe. I've read a lot of books, but the one I recommend to everyone is Wonder.
+    audioCuts: "2.12 6.71 15.35 23.28 26.64 30.03 35.7 44.1 47.17 52.63 57.16 62.95 67.36 72.26 78.67 84.57 88.02 96.84 100.77 105.63",
+    audioCutsUS: "1.74 6.32 15.7 23.9 27.18 30.25 36.34 44.91 47.99 53.45 58.09 63.87 68.28 73.13 79.89 85.96 89.34 98.36 102.25 106.89",
+    text: `Hi, I'm Imogen. I've read a lot of books, but the one I recommend to everyone is Wonder.
 
 It tells the story of Auggie Pullman, a ten-year-old boy from New York who was born with a rare condition that affects the way his face looks. After years of surgery and home-schooling, he starts fifth grade at a real school, where everyone notices him for the wrong reasons.
 
@@ -5500,18 +5500,18 @@ There's also a film version, which came out in twenty seventeen, with Julia Robe
 
 I finished it in one weekend, and it changed the way I behave at school. Now, when I see someone sitting alone, I think about Auggie and go and talk to them.`,
     questions: [
-      { q: "How does Chloe feel about Wonder?", options: ["*She tells everyone to read it", "She thinks it's too sad", "She prefers the film"] },
+      { q: "How does Imogen feel about Wonder?", options: ["*She tells everyone to read it", "She thinks it's too sad", "She prefers the film"] },
       { q: "How old is Auggie?", options: ["*Ten", "Twelve", "Eight"] },
       { q: "Where did Auggie study before fifth grade?", options: ["*At home", "In a hospital school", "At a different school"] },
       { q: "Why do people notice Auggie at school?", options: ["*Because of how his face looks", "Because he's very clever", "Because he's new"] },
       { q: "What is unusual about how the book is written?", options: ["*Different characters tell different chapters", "It's written as a diary", "It has no chapters"] },
-      { q: "What did the different points of view teach Chloe?", options: ["*Everyone has their own problems", "Auggie was the only one with problems", "Families always agree"] },
-      { q: "Who is Chloe's favourite character?", options: ["Auggie", "*Jack", "Auggie's sister"] },
+      { q: "What did the different points of view teach Imogen?", options: ["*Everyone has their own problems", "Auggie was the only one with problems", "Families always agree"] },
+      { q: "Who is Imogen's favourite character?", options: ["Auggie", "*Jack", "Auggie's sister"] },
       { q: "What did Jack do wrong?", options: ["*He said something unkind about Auggie when he wasn't there", "He stole from Auggie", "He hit Auggie"] },
       { q: "What does Jack's story teach?", options: ["*What matters is how you fix your mistakes", "Good people never make mistakes", "You can never fix a mistake"] },
-      { q: "What surprised Chloe about the book?", options: ["*It's very funny", "It's very long", "It's very hard to read"] },
-      { q: "How quickly did Chloe read it?", options: ["*In two days", "In a week", "In a month"] },
-      { q: "How has the book changed Chloe?", options: ["*She makes an effort with people who are alone", "She reads more books", "She wants to be a writer"] }
+      { q: "What surprised Imogen about the book?", options: ["*It's very funny", "It's very long", "It's very hard to read"] },
+      { q: "How quickly did Imogen read it?", options: ["*In two days", "In a week", "In a month"] },
+      { q: "How has the book changed Imogen?", options: ["*She makes an effort with people who are alone", "She reads more books", "She wants to be a writer"] }
     ],
     finish: [
       "I've read a lot of books, but | the one I recommend to everyone is Wonder.",
@@ -5528,14 +5528,14 @@ I finished it in one weekend, and it changed the way I behave at school. Now, wh
     level: "B2",
     topic: "Books",
     grammar: ["Present Simple", "Present Perfect", "Conditionals", "Relative Clauses"],
-    intro: "Chloe explains why Wonder changed the way she treats other people.",
+    intro: "Imogen explains why Wonder changed the way she treats other people.",
     dictation: "1-5, 7, 9-11, 13, 16, 18-19, 21-22, 27-30",
     audio: "audio/uk/favourite-book-b2.mp3",
     audioUS: "audio/us/favourite-book-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.94 8.41 17.68 22.62 29.78 33.91 38.85 50 53.11 58.81 67.44 70.96 77.36 81.69 88.34 91.92 100.8 103.92 109.23 114.61 118.49 122.78 128.87 135.04 139.51 147.85 150.84 156.39 158.29",
-    audioCutsUS: "1.63 8.43 18.64 23.73 31.05 35.21 40.34 52.3 55.16 60.76 70.11 73.66 80.55 84.91 91.67 95.33 104.48 107.45 112.84 118.48 122.44 126.87 132.98 139.2 143.56 152.72 155.53 161.16 162.81",
-    text: `Hi, I'm Chloe. I read a lot, probably three or four books a month, so choosing a single favourite felt almost impossible. But when I asked myself which book had actually changed the way I behave, the answer was obvious: Wonder, by the American author R.J. Palacio.
+    audioCuts: "2.12 8.59 17.86 22.8 29.96 34.09 39.03 50.18 53.29 58.99 67.62 71.14 77.54 81.87 88.52 92.1 100.98 104.1 109.41 114.79 118.67 122.96 129.05 135.22 139.69 148.03 151.02 156.57 158.47",
+    audioCutsUS: "1.74 8.54 18.75 23.84 31.16 35.32 40.45 52.41 55.27 60.87 70.22 73.77 80.66 85.02 91.78 95.44 104.59 107.56 112.95 118.59 122.55 126.98 133.09 139.31 143.67 152.83 155.64 161.27 162.92",
+    text: `Hi, I'm Imogen. I read a lot, probably three or four books a month, so choosing a single favourite felt almost impossible. But when I asked myself which book had actually changed the way I behave, the answer was obvious: Wonder, by the American author R.J. Palacio.
 
 The novel follows Auggie Pullman, a ten-year-old boy living in New York. He was born with a rare genetic condition that affects how his face developed, and he's had dozens of operations. Because of this, he's been home-schooled by his mother his whole life. The story begins when his parents decide he should start fifth grade at a real school. Auggie is funny, clever and obsessed with science fiction, but he knows that when people see him for the first time, they often stare, look away or, worst of all, pretend not to notice.
 
@@ -5547,18 +5547,18 @@ Some people might expect a book like this to be heavy or depressing, but it's su
 
 One phrase from a teacher in the book has stayed with me: the idea that, when you have a choice between being right and being kind, you should choose kind. Since reading it, I've tried to act on that. When I see someone sitting alone in the canteen, I think of Auggie, and I go and sit with them. It's a small thing. But I think the book's whole message is that small things matter much more than we realise.`,
     questions: [
-      { q: "Why did Chloe find it hard to pick a favourite book?", options: ["*She reads so many", "She doesn't like reading", "She prefers films"] },
-      { q: "What effect did Via's chapters have on Chloe?", options: ["*They made her think about her own brother", "They made her angry", "They bored her"] },
+      { q: "Why did Imogen find it hard to pick a favourite book?", options: ["*She reads so many", "She doesn't like reading", "She prefers films"] },
+      { q: "What effect did Via's chapters have on Imogen?", options: ["*They made her think about her own brother", "They made her angry", "They bored her"] },
       { q: "Why does Auggie dislike it when people pretend not to notice him?", options: ["*It's even worse than staring", "He wants to be famous", "He can't see them"] },
-      { q: "Why does Chloe connect with Jack?", options: ["*She has also hurt someone to fit in", "She has a friend like Auggie", "She has a famous family"] },
+      { q: "Why does Imogen connect with Jack?", options: ["*She has also hurt someone to fit in", "She has a friend like Auggie", "She has a famous family"] },
       { q: "What does the book suggest about good people?", options: ["*They can make mistakes too", "They never make mistakes", "They're always popular"] },
       { q: "What did Auggie's parents decide at the start of the story?", options: ["*He should go to a real school", "They should move", "He should have another operation"] },
-      { q: "What would the book be like if only Auggie told the story, in Chloe's view?", options: ["*Moving, but only about one boy", "Better", "Funnier"] },
+      { q: "What would the book be like if only Auggie told the story, in Imogen's view?", options: ["*Moving, but only about one boy", "Better", "Funnier"] },
       { q: "What surprises people who expect the book to be sad?", options: ["*It's full of humour", "It's very short", "It has a happy ending"] },
-      { q: "What does Chloe say about the style of writing?", options: ["*It's simple, and that makes it powerful", "It's difficult", "It's old-fashioned"] },
-      { q: "Which piece of advice from the book has stayed with Chloe?", options: ["*Choose kindness over being right", "Always tell the truth", "Never give up"] },
+      { q: "What does Imogen say about the style of writing?", options: ["*It's simple, and that makes it powerful", "It's difficult", "It's old-fashioned"] },
+      { q: "Which piece of advice from the book has stayed with Imogen?", options: ["*Choose kindness over being right", "Always tell the truth", "Never give up"] },
       { q: "Who wrote Wonder?", options: ["*An American author", "A British author", "A teenager"] },
-      { q: "What is the main message of the book, according to Chloe?", options: ["*Small kind actions matter a lot", "Life is unfair", "Families are complicated"] }
+      { q: "What is the main message of the book, according to Imogen?", options: ["*Small kind actions matter a lot", "Life is unfair", "Families are complicated"] }
     ],
     finish: [
       "But when I asked myself which book had actually changed the way I behave, | the answer was obvious",
@@ -5577,14 +5577,14 @@ One phrase from a teacher in the book has stayed with me: the idea that, when yo
     level: "A1",
     topic: "Films",
     grammar: ["Present Simple"],
-    intro: "Daniel loves a cartoon film about a young Spider-Man.",
+    intro: "Ewan loves a cartoon film about a young Spider-Man.",
     audio: "audio/uk/favourite-film-a1.mp3",
     audioUS: "audio/us/favourite-film-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.71 7.42 11.85 15.29 19.13 23.72 27.41 30.48 33.86 37.76 42.26 45.08 49.09",
-    audioCutsUS: "1.78 5.81 9.62 12.11 15.44 19.41 22.08 24.19 26.82 29.77 33.38 35.48 38.67",
-    text: `Hi, I'm Daniel. My favourite film is Spider-Man: Into the Spider-Verse. It's a cartoon film, and it looks like a comic book.
+    audioCuts: "2.66 7.37 11.8 15.24 19.08 23.67 27.36 30.43 33.81 37.71 42.21 45.03 49.04",
+    audioCutsUS: "1.75 5.78 9.59 12.08 15.41 19.38 22.05 24.16 26.79 29.74 33.35 35.45 38.64",
+    text: `Hi, I'm Ewan. My favourite film is Spider-Man: Into the Spider-Verse. It's a cartoon film, and it looks like a comic book.
 
 The main character is Miles. He is a teenager, and he lives in New York. He goes to a new school, and he likes art and music.
 
@@ -5596,14 +5596,14 @@ What is your favourite film?`,
     questions: [
       { q: "What kind of film is it?", options: ["*A cartoon film", "A horror film", "A film about animals"] },
       { q: "What does the film look like?", options: ["*A comic book", "A video game", "An old photo"] },
-      { q: "Who is the main character?", options: ["Peter", "*Miles", "Daniel"] },
+      { q: "Who is the main character?", options: ["Peter", "*Miles", "Ewan"] },
       { q: "Where does Miles live?", options: ["In London", "*In New York", "In Paris"] },
       { q: "What does Miles like?", options: ["Sport and games", "*Art and music", "Maths and science"] },
       { q: "What bites Miles?", options: ["A dog", "*A spider", "A snake"] },
       { q: "What can Miles do now?", options: ["Fly", "*Climb walls", "Swim fast"] },
       { q: "Who helps Miles?", options: ["His teacher", "*Other Spider-People", "His mother"] },
-      { q: "Why does Daniel like the film?", options: ["*It's funny and exciting", "It's short", "It's sad"] },
-      { q: "When does Daniel watch it with his brother?", options: ["Every weekend", "On his birthday", "*Every Christmas"] }
+      { q: "Why does Ewan like the film?", options: ["*It's funny and exciting", "It's short", "It's sad"] },
+      { q: "When does Ewan watch it with his brother?", options: ["Every weekend", "On his birthday", "*Every Christmas"] }
     ],
     finish: [
       "It's a cartoon film, and | it looks like a comic book.",
@@ -5624,9 +5624,9 @@ What is your favourite film?`,
     audio: "audio/uk/favourite-film-a2.mp3",
     audioUS: "audio/us/favourite-film-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.52 6.88 11.46 16.49 21.84 26.09 31.22 34.38 39.41 44.14 49.98 53.38",
-    audioCutsUS: "1.66 5.29 9.48 14.17 19.16 22.98 27.64 30 34.79 39.13 44.73 47.54",
-    text: `Hi, I'm Daniel. My favourite film is Spider-Man: Into the Spider-Verse. I know it's an animated film, but it isn't only for children. It looks like a comic book that moves, and every scene is full of colour.
+    audioCuts: "2.54 6.9 11.48 16.51 21.86 26.11 31.24 34.4 39.43 44.16 50 53.4",
+    audioCutsUS: "1.65 5.28 9.47 14.16 19.15 22.97 27.63 29.99 34.78 39.12 44.72 47.53",
+    text: `Hi, I'm Ewan. My favourite film is Spider-Man: Into the Spider-Verse. I know it's an animated film, but it isn't only for children. It looks like a comic book that moves, and every scene is full of colour.
 
 The film is about Miles Morales, a teenager from Brooklyn in New York. He starts at a new school, and he feels like he doesn't fit in. One night, a strange spider bites him, and he gets amazing powers.
 
@@ -5641,9 +5641,9 @@ I love this film because Miles is a normal teenager with normal problems. He mak
       { q: "When does the spider bite him?", options: ["*One night", "One morning", "At school"] },
       { q: "Who arrives in his city?", options: ["His cousins", "*Spider-People from other worlds", "A famous singer"] },
       { q: "What is Miles's problem?", options: ["He can't see", "*He doesn't know how to use his powers", "He doesn't have any friends"] },
-      { q: "Why does Daniel love the film?", options: ["*Miles is a normal teenager with normal problems", "It's very long", "It has lots of songs"] },
+      { q: "Why does Ewan love the film?", options: ["*Miles is a normal teenager with normal problems", "It's very long", "It has lots of songs"] },
       { q: "What does Miles do when he makes mistakes?", options: ["He stops trying", "*He never gives up", "He goes home"] },
-      { q: "When does Daniel watch the film?", options: ["Every weekend", "*When he needs some motivation", "When he's ill"] }
+      { q: "When does Ewan watch the film?", options: ["Every weekend", "*When he needs some motivation", "When he's ill"] }
     ],
     finish: [
       "I know it's an animated film, but | it isn't only for children.",
@@ -5660,14 +5660,14 @@ I love this film because Miles is a normal teenager with normal problems. He mak
     level: "B1",
     topic: "Films",
     grammar: ["Present Simple", "Relative Clauses"],
-    intro: "Daniel explains why one animated film changed his mind about cartoons.",
+    intro: "Ewan explains why one animated film changed his mind about cartoons.",
     dictation: "1, 3-13, 15-19",
     audio: "audio/uk/favourite-film-b1.mp3",
     audioUS: "audio/us/favourite-film-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.52 11.77 16.09 23.16 31.71 37.38 43.27 48.76 56.59 59.89 65.15 71.84 77.67 86.82 91.28 98.94 103.95 111.42",
-    audioCutsUS: "1.65 11.55 15.21 22.29 30.96 36.44 42.12 47.4 55.69 58.16 63.04 69.98 75.53 85.14 89.09 97.11 101.49 109.34",
-    text: `Hi, I'm Daniel. People are often surprised when I say that my favourite film is an animated one, but Spider-Man: Into the Spider-Verse isn't a typical cartoon. It even won an Oscar for the best animated film.
+    audioCuts: "2.54 11.79 16.11 23.18 31.73 37.4 43.29 48.78 56.61 59.91 65.17 71.86 77.69 86.84 91.3 98.96 103.97 111.44",
+    audioCutsUS: "1.64 11.54 15.2 22.28 30.95 36.43 42.11 47.39 55.68 58.15 63.03 69.97 75.52 85.13 89.08 97.1 101.48 109.33",
+    text: `Hi, I'm Ewan. People are often surprised when I say that my favourite film is an animated one, but Spider-Man: Into the Spider-Verse isn't a typical cartoon. It even won an Oscar for the best animated film.
 
 The story follows Miles Morales, a teenager from Brooklyn who is bitten by a radioactive spider. Just as he starts to understand his new powers, he discovers that Spider-People from several other universes have been pulled into his world. Each one looks completely different, and each one has a different style of animation.
 
@@ -5679,18 +5679,18 @@ There's also a sequel, Across the Spider-Verse, which came out in twenty twenty-
 
 The soundtrack is brilliant too, and the visuals are so detailed that I notice something new every time I watch it. If you think animated films are only for kids, this one will change your mind.`,
     questions: [
-      { q: "Why are people surprised by Daniel's favourite film?", options: ["*It's animated", "It's very old", "It's a horror film"] },
+      { q: "Why are people surprised by Ewan's favourite film?", options: ["*It's animated", "It's very old", "It's a horror film"] },
       { q: "What prize did the film win?", options: ["*An Oscar", "A music award", "A prize for the best actor"] },
       { q: "How does Miles get his powers?", options: ["*A spider bites him", "He's born with them", "A scientist gives them to him"] },
       { q: "What does Miles find out when he's learning to use his powers?", options: ["*Other Spider-People have come to his world", "His dad is a hero", "He's from another universe"] },
       { q: "How are the other Spider-People different?", options: ["*Each one is drawn in a different way", "They're all older", "They speak different languages"] },
       { q: "What does Miles's dad do?", options: ["*He works for the police", "He's a teacher", "He's a scientist"] },
       { q: "What is Miles's relationship with his dad like?", options: ["*They sometimes don't understand each other", "Perfect", "They never speak"] },
-      { q: "What happens in the scene that Daniel mentions?", options: ["*Miles's dad says he's proud without knowing Miles is listening", "Miles tells his dad his secret", "Miles's dad finds out he's Spider-Man"] },
+      { q: "What happens in the scene that Ewan mentions?", options: ["*Miles's dad says he's proud without knowing Miles is listening", "Miles tells his dad his secret", "Miles's dad finds out he's Spider-Man"] },
       { q: "Why does Miles doubt himself?", options: ["*He believes heroes can't make mistakes", "He's too young", "He's scared of heights"] },
       { q: "What does Miles learn?", options: ["*A hero is someone who keeps trying", "Heroes must be perfect", "Only one person can be a hero"] },
-      { q: "Why does Daniel enjoy watching the film again?", options: ["*He sees new details each time", "He forgets the story", "His friends ask him to"] },
-      { q: "Who does Daniel think should watch the film?", options: ["*People who think cartoons are only for children", "Only children", "Only Spider-Man fans"] }
+      { q: "Why does Ewan enjoy watching the film again?", options: ["*He sees new details each time", "He forgets the story", "His friends ask him to"] },
+      { q: "Who does Ewan think should watch the film?", options: ["*People who think cartoons are only for children", "Only children", "Only Spider-Man fans"] }
     ],
     finish: [
       "It even won an Oscar | for the best animated film.",
@@ -5707,14 +5707,14 @@ The soundtrack is brilliant too, and the visuals are so detailed that I notice s
     level: "B2",
     topic: "Films",
     grammar: ["Present Simple", "Present Perfect", "Passive", "Relative Clauses"],
-    intro: "Daniel explains why an animated superhero film is, in his view, a masterpiece.",
+    intro: "Ewan explains why an animated superhero film is, in his view, a masterpiece.",
     dictation: "1-3, 5-7, 10, 12-14, 16-17, 19-25",
     audio: "audio/uk/favourite-film-b2.mp3",
     audioUS: "audio/us/favourite-film-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.52 12.01 19.91 27.05 34.24 42.02 48.4 58.55 71.11 77.84 86.98 96.86 104.48 109.31 115.4 120.77 127.59 139.42 144.11 148.47 152.86 157.62 164.11 171.95",
-    audioCutsUS: "1.66 11.7 19.84 27.05 34.34 42.76 48.98 59.69 72.84 79.43 89.01 99.78 107.81 112.14 117.92 122.95 130.07 143 146.93 150.56 154.52 158.77 165.64 174.06",
-    text: `Hi, I'm Daniel. Whenever people ask me about my favourite film, I can see them preparing to be impressed, perhaps expecting a black-and-white classic or a serious drama. When I tell them it's Spider-Man: Into the Spider-Verse, an animated superhero film, they often look slightly disappointed. So I've had a lot of practice explaining why I think it's one of the most original films of the last decade.
+    audioCuts: "2.54 12.03 19.93 27.07 34.26 42.04 48.42 58.57 71.13 77.86 87 96.88 104.5 109.33 115.42 120.79 127.61 139.44 144.13 148.49 152.88 157.64 164.13 171.97",
+    audioCutsUS: "1.65 11.69 19.83 27.04 34.33 42.75 48.97 59.68 72.83 79.42 89 99.77 107.8 112.13 117.91 122.94 130.06 142.99 146.92 150.55 154.51 158.76 165.63 174.05",
+    text: `Hi, I'm Ewan. Whenever people ask me about my favourite film, I can see them preparing to be impressed, perhaps expecting a black-and-white classic or a serious drama. When I tell them it's Spider-Man: Into the Spider-Verse, an animated superhero film, they often look slightly disappointed. So I've had a lot of practice explaining why I think it's one of the most original films of the last decade.
 
 The plot centres on Miles Morales, a teenager from Brooklyn with a Black father and a Puerto Rican mother. Miles has just started at an elite boarding school that he doesn't really want to attend, and he feels as if he doesn't belong anywhere. Then he's bitten by a radioactive spider and develops powers he doesn't know how to control. Before he can work out what's happening, he witnesses the death of the Spider-Man of his own world and learns that a villain's experiment has torn holes between different universes. Several other Spider-People are pulled into Miles's reality, including a weary, middle-aged Peter Parker, a confident girl called Gwen, a detective from a black-and-white world and even a cartoon pig.
 
@@ -5733,11 +5733,11 @@ The film won an Oscar for best animated feature and has influenced many animated
       { q: "Which of these is NOT one of the visual styles in the film?", options: ["A Japanese cartoon", "An old black-and-white film", "*A video game"] },
       { q: "Why does Miles feel out of place at the start?", options: ["*He's at a school he doesn't want to attend", "He has no family", "He has just moved country"] },
       { q: "What happens to the Spider-Man of Miles's world?", options: ["*He dies", "He becomes Miles's teacher", "He disappears into another universe"] },
-      { q: "How did Daniel learn about the animation trick with Miles?", options: ["*Someone else told him about it", "He read the director's book", "He spotted it the first time"] },
+      { q: "How did Ewan learn about the animation trick with Miles?", options: ["*Someone else told him about it", "He read the director's book", "He spotted it the first time"] },
       { q: "What has the film's success shown about animation?", options: ["*It can tell serious stories for any audience", "It's only for children", "It's cheaper than live action"] },
       { q: "What does Miles's father do for a living?", options: ["*He's in the police", "He's a teacher", "He's a scientist"] },
-      { q: "What do people usually expect when Daniel names his favourite film?", options: ["*Something serious or classic", "A cartoon", "A horror film"] },
-      { q: "Which comic-book technique does Daniel mention?", options: ["*Boxes showing characters' thoughts", "Hand-drawn backgrounds", "Silent scenes"] }
+      { q: "What do people usually expect when Ewan names his favourite film?", options: ["*Something serious or classic", "A cartoon", "A horror film"] },
+      { q: "Which comic-book technique does Ewan mention?", options: ["*Boxes showing characters' thoughts", "Hand-drawn backgrounds", "Silent scenes"] }
     ],
     finish: [
       "So I've had a lot of practice explaining why I think it's | one of the most original films of the last decade.",
@@ -5756,14 +5756,14 @@ The film won an Oscar for best animated feature and has influenced many animated
     level: "A1",
     topic: "Games",
     grammar: ["Present Simple"],
-    intro: "Lucas builds a house and meets monsters in Minecraft.",
+    intro: "Logan builds a house and meets monsters in Minecraft.",
     audio: "audio/uk/favourite-game-a1.mp3",
     audioUS: "audio/us/favourite-game-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.19 5.57 9.43 13.55 17.59 20.96 24.26 27.9 31.61 34.91 39.13 42.65 47.27",
-    audioCutsUS: "1.75 4.19 7.3 10.45 13.6 16.14 18.65 21.54 24.36 26.98 30.49 33.07 37.44",
-    text: `Hi, I'm Lucas. My favourite game is Minecraft. I play it on my computer at the weekend.
+    audioCuts: "2.46 5.84 9.7 13.82 17.86 21.23 24.53 28.17 31.88 35.18 39.4 42.92 47.54",
+    audioCutsUS: "1.71 4.15 7.26 10.41 13.56 16.1 18.61 21.5 24.32 26.94 30.45 33.03 37.4",
+    text: `Hi, I'm Logan. My favourite game is Minecraft. I play it on my computer at the weekend.
 
 In Minecraft, the world is made of blocks. You can build houses, castles and bridges. I have a big house by the sea.
 
@@ -5773,15 +5773,15 @@ I play with my friends online. We build things together, and we talk and laugh.
 
 My mum says I play too much. I play for one hour on Saturday and one hour on Sunday. I think that's OK!`,
     questions: [
-      { q: "What is Lucas's favourite game?", options: ["Chess", "*Minecraft", "A football game"] },
+      { q: "What is Logan's favourite game?", options: ["Chess", "*Minecraft", "A football game"] },
       { q: "When does he play?", options: ["Every day", "*At the weekend", "At school"] },
       { q: "What is the Minecraft world made of?", options: ["*Blocks", "Water", "Cards"] },
       { q: "What can you build?", options: ["*Houses, castles and bridges", "Cars and planes", "Robots"] },
-      { q: "Where is Lucas's house in the game?", options: ["In the mountains", "*By the sea", "In a city"] },
+      { q: "Where is Logan's house in the game?", options: ["In the mountains", "*By the sea", "In a city"] },
       { q: "When do monsters come out?", options: ["In the morning", "*At night", "On Sundays"] },
       { q: "What colour are creepers?", options: ["Red", "*Green", "Black"] },
       { q: "What do creepers do?", options: ["Fly", "*Explode", "Sing"] },
-      { q: "Who does Lucas play with?", options: ["His dad", "*His friends", "His sister"] },
+      { q: "Who does Logan play with?", options: ["His dad", "*His friends", "His sister"] },
       { q: "How long does he play on Saturday?", options: ["*One hour", "Two hours", "All day"] }
     ],
     finish: [
@@ -5803,9 +5803,9 @@ My mum says I play too much. I play for one hour on Saturday and one hour on Sun
     audio: "audio/uk/favourite-game-a2.mp3",
     audioUS: "audio/us/favourite-game-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.08 5.25 11.53 16.89 21.81 27.36 30.72 36.22 40.46 45.62 49.92 54.7 59.46",
-    audioCutsUS: "1.65 3.95 9.97 15.12 19.51 24.72 27.26 32.36 35.62 40.31 43.92 48.32 52.59",
-    text: `Hi, I'm Lucas. My favourite game is Minecraft. It's more than ten years old, but millions of people still play it, and I can understand why.
+    audioCuts: "2.31 5.48 11.76 17.12 22.04 27.59 30.95 36.45 40.69 45.85 50.15 54.93 59.69",
+    audioCutsUS: "1.57 3.87 9.89 15.04 19.43 24.64 27.18 32.28 35.54 40.23 43.84 48.24 52.51",
+    text: `Hi, I'm Logan. My favourite game is Minecraft. It's more than ten years old, but millions of people still play it, and I can understand why.
 
 The whole world is made of blocks, and you can use them to build almost anything. In creative mode, you have every block you need, so you can just build. I once spent three weekends building a copy of our school, with every classroom!
 
@@ -5818,12 +5818,12 @@ My parents worried that I played too much, so now we have a rule. I can play for
       { q: "How old is Minecraft?", options: ["One year", "Five years", "*More than ten years"] },
       { q: "What is the world made of?", options: ["*Blocks", "Cards", "Water"] },
       { q: "What do you have in creative mode?", options: ["*Every block you need", "No blocks", "Only a few tools"] },
-      { q: "What did Lucas build once?", options: ["A castle", "*A copy of his school", "A ship"] },
+      { q: "What did Logan build once?", options: ["A castle", "*A copy of his school", "A ship"] },
       { q: "How long did it take him?", options: ["One day", "*Three weekends", "A month"] },
       { q: "What do you have to do in survival mode?", options: ["*Find food, collect materials and build a shelter", "Win races", "Answer questions"] },
       { q: "Which monsters appear at night?", options: ["*Zombies, skeletons and creepers", "Dragons and ghosts", "Wolves and bears"] },
       { q: "Why are creepers the worst?", options: ["They're very big", "*They creep up silently and explode", "They steal your blocks"] },
-      { q: "What is the best thing about Minecraft for Lucas?", options: ["The music", "*Playing with friends", "Winning"] },
+      { q: "What is the best thing about Minecraft for Logan?", options: ["The music", "*Playing with friends", "Winning"] },
       { q: "What is the family rule?", options: ["*Two hours at the weekend, after homework", "One hour every day", "No games at all"] }
     ],
     finish: [
@@ -5841,14 +5841,14 @@ My parents worried that I played too much, so now we have a rule. I can play for
     level: "B1",
     topic: "Games",
     grammar: ["Present Simple", "Past Simple"],
-    intro: "Lucas argues that Minecraft is one of the most impressive games ever made.",
+    intro: "Logan argues that Minecraft is one of the most impressive games ever made.",
     dictation: "1, 3-5, 7-8, 11-15, 17, 19-23",
     audio: "audio/uk/favourite-game-b1.mp3",
     audioUS: "audio/us/favourite-game-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.07 10.94 14.08 18.99 23.62 30.47 35.75 39.52 47.67 53.98 59.6 64.12 69.86 74.95 79.59 87.25 93.53 101.15 106.06 110.12 116.88 122.78",
-    audioCutsUS: "1.65 11.21 13.53 17.99 22.17 29.02 33.83 36.87 45.65 51.63 57.02 61.18 66.71 71.33 75.24 83.52 89.79 97.48 102.02 105.34 112.02 117.55",
-    text: `Hi, I'm Lucas. My favourite game is Minecraft, and before you say it's for little kids, let me explain why I think it's one of the most impressive games ever made.
+    audioCuts: "2.34 11.21 14.35 19.26 23.89 30.74 36.02 39.79 47.94 54.25 59.87 64.39 70.13 75.22 79.86 87.52 93.8 101.42 106.33 110.39 117.15 123.05",
+    audioCutsUS: "1.61 11.17 13.49 17.95 22.13 28.98 33.79 36.83 45.61 51.59 56.98 61.14 66.67 71.29 75.2 83.48 89.75 97.44 101.98 105.3 111.98 117.51",
+    text: `Hi, I'm Logan. My favourite game is Minecraft, and before you say it's for little kids, let me explain why I think it's one of the most impressive games ever made.
 
 On the surface, it's simple. The world is made of blocks, and you can dig, collect and build with them. But that simplicity is exactly what makes it so creative. Players have built entire cities, working computers and huge copies of real places, block by block. I spent three weekends recreating my school, and I'm still proud of it.
 
@@ -5862,18 +5862,18 @@ Some schools even use a special education version to teach subjects like history
 
 Of course, it's easy to lose track of time, so my parents and I agreed on a limit. Honestly, though, I think it's made me more creative, not less.`,
     questions: [
-      { q: "What does Lucas want to prove about Minecraft?", options: ["*It's not just for young children", "It's easy", "It's the best-selling game"] },
-      { q: "Why is Minecraft so creative, according to Lucas?", options: ["*Because it's so simple", "Because of the music", "Because it has lots of rules"] },
-      { q: "Which of these does Lucas NOT say players have built?", options: ["Working computers", "Copies of real places", "*Real houses"] },
-      { q: "How long did it take Lucas to build his school?", options: ["One weekend", "*Three weekends", "Two months"] },
+      { q: "What does Logan want to prove about Minecraft?", options: ["*It's not just for young children", "It's easy", "It's the best-selling game"] },
+      { q: "Why is Minecraft so creative, according to Logan?", options: ["*Because it's so simple", "Because of the music", "Because it has lots of rules"] },
+      { q: "Which of these does Logan NOT say players have built?", options: ["Working computers", "Copies of real places", "*Real houses"] },
+      { q: "How long did it take Logan to build his school?", options: ["One weekend", "*Three weekends", "Two months"] },
       { q: "What do you have at the start of survival mode?", options: ["*Nothing at all", "A house", "Lots of food"] },
       { q: "Why do you need a shelter before night?", options: ["*Dangerous creatures appear", "It gets very cold", "You need to sleep"] },
       { q: "What do you learn without noticing in survival mode?", options: ["*How to plan and use things carefully", "How to fight", "How to draw"] },
-      { q: "Where does Lucas's cousin live?", options: ["Next door", "In the same town", "*Abroad"] },
+      { q: "Where does Logan's cousin live?", options: ["Next door", "In the same town", "*Abroad"] },
       { q: "What was special about the castle they built?", options: ["*It had a hidden room", "It was the tallest building", "It was made of gold"] },
       { q: "How long did they spend on the castle?", options: ["A weekend", "*About two weeks", "Three months"] },
       { q: "What do some schools use Minecraft to teach?", options: ["*History and coding", "Maths and music", "Art and sport"] },
-      { q: "Why did Lucas and his parents make an agreement?", options: ["*Because it's easy to play for too long", "Because his marks went down", "Because the game is expensive"] }
+      { q: "Why did Logan and his parents make an agreement?", options: ["*Because it's easy to play for too long", "Because his marks went down", "Because the game is expensive"] }
     ],
     finish: [
       "On the surface, | it's simple.",
@@ -5890,14 +5890,14 @@ Of course, it's easy to lose track of time, so my parents and I agreed on a limi
     level: "B2",
     topic: "Games",
     grammar: ["Present Simple", "Passive", "Modal Verbs", "Comparatives & Superlatives"],
-    intro: "Lucas argues that Minecraft is a game about creativity, planning and cooperation.",
+    intro: "Logan argues that Minecraft is a game about creativity, planning and cooperation.",
     dictation: "1, 4, 6, 8, 11-12, 14, 17-19, 21, 23-24, 26-29, 31-32",
     audio: "audio/uk/favourite-game-b2.mp3",
     audioUS: "audio/us/favourite-game-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.05 10.53 13.88 20.51 33.33 36.94 45.02 49.43 56.89 61.68 64.82 71.77 84.2 91.06 93.7 97.04 101.41 108.75 117 120.79 126.84 132.5 136.77 145.09 152.96 156.78 161.34 166.95 172.66 178.06 184.3",
-    audioCutsUS: "1.62 10.6 13 19.82 33.99 36.81 45.49 49.43 56.98 61.19 63.49 70.47 83.86 90.62 92.47 95.01 98.81 106.17 114.22 117.25 123.05 128.55 132.06 140.97 149.14 152.15 156.27 161.6 167.14 172.2 178.28",
-    text: `Hi, I'm Lucas. My favourite game is Minecraft, and I'm used to the reaction that usually follows: a raised eyebrow and the comment that it's "for little kids". I understand why people think that. The graphics are deliberately blocky, and there are no complicated storylines or realistic explosions. But I'd argue that this simplicity is precisely what makes it one of the most creative and influential games ever made, and the sales figures support me: it's frequently described as the best-selling video game of all time.
+    audioCuts: "2.32 10.8 14.15 20.78 33.6 37.21 45.29 49.7 57.16 61.95 65.09 72.04 84.47 91.33 93.97 97.31 101.68 109.02 117.27 121.06 127.11 132.77 137.04 145.36 153.23 157.05 161.61 167.22 172.93 178.33 184.57",
+    audioCutsUS: "1.58 10.56 12.96 19.78 33.95 36.77 45.45 49.39 56.94 61.15 63.45 70.43 83.82 90.58 92.43 94.97 98.77 106.13 114.18 117.21 123.01 128.51 132.02 140.93 149.1 152.11 156.23 161.56 167.1 172.16 178.24",
+    text: `Hi, I'm Logan. My favourite game is Minecraft, and I'm used to the reaction that usually follows: a raised eyebrow and the comment that it's "for little kids". I understand why people think that. The graphics are deliberately blocky, and there are no complicated storylines or realistic explosions. But I'd argue that this simplicity is precisely what makes it one of the most creative and influential games ever made, and the sales figures support me: it's frequently described as the best-selling video game of all time.
 
 The basic concept couldn't be simpler. The game world is made entirely of cubes, each representing a different material such as soil, stone, wood, sand or iron. You can break blocks, collect them and place them wherever you like. The world is generated randomly, so no two players start in exactly the same place, and it's practically endless. You could walk in one direction for days without reaching the edge.
 
@@ -5911,18 +5911,18 @@ For me, though, the social side matters most. My cousin lives abroad, and we rar
 
 I'll admit it's easy to lose track of time, so my parents and I have agreed on clear limits. But I'm convinced the game has made me more creative, patient and cooperative, not less.`,
     questions: [
-      { q: "Why does Lucas call survival mode \"economics\"?", options: ["*You must decide how to use limited resources", "You can buy and sell", "It's boring"] },
-      { q: "What did Lucas's model of his school include?", options: ["*A slightly bent bike shed", "His classroom only", "The teachers"] },
-      { q: "How does Lucas explain why some people think Minecraft is childish?", options: ["*The graphics are simple and there's no big story", "It's very cheap", "It's only played by children"] },
-      { q: "What proves Minecraft's popularity, according to Lucas?", options: ["*How many copies it has sold", "The awards it has won", "How many players are adults"] },
+      { q: "Why does Logan call survival mode \"economics\"?", options: ["*You must decide how to use limited resources", "You can buy and sell", "It's boring"] },
+      { q: "What did Logan's model of his school include?", options: ["*A slightly bent bike shed", "His classroom only", "The teachers"] },
+      { q: "How does Logan explain why some people think Minecraft is childish?", options: ["*The graphics are simple and there's no big story", "It's very cheap", "It's only played by children"] },
+      { q: "What proves Minecraft's popularity, according to Logan?", options: ["*How many copies it has sold", "The awards it has won", "How many players are adults"] },
       { q: "How big is a Minecraft world?", options: ["*So big it almost has no end", "About the size of a town", "As big as a real country"] },
-      { q: "What is the most important thing about the game for Lucas?", options: ["*Playing together with his cousin", "Building alone", "Fighting creatures"] },
+      { q: "What is the most important thing about the game for Logan?", options: ["*Playing together with his cousin", "Building alone", "Fighting creatures"] },
       { q: "What makes creepers dangerous?", options: ["*They approach quietly and blow up", "They're very fast", "They fly"] },
       { q: "What can't you do in survival mode that you can in creative mode?", options: ["*Fly and have endless materials", "Build", "Collect blocks"] },
       { q: "Which subject is NOT mentioned as taught with the education edition?", options: ["Chemistry", "Coding", "*Geography"] },
       { q: "How did the castle project with his cousin go?", options: ["*It took weeks and needed compromise", "It was finished in a day", "They gave up"] },
-      { q: "Why have Lucas and his parents set rules?", options: ["*He can easily play for too long", "His marks dropped", "The game is violent"] },
-      { q: "What does Lucas say the game has done for him?", options: ["*Made him more creative and better at working with others", "Made him tired", "Made him want to be a programmer"] }
+      { q: "Why have Logan and his parents set rules?", options: ["*He can easily play for too long", "His marks dropped", "The game is violent"] },
+      { q: "What does Logan say the game has done for him?", options: ["*Made him more creative and better at working with others", "Made him tired", "Made him want to be a programmer"] }
     ],
     finish: [
       "The graphics are deliberately blocky, and there are no | complicated storylines or realistic explosions.",
@@ -5941,14 +5941,14 @@ I'll admit it's easy to lose track of time, so my parents and I have agreed on c
     level: "A1",
     topic: "Culture: the USA",
     grammar: ["Present Simple"],
-    intro: "Ethan from the USA loves Thanksgiving.",
+    intro: "Declan from the USA loves Thanksgiving.",
     audio: "audio/uk/favourite-holiday-a1.mp3",
     audioUS: "audio/us/favourite-holiday-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "3.96 7.65 11.29 15.53 19.73 22.58 25.07 29.18 32.6 35.09 39.81 44.02 48.31 51.69",
-    audioCutsUS: "3.15 5.96 8.58 12.04 15.43 17.43 19.5 22.6 25.14 27.07 31.35 34.84 38.42 40.96",
-    text: `Hi, I'm Ethan, and I live in the USA. My favourite holiday is Thanksgiving. It's in November, on a Thursday.
+    audioCuts: "4.37 8.06 11.7 15.94 20.14 22.99 25.48 29.59 33.01 35.5 40.22 44.43 48.72 52.1",
+    audioCutsUS: "3.46 6.27 8.89 12.35 15.74 17.74 19.81 22.91 25.45 27.38 31.66 35.15 38.73 41.27",
+    text: `Hi, I'm Declan, and I live in the USA. My favourite holiday is Thanksgiving. It's in November, on a Thursday.
 
 On Thanksgiving, my family comes to our house. My grandparents, my aunts and my cousins come. There are twenty people!
 
@@ -5958,13 +5958,13 @@ Before dinner, we say thank you for good things in our lives. I say thank you fo
 
 In the morning, we watch a big parade on TV. In the afternoon, we watch football. I love Thanksgiving!`,
     questions: [
-      { q: "Where does Ethan live?", options: ["In England", "*In the USA", "In Australia"] },
+      { q: "Where does Declan live?", options: ["In England", "*In the USA", "In Australia"] },
       { q: "What is his favourite holiday?", options: ["Christmas", "Halloween", "*Thanksgiving"] },
       { q: "When is it?", options: ["In December", "*In November", "In October"] },
       { q: "On which day of the week is it?", options: ["On a Monday", "*On a Thursday", "On a Sunday"] },
       { q: "How many people come to his house?", options: ["Ten", "*Twenty", "Fifty"] },
       { q: "What do they eat?", options: ["*Turkey, potatoes and vegetables", "Pizza and pasta", "Fish and chips"] },
-      { q: "What is Ethan's favourite dessert?", options: ["Chocolate cake", "*Pumpkin pie", "Ice cream"] },
+      { q: "What is Declan's favourite dessert?", options: ["Chocolate cake", "*Pumpkin pie", "Ice cream"] },
       { q: "What do they do before dinner?", options: ["*They say thank you for good things", "They open presents", "They sing songs"] },
       { q: "What do they watch in the morning?", options: ["A film", "*A big parade", "Football"] },
       { q: "What do they watch in the afternoon?", options: ["*Football", "Cartoons", "The news"] }
@@ -5984,13 +5984,13 @@ In the morning, we watch a big parade on TV. In the afternoon, we watch football
     level: "A2",
     topic: "Culture: the USA",
     grammar: ["Present Simple", "Past Simple"],
-    intro: "Parades, football and pumpkin pie: Ethan's Thanksgiving.",
+    intro: "Parades, football and pumpkin pie: Declan's Thanksgiving.",
     audio: "audio/uk/favourite-holiday-a2.mp3",
     audioUS: "audio/us/favourite-holiday-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.2 11.18 15.2 21.18 25.01 30.29 35.01 41.49 48.49 53.02 57.88 59.99",
-    audioCutsUS: "3.5 10.46 13.76 19.59 22.82 27.89 32.26 38.59 45.76 49.79 54.13 55.77",
-    text: `Hi, I'm Ethan, and I'm from Ohio in the USA. For many Americans, Thanksgiving is as important as Christmas, and it's definitely my favourite holiday.
+    audioCuts: "4.48 11.46 15.48 21.46 25.29 30.57 35.29 41.77 48.77 53.3 58.16 60.27",
+    audioCutsUS: "4.02 10.98 14.28 20.11 23.34 28.41 32.78 39.11 46.28 50.31 54.65 56.29",
+    text: `Hi, I'm Declan, and I'm from Ohio in the USA. For many Americans, Thanksgiving is as important as Christmas, and it's definitely my favourite holiday.
 
 Thanksgiving is on the fourth Thursday in November. Most people don't go to work or school, and families travel across the country to be together. It's one of the busiest travel days of the year.
 
@@ -6000,16 +6000,16 @@ The dinner is huge, with turkey, stuffing, mashed potatoes, cranberry sauce and,
 
 The next day is called Black Friday, when shops have big sales. My mum loves it. I prefer to stay at home and eat the leftovers!`,
     questions: [
-      { q: "Where is Ethan from?", options: ["*Ohio in the USA", "New York", "Canada"] },
+      { q: "Where is Declan from?", options: ["*Ohio in the USA", "New York", "Canada"] },
       { q: "When is Thanksgiving?", options: ["*On the fourth Thursday in November", "On the first Monday in November", "At the end of December"] },
       { q: "Why is it one of the busiest travel days?", options: ["*Families travel across the country to be together", "Everyone goes on holiday abroad", "Schools have trips"] },
       { q: "Where is the famous parade?", options: ["In Ohio", "*In New York", "In Washington"] },
       { q: "What can you see in the parade?", options: ["*Marching bands and giant balloons", "Old cars and planes", "Animals from the zoo"] },
-      { q: "What do Ethan's dad and uncles do in the afternoon?", options: ["They cook", "*They watch American football", "They go for a walk"] },
-      { q: "Which food is NOT in the dinner Ethan describes?", options: ["Turkey", "Cranberry sauce", "*Roast beef"] },
+      { q: "What do Declan's dad and uncles do in the afternoon?", options: ["They cook", "*They watch American football", "They go for a walk"] },
+      { q: "Which food is NOT in the dinner Declan describes?", options: ["Turkey", "Cranberry sauce", "*Roast beef"] },
       { q: "What does everyone do before they eat?", options: ["*Says one thing they're thankful for", "Sings a song", "Opens presents"] },
       { q: "What happens on Black Friday?", options: ["*Shops have big sales", "Everyone goes back to school", "There's another parade"] },
-      { q: "What does Ethan prefer to do on Black Friday?", options: ["Go shopping", "*Stay at home and eat the leftovers", "Visit friends"] }
+      { q: "What does Declan prefer to do on Black Friday?", options: ["Go shopping", "*Stay at home and eat the leftovers", "Visit friends"] }
     ],
     finish: [
       "Thanksgiving is on | the fourth Thursday in November.",
@@ -6026,14 +6026,14 @@ The next day is called Black Friday, when shops have big sales. My mum loves it.
     level: "B1",
     topic: "Culture: the USA",
     grammar: ["Present Simple", "Past Simple"],
-    intro: "Ethan explains what Thanksgiving means to his family, and its history.",
+    intro: "Declan explains what Thanksgiving means to his family, and its history.",
     dictation: "1-3, 6-8, 10, 13-22",
     audio: "audio/uk/favourite-holiday-b1.mp3",
     audioUS: "audio/us/favourite-holiday-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.62 10.53 15.18 22.7 33.79 37.84 43.62 50.15 57.26 61.52 68.89 77.19 81.11 88 91.81 98.62 105.78 112.23 117.06 121.48 126.06",
-    audioCutsUS: "2.83 9.92 14.03 22.07 33.58 37.09 42.64 49.16 56.33 60.12 67.8 76.28 79.63 86.79 89.94 96.84 104.09 110.79 115.23 119.3 123.48",
-    text: `Hi, I'm Ethan, and I live in Ohio. If you ask Americans about their favourite holiday, a lot of them will say Thanksgiving, and I'm one of them.
+    audioCuts: "3.95 10.86 15.51 23.03 34.12 38.17 43.95 50.48 57.59 61.85 69.22 77.52 81.44 88.33 92.14 98.95 106.11 112.56 117.39 121.81 126.39",
+    audioCutsUS: "3.18 10.27 14.38 22.42 33.93 37.44 42.99 49.51 56.68 60.47 68.15 76.63 79.98 87.14 90.29 97.19 104.44 111.14 115.58 119.65 123.83",
+    text: `Hi, I'm Declan, and I live in Ohio. If you ask Americans about their favourite holiday, a lot of them will say Thanksgiving, and I'm one of them.
 
 The holiday is celebrated on the fourth Thursday in November. Its story usually begins more than four hundred years ago, when English settlers and Native Americans shared a harvest meal. Today, historians point out that the real history is more complicated and painful, especially for Native American communities, and we talked about that a lot in class this year.
 
@@ -6047,18 +6047,18 @@ Before we eat, each person says what they're grateful for this year. It sounds s
 
 What I love about Thanksgiving is that it isn't about presents. It's about slowing down and noticing what you already have.`,
     questions: [
-      { q: "Which part of the United States is Ethan from?", options: ["*Ohio", "New York", "Texas"] },
+      { q: "Which part of the United States is Declan from?", options: ["*Ohio", "New York", "Texas"] },
       { q: "When does Thanksgiving take place?", options: ["*On a Thursday in late November", "On the last Monday in November", "Always on the twenty-fifth of November"] },
       { q: "What is the traditional story about?", options: ["*A meal shared by newcomers from England and the people already living there", "The first American president", "A battle that ended a war"] },
-      { q: "Why did Ethan's class discuss the holiday's history?", options: ["*The true story was harder for Native Americans than the traditional one", "It was in their exam", "Ethan's teacher is Native American"] },
-      { q: "How do Ethan's relatives get to his house?", options: ["*They spend hours in the car", "They fly", "They live nearby"] },
-      { q: "What does Ethan's family watch in the morning?", options: ["*A parade in a big city", "American football", "A film"] },
-      { q: "Which of these is NOT on Ethan's Thanksgiving table?", options: ["Sweet potatoes", "Cranberry sauce", "*Roast beef"] },
-      { q: "What does Ethan's uncle do every year?", options: ["*Falls asleep during the game", "Cooks the turkey", "Goes shopping"] },
+      { q: "Why did Declan's class discuss the holiday's history?", options: ["*The true story was harder for Native Americans than the traditional one", "It was in their exam", "Declan's teacher is Native American"] },
+      { q: "How do Declan's relatives get to his house?", options: ["*They spend hours in the car", "They fly", "They live nearby"] },
+      { q: "What does Declan's family watch in the morning?", options: ["*A parade in a big city", "American football", "A film"] },
+      { q: "Which of these is NOT on Declan's Thanksgiving table?", options: ["Sweet potatoes", "Cranberry sauce", "*Roast beef"] },
+      { q: "What does Declan's uncle do every year?", options: ["*Falls asleep during the game", "Cooks the turkey", "Goes shopping"] },
       { q: "What happens in shops the day after Thanksgiving?", options: ["*Christmas sales start", "They close", "They sell turkeys"] },
-      { q: "What does Ethan's family do that day?", options: ["*Stay in and finish the food", "Go to the sales", "Visit grandparents"] },
+      { q: "What does Declan's family do that day?", options: ["*Stay in and finish the food", "Go to the sales", "Visit grandparents"] },
       { q: "What happens just before the meal?", options: ["*Everyone says what they're thankful for", "They give presents", "They pray in church"] },
-      { q: "Why does Ethan like Thanksgiving so much?", options: ["*It's about appreciating what you have, not getting things", "There are lots of presents", "He doesn't have to go to school"] }
+      { q: "Why does Declan like Thanksgiving so much?", options: ["*It's about appreciating what you have, not getting things", "There are lots of presents", "He doesn't have to go to school"] }
     ],
     finish: [
       "The holiday is celebrated | on the fourth Thursday in November.",
@@ -6075,14 +6075,14 @@ What I love about Thanksgiving is that it isn't about presents. It's about slowi
     level: "B2",
     topic: "Culture: the USA",
     grammar: ["Present Simple", "Past Simple", "Past Perfect", "Passive"],
-    intro: "Ethan describes Thanksgiving in Ohio, from its complicated history to his family's traditions.",
+    intro: "Declan describes Thanksgiving in Ohio, from its complicated history to his family's traditions.",
     dictation: "1-2, 4-5, 7, 9-12, 14, 17-18, 21, 23-28",
     audio: "audio/uk/favourite-holiday-b2.mp3",
     audioUS: "audio/us/favourite-holiday-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "4.9 12.14 19.15 25.89 30.1 42.16 49.72 54.99 60.75 66.27 74.52 81.28 84.47 89.18 99.38 107.6 112 120.17 129.66 133.77 138.69 150.03 156.18 161.99 166.88 170.65 177.22",
-    audioCutsUS: "4.25 11.79 18.96 25.48 29.02 41.61 49.69 54.52 59.88 65.27 73.98 80.5 82.81 87.38 98.62 107.29 110.95 119.59 129.68 133.1 137.62 150.44 156.5 162.22 166.52 169.53 175.89",
-    text: `Hi, I'm Ethan, and I live in a suburb of Columbus, Ohio. If you ask Americans to name their favourite holiday, many will choose Thanksgiving over Christmas, and I'm one of them. It's a day that combines enormous amounts of food, family chaos and a surprisingly thoughtful tradition. But it also has a history that's more complicated than the version I learned in elementary school.
+    audioCuts: "5.25 12.49 19.5 26.24 30.45 42.51 50.07 55.34 61.1 66.62 74.87 81.63 84.82 89.53 99.73 107.95 112.35 120.52 130.01 134.12 139.04 150.38 156.53 162.34 167.23 171 177.57",
+    audioCutsUS: "4.72 12.26 19.43 25.95 29.49 42.08 50.16 54.99 60.35 65.74 74.45 80.97 83.28 87.85 99.09 107.76 111.42 120.06 130.15 133.57 138.09 150.91 156.97 162.69 166.99 170 176.36",
+    text: `Hi, I'm Declan, and I live in a suburb of Columbus, Ohio. If you ask Americans to name their favourite holiday, many will choose Thanksgiving over Christmas, and I'm one of them. It's a day that combines enormous amounts of food, family chaos and a surprisingly thoughtful tradition. But it also has a history that's more complicated than the version I learned in elementary school.
 
 Thanksgiving falls on the fourth Thursday of November. The traditional story goes back to sixteen twenty-one, when English settlers, now often called the Pilgrims, shared a three-day harvest feast with members of the Wampanoag people in what is now Massachusetts. The settlers had arrived the year before on a ship called the Mayflower, and many of them had died during their first brutal winter. The Wampanoag had shown the survivors how to grow corn and where to fish. In school, this was presented to us as a friendly meal that symbolised peace.
 
@@ -6096,18 +6096,18 @@ Before we eat, we go around the table and everyone says one thing they're thankf
 
 After dinner, almost everyone collapses. The adults watch American football, my uncle falls asleep, and the kitchen looks like a battlefield. And I can honestly say there's nowhere I'd rather be.`,
     questions: [
-      { q: "Why does Ethan think it matters to know the full history of Thanksgiving?", options: ["*Being thankful shouldn't mean forgetting how things were gained", "It's in the exam", "It makes the holiday more fun"] },
-      { q: "What has changed in how Ethan learned about Thanksgiving?", options: ["*Older classes looked at a more honest version", "He stopped studying it", "He learned it from his grandparents"] },
+      { q: "Why does Declan think it matters to know the full history of Thanksgiving?", options: ["*Being thankful shouldn't mean forgetting how things were gained", "It's in the exam", "It makes the holiday more fun"] },
+      { q: "What has changed in how Declan learned about Thanksgiving?", options: ["*Older classes looked at a more honest version", "He stopped studying it", "He learned it from his grandparents"] },
       { q: "Why did the settlers need help from the Wampanoag?", options: ["*Many had died during a terrible winter", "They had lost their ship", "They were lost"] },
       { q: "When did Thanksgiving become an official holiday?", options: ["*During the Civil War", "In sixteen twenty-one", "In the twentieth century"] },
       { q: "What happened to relations between the settlers and Native Americans later?", options: ["*They became violent and Native Americans lost land", "They became close friends", "They signed a peace treaty"] },
       { q: "Why is Thanksgiving a very busy time on the roads and at airports?", options: ["*Many families travel to be together", "It's the start of the holidays", "People go shopping"] },
-      { q: "What makes Ethan's family laugh at dinner?", options: ["*His young cousins' answers", "His uncle's jokes", "The parade"] },
-      { q: "Which kind of pie does Ethan NOT mention?", options: ["Pecan", "Pumpkin", "*Cherry"] },
-      { q: "Why does the turkey need constant attention?", options: ["*It cooks for a long time", "It's too big for the oven", "Ethan's mum doesn't like cooking"] },
-      { q: "What does Ethan say about the reasons people give for being thankful?", options: ["*Some can be surprisingly emotional", "They're always funny", "They're always the same"] },
+      { q: "What makes Declan's family laugh at dinner?", options: ["*His young cousins' answers", "His uncle's jokes", "The parade"] },
+      { q: "Which kind of pie does Declan NOT mention?", options: ["Pecan", "Pumpkin", "*Cherry"] },
+      { q: "Why does the turkey need constant attention?", options: ["*It cooks for a long time", "It's too big for the oven", "Declan's mum doesn't like cooking"] },
+      { q: "What does Declan say about the reasons people give for being thankful?", options: ["*Some can be surprisingly emotional", "They're always funny", "They're always the same"] },
       { q: "How long was the first harvest feast?", options: ["*Three days", "One afternoon", "A week"] },
-      { q: "How does Ethan feel at the end of the day?", options: ["*There's nowhere he'd rather be", "Exhausted and unhappy", "Glad it's over"] }
+      { q: "How does Declan feel at the end of the day?", options: ["*There's nowhere he'd rather be", "Exhausted and unhappy", "Glad it's over"] }
     ],
     finish: [
       "But it also has a history that's more complicated | than the version I learned in elementary school.",
@@ -6487,14 +6487,14 @@ So, if you really want to know me, don't just ask me questions. Come up to the a
     level: "A1",
     topic: "Music",
     grammar: ["Present Simple"],
-    intro: "Dan tells us about Ed Sheeran.",
+    intro: "Reuben tells us about Ed Sheeran.",
     audio: "audio/uk/favourite-singer-a1.mp3",
     audioUS: "audio/us/favourite-singer-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.4 5.92 8.48 13.63 17.11 20.36 24.01 28.74 34.41 37.51 42.27 46.04",
-    audioCutsUS: "1.63 4.2 6.08 10.62 13.27 15.6 18.26 22.3 27.79 30.1 34.05 37.16",
-    text: `Hi, I'm Dan. My favourite singer is Ed Sheeran. He's from England.
+    audioCuts: "2.76 6.28 8.84 13.99 17.47 20.72 24.37 29.1 34.77 37.87 42.63 46.4",
+    audioCutsUS: "1.73 4.3 6.18 10.72 13.37 15.7 18.36 22.4 27.89 30.2 34.15 37.26",
+    text: `Hi, I'm Reuben. My favourite singer is Ed Sheeran. He's from England.
 
 Ed has red hair, and he usually wears jeans and a T-shirt. He sings, and he plays the guitar. He writes his songs, too.
 
@@ -6502,7 +6502,7 @@ On stage, Ed is often alone. He has a guitar and a special machine called a loop
 
 I listen to his songs every day on the bus to school. I can play two of his songs on my guitar. One day, I want to see him in concert.`,
     questions: [
-      { q: "Who is Dan's favourite singer?", options: ["Harry Styles", "*Ed Sheeran", "Adele"] },
+      { q: "Who is Reuben's favourite singer?", options: ["Harry Styles", "*Ed Sheeran", "Adele"] },
       { q: "Where is Ed from?", options: ["America", "*England", "Ireland"] },
       { q: "What colour is his hair?", options: ["Black", "Brown", "*Red"] },
       { q: "What does he usually wear?", options: ["*Jeans and a T-shirt", "A suit", "Sports clothes"] },
@@ -6510,8 +6510,8 @@ I listen to his songs every day on the bus to school. I can play two of his song
       { q: "Who writes his songs?", options: ["His friends", "*Ed", "His band"] },
       { q: "What is a loop pedal?", options: ["A bike", "*A special machine", "A guitar"] },
       { q: "What does it sound like?", options: ["*A big band", "A quiet song", "A radio"] },
-      { q: "When does Dan listen to his songs?", options: ["At night", "*On the bus to school", "At lunch"] },
-      { q: "What does Dan want to do one day?", options: ["Meet Ed", "Write a song", "*See him in concert"] }
+      { q: "When does Reuben listen to his songs?", options: ["At night", "*On the bus to school", "At lunch"] },
+      { q: "What does Reuben want to do one day?", options: ["Meet Ed", "Write a song", "*See him in concert"] }
     ],
     finish: [
       "Ed has red hair, and | he usually wears jeans and a T-shirt.",
@@ -6532,9 +6532,9 @@ I listen to his songs every day on the bus to school. I can play two of his song
     audio: "audio/uk/favourite-singer-a2.mp3",
     audioUS: "audio/us/favourite-singer-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.18 8.04 12.14 18.5 23.36 28.5 32.07 36.91 42.88 47.93 54.12",
-    audioCutsUS: "1.53 7.06 10.55 16.77 21.22 26.02 28.71 33.21 39.22 43.85 49.87",
-    text: `Hi, I'm Dan. My favourite singer is Ed Sheeran, and I like him for his music and for his story.
+    audioCuts: "2.48 8.34 12.44 18.8 23.66 28.8 32.37 37.21 43.18 48.23 54.42",
+    audioCutsUS: "1.63 7.16 10.65 16.87 21.32 26.12 28.81 33.31 39.32 43.95 49.97",
+    text: `Hi, I'm Reuben. My favourite singer is Ed Sheeran, and I like him for his music and for his story.
 
 Ed grew up in a small town in the east of England. He started playing the guitar when he was a child, and he wrote his first songs as a young teenager. When he was a boy, he had a stammer, so speaking was sometimes difficult. He practised by rapping along to fast songs, and it helped him a lot.
 
@@ -6544,7 +6544,7 @@ Then a song he put online became popular, and everything changed. Now he plays i
 
 His story shows that if you work hard and don't give up, your dreams can come true.`,
     questions: [
-      { q: "Why does Dan like Ed Sheeran?", options: ["Only for his music", "*For his music and his story", "For his clothes"] },
+      { q: "Why does Reuben like Ed Sheeran?", options: ["Only for his music", "*For his music and his story", "For his clothes"] },
       { q: "Where did Ed grow up?", options: ["In London", "*In a small town in the east of England", "In Scotland"] },
       { q: "When did he write his first songs?", options: ["*As a young teenager", "When he was thirty", "At university"] },
       { q: "What problem did he have as a boy?", options: ["He couldn't hear well", "*He had a stammer", "He was very shy"] },
@@ -6570,14 +6570,14 @@ His story shows that if you work hard and don't give up, your dreams can come tr
     level: "B1",
     topic: "Music",
     grammar: ["Past Simple"],
-    intro: "Dan explains why Ed Sheeran's success wasn't luck.",
+    intro: "Reuben explains why Ed Sheeran's success wasn't luck.",
     dictation: "1-12, 14, 16-19",
     audio: "audio/uk/favourite-singer-b1.mp3",
     audioUS: "audio/us/favourite-singer-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.18 5.47 12.79 17.24 22.52 28.3 33.77 38.62 45.92 49.98 54.37 58.55 68.45 74.8 82.98 86.43 94.47 102.53",
-    audioCutsUS: "1.53 3.91 12.01 15.98 21.07 26.71 31.69 36.06 43.47 46.96 50.6 54.09 64.45 70.81 79.47 82.13 90.3 98.73",
-    text: `Hi, I'm Dan. My favourite singer is Ed Sheeran. Some people say he's just an ordinary guy with a guitar who got lucky, but I think his story proves the opposite.
+    audioCuts: "2.48 5.77 13.09 17.54 22.82 28.6 34.07 38.92 46.22 50.28 54.67 58.85 68.75 75.1 83.28 86.73 94.77 102.83",
+    audioCutsUS: "1.63 4.01 12.11 16.08 21.17 26.81 31.79 36.16 43.57 47.06 50.7 54.19 64.55 70.91 79.57 82.23 90.4 98.83",
+    text: `Hi, I'm Reuben. My favourite singer is Ed Sheeran. Some people say he's just an ordinary guy with a guitar who got lucky, but I think his story proves the opposite.
 
 Ed grew up in Suffolk, a quiet part of eastern England. As a child, he had a stammer, which made speaking in front of others really hard. He's said that rapping along to a famous album, word for word, helped him control it. Meanwhile, he was teaching himself guitar and writing songs constantly.
 
@@ -6589,7 +6589,7 @@ His big break came in two thousand and eleven, when his first single, The A Team
 
 I play guitar too, and when practice feels pointless, I remember how many empty cafés Ed played in before anyone knew his name.`,
     questions: [
-      { q: "What opinion about Ed Sheeran does Dan disagree with?", options: ["*That he only became famous by chance", "That he can't play guitar", "That he writes bad songs"] },
+      { q: "What opinion about Ed Sheeran does Reuben disagree with?", options: ["*That he only became famous by chance", "That he can't play guitar", "That he writes bad songs"] },
       { q: "What kind of place did Ed grow up in?", options: ["*A quiet area in the east of England", "A busy city", "A village in Ireland"] },
       { q: "What problem did Ed have as a child?", options: ["*He found it hard to speak without stopping", "He couldn't read", "He was very shy on stage"] },
       { q: "How did Ed improve his speech?", options: ["*By copying every word of an album", "By taking singing lessons", "By practising in front of a mirror"] },
@@ -6597,9 +6597,9 @@ I play guitar too, and when practice feels pointless, I remember how many empty 
       { q: "How old was Ed when he moved to London?", options: ["*He was a teenager", "He was in his twenties", "He was a child"] },
       { q: "Where did Ed often sleep in London?", options: ["*At friends' homes", "In hotels", "At his parents' house"] },
       { q: "How did Ed sell his first songs?", options: ["*He sold them himself at his shows", "In big shops", "On the radio"] },
-      { q: "What does Dan say Ed's success came from?", options: ["*Working very hard", "Luck", "A rich family"] },
+      { q: "What does Reuben say Ed's success came from?", options: ["*Working very hard", "Luck", "A rich family"] },
       { q: "What does a loop pedal let Ed do?", options: ["*Sound like a full band on his own", "Play very loudly", "Change his voice"] },
-      { q: "What does Dan think about when he doesn't feel like practising?", options: ["*Ed playing to almost nobody for years", "Ed's most famous song", "Becoming famous himself"] }
+      { q: "What does Reuben think about when he doesn't feel like practising?", options: ["*Ed playing to almost nobody for years", "Ed's most famous song", "Becoming famous himself"] }
     ],
     finish: [
       "Some people say he's just an ordinary guy with a guitar who got lucky, but | I think his story proves the opposite.",
@@ -6616,14 +6616,14 @@ I play guitar too, and when practice feels pointless, I remember how many empty 
     level: "B2",
     topic: "Music",
     grammar: ["Past Simple", "Relative Clauses"],
-    intro: "Dan on Ed Sheeran's long road to success and what it teaches young musicians.",
+    intro: "Reuben on Ed Sheeran's long road to success and what it teaches young musicians.",
     dictation: "1-10, 13-16, 18-21, 23",
     audio: "audio/uk/favourite-singer-b2.mp3",
     audioUS: "audio/us/favourite-singer-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.18 7.36 13.63 20.24 24.25 30.05 38.54 46.83 52.72 58.09 67.53 72.98 79.89 84.09 89.48 93.67 103.97 109.01 113.8 116.35 120.42 130.12",
-    audioCutsUS: "1.53 6.29 12.51 19.56 22.78 28.29 37.51 46.32 51.91 56.84 66.62 71.86 78.9 82.4 87.59 91.33 102.39 107.06 111.23 112.98 116.48 126.82",
-    text: `Hi, I'm Dan. My favourite singer is Ed Sheeran, and I know that's not the coolest answer. He's hugely popular, and people sometimes dismiss him as too ordinary or too commercial. But when you look closely at how he got where he is, it's one of the most impressive stories in modern music.
+    audioCuts: "2.48 7.66 13.93 20.54 24.55 30.35 38.84 47.13 53.02 58.39 67.83 73.28 80.19 84.39 89.78 93.97 104.27 109.31 114.1 116.65 120.72 130.42",
+    audioCutsUS: "1.63 6.39 12.61 19.66 22.88 28.39 37.61 46.42 52.01 56.94 66.72 71.96 79 82.5 87.69 91.43 102.49 107.16 111.33 113.08 116.58 126.92",
+    text: `Hi, I'm Reuben. My favourite singer is Ed Sheeran, and I know that's not the coolest answer. He's hugely popular, and people sometimes dismiss him as too ordinary or too commercial. But when you look closely at how he got where he is, it's one of the most impressive stories in modern music.
 
 Ed grew up in Suffolk, in a creative family. As a child, he had a noticeable stammer, and speaking in class was a real struggle. He's explained that what helped most was learning a very fast rap album by heart and rapping along to it, which forced him to control his speech. It's a small detail, but I find it inspiring: he didn't avoid the thing he found hardest; he practised it until it became a strength.
 
@@ -6635,18 +6635,18 @@ Of course, not every critic loves his music, and that's fine. Taste is personal.
 
 I've been learning guitar for three years, and whenever I feel like giving up, I think about all those half-empty rooms he played in, and I pick up my guitar again.`,
     questions: [
-      { q: "What criticism of Ed Sheeran does Dan mention?", options: ["*He's too ordinary and commercial", "He can't sing", "He copies other singers"] },
+      { q: "What criticism of Ed Sheeran does Reuben mention?", options: ["*He's too ordinary and commercial", "He can't sing", "He copies other singers"] },
       { q: "How did Ed deal with the thing he found hardest as a child?", options: ["*He practised it until he got better", "He avoided it", "He got help from a therapist"] },
       { q: "How did Ed get his first fans?", options: ["*By playing endless small shows and posting videos", "Through a TV competition", "Through his famous family"] },
       { q: "Which of these did Ed NOT do in his early years in London?", options: ["Sleep at friends' homes", "Sell his own CDs", "*Sign a big record deal immediately"] },
       { q: "What is risky about Ed's way of performing live?", options: ["*Every mistake can be heard", "The equipment often breaks", "The audience can't see him"] },
       { q: "What does Ed build up with his loop pedal?", options: ["*Layers of sound he records live", "Recorded music from his albums", "The audience's voices"] },
-      { q: "How does Dan feel about people who don't like Ed's music?", options: ["*That's acceptable, taste is personal", "They're wrong", "They haven't heard him live"] },
-      { q: "What lesson does Dan take from Ed's career?", options: ["*Hard work matters as much as talent", "Talent is all you need", "Luck is the most important thing"] },
-      { q: "How long has Dan been learning guitar?", options: ["One year", "*Three years", "Five years"] },
+      { q: "How does Reuben feel about people who don't like Ed's music?", options: ["*That's acceptable, taste is personal", "They're wrong", "They haven't heard him live"] },
+      { q: "What lesson does Reuben take from Ed's career?", options: ["*Hard work matters as much as talent", "Talent is all you need", "Luck is the most important thing"] },
+      { q: "How long has Reuben been learning guitar?", options: ["One year", "*Three years", "Five years"] },
       { q: "How many people might Ed play to before becoming famous?", options: ["*As few as three", "Thousands", "Nobody"] },
       { q: "Where did Ed grow up?", options: ["*Suffolk", "London", "Ireland"] },
-      { q: "When does Dan think about Ed's early gigs?", options: ["*When he wants to quit", "Before exams", "When he performs"] }
+      { q: "When does Reuben think about Ed's early gigs?", options: ["*When he wants to quit", "Before exams", "When he performs"] }
     ],
     finish: [
       "He's hugely popular, and | people sometimes dismiss him as too ordinary or too commercial.",
@@ -6665,31 +6665,31 @@ I've been learning guitar for three years, and whenever I feel like giving up, I
     level: "A1",
     topic: "Sport",
     grammar: ["Present Simple"],
-    intro: "Ruby tells us about parkour.",
+    intro: "Orla tells us about parkour.",
     audio: "audio/uk/favourite-sport-a1.mp3",
     audioUS: "audio/us/favourite-sport-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.11 4.85 6.8 10.8 13.94 16.73 19.36 23.37 25.59 28.34 30.93 34.76 37.54 39.98",
-    audioCutsUS: "1.79 4.34 6.06 10.01 12.82 15.13 17.53 21.38 23.16 25.66 27.87 31.52 34.08 36.16",
-    text: `Hi, I'm Ruby. My favourite sport is parkour. Do you know it?
+    audioCuts: "2.03 4.77 6.72 10.72 13.86 16.65 19.28 23.29 25.51 28.26 30.97 34.8 37.58 40.02",
+    audioCutsUS: "1.76 4.31 6.03 9.98 12.79 15.1 17.5 21.35 23.13 25.63 27.83 31.48 34.04 36.12",
+    text: `Hi, I'm Orla. My favourite sport is parkour. Do you know it?
 
 In parkour, you run, jump and climb in the city. You jump over walls and run up stairs. You don't need a ball or a team. You only need good shoes.
 
-I go to a parkour class every Tuesday and Thursday. It's in a big gym. We have soft mats, so it's safe. My teacher is called Sam. He is very strong, and he can jump really far.
+I go to a parkour class every Tuesday and Thursday. It's in a big gym. We have soft mats, so it's safe. My teacher is called Joel. He is very strong, and he can jump really far.
 
 Parkour is hard, but it's fun. I feel strong and free. My mum is a bit scared, but I always wear the right clothes and I'm careful.`,
     questions: [
-      { q: "What is Ruby's favourite sport?", options: ["Football", "*Parkour", "Swimming"] },
+      { q: "What is Orla's favourite sport?", options: ["Football", "*Parkour", "Swimming"] },
       { q: "Where do people do parkour?", options: ["In the sea", "*In the city", "In the mountains"] },
       { q: "What do you do in parkour?", options: ["*Run, jump and climb", "Kick a ball", "Ride a bike"] },
       { q: "What do you need?", options: ["A ball", "A team", "*Good shoes"] },
-      { q: "When is Ruby's class?", options: ["*On Tuesday and Thursday", "On Saturday", "Every day"] },
+      { q: "When is Orla's class?", options: ["*On Tuesday and Thursday", "On Saturday", "Every day"] },
       { q: "Where is the class?", options: ["In a park", "*In a big gym", "At school"] },
       { q: "Why is it safe?", options: ["*They have soft mats", "It's slow", "There's no jumping"] },
-      { q: "What is her teacher called?", options: ["Tom", "*Sam", "Max"] },
-      { q: "How does Ruby feel?", options: ["Tired and sad", "*Strong and free", "Scared"] },
-      { q: "Who is a bit scared?", options: ["Ruby", "*Her mum", "Her teacher"] }
+      { q: "What is her teacher called?", options: ["Archie", "*Joel", "Barney"] },
+      { q: "How does Orla feel?", options: ["Tired and sad", "*Strong and free", "Scared"] },
+      { q: "Who is a bit scared?", options: ["Orla", "*Her mum", "Her teacher"] }
     ],
     finish: [
       "You jump over walls | and run up stairs.",
@@ -6706,13 +6706,13 @@ Parkour is hard, but it's fun. I feel strong and free. My mum is a bit scared, b
     level: "A2",
     topic: "Sport",
     grammar: ["Present Simple", "Past Simple"],
-    intro: "Ruby explains what parkour is and how she started.",
+    intro: "Orla explains what parkour is and how she started.",
     audio: "audio/uk/favourite-sport-a2.mp3",
     audioUS: "audio/us/favourite-sport-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "1.9 8.13 10.75 14.39 20.94 23.94 28.52 33.15 37.13 41.84 45.05 47.63 50.86 54.56 57.04",
-    audioCutsUS: "1.62 7.92 10.33 13.91 20.84 23.58 28.45 32.91 36.99 41.65 44.82 46.98 49.85 53.41 55.48",
-    text: `Hi, I'm Ruby. Two years ago, I saw a video of people jumping between buildings, and I thought, "I want to do that!" That's how I discovered parkour.
+    audioCutsUS: "1.65 7.95 10.36 13.94 20.87 23.61 28.48 32.94 37.02 41.68 44.85 47.01 49.88 53.44 55.51",
+    text: `Hi, I'm Orla. Two years ago, I saw a video of people jumping between buildings, and I thought, "I want to do that!" That's how I discovered parkour.
 
 Parkour started in France, in the suburbs of Paris. The idea is to move from one place to another as quickly and smoothly as possible, using only your body. People who do parkour are called traceurs. You jump over walls, climb up rails and land softly, like a cat.
 
@@ -6720,16 +6720,16 @@ It looks dangerous in videos, but beginners don't start on roofs! In my class, w
 
 What I love is that it isn't a competition. Nobody wins or loses. You just try to do a little better than last time. And when I walk around town now, I see the city differently. A wall isn't just a wall. It's a challenge.`,
     questions: [
-      { q: "How did Ruby discover parkour?", options: ["*She saw a video", "Her friend told her", "At school"] },
+      { q: "How did Orla discover parkour?", options: ["*She saw a video", "Her friend told her", "At school"] },
       { q: "Where did parkour start?", options: ["In London", "*In France", "In the USA"] },
       { q: "What is the idea of parkour?", options: ["*To move as quickly and smoothly as possible", "To win races", "To climb mountains"] },
       { q: "What are people who do parkour called?", options: ["Runners", "*Traceurs", "Climbers"] },
       { q: "How do traceurs land?", options: ["*Softly, like a cat", "On their hands", "On a mat only"] },
-      { q: "Where do beginners practise in Ruby's class?", options: ["On roofs", "*On low walls and soft mats", "In the street"] },
+      { q: "Where do beginners practise in Orla's class?", options: ["On roofs", "*On low walls and soft mats", "In the street"] },
       { q: "What do they learn?", options: ["*How to land properly and how to roll", "How to fly", "How to swim"] },
-      { q: "What does Ruby love about parkour?", options: ["*It isn't a competition", "She wins prizes", "It's easy"] },
+      { q: "What does Orla love about parkour?", options: ["*It isn't a competition", "She wins prizes", "It's easy"] },
       { q: "What do you try to do?", options: ["Beat other people", "*Do a little better than last time", "Be the fastest"] },
-      { q: "How does Ruby see a wall now?", options: ["As something boring", "*As a challenge", "As a danger"] }
+      { q: "How does Orla see a wall now?", options: ["As something boring", "*As a challenge", "As a danger"] }
     ],
     finish: [
       "Two years ago, I saw a video | of people jumping between buildings",
@@ -6746,14 +6746,14 @@ What I love is that it isn't a competition. Nobody wins or loses. You just try t
     level: "B1",
     topic: "Sport",
     grammar: ["Present Simple"],
-    intro: "Ruby on the history, the moves and the mindset of parkour.",
+    intro: "Orla on the history, the moves and the mindset of parkour.",
     dictation: "1-4, 7-9, 11-12, 15-22",
     audio: "audio/uk/favourite-sport-b1.mp3",
     audioUS: "audio/us/favourite-sport-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "1.91 7.36 12.52 15.31 24.73 30.09 34.06 37.27 39.95 49.87 54.34 57.27 64.61 71.72 77.36 81.09 84.83 87.92 92.14 96.73 100.53",
-    audioCutsUS: "1.63 7.02 12.59 15.13 25.36 31.12 35.08 38.04 40.4 50.69 55.34 58.04 65.69 73.22 78.9 82.49 86.13 88.97 93.09 97.89 101.4",
-    text: `Hi, I'm Ruby. Whenever I tell people my favourite sport is parkour, they look at me as if I'm crazy. They imagine people leaping across rooftops, and to be fair, that's what you see online. But the reality is very different.
+    audioCutsUS: "1.66 7.05 12.62 15.16 25.39 31.15 35.11 38.07 40.43 50.72 55.37 58.07 65.72 73.25 78.93 82.52 86.16 89 93.12 97.92 101.43",
+    text: `Hi, I'm Orla. Whenever I tell people my favourite sport is parkour, they look at me as if I'm crazy. They imagine people leaping across rooftops, and to be fair, that's what you see online. But the reality is very different.
 
 Parkour began in the late nineteen eighties in the suburbs of Paris, where a group of teenagers started using walls, railings and stairs as an obstacle course. The aim is simple: get from A to B in the most efficient way, using nothing but your body. There's no ball, no equipment and no expensive membership. You just need trainers and somewhere to move.
 
@@ -6765,17 +6765,17 @@ The thing I love most is the mindset. There are no winners or losers, so you onl
 
 Parkour has also made me fitter and more confident. And honestly, I'll never walk past a wall in the same way again.`,
     questions: [
-      { q: "Why do people think Ruby is crazy?", options: ["*They believe parkour is jumping between roofs", "She trains every day", "She's very young"] },
+      { q: "Why do people think Orla is crazy?", options: ["*They believe parkour is jumping between roofs", "She trains every day", "She's very young"] },
       { q: "Where did parkour start?", options: ["*Near Paris", "In London", "In New York"] },
       { q: "What is the main idea of parkour?", options: ["*Moving from one place to another as efficiently as possible", "Doing dangerous tricks", "Running as fast as possible"] },
       { q: "Why is parkour cheap?", options: ["*You don't need equipment or a club membership", "The clubs are free", "Clothes are cheap"] },
-      { q: "How long has Ruby done parkour?", options: ["One year", "*Two years", "Five years"] },
-      { q: "What do they practise most in Ruby's class?", options: ["*The basic moves", "Big jumps", "Climbing buildings"] },
+      { q: "How long has Orla done parkour?", options: ["One year", "*Two years", "Five years"] },
+      { q: "What do they practise most in Orla's class?", options: ["*The basic moves", "Big jumps", "Climbing buildings"] },
       { q: "Why do they practise landing quietly and rolling?", options: ["*To avoid hurting their bodies", "To look good in videos", "To surprise people"] },
-      { q: "What rule does Ruby's class follow?", options: ["*Begin low and only go higher when you're ready", "Always try the highest jump", "Train on rooftops"] },
-      { q: "What does Ruby like most about parkour?", options: ["*The way of thinking", "The videos", "Winning prizes"] },
+      { q: "What rule does Orla's class follow?", options: ["*Begin low and only go higher when you're ready", "Always try the highest jump", "Train on rooftops"] },
+      { q: "What does Orla like most about parkour?", options: ["*The way of thinking", "The videos", "Winning prizes"] },
       { q: "Why is there no competition in parkour?", options: ["*You just try to beat your own fears", "It's too dangerous", "It's not a real sport"] },
-      { q: "How has parkour changed Ruby?", options: ["*She's healthier and believes in herself more", "She's more careful", "She's made new friends abroad"] }
+      { q: "How has parkour changed Orla?", options: ["*She's healthier and believes in herself more", "She's more careful", "She's made new friends abroad"] }
     ],
     finish: [
       "They imagine people leaping across rooftops, and | to be fair, that's what you see online.",
@@ -6792,14 +6792,14 @@ Parkour has also made me fitter and more confident. And honestly, I'll never wal
     level: "B2",
     topic: "Sport",
     grammar: ["Present Simple", "Past Simple"],
-    intro: "Ruby argues that parkour is less about danger and more about discipline.",
+    intro: "Orla argues that parkour is less about danger and more about discipline.",
     dictation: "1-4, 6, 8-10, 12-19, 21-23",
     audio: "audio/uk/favourite-sport-b2.mp3",
     audioUS: "audio/us/favourite-sport-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.06 11.01 13.45 18.16 27.25 34.41 48.38 53.2 59.88 67.21 73.59 79.61 86.53 89.52 95.62 99.15 104.66 108.06 112.7 121.17 126.62 132.09",
-    audioCutsUS: "3.08 11.53 13.71 18.46 27.96 35.77 50.89 55.75 62.42 70.45 77.33 83.53 90.73 93.37 99.66 103.12 108.77 112.08 116.92 126.02 131.84 137.54",
-    text: `Hi, I'm Ruby, and my sport is parkour. If you've only seen it in action films or viral clips, you probably think it's about teenagers risking their lives on rooftops for likes. I'd like to change your mind.
+    audioCuts: "2.98 10.93 13.37 18.08 27.17 34.33 48.3 53.12 59.8 67.13 73.51 79.53 86.45 89.44 95.54 99.07 104.58 107.98 112.62 121.09 126.54 132.01",
+    audioCutsUS: "3.12 11.57 13.75 18.5 28 35.81 50.93 55.79 62.46 70.49 77.37 83.57 90.77 93.41 99.7 103.16 108.81 112.12 116.96 126.06 131.88 137.58",
+    text: `Hi, I'm Orla, and my sport is parkour. If you've only seen it in action films or viral clips, you probably think it's about teenagers risking their lives on rooftops for likes. I'd like to change your mind.
 
 Parkour grew out of the suburbs south of Paris in the late nineteen eighties. A small group of young people, inspired partly by military obstacle training, began treating their concrete neighbourhood as a giant training ground. Their philosophy was efficiency: getting past any obstacle as smoothly as possible, using nothing but your own body. Over time, a more acrobatic style called freerunning developed, with flips and spins added for creativity, but many traceurs, as practitioners are called, still see the original focus on efficiency as the heart of the discipline.
 
@@ -6811,18 +6811,18 @@ For me personally, parkour has been about fear. At first, I froze in front of ju
 
 So, next time you see someone vaulting a wall in the park, don't assume they're being reckless. They've probably spent months preparing for that one smooth movement.`,
     questions: [
-      { q: "What lesson from parkour has Ruby used in other parts of her life?", options: ["*Breaking scary tasks into small steps", "Never giving up", "Always working alone"] },
+      { q: "What lesson from parkour has Orla used in other parts of her life?", options: ["*Breaking scary tasks into small steps", "Never giving up", "Always working alone"] },
       { q: "Why don't serious traceurs get hurt very often?", options: ["*They build up slowly from low heights", "They wear protective clothes", "They only train with coaches"] },
       { q: "What is the community's attitude to the places where they train?", options: ["*They respect them and don't damage anything", "They ignore the rules", "They prefer private gyms"] },
       { q: "What is a traceur?", options: ["*Someone who does parkour", "A coach", "A type of jump"] },
       { q: "How is freerunning different from the original parkour?", options: ["*It adds tricks for creativity", "It's slower", "It's done in teams"] },
-      { q: "What did Ruby learn to tell apart?", options: ["*Real danger and simple nervousness", "Good and bad coaches", "Parkour and freerunning"] },
-      { q: "Where does most of Ruby's training happen?", options: ["*Close to the ground", "On rooftops", "In a gym"] },
+      { q: "What did Orla learn to tell apart?", options: ["*Real danger and simple nervousness", "Good and bad coaches", "Parkour and freerunning"] },
+      { q: "Where does most of Orla's training happen?", options: ["*Close to the ground", "On rooftops", "In a gym"] },
       { q: "What should a good landing sound like?", options: ["*Silent", "Loud", "Like a clap"] },
       { q: "What was the main idea of the first parkour group?", options: ["*To move past obstacles smoothly and efficiently", "To perform for an audience", "To compete with others"] },
-      { q: "How does Ruby want people to see someone jumping a wall in the park?", options: ["*As someone well prepared, not reckless", "As someone showing off", "As a danger to others"] },
+      { q: "How does Orla want people to see someone jumping a wall in the park?", options: ["*As someone well prepared, not reckless", "As someone showing off", "As a danger to others"] },
       { q: "What does \"Be strong to be useful\" suggest about why people train?", options: ["*To be able to help others", "To be famous", "To win prizes"] },
-      { q: "What was Ruby's problem at the beginning?", options: ["*She was too scared to try jumps she could do", "She was too weak", "She kept getting injured"] }
+      { q: "What was Orla's problem at the beginning?", options: ["*She was too scared to try jumps she could do", "She was too weak", "She kept getting injured"] }
     ],
     finish: [
       "If you've only seen it in action films or viral clips, | you probably think it's about teenagers risking their lives on rooftops for likes.",
@@ -6911,7 +6911,7 @@ After the film, we walked to a café and talked about everything. Now we see eac
       { q: "What did Mia do?", options: ["*She started laughing", "She went home", "She cried"] },
       { q: "What did Mia say?", options: ["*Well, this is a date I'll never forget!", "Let's go home!", "Be careful!"] },
       { q: "Where did they go after the film?", options: ["*To a café", "To a party", "Home"] },
-      { q: "What does Mia call Leon now?", options: ["Leo", "*Popcorn", "Clumsy"] }
+      { q: "What does Mia call Leon now?", options: ["Sweetie", "*Popcorn", "Clumsy"] }
     ],
     finish: [
       "Every time I saw her, | I said something stupid",
@@ -7714,15 +7714,15 @@ But earning my own money feels great. I'm saving for a bike, and I've learned to
     audio: "audio/uk/part-time-job-b2.mp3",
     audioUS: "audio/us/part-time-job-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.21 10.02 14.38 18.9 23.86 31.44 40.48 46.3 54.08 60.33 67.12 72.01 75 86.67 89.09 95.19 102.44 107.94 113.29 117.39 124.04 129.96 136.19 139.33 142.41 149.94 153.28 158.31 162.56 167.28 173.31 177.37 185.12",
-    audioCutsUS: "2.34 9.2 13.06 17.03 21.81 29.45 39.05 44.68 52.64 58.79 65.64 70.2 72.38 84.75 86.49 92.42 100.22 105.59 110.58 113.94 120.73 126.48 132.59 134.88 137.12 144.64 147.14 152.03 155.58 159.71 165.53 168.95 176.97",
+    audioCuts: "3.21 10.02 14.38 18.9 23.86 31.44 40.48 46.3 54.08 60.33 67.12 72.01 75 86.67 89.09 95.19 102.77 108.27 113.62 117.72 124.37 130.29 136.95 140.09 143.17 150.7 154.04 159.07 163.32 168.04 174.07 178.13 185.88",
+    audioCutsUS: "2.34 9.2 13.06 17.03 21.81 29.45 39.05 44.68 52.64 58.79 65.64 70.2 72.38 84.75 86.49 92.42 100.34 105.71 110.7 114.06 120.85 126.6 133.17 135.46 137.7 145.22 147.72 152.61 156.16 160.29 166.11 169.53 177.55",
     text: `Hi, I'm Ollie, and I'm fifteen. For the last six months, I've spent every Saturday working in a small independent café on our high street. When I first told my friends, some of them thought I was mad. Why would anyone give up their weekend lie-in to wipe tables? But I've learned more from this job than from almost anything else I've done.
 
 First, a bit about the rules, because a lot of people don't realise that teenagers in Britain can legally work at all. In general, young people can start doing part-time work from the age of thirteen, but there are strict limits designed to protect their education and health. You can't work during school hours, and on school days the number of hours is very limited. On Saturdays and during the holidays, you're allowed to work longer, but there's still a weekly maximum, and you must have a proper break. Certain jobs, such as those involving dangerous machinery, are off-limits entirely. In many areas, employers also need a permit from the local council before a young person can start. Honestly, I found it reassuring that someone had thought about all this.
 
-My shift begins at nine. I arrive a few minutes early, put on my apron and help set up: wiping tables, filling sugar bowls, arranging cakes in the display cabinet and writing the day's specials on the chalkboard outside. Then the doors open. I take orders, serve food and drinks, clear tables and, at the end of the day, help to clean up. I'm not yet allowed to operate the professional coffee machine on my own, but the owner, Maria, has started teaching me. Apparently, a good cappuccino requires much more skill than I'd imagined.
+My shift begins at nine. I arrive a few minutes early, put on my apron and help set up: wiping tables, filling sugar bowls, arranging cakes in the display cabinet and writing the day's specials on the chalkboard outside. Then the doors open. I take orders, serve food and drinks, clear tables and, at the end of the day, help to clean up. I'm not yet allowed to operate the professional coffee machine on my own, but the owner, Nancy, has started teaching me. Apparently, a good cappuccino requires much more skill than I'd imagined.
 
-The part I enjoy most is something I never expected: the customers. A café, I've discovered, is a small community. There's a group of retired women who meet at exactly ten thirty every week and always order the same thing. There's a young dad who comes in with twin toddlers and an expression of total exhaustion. And there's an elderly man called Frank, who tells me a dreadful joke every single Saturday. I've started writing them down.
+The part I enjoy most is something I never expected: the customers. A café, I've discovered, is a small community. There's a group of retired women who meet at exactly ten thirty every week and always order the same thing. There's a young dad who comes in with twin toddlers and an expression of total exhaustion. And there's an elderly man called Stanley, who tells me a dreadful joke every single Saturday. I've started writing them down.
 
 Of course, it isn't all fun. The lunchtime rush can be chaotic, with a queue at the counter, orders piling up and someone inevitably spilling a drink. Washing up afterwards is exhausting. And there are mornings when I'd give anything to stay in bed like my friends.
 
@@ -7732,8 +7732,8 @@ But the benefits far outweigh the disadvantages. Earning my own money has change
       { q: "What surprised Ollie about British law?", options: ["*It protects young workers carefully", "It doesn't allow teenagers to work", "It has no rules"] },
       { q: "Which of these is NOT allowed for teenage workers?", options: ["*Working with dangerous machines", "Working on Saturdays", "Working in a café"] },
       { q: "What has Ollie learned about making coffee?", options: ["*It's harder than he thought", "It's easy", "He doesn't like it"] },
-      { q: "What does Ollie do with Frank's jokes?", options: ["*Writes them down", "Tells them at school", "Ignores them"] },
-      { q: "Which customers always arrive at the same time?", options: ["*A group of retired women", "A young dad", "Frank"] },
+      { q: "What does Ollie do with Stanley's jokes?", options: ["*Writes them down", "Tells them at school", "Ignores them"] },
+      { q: "Which customers always arrive at the same time?", options: ["*A group of retired women", "A young dad", "Stanley"] },
       { q: "How has working changed Ollie's view of money?", options: ["*He questions whether he needs things", "He spends more", "He doesn't care"] },
       { q: "What is the hardest part of Ollie's day?", options: ["*The busy lunchtime and the washing up", "Opening the café", "Talking to customers"] },
       { q: "How has Ollie changed as a person?", options: ["*He's more confident and patient", "He's more tired", "He's less sociable"] },
@@ -7758,14 +7758,14 @@ But the benefits far outweigh the disadvantages. Earning my own money has change
     level: "A1",
     topic: "Technology",
     grammar: ["Present Simple", "Past Simple"],
-    intro: "Lucy uses her phone a lot. Now she has new rules.",
+    intro: "Pippa uses her phone a lot. Now she has new rules.",
     audio: "audio/uk/my-phone-and-me-a1.mp3",
     audioUS: "audio/us/my-phone-and-me-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "1.75 3.53 6.13 8.39 11.45 15.13 17.7 19.91 22.51 26.15 29.4 31.99 36.24 38.8 41.13 43.76 46.41",
-    audioCutsUS: "1.26 2.92 5.12 7.02 9.81 13.34 15.52 17.41 19.59 23.12 26.18 28.43 32.5 34.88 36.88 39.11 41.66",
-    text: `Hi! I'm Lucy. I'm fourteen years old. I love my phone. I watch videos on it every day.
+    audioCuts: "1.75 3.49 6.09 8.35 11.41 15.09 17.66 19.87 22.47 26.11 29.36 31.95 36.2 38.76 41.09 43.72 46.37",
+    audioCutsUS: "1.26 2.91 5.11 7.01 9.8 13.33 15.51 17.4 19.58 23.11 26.17 28.42 32.49 34.87 36.87 39.1 41.65",
+    text: `Hi! I'm Pippa. I'm fourteen years old. I love my phone. I watch videos on it every day.
 
 Last month, my phone told me my screen time. It was five hours a day! That is a lot.
 
@@ -7775,16 +7775,16 @@ The first days were hard. But now I sleep better, and I finish my homework fast.
 
 I still like my phone. But I don't use it all the time. How many hours do you use your phone?`,
     questions: [
-      { q: "How old is Lucy?", options: ["*Fourteen", "Twelve", "Four"] },
-      { q: "What does Lucy watch on her phone?", options: ["*Videos", "Films", "The news"] },
+      { q: "How old is Pippa?", options: ["*Fourteen", "Twelve", "Four"] },
+      { q: "What does Pippa watch on her phone?", options: ["*Videos", "Films", "The news"] },
       { q: "How many hours a day was her screen time?", options: ["Two", "Three", "*Five"] },
       { q: "Where is her phone when she does her homework?", options: ["*In the kitchen", "In her bedroom", "In her bag"] },
       { q: "When does she turn her phone off?", options: ["At eight o'clock", "*At nine o'clock", "At ten o'clock"] },
       { q: "How were the first days?", options: ["*Hard", "Easy", "Boring"] },
       { q: "How does she sleep now?", options: ["*Better", "Worse", "The same"] },
       { q: "What does she play again?", options: ["Football", "*The guitar", "Computer games"] },
-      { q: "What does Lucy love?", options: ["*Music", "Sport", "Dogs"] },
-      { q: "Does Lucy still like her phone?", options: ["*Yes, she does", "No, she doesn't", "She hasn't got a phone"] }
+      { q: "What does Pippa love?", options: ["*Music", "Sport", "Dogs"] },
+      { q: "Does Pippa still like her phone?", options: ["*Yes, she does", "No, she doesn't", "She hasn't got a phone"] }
     ],
     finish: [
       "I watch videos | on it every day.",
@@ -7801,13 +7801,13 @@ I still like my phone. But I don't use it all the time. How many hours do you us
     level: "A2",
     topic: "Technology",
     grammar: ["Past Simple"],
-    intro: "Lucy is surprised by her screen time, so she tries something new.",
+    intro: "Pippa is surprised by her screen time, so she tries something new.",
     audio: "audio/uk/my-phone-and-me-a2.mp3",
     audioUS: "audio/us/my-phone-and-me-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.71 6.43 8.77 12.3 15.5 18.68 21.63 24.84 27.82 31.48 34.58 37.68 40.13 44.02 47.2 51.36",
-    audioCutsUS: "2.7 6.23 8.19 11.64 14.76 17.82 20.63 23.72 26.41 29.99 32.78 35.63 37.85 41.37 44.34 48.39",
-    text: `Hi, I'm Lucy, and I'm fourteen. Last month, my phone showed me my screen time for the week. I was really surprised. I was on my phone for almost five hours every day! Most of the time, I watched short videos.
+    audioCuts: "2.81 6.53 8.87 12.4 15.6 18.78 21.73 24.94 27.92 31.58 34.68 37.78 40.23 44.12 47.3 51.46",
+    audioCutsUS: "2.6 6.13 8.09 11.54 14.66 17.72 20.53 23.62 26.31 29.89 32.68 35.53 37.75 41.27 44.24 48.29",
+    text: `Hi, I'm Pippa, and I'm fourteen. Last month, my phone showed me my screen time for the week. I was really surprised. I was on my phone for almost five hours every day! Most of the time, I watched short videos.
 
 The problem is that the videos never stop. When one finishes, another one starts. Then suddenly it's eleven o'clock at night.
 
@@ -7817,7 +7817,7 @@ But then things got better. I finished my homework faster, and I slept better to
 
 I still love my phone, but now I decide when I use it. Why don't you check your screen time today?`,
     questions: [
-      { q: "How old is Lucy?", options: ["Twelve", "*Fourteen", "Sixteen"] },
+      { q: "How old is Pippa?", options: ["Twelve", "*Fourteen", "Sixteen"] },
       { q: "How long was she on her phone every day?", options: ["About two hours", "*Almost five hours", "Eleven hours"] },
       { q: "What did she watch most of the time?", options: ["Films", "*Short videos", "Music videos"] },
       { q: "What happens when one video finishes?", options: ["*Another one starts", "The phone turns off", "She goes to sleep"] },
@@ -7843,13 +7843,14 @@ I still love my phone, but now I decide when I use it. Why don't you check your 
     level: "B1",
     topic: "Technology",
     grammar: ["Past Simple"],
-    intro: "Lucy finds out how much time she really spends on her phone.",
+    intro: "Pippa finds out how much time she really spends on her phone.",
     dictation: "1-3, 5-8, 10-19",
     audio: "audio/uk/my-phone-and-me-b1.mp3",
-    audioUS: "audio/my-phone-and-me-b1.mp3",
-    audioCredit: "American voice made with ElevenLabs (elevenlabs.io). British voice made with Kokoro (open source).",
-    audioCuts: "2.7 7.02 8.76 14.79 17.45 19.83 25.02 28.08 34.35 37.06 40.41 42.95 47.36 51.8 55.44 58.16 60.56 63.55",
-    text: `Hi, I'm Lucy, and I'm fourteen. Last month, my phone showed me a weekly report of my screen time. I was shocked. I was spending almost five hours a day on my phone, and most of that time was on short videos.
+    audioUS: "audio/us/my-phone-and-me-b1.mp3",
+    audioCredit: "Computer voice made with Kokoro (open source)",
+    audioCuts: "2.8 7.12 8.86 14.89 17.55 19.93 25.12 28.18 34.45 37.16 40.51 43.05 47.46 51.9 55.54 58.26 60.66 63.65",
+    audioCutsUS: "2.41 6.6 8.24 14.59 17.18 19.47 24.83 27.7 34.42 36.99 40.2 42.47 46.78 51.14 54.87 57.6 59.71 62.55",
+    text: `Hi, I'm Pippa, and I'm fourteen. Last month, my phone showed me a weekly report of my screen time. I was shocked. I was spending almost five hours a day on my phone, and most of that time was on short videos.
 
 At first, I didn't believe it. But the videos never stop. One finishes and another one starts, and suddenly it's eleven o'clock at night.
 
@@ -7859,17 +7860,17 @@ But then something changed. I finished my homework much faster, and I started sl
 
 I still love my phone, and I still watch videos. But now I decide when to use it. It doesn't decide for me. Maybe you could check your screen time today. You might be surprised too.`,
     questions: [
-      { q: "How did Lucy find out about her phone use?", options: ["*Her phone told her", "Her mum checked it", "Her teacher asked her"] },
-      { q: "How did Lucy feel when she saw the number?", options: ["Proud", "*Very surprised", "Not worried"] },
-      { q: "What took up most of Lucy's phone time?", options: ["*Videos", "Games", "Messages"] },
+      { q: "How did Pippa find out about her phone use?", options: ["*Her phone told her", "Her mum checked it", "Her teacher asked her"] },
+      { q: "How did Pippa feel when she saw the number?", options: ["Proud", "*Very surprised", "Not worried"] },
+      { q: "What took up most of Pippa's phone time?", options: ["*Videos", "Games", "Messages"] },
       { q: "Why does time disappear so fast with videos?", options: ["*There's always another one", "They're very long", "They're funny"] },
-      { q: "What happened when Lucy was watching videos?", options: ["*It suddenly got very late", "She forgot to eat", "She missed school"] },
-      { q: "During the experiment, where was the phone while Lucy studied?", options: ["*In another room", "In her bag", "On her desk, turned off"] },
-      { q: "When did Lucy stop using her phone in the evening?", options: ["*An hour before going to sleep", "At eight o'clock", "After dinner"] },
+      { q: "What happened when Pippa was watching videos?", options: ["*It suddenly got very late", "She forgot to eat", "She missed school"] },
+      { q: "During the experiment, where was the phone while Pippa studied?", options: ["*In another room", "In her bag", "On her desk, turned off"] },
+      { q: "When did Pippa stop using her phone in the evening?", options: ["*An hour before going to sleep", "At eight o'clock", "After dinner"] },
       { q: "Why were the first days difficult?", options: ["*She kept picking up the phone automatically", "Her friends were angry", "She was bored"] },
-      { q: "What changed about Lucy's homework?", options: ["*It took less time", "It got harder", "She did it with friends"] },
-      { q: "Which instrument did Lucy start playing again?", options: ["Piano", "*Guitar", "Drums"] },
-      { q: "How does Lucy use her phone now?", options: ["*She's in control of it", "She doesn't use it", "Only at weekends"] }
+      { q: "What changed about Pippa's homework?", options: ["*It took less time", "It got harder", "She did it with friends"] },
+      { q: "Which instrument did Pippa start playing again?", options: ["Piano", "*Guitar", "Drums"] },
+      { q: "How does Pippa use her phone now?", options: ["*She's in control of it", "She doesn't use it", "Only at weekends"] }
     ],
     finish: [
       "Last month, my phone showed me | a weekly report of my screen time.",
@@ -7886,14 +7887,14 @@ I still love my phone, and I still watch videos. But now I decide when to use it
     level: "B2",
     topic: "Technology",
     grammar: ["Past Simple", "Past Continuous", "Past Perfect", "Conditionals"],
-    intro: "Lucy investigates why phones are so hard to put down, and how she took back control.",
+    intro: "Pippa investigates why phones are so hard to put down, and how she took back control.",
     dictation: "1, 3, 6, 9, 11-12, 14, 17-18, 20, 26, 28, 30-31, 33-34, 36-38",
     audio: "audio/uk/my-phone-and-me-b2.mp3",
     audioUS: "audio/us/my-phone-and-me-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.7 9.38 13.23 18.02 20.89 25.89 28.73 31.2 37.12 43.24 46.83 51.74 58 64.42 66.91 75.78 82.6 88.48 91.77 94.34 100.45 105.75 109.1 113.75 116.94 120.6 128.06 132.06 138 144.05 147.38 154.91 159.69 162.51 165.02 170.53 174.36",
-    audioCutsUS: "2.69 9.81 13.66 18.64 21.24 26.24 28.8 30.96 36.89 43.13 46.55 51.65 58.19 64.87 67.18 77.12 84.09 90.22 93.42 95.64 102.08 107.29 110.59 115.2 118.22 121.7 129.36 133.18 139.74 146.12 149.25 156.85 161.69 164.37 166.53 171.96 175.72",
-    text: `Hi, I'm Lucy, and I'm fourteen. A few months ago, my phone sent me its usual weekly screen-time report, and for once I actually read it. I was spending an average of almost five hours a day on my phone. That's roughly thirty-five hours a week, nearly as long as a full-time job. Most of it was on short-video apps. What disturbed me most was that I couldn't remember a single thing I'd watched.
+    audioCuts: "2.8 9.48 13.33 18.12 20.99 25.99 28.83 31.3 37.22 43.34 46.93 51.84 58.1 64.52 67.01 75.88 82.7 88.58 91.87 94.44 100.55 105.85 109.2 113.85 117.04 120.7 128.16 132.16 138.1 144.15 147.48 155.01 159.79 162.61 165.12 170.63 174.46",
+    audioCutsUS: "2.59 9.71 13.56 18.54 21.14 26.14 28.7 30.86 36.79 43.03 46.45 51.55 58.09 64.77 67.08 77.02 83.99 90.12 93.32 95.54 101.98 107.19 110.49 115.1 118.12 121.6 129.26 133.08 139.64 146.02 149.15 156.75 161.59 164.27 166.43 171.86 175.62",
+    text: `Hi, I'm Pippa, and I'm fourteen. A few months ago, my phone sent me its usual weekly screen-time report, and for once I actually read it. I was spending an average of almost five hours a day on my phone. That's roughly thirty-five hours a week, nearly as long as a full-time job. Most of it was on short-video apps. What disturbed me most was that I couldn't remember a single thing I'd watched.
 
 My first reaction was denial. Surely the report was wrong. But when I started paying attention, I noticed how often I picked up my phone without deciding to. I'd unlock it to check the time and look up twenty minutes later, having forgotten why I'd opened it.
 
@@ -7907,18 +7908,18 @@ I want to be clear: I'm not against phones. Mine helps me stay in touch with fri
 
 So, here's my challenge. Check your own screen time today, and ask yourself honestly whether you're happy with the answer. If not, try changing just one small habit for a week. You might be surprised by what you get back.`,
     questions: [
-      { q: "How did Lucy's feelings change once she learned how apps are designed?", options: ["*She felt less guilty and more irritated", "She felt more guilty", "She stopped caring"] },
+      { q: "How did Pippa's feelings change once she learned how apps are designed?", options: ["*She felt less guilty and more irritated", "She felt more guilty", "She stopped caring"] },
       { q: "Why do apps want us to stay longer?", options: ["*They earn money from advertising", "They want to help us relax", "They collect our homework"] },
-      { q: "Which of Lucy's changes improved her sleep?", options: ["*Turning the phone off an hour before bed", "Deleting all her apps", "Reading in bed"] },
-      { q: "What does Lucy say scientists still disagree about?", options: ["*Exactly how screens affect sleep", "Whether phones are useful", "How long videos should be"] },
-      { q: "How does Lucy compare her weekly phone use to a job?", options: ["*It was almost as many hours as a full-time job", "It was like a part-time job", "It was less than her school week"] },
-      { q: "What made Lucy realise she used her phone without thinking?", options: ["*She'd open it to check the time and lose twenty minutes", "Her mum told her", "Her battery kept dying"] },
+      { q: "Which of Pippa's changes improved her sleep?", options: ["*Turning the phone off an hour before bed", "Deleting all her apps", "Reading in bed"] },
+      { q: "What does Pippa say scientists still disagree about?", options: ["*Exactly how screens affect sleep", "Whether phones are useful", "How long videos should be"] },
+      { q: "How does Pippa compare her weekly phone use to a job?", options: ["*It was almost as many hours as a full-time job", "It was like a part-time job", "It was less than her school week"] },
+      { q: "What made Pippa realise she used her phone without thinking?", options: ["*She'd open it to check the time and lose twenty minutes", "Her mum told her", "Her battery kept dying"] },
       { q: "Why is never knowing what comes next so powerful?", options: ["*Unpredictable rewards are hard to stop chasing", "It's always funny", "It makes videos shorter"] },
-      { q: "How did Lucy feel in the first days of her experiment?", options: ["*Restless and bored", "Happy and relaxed", "Angry with her friends"] },
-      { q: "What does Lucy still use her phone for?", options: ["*Talking to friends, finding information and music", "Only emergencies", "Nothing"] },
-      { q: "Who should be in control of phone use, according to Lucy?", options: ["*The person, not the app", "Parents", "Schools"] },
-      { q: "What did Lucy notice about her homework during the experiment?", options: ["*She finished it much faster", "It got harder", "She did less of it"] },
-      { q: "What does Lucy NOT suggest?", options: ["*Getting rid of your phone", "Checking your screen time", "Changing one habit"] }
+      { q: "How did Pippa feel in the first days of her experiment?", options: ["*Restless and bored", "Happy and relaxed", "Angry with her friends"] },
+      { q: "What does Pippa still use her phone for?", options: ["*Talking to friends, finding information and music", "Only emergencies", "Nothing"] },
+      { q: "Who should be in control of phone use, according to Pippa?", options: ["*The person, not the app", "Parents", "Schools"] },
+      { q: "What did Pippa notice about her homework during the experiment?", options: ["*She finished it much faster", "It got harder", "She did less of it"] },
+      { q: "What does Pippa NOT suggest?", options: ["*Getting rid of your phone", "Checking your screen time", "Changing one habit"] }
     ],
     finish: [
       "That's roughly thirty-five hours a week, | nearly as long as a full-time job.",
@@ -8114,14 +8115,14 @@ Growing up here isn't all picturesque, though. Rents are high, and many people I
     level: "A1",
     topic: "What would you do?",
     grammar: ["Modal Verbs", "Present Simple"],
-    intro: "Sofia has three ideas for one extra hour every day.",
+    intro: "Bonnie has three ideas for one extra hour every day.",
     audio: "audio/uk/one-extra-hour-a1.mp3",
     audioUS: "audio/us/one-extra-hour-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.29 5.73 8.33 11.17 14.05 16.7 19.41 22.46 25.37 27.61 30.85 33.86 36.27 39.48 42 44.49 47.97 50.02",
-    audioCutsUS: "1.92 5.11 7.28 9.9 12.38 14.7 17.18 19.86 22.48 24.43 27.42 30.18 32.3 35.17 37.26 39.48 42.96 44.79",
-    text: `Hi, I'm Sofia. What can you do with one extra hour every day? I have three ideas.
+    audioCuts: "2.18 5.62 8.22 11.06 13.94 16.59 19.3 22.35 25.26 27.5 30.74 33.75 36.16 39.37 41.89 44.38 47.86 49.91",
+    audioCutsUS: "1.81 5 7.17 9.79 12.27 14.59 17.07 19.75 22.37 24.32 27.31 30.07 32.19 35.06 37.15 39.37 42.85 44.68",
+    text: `Hi, I'm Bonnie. What can you do with one extra hour every day? I have three ideas.
 
 Idea one: I can sleep. I am always tired in the morning. But sleeping is boring.
 
@@ -8133,7 +8134,7 @@ I like idea two. Food makes people happy. One day, I want to cook dinner for my 
 
 What about you? What do you want to do with one extra hour?`,
     questions: [
-      { q: "What is her name?", options: ["Lucy", "*Sofia", "Lily"] },
+      { q: "What is her name?", options: ["Pippa", "*Bonnie", "Hazel"] },
       { q: "How many ideas does she have?", options: ["Two", "*Three", "Four"] },
       { q: "When is she always tired?", options: ["*In the morning", "In the evening", "At lunchtime"] },
       { q: "What can she make now?", options: ["*Toast and pasta", "Pizza", "Soup and cake"] },
@@ -8159,12 +8160,13 @@ What about you? What do you want to do with one extra hour?`,
     level: "A2",
     topic: "What would you do?",
     grammar: ["Conditionals", "Past Simple"],
-    intro: "If every day had one more hour, how would Sofia use it?",
+    intro: "If every day had one more hour, how would Bonnie use it?",
     audio: "audio/uk/one-extra-hour-a2.mp3",
-    audioUS: "audio/one-extra-hour-a2.mp3",
-    audioCredit: "American voice made with ElevenLabs (elevenlabs.io). British voice made with Kokoro (open source).",
-    audioCuts: "3.17 5.26 9.01 11.67 13.41 17.5 20.75 23.99 28.46 32.84 36.4 40.44 43.27 47.46 50.11 55 57.39 60.15",
-    text: `Imagine you get one extra hour every day. What would you do with it? I'm Sofia, and I have thought about this question a lot.
+    audioUS: "audio/us/one-extra-hour-a2.mp3",
+    audioCredit: "Computer voice made with Kokoro (open source)",
+    audioCuts: "3.17 5.26 8.99 11.65 13.39 17.48 20.73 23.97 28.44 32.82 36.38 40.42 43.25 47.44 50.09 54.98 57.37 60.13",
+    audioCutsUS: "3.21 5.23 8.95 11.45 13.17 17.46 20.79 24.27 28.98 33.66 37.42 41.64 44.72 48.82 51.5 56.76 59.12 61.7",
+    text: `Imagine you get one extra hour every day. What would you do with it? I'm Bonnie, and I have thought about this question a lot.
 
 My first idea was simple. I would sleep! I always feel tired in the morning, and I hate my alarm clock. But then I thought that sleeping is a bit boring.
 
@@ -8174,7 +8176,7 @@ My third idea was to spend more time outside. During the week, I'm at school all
 
 In the end, I chose cooking. Food makes people happy, and one day I want to cook dinner for my whole family. But here is the funny thing. Maybe I don't need an extra hour. Maybe I just need to use my phone a little less!`,
     questions: [
-      { q: "What is the speaker's name?", options: ["Lucy", "*Sofia", "Sarah"] },
+      { q: "What is the speaker's name?", options: ["Pippa", "*Bonnie", "Shona"] },
       { q: "What was her first idea?", options: ["*To sleep", "To cook", "To go outside"] },
       { q: "Why did she change her mind about sleeping?", options: ["*She thought it was a bit boring", "Her parents said no", "She is never tired"] },
       { q: "What does she hate?", options: ["Cooking", "*Her alarm clock", "Her dog"] },
@@ -8201,14 +8203,14 @@ In the end, I chose cooking. Food makes people happy, and one day I want to cook
     level: "B1",
     topic: "What would you do?",
     grammar: ["Conditionals", "Present Perfect", "Past Simple"],
-    intro: "Sofia thinks hard about how to use an extra hour, and gets a surprise.",
+    intro: "Bonnie thinks hard about how to use an extra hour, and gets a surprise.",
     dictation: "1-2, 4-6, 8-9, 11, 13, 15, 18, 20-21, 23-25, 27",
     audio: "audio/uk/one-extra-hour-b1.mp3",
     audioUS: "audio/us/one-extra-hour-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.71 5.77 10.6 13.34 14.94 19.1 24.19 27.62 30.9 37.06 39.97 45.41 48.32 56.43 60.52 67.41 71.75 74.48 78.92 82.62 86.19 90.23 94.34 98.53 100.81 105.1",
-    audioCutsUS: "3.61 5.42 10.7 13.23 14.66 19.02 24.28 27.59 30.82 37.29 40.18 46.22 48.98 57.89 61.89 69.29 73.69 76.08 80.88 84.61 88.16 92.23 96.55 100.87 102.93 107.34",
-    text: `Imagine that every day suddenly had one extra hour. How would you spend it? I'm Sofia, and I've spent a surprising amount of time thinking about this question.
+    audioCuts: "3.71 5.77 10.58 13.32 14.92 19.08 24.17 27.6 30.88 37.04 39.95 45.39 48.3 56.41 60.5 67.39 71.73 74.46 78.9 82.6 86.17 90.21 94.32 98.51 100.79 105.08",
+    audioCutsUS: "3.61 5.42 10.65 13.18 14.61 18.97 24.23 27.54 30.77 37.24 40.13 46.17 48.93 57.84 61.84 69.24 73.64 76.03 80.83 84.56 88.11 92.18 96.5 100.82 102.88 107.29",
+    text: `Imagine that every day suddenly had one extra hour. How would you spend it? I'm Bonnie, and I've spent a surprising amount of time thinking about this question.
 
 My first answer was obvious. I'd sleep! I'm exhausted every morning, and I honestly hate my alarm clock. But I soon realised that an extra hour of sleep wouldn't change my life very much.
 
@@ -8222,17 +8224,17 @@ My third idea was to spend more time outdoors. In winter, I leave home when it's
 
 In the end, I chose cooking, because food brings people together. But here's the funny part. When I checked my phone, I realised I already have that extra hour. I just spend it scrolling!`,
     questions: [
-      { q: "What has Sofia been thinking about a lot?", options: ["*What she would do with more time every day", "How to sleep better", "What job to do"] },
-      { q: "Why was sleep Sofia's first idea?", options: ["*She's always very tired in the morning", "She loves her bed", "Her alarm is broken"] },
-      { q: "Why didn't Sofia choose sleep in the end?", options: ["*It wouldn't make a big difference to her life", "Her mum said no", "She already sleeps a lot"] },
+      { q: "What has Bonnie been thinking about a lot?", options: ["*What she would do with more time every day", "How to sleep better", "What job to do"] },
+      { q: "Why was sleep Bonnie's first idea?", options: ["*She's always very tired in the morning", "She loves her bed", "Her alarm is broken"] },
+      { q: "Why didn't Bonnie choose sleep in the end?", options: ["*It wouldn't make a big difference to her life", "Her mum said no", "She already sleeps a lot"] },
       { q: "What can Sofia cook now?", options: ["*Very simple things", "Lots of dishes", "Nothing"] },
-      { q: "Who does Sofia want to learn from?", options: ["*Her grandmother", "Her dad", "A chef on TV"] },
+      { q: "Who does Bonnie want to learn from?", options: ["*Her grandmother", "Her dad", "A chef on TV"] },
       { q: "Why would Clara practise the piano?", options: ["*She has an exam soon", "She wants to be famous", "Her teacher said so"] },
-      { q: "What would Sofia's dad do with the extra hour?", options: ["*Relax in the garden", "Work", "Play video games"] },
-      { q: "What does Sofia's dad say about doing nothing?", options: ["*Most people have forgotten how to do it", "It's a waste of time", "It's boring"] },
-      { q: "What problem does Sofia have in winter?", options: ["*She hardly sees daylight", "She's always cold", "Her dog won't go out"] },
-      { q: "Why did Sofia choose cooking?", options: ["*It brings people together", "It's easy", "It's healthy"] },
-      { q: "What does Sofia discover at the end?", options: ["*She wastes an hour a day on her phone", "She doesn't need an extra hour", "Her grandmother can't teach her"] }
+      { q: "What would Bonnie's dad do with the extra hour?", options: ["*Relax in the garden", "Work", "Play video games"] },
+      { q: "What does Bonnie's dad say about doing nothing?", options: ["*Most people have forgotten how to do it", "It's a waste of time", "It's boring"] },
+      { q: "What problem does Bonnie have in winter?", options: ["*She hardly sees daylight", "She's always cold", "Her dog won't go out"] },
+      { q: "Why did Bonnie choose cooking?", options: ["*It brings people together", "It's easy", "It's healthy"] },
+      { q: "What does Bonnie discover at the end?", options: ["*She wastes an hour a day on her phone", "She doesn't need an extra hour", "Her grandmother can't teach her"] }
     ],
     finish: [
       "I'm exhausted every morning, and | I honestly hate my alarm clock.",
@@ -8249,14 +8251,14 @@ In the end, I chose cooking, because food brings people together. But here's the
     level: "B2",
     topic: "What would you do?",
     grammar: ["Conditionals", "Present Simple", "Past Simple", "Past Perfect"],
-    intro: "Sofia imagines what she'd do with an extra hour every day, and discovers something about time.",
+    intro: "Bonnie imagines what she'd do with an extra hour every day, and discovers something about time.",
     dictation: "1-3, 7, 11, 13, 16-17, 20-21, 23-25, 27-30, 32, 34",
     audio: "audio/uk/one-extra-hour-b2.mp3",
     audioUS: "audio/us/one-extra-hour-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.92 7.91 10.55 20.89 23.32 29.1 32.14 35.52 42.07 47.84 53.69 57.27 61.31 66.23 73.52 79.73 83.34 90.7 94.8 98.98 102.97 106.16 111.64 118.36 124.43 127.6 131.73 138.24 141.37 144.61 147.77 153.83 156.06",
-    audioCutsUS: "1.66 8.1 10.38 21.3 23.36 29.45 32.35 35.72 42.67 48.66 54.62 57.93 61.99 67.26 74.8 81.38 84.71 92.4 96.87 101.07 104.97 108.19 113.99 121.01 127.39 130.22 134.29 141.27 144.46 147.34 150.44 156.67 158.56",
-    text: `Hi, I'm Sofia. Once a year, on the last Sunday in October, the clocks in Britain go back and we all get an extra hour. Most people simply sleep through it. But last October, lying in bed at what my body insisted was eight o'clock and my clock insisted was seven, I started wondering: what if every single day had an extra hour? What would I actually do with it? I ended up asking everyone I know, and the answers revealed a lot about them, and about me.
+    audioCuts: "1.88 7.87 10.51 20.85 23.28 29.06 32.1 35.48 42.03 47.8 53.65 57.23 61.27 66.19 73.48 79.69 83.3 90.66 94.76 98.94 102.93 106.12 111.6 118.32 124.39 127.56 131.69 138.2 141.33 144.57 147.73 153.79 156.02",
+    audioCutsUS: "1.65 8.09 10.37 21.29 23.35 29.44 32.34 35.71 42.66 48.65 54.61 57.92 61.98 67.25 74.79 81.37 84.7 92.39 96.86 101.06 104.96 108.18 113.98 121 127.38 130.21 134.28 141.26 144.45 147.33 150.43 156.66 158.55",
+    text: `Hi, I'm Bonnie. Once a year, on the last Sunday in October, the clocks in Britain go back and we all get an extra hour. Most people simply sleep through it. But last October, lying in bed at what my body insisted was eight o'clock and my clock insisted was seven, I started wondering: what if every single day had an extra hour? What would I actually do with it? I ended up asking everyone I know, and the answers revealed a lot about them, and about me.
 
 My first answer, I'll admit, was sleep. I'm one of those people who are exhausted every morning. My alarm goes off, I press snooze three times, and I drag myself out of bed feeling as though I've been run over. Scientists say that teenagers often need more sleep than adults, so I could probably justify it. But when I thought about it more carefully, I realised that an extra hour in bed wouldn't change my life. It would just make me slightly less grumpy at breakfast.
 
@@ -8270,18 +8272,18 @@ In the end, I chose cooking, because I love the idea that food connects people a
 
 So, last month, I made a deal with myself. Every time I want to open a video app, I'll ask if I'd rather spend those minutes doing something from my list. I don't always succeed. But I've learned to make Grandma's soup, and it's almost as good as hers.`,
     questions: [
-      { q: "What gave Sofia the idea for her question?", options: ["*The clocks changing in autumn", "A school essay", "A film"] },
-      { q: "What did Sofia's research show her about herself?", options: ["*She was already losing more than an hour a day", "She sleeps too little", "She cooks well"] },
-      { q: "Why did Sofia's mum's answer make the family feel guilty?", options: ["*She's often interrupted when she tries to read", "She works too hard", "She never sleeps"] },
-      { q: "What does Sofia joke about her cooking?", options: ["*She can only make toast and pasta", "She burns everything", "She cooks too much"] },
-      { q: "Why does Sofia want to learn Grandma's soup soon?", options: ["*The recipe isn't written anywhere", "Grandma is moving", "Her school has a competition"] },
-      { q: "What would an extra hour of sleep change for Sofia?", options: ["*Only her mood at breakfast", "Her whole life", "Her grades"] },
-      { q: "Which answer did Sofia find predictable?", options: ["*Her brother's", "Her dad's", "Clara's"] },
-      { q: "What does Sofia's dad believe about doing nothing?", options: ["*It's a skill people have lost", "It's lazy", "It's impossible"] },
-      { q: "Why does Sofia long to be outdoors?", options: ["*She hardly sees daylight in winter", "She's training for a race", "She wants a new dog"] },
-      { q: "What rule has Sofia made for herself?", options: ["*To think about her list before opening a video app", "To delete video apps", "To sleep an hour earlier"] },
-      { q: "How successful has Sofia been?", options: ["*Not always, but she's learned the soup", "Completely", "Not at all"] },
-      { q: "Why did Sofia choose cooking in the end?", options: ["*Food links different generations", "It's useful for university", "It's quick"] }
+      { q: "What gave Bonnie the idea for her question?", options: ["*The clocks changing in autumn", "A school essay", "A film"] },
+      { q: "What did Bonnie's research show her about herself?", options: ["*She was already losing more than an hour a day", "She sleeps too little", "She cooks well"] },
+      { q: "Why did Bonnie's mum's answer make the family feel guilty?", options: ["*She's often interrupted when she tries to read", "She works too hard", "She never sleeps"] },
+      { q: "What does Bonnie joke about her cooking?", options: ["*She can only make toast and pasta", "She burns everything", "She cooks too much"] },
+      { q: "Why does Bonnie want to learn Grandma's soup soon?", options: ["*The recipe isn't written anywhere", "Grandma is moving", "Her school has a competition"] },
+      { q: "What would an extra hour of sleep change for Bonnie?", options: ["*Only her mood at breakfast", "Her whole life", "Her grades"] },
+      { q: "Which answer did Bonnie find predictable?", options: ["*Her brother's", "Her dad's", "Clara's"] },
+      { q: "What does Bonnie's dad believe about doing nothing?", options: ["*It's a skill people have lost", "It's lazy", "It's impossible"] },
+      { q: "Why does Bonnie long to be outdoors?", options: ["*She hardly sees daylight in winter", "She's training for a race", "She wants a new dog"] },
+      { q: "What rule has Bonnie made for herself?", options: ["*To think about her list before opening a video app", "To delete video apps", "To sleep an hour earlier"] },
+      { q: "How successful has Bonnie been?", options: ["*Not always, but she's learned the soup", "Completely", "Not at all"] },
+      { q: "Why did Bonnie choose cooking in the end?", options: ["*Food links different generations", "It's useful for university", "It's quick"] }
     ],
     finish: [
       "But last October, lying in bed at what my body insisted was eight o'clock | and my clock insisted was seven",
@@ -8663,14 +8665,14 @@ So, if you're planning a trip to Britain, read the signs carefully. But pay even
     level: "A1",
     topic: "Technology",
     grammar: ["Imperatives", "Present Simple"],
-    intro: "Leo's simple rules for staying safe on the internet.",
+    intro: "Felix's simple rules for staying safe on the internet.",
     audio: "audio/uk/online-safety-a1.mp3",
     audioUS: "audio/us/online-safety-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.56 5.26 9.88 14.77 18.54 21.07 27.71 31.73 35.73 41.39 47.29 50.98",
-    audioCutsUS: "1.71 3.49 7.42 11.79 14.71 16.58 22.77 25.76 29.07 34.41 39.91 42.51",
-    text: `Hi, I'm Leo. I love the internet. I play games, watch videos and chat with my friends. But the internet can be dangerous, so I follow some rules.
+    audioCuts: "3.03 5.73 10.35 15.24 19.01 21.54 28.18 32.2 36.2 41.86 47.76 51.45",
+    audioCutsUS: "1.83 3.61 7.54 11.91 14.83 16.7 22.89 25.88 29.19 34.53 40.03 42.63",
+    text: `Hi, I'm Felix. I love the internet. I play games, watch videos and chat with my friends. But the internet can be dangerous, so I follow some rules.
 
 Rule one: don't use your real name. Use a nickname.
 
@@ -8684,16 +8686,16 @@ Rule five: if something online makes you sad or scared, tell an adult. Talk to y
 
 The internet is great, but be careful!`,
     questions: [
-      { q: "What does Leo do on the internet?", options: ["*Plays games, watches videos and chats", "Only does homework", "Buys things"] },
-      { q: "Why does Leo follow some rules?", options: ["*The internet can be dangerous", "His mum says so", "It's fun"] },
+      { q: "What does Felix do on the internet?", options: ["*Plays games, watches videos and chats", "Only does homework", "Buys things"] },
+      { q: "Why does Felix follow some rules?", options: ["*The internet can be dangerous", "His mum says so", "It's fun"] },
       { q: "What should you use instead of your real name?", options: ["Your friend's name", "*A nickname", "Nothing"] },
       { q: "What should you never give people online?", options: ["*Your address, school or phone number", "Your favourite colour", "Your opinion"] },
       { q: "Who shouldn't you tell your password to?", options: ["*Anyone, not even your best friend", "Only strangers", "Only teachers"] },
       { q: "What shouldn't you open?", options: ["*Messages or links from people you don't know", "Your homework", "Games"] },
       { q: "What should you do if something online makes you sad or scared?", options: ["Ignore it", "*Tell an adult", "Delete your account"] },
       { q: "Who can you talk to?", options: ["*Your parents or a teacher", "A stranger", "Nobody"] },
-      { q: "How many rules does Leo have?", options: ["Three", "*Five", "Ten"] },
-      { q: "What does Leo say at the end?", options: ["*The internet is great, but be careful!", "Never use the internet", "The internet is boring"] }
+      { q: "How many rules does Felix have?", options: ["Three", "*Five", "Ten"] },
+      { q: "What does Felix say at the end?", options: ["*The internet is great, but be careful!", "Never use the internet", "The internet is boring"] }
     ],
     finish: [
       "But the internet can be dangerous, | so I follow some rules.",
@@ -8710,13 +8712,13 @@ The internet is great, but be careful!`,
     level: "A2",
     topic: "Technology",
     grammar: ["Modal Verbs", "Imperatives"],
-    intro: "Leo's advice on privacy, passwords and strange messages.",
+    intro: "Felix's advice on privacy, passwords and strange messages.",
     audio: "audio/uk/online-safety-a2.mp3",
     audioUS: "audio/us/online-safety-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.46 7.46 10.8 13.89 21.11 26 29.07 34.43 37.66 42.73 48.05 51.98 55.31 61.5 66.14 73.28 75.98",
-    audioCutsUS: "1.63 6.37 8.75 11.07 18.37 22.84 25.05 30.19 32.55 37.08 42.17 45.61 48.12 54.56 58.52 65.86 67.73",
-    text: `Hi, I'm Leo. Our school had a talk about online safety last week, and I learned a lot. Here are the most important tips.
+    audioCuts: "2.78 7.78 11.12 14.21 21.43 26.32 29.39 34.75 37.98 43.05 48.37 52.3 55.63 61.82 66.46 73.6 76.3",
+    audioCutsUS: "1.76 6.5 8.88 11.2 18.5 22.97 25.18 30.32 32.68 37.21 42.3 45.74 48.25 54.69 58.65 65.99 67.86",
+    text: `Hi, I'm Felix. Our school had a talk about online safety last week, and I learned a lot. Here are the most important tips.
 
 First, protect your privacy. You should use a nickname, not your full name, and set your accounts to private, so only your friends can see your posts. You should never share your address, your school or your phone number online. Be careful with photos, too. A photo of you in your school uniform can show people where you go to school.
 
@@ -8726,7 +8728,7 @@ Third, be careful with messages. If you get an email or message from someone you
 
 Finally, remember that you can always block people, and you should tell a parent or teacher if anything worries you. That isn't telling tales. It's being smart.`,
     questions: [
-      { q: "When did Leo's school have a talk about online safety?", options: ["Last month", "*Last week", "Yesterday"] },
+      { q: "When did Felix's school have a talk about online safety?", options: ["Last month", "*Last week", "Yesterday"] },
       { q: "What should you use instead of your full name?", options: ["*A nickname", "A number", "Your friend's name"] },
       { q: "Why should you set your accounts to private?", options: ["*So only your friends can see your posts", "To get more followers", "To save money"] },
       { q: "What can a photo of you in your school uniform show people?", options: ["Your age", "*Where you go to school", "Your name"] },
@@ -8736,7 +8738,7 @@ Finally, remember that you can always block people, and you should tell a parent
       { q: "What should you do if you get a message from someone you don't know?", options: ["*Don't reply and don't click on links", "Reply politely", "Forward it to friends"] },
       { q: "What might links contain?", options: ["*A virus", "Free games", "Money"] },
       { q: "What can you always do?", options: ["*Block people", "Delete the internet", "Call the police"] },
-      { q: "What does Leo say telling an adult is?", options: ["Telling tales", "*Being smart", "Being weak"] }
+      { q: "What does Felix say telling an adult is?", options: ["Telling tales", "*Being smart", "Being weak"] }
     ],
     finish: [
       "You should use a nickname, not your full name, and | set your accounts to private, so only your friends can see your posts.",
@@ -8753,14 +8755,14 @@ Finally, remember that you can always block people, and you should tell a parent
     level: "B1",
     topic: "Technology",
     grammar: ["Modal Verbs", "Imperatives", "Passive"],
-    intro: "Leo explains the risks online and how to protect yourself without being paranoid.",
+    intro: "Felix explains the risks online and how to protect yourself without being paranoid.",
     dictation: "1-2, 4-7, 9-13, 15, 17-18, 22-23, 25",
     audio: "audio/uk/online-safety-b1.mp3",
     audioUS: "audio/us/online-safety-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.46 8.22 14.93 17.89 20.75 26.48 29.25 36.77 39.94 44.81 47.4 52.93 58.85 65.59 68.7 76.92 79.74 84.31 90.97 96.77 103.44 108.02 112.14 122.17",
-    audioCutsUS: "1.63 7.22 14.16 16.12 18.3 23.59 25.5 33.19 35.62 39.77 41.63 46.77 52.52 59.43 61.66 70.5 72.52 76.72 83.36 89.31 95.87 100.06 103.34 114.08",
-    text: `Hi, I'm Leo. Most of my social life happens partly online, and I wouldn't want it any other way. But after a friend's account was hacked last year, I realised how little I actually knew about staying safe. So here's what I've learned.
+    audioCuts: "2.78 8.54 15.25 18.21 21.07 26.8 29.57 37.09 40.26 45.13 47.72 53.25 59.17 65.91 69.02 77.24 80.06 84.63 91.29 97.09 103.76 108.34 112.46 122.49",
+    audioCutsUS: "1.76 7.35 14.29 16.25 18.43 23.72 25.63 33.32 35.75 39.9 41.76 46.9 52.65 59.56 61.79 70.63 72.65 76.85 83.49 89.44 96 100.19 103.47 114.21",
+    text: `Hi, I'm Felix. Most of my social life happens partly online, and I wouldn't want it any other way. But after a friend's account was hacked last year, I realised how little I actually knew about staying safe. So here's what I've learned.
 
 The first thing is privacy. Everything you post can be copied, shared and saved, even if you delete it later. So think before you post. Use a nickname, keep your accounts private and check your settings regularly, because apps sometimes change them after updates. Be careful about location, too. Photos and posts can reveal where you live or go to school.
 
@@ -8772,16 +8774,16 @@ It's also worth thinking about how much time you spend online. Many apps are des
 
 Finally, if someone online makes you uncomfortable, whether it's a stranger asking personal questions or a classmate being cruel, you don't have to deal with it alone. Block, report and tell an adult you trust.`,
     questions: [
-      { q: "How does Leo feel about being online?", options: ["*He likes it and wouldn't change it", "He hates it", "He's scared of it"] },
-      { q: "What made Leo think about online safety?", options: ["*A friend's account was broken into", "A school lesson", "His parents"] },
+      { q: "How does Felix feel about being online?", options: ["*He likes it and wouldn't change it", "He hates it", "He's scared of it"] },
+      { q: "What made Felix think about online safety?", options: ["*A friend's account was broken into", "A school lesson", "His parents"] },
       { q: "What can happen to something you post and then delete?", options: ["*Someone may already have saved it", "It's gone for ever", "It's sent to the police"] },
       { q: "What should you use instead of your real name?", options: ["*A nickname", "Your school's name", "Nothing"] },
       { q: "Why should you check your app settings often?", options: ["*Updates can change them", "They expire", "Your friends can see them"] },
-      { q: "What mistake did Leo's friend make?", options: ["*He had one easy password for everything", "He shared his password", "He posted his address"] },
+      { q: "What mistake did Felix's friend make?", options: ["*He had one easy password for everything", "He shared his password", "He posted his address"] },
       { q: "What is a simple way to make a strong password?", options: ["*Use three words that don't go together", "Use your birthday", "Use a short word"] },
       { q: "How does two-step verification help?", options: ["*You get a code on your phone when someone signs in", "It changes your password every day", "It hides your account"] },
       { q: "Which of these is probably a scam?", options: ["*A message asking you to \"confirm your details\"", "A message from your teacher", "A photo from a friend"] },
-      { q: "What does Leo say about dealing with online problems?", options: ["*You don't need to handle them by yourself", "You should ignore them", "You should reply to the person"] }
+      { q: "What does Felix say about dealing with online problems?", options: ["*You don't need to handle them by yourself", "You should ignore them", "You should reply to the person"] }
     ],
     finish: [
       "Everything you post can be copied, shared and saved, | even if you delete it later.",
@@ -8798,14 +8800,14 @@ Finally, if someone online makes you uncomfortable, whether it's a stranger aski
     level: "B2",
     topic: "Technology",
     grammar: ["Modal Verbs", "Imperatives", "Present Perfect", "Passive"],
-    intro: "Leo on digital footprints, scams and looking after yourself and others online.",
+    intro: "Felix on digital footprints, scams and looking after yourself and others online.",
     dictation: "1-5, 7, 10-12, 16-17, 20-21, 24-27, 29, 31",
     audio: "audio/uk/online-safety-b2.mp3",
     audioUS: "audio/us/online-safety-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.46 10.79 17.54 25.77 32.86 37.15 44.59 49.37 58.64 66.19 69.58 73.67 83.03 86.5 94.95 97.84 104.2 110.27 126.07 130.36 133.78 143.28 147.59 153.67 158 163.69 169.65 174.12 178.24 182.27",
-    audioCutsUS: "1.62 10.12 16.7 25.14 32.47 36.33 44.02 48.28 57.9 65.92 68.43 71.97 82.09 84.79 93.69 95.59 101.74 107.7 124.1 127.94 130.51 141.06 144.89 150.79 154.69 160.49 166.17 170.06 173.57 176.86",
-    text: `Hi, I'm Leo. People my age are sometimes described as digital natives, as if growing up with smartphones automatically makes us experts. Honestly, I used to believe that myself, until last year, when a close friend's gaming account was hacked. Within an hour, someone had changed his password, spent his saved-up credit and sent strange messages to everyone on his friends list. Helping him sort it out made me realise that being comfortable online isn't the same as being safe online. So I did some research, and I'd like to share what I learned.
+    audioCuts: "2.78 11.11 17.86 26.09 33.18 37.47 44.91 49.69 58.96 66.51 69.9 73.99 83.35 86.82 95.27 98.16 104.52 110.59 126.39 130.68 134.1 143.6 147.91 153.99 158.32 164.01 169.97 174.44 178.56 182.59",
+    audioCutsUS: "1.75 10.25 16.83 25.27 32.6 36.46 44.15 48.41 58.03 66.05 68.56 72.1 82.22 84.92 93.82 95.72 101.87 107.83 124.23 128.07 130.64 141.19 145.02 150.92 154.82 160.62 166.3 170.19 173.7 176.99",
+    text: `Hi, I'm Felix. People my age are sometimes described as digital natives, as if growing up with smartphones automatically makes us experts. Honestly, I used to believe that myself, until last year, when a close friend's gaming account was hacked. Within an hour, someone had changed his password, spent his saved-up credit and sent strange messages to everyone on his friends list. Helping him sort it out made me realise that being comfortable online isn't the same as being safe online. So I did some research, and I'd like to share what I learned.
 
 Let's start with your digital footprint, the trail of information you leave every time you post, comment, like or share. The key thing to understand is that the internet doesn't really forget. Even if you delete a post, someone may already have screenshotted it, and it can resurface years later, when you're applying for a university place or a job. A useful test is to ask yourself whether you'd be comfortable with a teacher, a grandparent or a future employer seeing it. If the answer's no, don't post it.
 
@@ -8819,18 +8821,18 @@ Finally, safety isn't only about protecting yourself. If you see someone being b
 
 None of this means we should be afraid of the internet. It's where I talk to friends, learn, play and create. But like anywhere we spend a lot of time, it's worth knowing how to look after ourselves and each other.`,
     questions: [
-      { q: "What did helping his friend teach Leo?", options: ["*Feeling at home online doesn't mean you're protected", "Gaming is dangerous", "Passwords don't matter"] },
-      { q: "Why did the hackers get into Leo's friend's account so easily?", options: ["*He had reused a weak password", "He shared it with friends", "He wrote it on paper"] },
+      { q: "What did helping his friend teach Felix?", options: ["*Feeling at home online doesn't mean you're protected", "Gaming is dangerous", "Passwords don't matter"] },
+      { q: "Why did the hackers get into Felix's friend's account so easily?", options: ["*He had reused a weak password", "He shared it with friends", "He wrote it on paper"] },
       { q: "How did the hackers get the friend's details in the first place?", options: ["*Another website was hacked", "They guessed his birthday", "His phone was stolen"] },
-      { q: "Who does Leo suggest imagining when deciding whether to post something?", options: ["*A teacher, grandparent or future boss", "Your best friend", "A celebrity"] },
+      { q: "Who does Felix suggest imagining when deciding whether to post something?", options: ["*A teacher, grandparent or future boss", "Your best friend", "A celebrity"] },
       { q: "Which of these could reveal your location without you meaning to?", options: ["*Your school logo in a photo", "Your favourite song", "Your password"] },
       { q: "What is the purpose of the countdown in some scam messages?", options: ["*To make you act before you think", "To be helpful", "To warn you of a real danger"] },
       { q: "Why might a deleted post still cause problems later?", options: ["*Someone may have saved a copy", "It's never really deleted by the app", "Teachers keep records"] },
       { q: "What should you avoid doing with unexpected links?", options: ["*Entering your personal details", "Reading them", "Telling a friend"] },
-      { q: "What does Leo say about reporting bullying?", options: ["*It's not \"telling tales\" if someone could be hurt", "You should stay out of it", "Only adults should report it"] },
+      { q: "What does Felix say about reporting bullying?", options: ["*It's not \"telling tales\" if someone could be hurt", "You should stay out of it", "Only adults should report it"] },
       { q: "What is the safest kind of password, according to experts?", options: ["*Several random words, different for each account", "A short password with numbers", "Your pet's name"] },
-      { q: "What does Leo think about the internet overall?", options: ["*It's valuable, but we need to stay careful", "It's dangerous and should be avoided", "It's completely safe"] },
-      { q: "What did the hacker do with the friend's money?", options: ["*Spent his saved credit", "Sent it to Leo", "Nothing"] }
+      { q: "What does Felix think about the internet overall?", options: ["*It's valuable, but we need to stay careful", "It's dangerous and should be avoided", "It's completely safe"] },
+      { q: "What did the hacker do with the friend's money?", options: ["*Spent his saved credit", "Sent it to Felix", "Nothing"] }
     ],
     finish: [
       "Helping him sort it out made me realise | that being comfortable online isn't the same as being safe online.",
@@ -8849,14 +8851,14 @@ None of this means we should be afraid of the internet. It's where I talk to fri
     level: "A1",
     topic: "Famous people",
     grammar: ["Conditionals", "Past Simple"],
-    intro: "Hannah would like to meet Marie Curie.",
+    intro: "Erin would like to meet Marie Curie.",
     audio: "audio/uk/talking-to-history-a1.mp3",
     audioUS: "audio/us/talking-to-history-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "1.98 7.4 10.53 14.21 18.54 22.93 25.53 28.53 30.7 33.68 36.98 41.16",
-    audioCutsUS: "1.72 6.82 9.55 13.01 17.15 21.52 23.8 26.49 28.27 30.73 33.82 37.89",
-    text: `Hi, I'm Hannah. If I could talk to a famous person from history, I would talk to Marie Curie.
+    audioCuts: "2.13 7.55 10.68 14.36 18.69 23.08 25.68 28.68 30.85 33.83 37.13 41.31",
+    audioCutsUS: "1.79 6.89 9.62 13.08 17.22 21.59 23.87 26.56 28.34 30.8 33.89 37.96",
+    text: `Hi, I'm Erin. If I could talk to a famous person from history, I would talk to Marie Curie.
 
 Marie Curie was a scientist. She was born in Poland, and she lived in France. She worked very hard, and she won two Nobel Prizes!
 
@@ -8866,16 +8868,16 @@ I would ask her three questions. Were you scared? What was your favourite experi
 
 I love science, and I want to be a scientist one day. Marie Curie is my hero.`,
     questions: [
-      { q: "Who would Hannah talk to?", options: ["*Marie Curie", "Albert Einstein", "Queen Victoria"] },
+      { q: "Who would Erin talk to?", options: ["*Marie Curie", "Albert Einstein", "Queen Victoria"] },
       { q: "What was Marie Curie's job?", options: ["A teacher", "*A scientist", "A doctor"] },
       { q: "Where was she born?", options: ["In France", "*In Poland", "In England"] },
       { q: "Where did she live?", options: ["In Poland", "*In France", "In America"] },
       { q: "How many Nobel Prizes did she win?", options: ["One", "*Two", "Three"] },
       { q: "What did many people think at that time?", options: ["*Science was only for men", "Science was boring", "Science was easy"] },
       { q: "Did Marie stop?", options: ["*No, she didn't", "Yes, she did", "Yes, for one year"] },
-      { q: "How many questions would Hannah ask?", options: ["Two", "*Three", "Five"] },
-      { q: "What does Hannah love?", options: ["Music", "*Science", "Sport"] },
-      { q: "What does Hannah want to be one day?", options: ["A teacher", "*A scientist", "A writer"] }
+      { q: "How many questions would Erin ask?", options: ["Two", "*Three", "Five"] },
+      { q: "What does Erin love?", options: ["Music", "*Science", "Sport"] },
+      { q: "What does Erin want to be one day?", options: ["A teacher", "*A scientist", "A writer"] }
     ],
     finish: [
       "If I could talk to a famous person from history, | I would talk to Marie Curie.",
@@ -8892,13 +8894,13 @@ I love science, and I want to be a scientist one day. Marie Curie is my hero.`,
     level: "A2",
     topic: "Famous people",
     grammar: ["Conditionals", "Past Simple"],
-    intro: "Why Hannah chose Marie Curie, and what she would ask her.",
+    intro: "Why Erin chose Marie Curie, and what she would ask her.",
     audio: "audio/uk/talking-to-history-a2.mp3",
     audioUS: "audio/us/talking-to-history-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.8 6.97 10.15 15.18 19.89 23.75 29 31.44 36.17 41.19 45.56 48.32",
-    audioCutsUS: "1.61 6.82 9.75 14.82 19.72 23.47 28.9 31.08 35.89 40.85 45.39 47.83",
-    text: `Hi, I'm Hannah. If I could have a conversation with anyone from history, I would choose Marie Curie.
+    audioCuts: "1.95 7.12 10.3 15.33 20.04 23.9 29.15 31.59 36.32 41.34 45.71 48.47",
+    audioCutsUS: "1.7 6.91 9.84 14.91 19.81 23.56 28.99 31.17 35.98 40.94 45.48 47.92",
+    text: `Hi, I'm Erin. If I could have a conversation with anyone from history, I would choose Marie Curie.
 
 Marie was born in Warsaw, in Poland. Girls couldn't go to university there at that time, so she moved to Paris to study. She was very poor, and sometimes she didn't have enough money for food or heating. But she became one of the most important scientists in the world. She discovered two new elements, and she was the first woman to win a Nobel Prize.
 
@@ -8908,16 +8910,16 @@ Finally, I'd tell her that her work helps doctors treat cancer today. I think sh
 
 I'd choose her because she shows that you shouldn't let anyone tell you what you can't do.`,
     questions: [
-      { q: "Who would Hannah choose?", options: ["Isaac Newton", "*Marie Curie", "Florence Nightingale"] },
+      { q: "Who would Erin choose?", options: ["Isaac Newton", "*Marie Curie", "Florence Nightingale"] },
       { q: "Where was Marie born?", options: ["*In Warsaw", "In Paris", "In London"] },
       { q: "Why did she move to Paris?", options: ["*Girls couldn't go to university in Poland", "She got a job there", "Her family lived there"] },
       { q: "What was her life like in Paris at first?", options: ["Easy", "*She was very poor", "She was famous"] },
       { q: "What did she sometimes not have enough money for?", options: ["*Food or heating", "Books", "Clothes"] },
       { q: "How many new elements did she discover?", options: ["One", "*Two", "Four"] },
       { q: "What was she the first woman to do?", options: ["*Win a Nobel Prize", "Go to university", "Become a doctor"] },
-      { q: "What would Hannah ask first?", options: ["*How she kept going when people said women couldn't be scientists", "Where she lived", "What her favourite food was"] },
-      { q: "What would Hannah tell her?", options: ["*Her work helps doctors treat cancer today", "She is in a film", "Her house is a museum"] },
-      { q: "Why would Hannah choose her?", options: ["She was rich", "*She shows you shouldn't let anyone tell you what you can't do", "She was French"] }
+      { q: "What would Erin ask first?", options: ["*How she kept going when people said women couldn't be scientists", "Where she lived", "What her favourite food was"] },
+      { q: "What would Erin tell her?", options: ["*Her work helps doctors treat cancer today", "She is in a film", "Her house is a museum"] },
+      { q: "Why would Erin choose her?", options: ["She was rich", "*She shows you shouldn't let anyone tell you what you can't do", "She was French"] }
     ],
     finish: [
       "Girls couldn't go to university there at that time, so | she moved to Paris to study.",
@@ -8934,14 +8936,14 @@ I'd choose her because she shows that you shouldn't let anyone tell you what you
     level: "B1",
     topic: "Famous people",
     grammar: ["Conditionals", "Past Simple"],
-    intro: "Hannah's questions for Marie Curie, and why the answers would matter.",
+    intro: "Erin's questions for Marie Curie, and why the answers would matter.",
     dictation: "1-4, 7-8, 10, 12-21",
     audio: "audio/uk/talking-to-history-b1.mp3",
     audioUS: "audio/us/talking-to-history-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.75 6.58 12.11 14.64 23.2 31.93 35.06 39.48 48.62 52.28 61.88 66.18 69.79 76.58 81.17 86.78 90.37 93.99 101.49 105.07",
-    audioCutsUS: "1.56 6.68 12.47 14.77 24.33 33.77 36.87 41.42 51.48 55.14 65.89 70.45 74.27 81.77 86.89 92.89 96.69 100.37 108.47 112.15",
-    text: `Hi, I'm Hannah. If I could sit down with anyone from history, I wouldn't choose a king or an emperor. I'd choose Marie Curie, the scientist who changed our understanding of radioactivity.
+    audioCuts: "1.9 6.73 12.26 14.79 23.35 32.08 35.21 39.63 48.77 52.43 62.03 66.33 69.94 76.73 81.32 86.93 90.52 94.14 101.64 105.22",
+    audioCutsUS: "1.63 6.75 12.54 14.84 24.4 33.84 36.94 41.49 51.55 55.21 65.96 70.52 74.34 81.84 86.96 92.96 96.76 100.44 108.54 112.22",
+    text: `Hi, I'm Erin. If I could sit down with anyone from history, I wouldn't choose a king or an emperor. I'd choose Marie Curie, the scientist who changed our understanding of radioactivity.
 
 Her story is remarkable. Women weren't allowed to attend university in Poland, so she studied in secret before moving to Paris, where she lived on bread and tea in a freezing attic. Despite this, she discovered two elements, polonium and radium, and became the first person ever to win Nobel Prizes in two different sciences.
 
@@ -8955,7 +8957,7 @@ Most of all, I'd want to know what kept her motivated after her husband died in 
 
 I think her answers would teach me more than any textbook. She proves that curiosity and determination can overcome almost anything.`,
     questions: [
-      { q: "What kind of person from history would Hannah like to meet?", options: ["A powerful ruler", "*A scientist", "An explorer"] },
+      { q: "What kind of person from history would Erin like to meet?", options: ["A powerful ruler", "*A scientist", "An explorer"] },
       { q: "Why couldn't Marie Curie study openly in Poland?", options: ["*Universities there didn't accept women", "She was too poor", "She didn't speak Polish"] },
       { q: "What was life like for Marie Curie in Paris at first?", options: ["*She was poor and cold", "She lived with a rich family", "She worked in a hospital"] },
       { q: "How many new elements did she find?", options: ["One", "*Two", "Four"] },
@@ -8964,8 +8966,8 @@ I think her answers would teach me more than any textbook. She proves that curio
       { q: "How did radiation affect Marie Curie?", options: ["*It harmed her health over time", "It made her stronger", "It didn't affect her"] },
       { q: "What did her mobile units help doctors do?", options: ["*Find bullets and broken bones in soldiers", "Make new medicines", "Train new nurses"] },
       { q: "Why did Marie Curie learn to drive?", options: ["*To take machines to the front line herself", "To visit Poland", "To go to work faster"] },
-      { q: "What would Hannah most like to ask about?", options: ["*How she kept going after losing her husband", "How she won her prizes", "What Paris was like"] },
-      { q: "What does Hannah think about learning from Marie Curie?", options: ["*She'd learn more from her than from books", "She'd find it hard to understand", "She'd rather read about her"] }
+      { q: "What would Erin most like to ask about?", options: ["*How she kept going after losing her husband", "How she won her prizes", "What Paris was like"] },
+      { q: "What does Erin think about learning from Marie Curie?", options: ["*She'd learn more from her than from books", "She'd find it hard to understand", "She'd rather read about her"] }
     ],
     finish: [
       "If I could sit down with anyone from history, | I wouldn't choose a king or an emperor.",
@@ -8982,14 +8984,14 @@ I think her answers would teach me more than any textbook. She proves that curio
     level: "B2",
     topic: "Famous people",
     grammar: ["Conditionals", "Past Simple", "Passive", "Past Perfect"],
-    intro: "Hannah imagines an interview with Marie Curie and explains why her story still matters.",
+    intro: "Erin imagines an interview with Marie Curie and explains why her story still matters.",
     dictation: "1-2, 4, 6, 9, 12, 14-15, 17-19, 21, 23-24, 26-28, 30, 32",
     audio: "audio/uk/talking-to-history-b2.mp3",
     audioUS: "audio/us/talking-to-history-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.79 7.72 11.96 17.8 21.9 29.18 40.99 49.3 52.82 60.96 64.89 69.27 78.59 82.79 89.01 93.55 98.72 103.43 109.51 112.81 118.04 123.93 131.18 138.79 144.34 147.42 150.57 157.88 162.94 168.13 170.83",
-    audioCutsUS: "1.56 7.97 12.28 18.33 22.39 30.46 43.29 52.1 55.64 64.7 68.56 72.83 82.79 86.95 93.38 98.01 103.62 108.32 114.63 117.85 123.25 129.37 137.07 145.13 150.83 153.69 156.57 164.26 169.24 174.87 177.13",
-    text: `Hi, I'm Hannah. Our history teacher recently asked us to choose one person from the past we'd most like to interview. Lots of my classmates picked emperors, explorers or musicians. I chose Marie Curie, the physicist and chemist who helped to found the science of radioactivity. The more I've read about her, the more questions I'd want to ask.
+    audioCuts: "1.83 7.76 12 17.84 21.94 29.22 41.03 49.34 52.86 61 64.93 69.31 78.63 82.83 89.05 93.59 98.76 103.47 109.55 112.85 118.08 123.97 131.22 138.83 144.38 147.46 150.61 157.92 162.98 168.17 170.87",
+    audioCutsUS: "1.63 8.04 12.35 18.4 22.46 30.53 43.36 52.17 55.71 64.77 68.63 72.9 82.86 87.02 93.45 98.08 103.69 108.39 114.7 117.92 123.32 129.44 137.14 145.2 150.9 153.76 156.64 164.33 169.31 174.94 177.2",
+    text: `Hi, I'm Erin. Our history teacher recently asked us to choose one person from the past we'd most like to interview. Lots of my classmates picked emperors, explorers or musicians. I chose Marie Curie, the physicist and chemist who helped to found the science of radioactivity. The more I've read about her, the more questions I'd want to ask.
 
 Marie was born Maria Skłodowska in Warsaw in eighteen sixty-seven, when Poland was controlled by the Russian Empire. Women weren't permitted to attend university there, so she and her sister joined a secret, illegal network of classes known as the Flying University, which moved from place to place to avoid the authorities. The sisters made a pact: Maria would work as a governess to fund her sister's medical studies in Paris, and then her sister would help her in return. Years later, Maria finally arrived at the Sorbonne. She was so poor that she lived in a tiny unheated attic, sometimes surviving on bread and tea, and once fainted from hunger in the library. Despite all this, she finished top of her class in physics.
 
@@ -9003,7 +9005,7 @@ My final question would be the hardest. Did she understand how dangerous her wor
 
 I think Marie Curie would tell me that curiosity is worth almost any sacrifice. I'm not sure I'd agree completely. But I'd love to hear her argue for it.`,
     questions: [
-      { q: "What does Hannah think Marie Curie would say about curiosity?", options: ["*It's worth almost any sacrifice", "It's dangerous", "It's only for scientists"] },
+      { q: "What does Erin think Marie Curie would say about curiosity?", options: ["*It's worth almost any sacrifice", "It's dangerous", "It's only for scientists"] },
       { q: "Why couldn't Maria study at a normal university in Warsaw?", options: ["*Women weren't allowed", "She had no money", "She didn't speak Polish"] },
       { q: "How did the sisters help each other?", options: ["*Each paid for the other's studies in turn", "They studied together", "They shared a job"] },
       { q: "What shows how poor Maria was in Paris?", options: ["*She once fainted from hunger", "She slept in the library", "She sold her books"] },
@@ -9014,7 +9016,7 @@ I think Marie Curie would tell me that curiosity is worth almost any sacrifice. 
       { q: "Which skill did Marie learn for her war work?", options: ["*Driving and fixing vehicles", "Flying", "Nursing"] },
       { q: "What shows how radioactive her work was?", options: ["*Her notebooks still have to be stored in special boxes", "Her house glows", "Her lab was destroyed"] },
       { q: "What was the name of Marie Curie's first discovered element connected to?", options: ["*Her home country", "Her husband", "Her university"] },
-      { q: "Does Hannah agree completely with Marie's view of sacrifice?", options: ["*No, she isn't sure", "Yes, completely", "She doesn't say"] }
+      { q: "Does Erin agree completely with Marie's view of sacrifice?", options: ["*No, she isn't sure", "Yes, completely", "She doesn't say"] }
     ],
     finish: [
       "Women weren't permitted to attend university there, so she and her sister joined | a secret, illegal network of classes known as the Flying University",
@@ -9575,38 +9577,38 @@ The same logic applies to us. If one person plants wildflowers, it helps a few b
     level: "A1",
     topic: "Friends and online life",
     grammar: ["Past Simple"],
-    intro: "Something bad happens in Adam's class chat. What does he do?",
+    intro: "Something bad happens in Hugo's class chat. What does he do?",
     audio: "audio/uk/group-chat-a1.mp3",
     audioUS: "audio/us/group-chat-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.69 5.79 10.12 12.81 17.14 19.92 22.62 24.96 27.57 29.66 32.33 34.55 38.47 40.65 42.49 45.47 48.6 50.5 52.75 55.59 58.21",
-    audioCutsUS: "1.69 3.9 7.5 9.44 13.06 14.9 16.8 18.63 20.64 22.37 24.23 26.02 28.94 30.52 31.9 33.81 36.05 37.59 39.34 41.23 43.01",
-    text: `Hello, I'm Adam. My class has a group chat. We write about homework, and we send funny pictures. It's usually fun.
+    audioCuts: "2.87 5.97 10.3 12.99 17.52 20.53 23.23 25.57 28.36 30.45 33.44 35.66 39.63 41.81 43.65 46.63 49.76 51.66 53.91 56.75 59.37",
+    audioCutsUS: "1.8 4.01 7.61 9.55 13.24 15.1 17 18.83 20.85 22.58 24.54 26.33 29.25 30.83 32.21 34.12 36.36 37.9 39.65 41.54 43.32",
+    text: `Hello, I'm Hugo. My class has a group chat. We write about homework, and we send funny pictures. It's usually fun.
 
-One day, a boy put a photo of Ben in the chat. Ben is in my class. It was a bad photo. People laughed at it. Ben was very sad.
+One day, a boy put a photo of Theo in the chat. Theo is in my class. It was a bad photo. People laughed at it. Theo was very sad.
 
-I didn't laugh. But I didn't help Ben. I felt bad.
+I didn't laugh. But I didn't help Theo. I felt bad.
 
-In the evening, I sent Ben a message. Are you okay? I asked. Yes, thank you, he wrote. Then I wrote in the group chat. Please stop! And they stopped.
+In the evening, I sent Theo a message. Are you okay? I asked. Yes, thank you, he wrote. Then I wrote in the group chat. Please stop! And they stopped.
 
 Now I have a rule. Be kind online. Write only nice things.`,
     questions: [
-      { q: "What is the boy's name?", options: ["*Adam", "Ben", "Tom"] },
-      { q: "What does Adam's class have?", options: ["*A group chat", "A football team", "A band"] },
+      { q: "What is the boy's name?", options: ["*Hugo", "Theo", "Archie"] },
+      { q: "What does Hugo's class have?", options: ["*A group chat", "A football team", "A band"] },
       { q: "What do they send in the chat?", options: ["*Funny pictures", "Songs", "Letters"] },
-      { q: "Who is Ben?", options: ["Adam's brother", "*A boy in Adam's class", "Adam's teacher"] },
-      { q: "What was in the chat one day?", options: ["*A bad photo of Ben", "A video of a dog", "The homework"] },
-      { q: "How was Ben?", options: ["Happy", "*Very sad", "Angry"] },
-      { q: "How did Adam feel?", options: ["*Bad", "Happy", "Tired"] },
-      { q: "When did Adam send Ben a message?", options: ["*In the evening", "In the morning", "At school"] },
-      { q: "What did Adam write in the group chat?", options: ["*Please stop!", "Ha ha!", "Good night!"] },
-      { q: "What is Adam's rule?", options: ["*Be kind online", "Don't use a phone", "Don't send pictures"] }
+      { q: "Who is Theo?", options: ["Hugo's brother", "*A boy in Hugo's class", "Hugo's teacher"] },
+      { q: "What was in the chat one day?", options: ["*A bad photo of Theo", "A video of a dog", "The homework"] },
+      { q: "How was Theo?", options: ["Happy", "*Very sad", "Angry"] },
+      { q: "How did Hugo feel?", options: ["*Bad", "Happy", "Tired"] },
+      { q: "When did Hugo send Theo a message?", options: ["*In the evening", "In the morning", "At school"] },
+      { q: "What did Hugo write in the group chat?", options: ["*Please stop!", "Ha ha!", "Good night!"] },
+      { q: "What is Hugo's rule?", options: ["*Be kind online", "Don't use a phone", "Don't send pictures"] }
     ],
     finish: [
       "We write about homework, and | we send funny pictures.",
-      "Ben is | in my class.",
-      "I didn't laugh. But | I didn't help Ben.",
+      "Theo is | in my class.",
+      "I didn't laugh. But | I didn't help Theo.",
       "Then I wrote | in the group chat.",
       "Now I have a rule. Be kind | online."
     ]
@@ -9618,38 +9620,38 @@ Now I have a rule. Be kind online. Write only nice things.`,
     level: "A2",
     topic: "Friends and online life",
     grammar: ["Past Simple"],
-    intro: "People laugh at a photo in the class chat. Adam decides to act.",
+    intro: "People laugh at a photo in the class chat. Hugo decides to act.",
     audio: "audio/uk/group-chat-a2.mp3",
     audioUS: "audio/us/group-chat-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.48 7.04 10.55 14.61 19.68 24.18 26.93 30.52 34.39 37.05 40.95 43.83 46.01 50.23 53.84 58.47",
-    audioCutsUS: "1.65 5.65 8.51 11.88 16.6 20.49 22.31 25.25 28.43 30.3 33.41 35.49 37.18 40.87 43.79 47.86",
-    text: `My name is Adam. In my class, we have a group chat, and almost everyone is in it. We use it for homework and funny pictures. Usually it's great, but sometimes it's a problem.
+    audioCuts: "2.42 6.98 10.49 14.55 19.84 24.34 27.36 30.95 34.82 37.48 41.47 44.35 46.53 50.75 54.36 58.99",
+    audioCutsUS: "1.74 5.74 8.6 11.97 16.87 20.76 22.66 25.6 28.78 30.65 33.8 35.88 37.57 41.26 44.18 48.25",
+    text: `My name is Hugo. In my class, we have a group chat, and almost everyone is in it. We use it for homework and funny pictures. Usually it's great, but sometimes it's a problem.
 
-A few weeks ago, someone put a photo of a boy called Ben in the chat. It wasn't a nice photo, and people started to laugh at it. Ben didn't write anything. The next day at school, he looked very sad.
+A few weeks ago, someone put a photo of a boy called Theo in the chat. It wasn't a nice photo, and people started to laugh at it. Theo didn't write anything. The next day at school, he looked very sad.
 
 I didn't laugh, but I didn't say anything either. Later, I felt bad.
 
-That evening, I sent Ben a private message. I asked him if he was okay. He said thank you. Then I wrote in the group chat and asked everyone to stop. Some people agreed, and the jokes stopped.
+That evening, I sent Theo a private message. I asked him if he was okay. He said thank you. Then I wrote in the group chat and asked everyone to stop. Some people agreed, and the jokes stopped.
 
 Now, before I send a message, I ask myself a question. Would I say this to the person's face?`,
     questions: [
-      { q: "What is the speaker's name?", options: ["*Adam", "Ben", "Tom"] },
+      { q: "What is the speaker's name?", options: ["*Hugo", "Theo", "Archie"] },
       { q: "Who is in the group chat?", options: ["*Almost everyone in his class", "Only his family", "Only three friends"] },
       { q: "What do they use the chat for?", options: ["*Homework and funny pictures", "Games", "Music"] },
-      { q: "What did someone put in the chat?", options: ["A video", "*A photo of Ben", "A song"] },
+      { q: "What did someone put in the chat?", options: ["A video", "*A photo of Theo", "A song"] },
       { q: "What did people do?", options: ["*They laughed at it", "They deleted it", "They told a teacher"] },
-      { q: "How did Ben look the next day?", options: ["Happy", "Angry", "*Very sad"] },
-      { q: "What did Adam do at first?", options: ["He laughed", "*He didn't say anything", "He left the chat"] },
-      { q: "What did Adam do that evening?", options: ["He called Ben", "*He sent Ben a private message", "He went to Ben's house"] },
-      { q: "What happened after Adam wrote in the group chat?", options: ["*The jokes stopped", "Ben left the chat", "More people laughed"] },
-      { q: "What question does Adam ask himself now?", options: ["Is it funny?", "*Would I say this to the person's face?", "Is it true?"] }
+      { q: "How did Theo look the next day?", options: ["Happy", "Angry", "*Very sad"] },
+      { q: "What did Hugo do at first?", options: ["He laughed", "*He didn't say anything", "He left the chat"] },
+      { q: "What did Hugo do that evening?", options: ["He called Theo", "*He sent Theo a private message", "He went to Theo's house"] },
+      { q: "What happened after Hugo wrote in the group chat?", options: ["*The jokes stopped", "Theo left the chat", "More people laughed"] },
+      { q: "What question does Hugo ask himself now?", options: ["Is it funny?", "*Would I say this to the person's face?", "Is it true?"] }
     ],
     finish: [
       "We use it for | homework and funny pictures.",
       "It wasn't a nice photo, and | people started to laugh at it.",
       "I didn't laugh, but | I didn't say anything either.",
-      "That evening, I sent Ben | a private message.",
+      "That evening, I sent Theo | a private message.",
       "Some people agreed, and | the jokes stopped."
     ]
   },
@@ -9660,37 +9662,38 @@ Now, before I send a message, I ask myself a question. Would I say this to the p
     level: "B1",
     topic: "Friends and online life",
     grammar: ["Past Simple", "Present Simple"],
-    intro: "Adam has to decide what to do when a class group chat turns unkind.",
+    intro: "Hugo has to decide what to do when a class group chat turns unkind.",
     dictation: "1-4, 6, 8-19",
     audio: "audio/uk/group-chat-b1.mp3",
-    audioUS: "audio/group-chat-b1.mp3",
-    audioCredit: "American voice made with ElevenLabs (elevenlabs.io). British voice made with Kokoro (open source).",
-    audioCuts: "4.15 8.38 12.24 15.95 21.08 25.87 31.16 35.66 38.8 42.74 46.7 51.17 54.56 58.27 62.18 65.18 69.6 72.88",
-    text: `My name is Adam, and I want to talk about group chats. In my class, we have a group chat with almost everyone in it. It's great for sharing homework and funny memes. But sometimes it becomes a real problem.
+    audioUS: "audio/us/group-chat-b1.mp3",
+    audioCredit: "Computer voice made with Kokoro (open source)",
+    audioCuts: "4.21 8.44 12.3 16.01 21.28 26.07 31.67 36.17 39.31 43.25 47.01 51.48 54.87 58.58 62.49 65.49 69.91 73.19",
+    audioCutsUS: "3.71 7.47 10.63 13.8 18.76 23.33 28.46 32.42 34.72 37.98 41.46 45.5 48.13 51.29 54.73 56.96 60.78 63.39",
+    text: `My name is Hugo, and I want to talk about group chats. In my class, we have a group chat with almost everyone in it. It's great for sharing homework and funny memes. But sometimes it becomes a real problem.
 
-A few weeks ago, someone posted a photo of a classmate called Ben. It wasn't a nice photo, and people started making jokes about it. Ben didn't write anything, but the next day at school he looked really upset.
+A few weeks ago, someone posted a photo of a classmate called Theo. It wasn't a nice photo, and people started making jokes about it. Theo didn't write anything, but the next day at school he looked really upset.
 
 I didn't post any jokes, but I didn't say anything either. Later, I felt bad about that. Staying quiet isn't the same as being kind.
 
-So that evening, I sent Ben a private message. I told him the jokes weren't funny and asked if he was okay. He replied straight away and thanked me. Then I asked everyone in the group chat to stop. A few people agreed with me, and the jokes stopped.
+So that evening, I sent Theo a private message. I told him the jokes weren't funny and asked if he was okay. He replied straight away and thanked me. Then I asked everyone in the group chat to stop. A few people agreed with me, and the jokes stopped.
 
 Now I have a simple rule. Before I send a message, I ask myself one question. Would I say this to the person's face? If the answer is no, I don't send it.`,
     questions: [
       { q: "Why is the class group chat usually useful?", options: ["*People share homework and jokes", "Teachers send news", "They plan trips"] },
       { q: "What started the problem?", options: ["*Someone shared an unkind picture of a classmate", "Someone left the chat", "Someone shared homework answers"] },
-      { q: "How did Ben react in the chat?", options: ["*He didn't reply", "He got angry", "He left the chat"] },
-      { q: "How did Adam know Ben was hurt?", options: ["*Ben looked unhappy at school", "Ben told him", "Ben's mum called"] },
-      { q: "What did Adam do when the jokes started?", options: ["*Nothing", "He joined in", "He told a teacher"] },
-      { q: "What did Adam realise later?", options: ["*Saying nothing isn't kind either", "The jokes were funny", "It wasn't his problem"] },
-      { q: "How did Adam contact Ben?", options: ["*He wrote to him privately", "He called him", "He talked to him at school"] },
-      { q: "How quickly did Ben answer?", options: ["*Immediately", "The next day", "He didn't answer"] },
-      { q: "What did Adam ask the group to do?", options: ["*Stop the jokes", "Delete the photo", "Say sorry to Ben"] },
-      { q: "What happened when Adam spoke up?", options: ["*Some people supported him and the jokes ended", "Everyone laughed at him", "Nobody answered"] },
-      { q: "What is Adam's rule for messages?", options: ["*Only send what you'd say to someone's face", "Never send photos", "Don't use group chats"] }
+      { q: "How did Theo react in the chat?", options: ["*He didn't reply", "He got angry", "He left the chat"] },
+      { q: "How did Hugo know Theo was hurt?", options: ["*Theo looked unhappy at school", "Theo told him", "Theo's mum called"] },
+      { q: "What did Hugo do when the jokes started?", options: ["*Nothing", "He joined in", "He told a teacher"] },
+      { q: "What did Hugo realise later?", options: ["*Saying nothing isn't kind either", "The jokes were funny", "It wasn't his problem"] },
+      { q: "How did Hugo contact Theo?", options: ["*He wrote to him privately", "He called him", "He talked to him at school"] },
+      { q: "How quickly did Theo answer?", options: ["*Immediately", "The next day", "He didn't answer"] },
+      { q: "What did Hugo ask the group to do?", options: ["*Stop the jokes", "Delete the photo", "Say sorry to Theo"] },
+      { q: "What happened when Hugo spoke up?", options: ["*Some people supported him and the jokes ended", "Everyone laughed at him", "Nobody answered"] },
+      { q: "What is Hugo's rule for messages?", options: ["*Only send what you'd say to someone's face", "Never send photos", "Don't use group chats"] }
     ],
     finish: [
       "It's great for sharing | homework and funny memes.",
-      "Ben didn't write anything, but the next day at school | he looked really upset.",
+      "Theo didn't write anything, but the next day at school | he looked really upset.",
       "Staying quiet isn't the same | as being kind.",
       "He replied straight away | and thanked me.",
       "If the answer is no, | I don't send it."
@@ -9703,16 +9706,16 @@ Now I have a simple rule. Before I send a message, I ask myself one question. Wo
     level: "B2",
     topic: "Friends and online life",
     grammar: ["Past Simple", "Past Perfect", "Present Perfect", "Comparatives & Superlatives"],
-    intro: "Adam explains why staying silent online isn't neutral, and what bystanders can do.",
+    intro: "Hugo explains why staying silent online isn't neutral, and what bystanders can do.",
     dictation: "1-2, 5, 9-11, 13-14, 16, 19-21, 23-25, 27, 29, 34-35",
     audio: "audio/uk/group-chat-b2.mp3",
     audioUS: "audio/us/group-chat-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "8.73 12.95 16.43 22.34 29.87 38.94 45.81 49.56 53.36 58.8 61.98 66.03 69.98 75.33 79.73 83.48 93.17 97.79 101.94 107.73 116.05 119.53 126.01 129.6 136.43 142.5 149.13 152.26 158.3 165.44 171.58 183.06 186.49 192.24",
-    audioCutsUS: "9.43 13.05 16.05 21.66 29.69 39.62 46.48 49.47 52.47 57.59 60.09 63.72 66.95 72.05 75.88 78.88 89.25 93.17 96.83 102.75 111.61 114.3 120.71 123.53 130.24 136.4 143.33 145.67 151.36 158.42 164.57 176.99 179.75 185.25",
-    text: `My name is Adam, and I'd like to talk about something that happens in almost every class chat at some point: the moment when a joke stops being funny. Our class has a group chat with nearly thirty people in it. Most of the time, it's genuinely useful. We share homework deadlines, complain about tests and send each other ridiculous memes. But a few months ago, I saw how quickly it could turn into something cruel, and I learned something uncomfortable about myself.
+    audioCuts: "8.94 13.16 16.64 22.55 30.08 39.45 46.32 50.07 54.1 59.54 62.72 66.77 70.72 76.07 80.47 84.22 93.91 98.53 102.68 108.47 116.79 120.27 126.75 130.34 137.36 143.43 150.39 153.52 159.56 166.7 172.84 184.32 187.75 193.5",
+    audioCutsUS: "9.68 13.3 16.3 21.91 29.94 40.28 47.14 50.13 53.34 58.46 60.96 64.59 67.82 72.92 76.75 79.75 90.12 94.04 97.7 103.62 112.48 115.17 121.58 124.4 131.32 137.48 144.41 146.75 152.44 159.5 165.65 178.07 180.83 186.33",
+    text: `My name is Hugo, and I'd like to talk about something that happens in almost every class chat at some point: the moment when a joke stops being funny. Our class has a group chat with nearly thirty people in it. Most of the time, it's genuinely useful. We share homework deadlines, complain about tests and send each other ridiculous memes. But a few months ago, I saw how quickly it could turn into something cruel, and I learned something uncomfortable about myself.
 
-It started late one evening, when someone posted an unflattering photo of a classmate called Ben, taken without his knowledge while he was eating lunch. Within minutes, there were dozens of replies: laughing faces, nicknames, edited versions of the picture. Each new message seemed to encourage the next. Ben, who was in the group too, didn't write a word. The next morning, he arrived at school with his hood up and barely spoke all day.
+It started late one evening, when someone posted an unflattering photo of a classmate called Theo, taken without his knowledge while he was eating lunch. Within minutes, there were dozens of replies: laughing faces, nicknames, edited versions of the picture. Each new message seemed to encourage the next. Theo, who was in the group too, didn't write a word. The next morning, he arrived at school with his hood up and barely spoke all day.
 
 I hadn't posted a single joke. For a while, I told myself that this made me innocent. But I'd seen every message, and I'd said nothing. The truth is, I'd been afraid that if I spoke up, the jokes would turn on me.
 
@@ -9720,28 +9723,28 @@ Later, I discovered that what I'd experienced has a name. Psychologists call it 
 
 What makes online cruelty particularly harmful is that it doesn't stop at the school gate. A photo can be saved, forwarded and shared with people outside the group, and it can follow someone home, into their bedroom, late at night. There's also a strange distance online. When you can't see someone's face, it's easier to forget that there's a real person reading your words.
 
-That evening, I finally did something. First, I sent Ben a private message, telling him the jokes weren't funny and asking whether he was all right. He replied almost immediately, which made me realise how much he'd needed someone to say it. Then I wrote in the group chat, asking everyone to stop and pointing out that Ben could read every message. My hands were actually shaking. To my surprise, two other people immediately agreed, and the conversation died away. Later, a few classmates admitted they'd felt uncomfortable too but hadn't wanted to be the first to say so.
+That evening, I finally did something. First, I sent Theo a private message, telling him the jokes weren't funny and asking whether he was all right. He replied almost immediately, which made me realise how much he'd needed someone to say it. Then I wrote in the group chat, asking everyone to stop and pointing out that Theo could read every message. My hands were actually shaking. To my surprise, two other people immediately agreed, and the conversation died away. Later, a few classmates admitted they'd felt uncomfortable too but hadn't wanted to be the first to say so.
 
 Since then, I've learned that there are several ways to help, depending on how confident you feel. You can support the person privately, refuse to share or react to hurtful content, take screenshots as evidence, and report serious cases to a trusted adult or to the platform itself.
 
 I've also adopted a personal rule. Before I post anything about someone, I ask myself: would I say this to their face? If the answer is no, I delete it.`,
     questions: [
-      { q: "Why did Adam's private message matter so much to Ben?", options: ["*Ben needed someone to stand up for him", "Ben wanted to leave the chat", "Ben wanted the photo"] },
-      { q: "What did Adam realise about staying silent?", options: ["*It didn't make him innocent", "It was the safest choice", "It was the right thing to do"] },
+      { q: "Why did Hugo's private message matter so much to Theo?", options: ["*Theo needed someone to stand up for him", "Theo wanted to leave the chat", "Theo wanted the photo"] },
+      { q: "What did Hugo realise about staying silent?", options: ["*It didn't make him innocent", "It was the safest choice", "It was the right thing to do"] },
       { q: "Why does the bystander effect happen?", options: ["*Everyone expects someone else to act", "People don't care", "People can't see what's happening"] },
-      { q: "How did Ben react in the group chat?", options: ["*He didn't write anything", "He wrote an angry reply", "He left immediately"] },
-      { q: "What happened to the photo of Ben?", options: ["*People made jokes and edited versions", "It was deleted at once", "It was printed"] },
-      { q: "What surprised Adam after he spoke up?", options: ["*Others supported him straight away", "Everyone attacked him", "Nobody noticed"] },
+      { q: "How did Theo react in the group chat?", options: ["*He didn't write anything", "He wrote an angry reply", "He left immediately"] },
+      { q: "What happened to the photo of Theo?", options: ["*People made jokes and edited versions", "It was deleted at once", "It was printed"] },
+      { q: "What surprised Hugo after he spoke up?", options: ["*Others supported him straight away", "Everyone attacked him", "Nobody noticed"] },
       { q: "What did some classmates confess later?", options: ["*They'd also felt uneasy", "They'd started it", "They hadn't read it"] },
-      { q: "Which of these is NOT one of the ways to help that Adam suggests?", options: ["Reporting to the platform", "Supporting the person privately", "*Posting an angry reply"] },
+      { q: "Which of these is NOT one of the ways to help that Hugo suggests?", options: ["Reporting to the platform", "Supporting the person privately", "*Posting an angry reply"] },
       { q: "Why can online cruelty be worse than at school?", options: ["*It reaches you even at home", "It's always anonymous", "Teachers can't see it"] },
-      { q: "Why is it easier to be cruel online, according to Adam?", options: ["*You can't see the other person's face", "You can't be caught", "Everyone does it"] },
-      { q: "What does Adam suggest you keep as evidence?", options: ["*Screenshots", "Your phone", "Printed messages"] },
-      { q: "What is Adam's rule before posting about someone?", options: ["*Only post what you'd say to their face", "Ask permission", "Never post photos"] }
+      { q: "Why is it easier to be cruel online, according to Hugo?", options: ["*You can't see the other person's face", "You can't be caught", "Everyone does it"] },
+      { q: "What does Hugo suggest you keep as evidence?", options: ["*Screenshots", "Your phone", "Printed messages"] },
+      { q: "What is Hugo's rule before posting about someone?", options: ["*Only post what you'd say to their face", "Ask permission", "Never post photos"] }
     ],
     finish: [
       "Our class has a group chat | with nearly thirty people in it.",
-      "Ben, who was in the group too, | didn't write a word.",
+      "Theo, who was in the group too, | didn't write a word.",
       "For a while, I told myself | that this made me innocent.",
       "Everyone is watching, | and nobody is doing anything.",
       "He replied almost immediately, | which made me realise how much he'd needed someone to say it.",
@@ -10132,14 +10135,14 @@ Today, plague still exists in a few parts of the world, but it can be cured with
     level: "A1",
     topic: "School",
     grammar: ["Present Simple", "There is / There are"],
-    intro: "Leo describes his perfect school.",
+    intro: "Felix describes his perfect school.",
     audio: "audio/uk/dream-school-a1.mp3",
     audioUS: "audio/us/dream-school-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.57 6.12 10.54 14.36 18.48 22.3 26.74 29.04 32.62 36.48 41.02 44.51 47.95",
-    audioCutsUS: "1.71 4.31 7.93 10.89 14.2 16.98 20.57 22.31 24.73 27.77 31.45 33.9 36.48",
-    text: `Hi, I'm Leo. Here is the school of my dreams.
+    audioCuts: "3.04 6.59 11.01 14.83 18.95 22.77 27.21 29.51 33.09 36.95 41.49 44.98 48.42",
+    audioCutsUS: "1.83 4.43 8.05 11.01 14.32 17.1 20.69 22.43 24.85 27.89 31.57 34.02 36.6",
+    text: `Hi, I'm Felix. Here is the school of my dreams.
 
 My dream school starts at ten o'clock, not eight. Students sleep more, and they are happy.
 
@@ -10151,7 +10154,7 @@ There is a swimming pool and a music room. Lunch is free, and there is pizza eve
 
 School finishes at two o'clock. Then we play football or go home. I love my dream school!`,
     questions: [
-      { q: "When does Leo's dream school start?", options: ["At eight o'clock", "*At ten o'clock", "At nine o'clock"] },
+      { q: "When does Felix's dream school start?", options: ["At eight o'clock", "*At ten o'clock", "At nine o'clock"] },
       { q: "Why are students happy?", options: ["*They sleep more", "They have no homework", "They have long holidays"] },
       { q: "What is in the big garden?", options: ["*Trees and animals", "Cars", "A shop"] },
       { q: "When do they have lessons outside?", options: ["When it rains", "*When it's sunny", "Every day"] },
@@ -10177,13 +10180,13 @@ School finishes at two o'clock. Then we play football or go home. I love my drea
     level: "A2",
     topic: "School",
     grammar: ["Conditionals"],
-    intro: "What Leo would change if he could design a school.",
+    intro: "What Felix would change if he could design a school.",
     audio: "audio/uk/dream-school-a2.mp3",
     audioUS: "audio/us/dream-school-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.46 7.23 10.47 16.02 22.29 27.33 30.38 38.08 41.02 44.62 50.26 54.37 56.48",
-    audioCutsUS: "1.62 6.08 8.4 13.8 20.13 24.91 27.16 35.13 37.21 40.04 45.33 48.75 50.33",
-    text: `Hi, I'm Leo. If I could design my own school, it would be very different from mine.
+    audioCuts: "2.78 7.55 10.79 16.34 22.61 27.65 30.7 38.4 41.34 44.94 50.58 54.69 56.8",
+    audioCutsUS: "1.75 6.21 8.53 13.93 20.26 25.04 27.29 35.26 37.34 40.17 45.46 48.88 50.46",
+    text: `Hi, I'm Felix. If I could design my own school, it would be very different from mine.
 
 First, school would start at ten. Teenagers need more sleep, and I think we would learn better if we weren't so tired.
 
@@ -10195,8 +10198,8 @@ Students would choose some of their subjects, and we would help to make the scho
 
 Of course, my dream school would still have homework. But not too much! I think everyone would want to go to a school like that.`,
     questions: [
-      { q: "When would Leo's school start?", options: ["At eight", "At nine", "*At ten"] },
-      { q: "Why does Leo want school to start later?", options: ["*Teenagers need more sleep", "Teachers are tired", "Buses are late"] },
+      { q: "When would Felix's school start?", options: ["At eight", "At nine", "*At ten"] },
+      { q: "Why does Felix want school to start later?", options: ["*Teenagers need more sleep", "Teachers are tired", "Buses are late"] },
       { q: "What would the building have?", options: ["*Lots of light and plants", "No windows", "A cinema"] },
       { q: "Where could students have lessons outside?", options: ["*In a garden", "On the roof", "In the car park"] },
       { q: "What would the quiet rooms be for?", options: ["*Reading or relaxing", "Sleeping", "Tests"] },
@@ -10221,14 +10224,14 @@ Of course, my dream school would still have homework. But not too much! I think 
     level: "B1",
     topic: "School",
     grammar: ["Conditionals"],
-    intro: "Leo's ideas for a school that prepares students for real life.",
+    intro: "Felix's ideas for a school that prepares students for real life.",
     dictation: "1-4, 6, 8-11, 13-15, 18-19, 21-23",
     audio: "audio/uk/dream-school-b1.mp3",
     audioUS: "audio/us/dream-school-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.46 8.4 14.6 18.28 27.35 30.79 40.91 45.8 49.19 56.56 59.62 68.73 75.83 80.36 86.41 94.03 101.21 106.28 109.64 117.56 120.48 122.31",
-    audioCutsUS: "1.63 7.62 13.86 16.75 26.53 29.14 39.49 44.2 46.84 54.45 56.79 66.2 73.28 77.41 83.28 91.4 99.06 103.74 106.22 114.58 116.72 118.28",
-    text: `Hi, I'm Leo. People often ask what we would change about school, and usually the answer is "no homework". But if I had the chance to design a school from scratch, I'd think a bit more seriously about it.
+    audioCuts: "2.78 8.72 14.92 18.6 27.67 31.11 41.23 46.12 49.51 56.88 59.94 69.05 76.15 80.68 86.73 94.35 101.53 106.6 109.96 117.88 120.8 122.63",
+    audioCutsUS: "1.76 7.75 13.99 16.88 26.66 29.27 39.62 44.33 46.97 54.58 56.92 66.33 73.41 77.54 83.41 91.53 99.19 103.87 106.35 114.71 116.85 118.41",
+    text: `Hi, I'm Felix. People often ask what we would change about school, and usually the answer is "no homework". But if I had the chance to design a school from scratch, I'd think a bit more seriously about it.
 
 To begin with, I'd start the day later. Research suggests that teenagers' body clocks are different from adults', so if lessons began at ten, students would probably concentrate much better.
 
@@ -10244,10 +10247,10 @@ Finally, students would have a voice. We'd choose some of our subjects and help 
 
 Would my school be perfect? Probably not. But I think students would actually look forward to Monday mornings.`,
     questions: [
-      { q: "What does Leo think about the usual answer \"no homework\"?", options: ["*It's not a serious enough idea", "It's a great idea", "It's impossible"] },
-      { q: "Why would Leo's school start later?", options: ["*Teenagers' bodies work on a different timetable", "Teachers would prefer it", "It's cheaper"] },
+      { q: "What does Felix think about the usual answer \"no homework\"?", options: ["*It's not a serious enough idea", "It's a great idea", "It's impossible"] },
+      { q: "Why would Felix's school start later?", options: ["*Teenagers' bodies work on a different timetable", "Teachers would prefer it", "It's cheaper"] },
       { q: "What time would lessons start?", options: ["Nine o'clock", "*Ten o'clock", "Eleven o'clock"] },
-      { q: "Which subject does Leo NOT mention adding?", options: ["First aid", "Managing money", "*Computer programming"] },
+      { q: "Which subject does Felix NOT mention adding?", options: ["First aid", "Managing money", "*Computer programming"] },
       { q: "What is the purpose of the new subjects?", options: ["*To get students ready for life as adults", "To make school more fun", "To get better jobs"] },
       { q: "What would replace many tests?", options: ["*Group projects", "Homework", "Oral exams"] },
       { q: "Why are group projects useful?", options: ["*They're like working in real jobs", "They're easier", "They're shorter"] },
@@ -10255,7 +10258,7 @@ Would my school be perfect? Probably not. But I think students would actually lo
       { q: "How would the classrooms be different?", options: ["*The chairs would be more comfortable", "They would be bigger", "They would have no desks"] },
       { q: "What would students do at lunch?", options: ["*Help prepare healthy food", "Go home", "Play sport"] },
       { q: "How would students have a voice?", options: ["*They'd help make the rules and choose some subjects", "They'd choose their teachers", "They'd decide the holidays"] },
-      { q: "What does Leo think about his school?", options: ["*It wouldn't be perfect, but students would enjoy it", "It would be perfect", "It would never happen"] }
+      { q: "What does Felix think about his school?", options: ["*It wouldn't be perfect, but students would enjoy it", "It would be perfect", "It would never happen"] }
     ],
     finish: [
       "People often ask what we would change about school, and | usually the answer is \"no homework\".",
@@ -10272,14 +10275,14 @@ Would my school be perfect? Probably not. But I think students would actually lo
     level: "B2",
     topic: "School",
     grammar: ["Conditionals", "Modal Verbs", "Present Perfect", "Passive"],
-    intro: "Leo sets out a detailed, slightly serious plan for redesigning school from scratch.",
+    intro: "Felix sets out a detailed, slightly serious plan for redesigning school from scratch.",
     dictation: "1-2, 4-5, 8, 12-15, 17-19, 21, 24, 28-29, 31, 33-34",
     audio: "audio/uk/dream-school-b2.mp3",
     audioUS: "audio/us/dream-school-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.46 9.33 12.04 19.14 25.89 29.57 36.02 40.59 43.87 54.16 62.48 68.15 71.7 77.16 82.99 89.64 95.56 100.48 104.12 110.38 115.95 123.91 131.97 135.59 142.94 152.46 159.29 164.66 170.88 176.66 179.59 181.55 186.91",
-    audioCutsUS: "1.63 8.64 10.52 17.86 24.54 27.3 33.65 37.7 40.34 51.22 59.68 65.22 67.91 72.84 78.45 84.98 90.91 95.42 98.2 104.65 109.95 118.14 126.54 129.51 137.11 147.11 153.8 158.72 164.69 170.24 172.36 174 179.11",
-    text: `Hi, I'm Leo. If you ask teenagers what they'd change about school, the most common answer is predictable: "No homework!" I understand the appeal. But when our teacher asked us to write a proposal for the ideal school, I decided to take the challenge seriously. If I really had the power to design a school from scratch, what would I change, and could I justify it?
+    audioCuts: "2.78 9.65 12.36 19.46 26.21 29.89 36.34 40.91 44.19 54.48 62.8 68.47 72.02 77.48 83.31 89.96 95.88 100.8 104.44 110.7 116.27 124.23 132.29 135.91 143.26 152.78 159.61 164.98 171.2 176.98 179.91 181.87 187.23",
+    audioCutsUS: "1.76 8.77 10.65 17.99 24.67 27.43 33.78 37.83 40.47 51.35 59.81 65.35 68.04 72.97 78.58 85.11 91.04 95.55 98.33 104.78 110.08 118.27 126.67 129.64 137.24 147.24 153.93 158.85 164.82 170.37 172.49 174.13 179.24",
+    text: `Hi, I'm Felix. If you ask teenagers what they'd change about school, the most common answer is predictable: "No homework!" I understand the appeal. But when our teacher asked us to write a proposal for the ideal school, I decided to take the challenge seriously. If I really had the power to design a school from scratch, what would I change, and could I justify it?
 
 My first change would be the timetable. In my school, registration is at eight o'clock, which means I'm often getting up before seven. In my dream school, lessons wouldn't start until around ten. This isn't just laziness on my part. Sleep researchers have found that during adolescence, the body clock tends to shift later, so many teenagers naturally feel sleepy later at night and struggle to wake early. Some schools that have experimented with later start times have reported better attendance and alertness, although the results vary. If students weren't exhausted during the first lesson, they'd probably learn far more.
 
@@ -10293,18 +10296,18 @@ Finally, and perhaps most importantly, students would have a real voice. We'd be
 
 Would my school be perfect? Definitely not. It would be more expensive, and some teachers would probably hate my timetable. But I suspect students would complain much less on Sunday evenings, and that would be a start.`,
     questions: [
-      { q: "Why did Leo take the task seriously?", options: ["*He wanted to really justify his ideas", "He wanted a good mark", "His parents helped him"] },
-      { q: "What evidence does Leo give for starting school later?", options: ["*Teenagers' body clocks naturally run later", "Teachers prefer it", "It's cheaper"] },
-      { q: "What does Leo admit about later start times in real schools?", options: ["*The results aren't always the same", "They always work", "They've never been tried"] },
-      { q: "What surprises Leo about what school teaches?", options: ["*He knows maths but not how a bank account works", "There's too much cooking", "There's no science"] },
-      { q: "Why does Leo dislike the current focus on tests?", options: ["*Students forget what they learned straight afterwards", "Tests are too hard", "Tests take too long to mark"] },
-      { q: "Why are long projects better, according to Leo?", options: ["*They're more like real work", "They're easier", "They take less time"] },
-      { q: "What does Leo say about most classrooms?", options: ["*They all look the same", "They're too small", "They're too noisy"] },
+      { q: "Why did Felix take the task seriously?", options: ["*He wanted to really justify his ideas", "He wanted a good mark", "His parents helped him"] },
+      { q: "What evidence does Felix give for starting school later?", options: ["*Teenagers' body clocks naturally run later", "Teachers prefer it", "It's cheaper"] },
+      { q: "What does Felix admit about later start times in real schools?", options: ["*The results aren't always the same", "They always work", "They've never been tried"] },
+      { q: "What surprises Felix about what school teaches?", options: ["*He knows maths but not how a bank account works", "There's too much cooking", "There's no science"] },
+      { q: "Why does Felix dislike the current focus on tests?", options: ["*Students forget what they learned straight afterwards", "Tests are too hard", "Tests take too long to mark"] },
+      { q: "Why are long projects better, according to Felix?", options: ["*They're more like real work", "They're easier", "They take less time"] },
+      { q: "What does Felix say about most classrooms?", options: ["*They all look the same", "They're too small", "They're too noisy"] },
       { q: "How would cooking lessons connect to lunchtime?", options: ["*Students would help in the kitchen", "Students would bring their own food", "Lunch would be longer"] },
-      { q: "Why does Leo want students to help make rules?", options: ["*People respect rules they've helped to create", "It would save teachers time", "There would be fewer rules"] },
-      { q: "What disadvantage of his school does Leo admit?", options: ["*It would cost more", "It would be boring", "It would be too strict"] },
-      { q: "Who might not like Leo's timetable?", options: ["*Some teachers", "Students", "Parents"] },
-      { q: "How would Leo know his school was working?", options: ["*Students would complain less on Sunday evenings", "Exam results would improve", "Teachers would be happier"] }
+      { q: "Why does Felix want students to help make rules?", options: ["*People respect rules they've helped to create", "It would save teachers time", "There would be fewer rules"] },
+      { q: "What disadvantage of his school does Felix admit?", options: ["*It would cost more", "It would be boring", "It would be too strict"] },
+      { q: "Who might not like Felix's timetable?", options: ["*Some teachers", "Students", "Parents"] },
+      { q: "How would Felix know his school was working?", options: ["*Students would complain less on Sunday evenings", "Exam results would improve", "Teachers would be happier"] }
     ],
     finish: [
       "If I really had the power to design a school from scratch, | what would I change, and could I justify it?",
@@ -10685,14 +10688,14 @@ Identity in the UK is complicated, and people can feel British, Scottish, Welsh,
     level: "A1",
     topic: "Geography",
     grammar: ["Present Simple", "Comparatives & Superlatives"],
-    intro: "Jake tells us some facts about his country.",
+    intro: "Tyler tells us some facts about his country.",
     audio: "audio/uk/the-usa-a1.mp3",
     audioUS: "audio/us/the-usa-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "4.7 8.57 11.68 14.48 20 24.2 28.16 31.52 36.88 40.98 46 50.44",
-    audioCutsUS: "3.81 6.62 8.93 10.77 15.64 18.86 22.03 24.38 28.89 31.96 36.35 40.18",
-    text: `Hi, I'm Jake, and I'm from Chicago, in the USA. Here are some facts about my country.
+    audioCuts: "4.94 8.81 11.92 14.72 20.24 24.44 28.4 31.76 37.12 41.22 46.24 50.68",
+    audioCutsUS: "3.97 6.78 9.09 10.93 15.8 19.02 22.19 24.54 29.05 32.12 36.51 40.34",
+    text: `Hi, I'm Tyler, and I'm from Chicago, in the USA. Here are some facts about my country.
 
 The USA is very big. There are fifty states. The biggest state is Alaska, and the smallest state is Rhode Island.
 
@@ -10704,7 +10707,7 @@ Our flag is called the Stars and Stripes. It has fifty white stars and thirteen 
 
 People from all over the world live in the USA. I love my country!`,
     questions: [
-      { q: "Where is Jake from?", options: ["New York", "*Chicago", "Los Angeles"] },
+      { q: "Where is Tyler from?", options: ["New York", "*Chicago", "Los Angeles"] },
       { q: "How many states are there?", options: ["Thirteen", "*Fifty", "Fifteen"] },
       { q: "What is the biggest state?", options: ["Texas", "*Alaska", "California"] },
       { q: "What is the smallest state?", options: ["*Rhode Island", "Delaware", "Florida"] },
@@ -10730,13 +10733,13 @@ People from all over the world live in the USA. I love my country!`,
     level: "A2",
     topic: "Geography",
     grammar: ["Present Simple", "Comparatives & Superlatives"],
-    intro: "Jake explains the states, the flag and the time zones.",
+    intro: "Tyler explains the states, the flag and the time zones.",
     audio: "audio/uk/the-usa-a2.mp3",
     audioUS: "audio/us/the-usa-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "3.2 8.27 11.11 16.45 20.32 26.21 30.06 34.48 41.63 48.01 54.95 60.09 63.91",
-    audioCutsUS: "2.23 7.21 9.3 14.32 17.27 22.91 25.96 29.74 37.2 43.68 50.75 55.38 58.58",
-    text: `Hi, I'm Jake from Chicago. People in Europe often ask me about the USA, so here's a quick guide.
+    audioCuts: "3.34 8.41 11.25 16.59 20.46 26.35 30.2 34.62 41.77 48.15 55.09 60.23 64.05",
+    audioCutsUS: "2.37 7.35 9.44 14.46 17.41 23.05 26.1 29.88 37.34 43.82 50.89 55.52 58.72",
+    text: `Hi, I'm Tyler from Chicago. People in Europe often ask me about the USA, so here's a quick guide.
 
 First of all, it's huge. Only Russia and Canada are clearly bigger, and it's bigger than the whole of Europe. It's so wide that it has several time zones. When I'm eating lunch in Chicago, my cousins in Hawaii are still having breakfast.
 
@@ -10748,7 +10751,7 @@ The USA is also a country of immigrants. People came here from Europe, Africa, A
     questions: [
       { q: "Which countries are clearly bigger than the USA?", options: ["China and India", "*Russia and Canada", "Brazil and Australia"] },
       { q: "What does the USA have because it is so wide?", options: ["*Several time zones", "Two capitals", "Many flags"] },
-      { q: "What are Jake's cousins in Hawaii doing when he eats lunch?", options: ["Having dinner", "*Having breakfast", "Sleeping"] },
+      { q: "What are Tyler's cousins in Hawaii doing when he eats lunch?", options: ["Having dinner", "*Having breakfast", "Sleeping"] },
       { q: "What does each state have?", options: ["*Its own laws and its own capital city", "Its own flag only", "Its own president"] },
       { q: "Which states are bigger than many European countries?", options: ["*Texas and Alaska", "Rhode Island and Delaware", "Florida and Hawaii"] },
       { q: "What is the capital of the whole country?", options: ["New York", "*Washington DC", "Chicago"] },
@@ -10772,14 +10775,14 @@ The USA is also a country of immigrants. People came here from Europe, Africa, A
     level: "B1",
     topic: "Geography",
     grammar: ["Present Simple", "Comparatives & Superlatives", "Relative Clauses"],
-    intro: "Jake on the size, history and diversity of the United States.",
+    intro: "Tyler on the size, history and diversity of the United States.",
     dictation: "1-9, 11-12, 14, 16-20",
     audio: "audio/uk/the-usa-b1.mp3",
     audioUS: "audio/us/the-usa-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "7.92 16.03 20.38 29.26 35.22 39.36 47.48 53.14 56.54 66.42 71.74 75.08 85.33 91.27 101.78 106.42 112.48 120.85 124.87",
-    audioCutsUS: "8.04 16.84 20.39 30.06 35.83 39.45 48.05 53.33 55.84 66.7 71.77 74.22 85.17 91.24 102.76 107.04 113.23 121.91 125.42",
-    text: `Hi, I'm Jake, and I live in Chicago, the third largest city in the United States after New York and Los Angeles. When people outside the USA think of my country, they usually imagine Hollywood or skyscrapers, but there's a lot more to it.
+    audioCuts: "8.25 16.36 20.71 29.59 35.55 39.69 47.81 53.47 56.87 66.75 72.07 75.41 85.66 91.6 102.11 106.75 112.81 121.18 125.2",
+    audioCutsUS: "8.25 17.05 20.6 30.27 36.04 39.66 48.26 53.54 56.05 66.91 71.98 74.43 85.38 91.45 102.97 107.25 113.44 122.12 125.63",
+    text: `Hi, I'm Tyler, and I live in Chicago, the third largest city in the United States after New York and Los Angeles. When people outside the USA think of my country, they usually imagine Hollywood or skyscrapers, but there's a lot more to it.
 
 The first thing that surprises visitors is the size. The USA is larger than the whole of Europe, and it stretches across several time zones, so when it's midday in New York, it's early morning in Hawaii. It also has the third longest river system in the world, the Mississippi and Missouri.
 
@@ -10794,7 +10797,7 @@ Sport is huge in the USA, but the most popular sports aren't the same as in Euro
 But for me, the most interesting thing is the people. Almost everyone's family came from somewhere else, and that mix is what makes the country so varied.`,
     questions: [
       { q: "Which two cities in the USA are bigger than Chicago?", options: ["*New York and Los Angeles", "New York and Washington", "Los Angeles and Miami"] },
-      { q: "What does Jake think people outside the USA imagine?", options: ["*Films and tall buildings", "Cowboys", "Farms"] },
+      { q: "What does Tyler think people outside the USA imagine?", options: ["*Films and tall buildings", "Cowboys", "Farms"] },
       { q: "What is surprising about the size of the USA?", options: ["*It's bigger than Europe", "It's smaller than Canada", "It has one time zone"] },
       { q: "What is special about the Mississippi and Missouri?", options: ["*Together they're one of the longest river systems", "They're the deepest rivers", "They flow into Canada"] },
       { q: "Why can the age you can drive differ?", options: ["*Each state makes its own rules", "It depends on your parents", "It changes every year"] },
@@ -10804,7 +10807,7 @@ But for me, the most interesting thing is the people. Almost everyone's family c
       { q: "What was Yellowstone the first of?", options: ["*National parks", "Skyscrapers", "Cities"] },
       { q: "What do the stars on the flag show?", options: ["*The fifty states", "The original colonies", "The presidents"] },
       { q: "When did the colonies declare independence?", options: ["*In seventeen seventy-six", "In eighteen seventy-six", "In sixteen seventy-six"] },
-      { q: "What does Jake find most interesting about the USA?", options: ["*Families from all over the world", "Its sports", "Its big cities"] }
+      { q: "What does Tyler find most interesting about the USA?", options: ["*Families from all over the world", "Its sports", "Its big cities"] }
     ],
     finish: [
       "When people outside the USA think of my country, | they usually imagine Hollywood or skyscrapers",
@@ -10821,14 +10824,14 @@ But for me, the most interesting thing is the people. Almost everyone's family c
     level: "B2",
     topic: "Geography",
     grammar: ["Present Simple", "Passive", "Comparatives & Superlatives", "Relative Clauses"],
-    intro: "Jake from Chicago gives a tour of the size, system and diversity of the United States.",
+    intro: "Tyler from Chicago gives a tour of the size, system and diversity of the United States.",
     dictation: "1-2, 4-5, 7, 9-11, 13, 15-17, 20-23, 25-26, 28",
     audio: "audio/uk/the-usa-b2.mp3",
     audioUS: "audio/us/the-usa-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "5.59 15.44 18.4 24.92 28 38.18 42.99 47.02 52.05 59.33 62.84 74.35 82.8 89.5 94.48 101.61 110.52 117.64 129.03 136.15 140.97 145.94 154.87 163.43 167.8 178.2 182.97",
-    audioCutsUS: "5.13 15.8 17.89 24.61 26.84 38.43 42.38 45.8 50.59 57.99 60.59 73.09 81.78 88.5 92.91 100.38 109.92 117.27 129.49 136.62 140.81 145.22 155.16 164.21 168.14 179.48 183.77",
-    text: `Hi, I'm Jake, and I live in Chicago, Illinois, on the shore of Lake Michigan. When people from abroad picture the United States, they often imagine a handful of images: Hollywood, yellow taxis in New York, cowboys and enormous burgers. All of those exist, of course. But I've found that most visitors are surprised by how much more complex and varied the country is.
+    audioCuts: "5.78 15.63 18.59 25.11 28.19 38.37 43.18 47.21 52.24 59.52 63.03 74.54 82.99 89.69 94.67 101.8 110.71 117.83 129.22 136.34 141.16 146.13 155.06 163.62 167.99 178.39 183.16",
+    audioCutsUS: "5.33 16 18.09 24.81 27.04 38.63 42.58 46 50.79 58.19 60.79 73.29 81.98 88.7 93.11 100.58 110.12 117.47 129.69 136.82 141.01 145.42 155.36 164.41 168.34 179.68 183.97",
+    text: `Hi, I'm Tyler, and I live in Chicago, Illinois, on the shore of Lake Michigan. When people from abroad picture the United States, they often imagine a handful of images: Hollywood, yellow taxis in New York, cowboys and enormous burgers. All of those exist, of course. But I've found that most visitors are surprised by how much more complex and varied the country is.
 
 Let's start with the sheer scale. The USA is one of the largest countries in the world by area, and it's home to around three hundred and forty million people, making it the third most populous country on Earth. It's so wide that the mainland alone spans four time zones. If you include Alaska and Hawaii, there are even more. When it's lunchtime in New York, people in Hawaii are only just getting up. Driving from coast to coast, from New York to Los Angeles, takes the best part of a week if you stop to sleep.
 
@@ -10846,10 +10849,10 @@ Finally, the thing I find most remarkable is the people. Apart from Native Ameri
       { q: "Why was power divided between three branches?", options: ["*To stop one person having too much control", "To make government faster", "To save money"] },
       { q: "What shows how big the USA is?", options: ["*Driving across it takes several days", "It has one time zone", "It's the largest country in the world"] },
       { q: "How did a disaster help Chicago's architecture?", options: ["*Rebuilding after a fire led to new kinds of buildings", "An earthquake destroyed old buildings", "A flood cleared the land"] },
-      { q: "Which of these does Jake mention as a stereotype of the USA?", options: ["*Yellow New York taxis", "Kangaroos", "Castles"] },
+      { q: "Which of these does Tyler mention as a stereotype of the USA?", options: ["*Yellow New York taxis", "Kangaroos", "Castles"] },
       { q: "What is special about the Grand Canyon?", options: ["*It's so deep it has different climates", "It's the oldest place in America", "It was dug by people"] },
-      { q: "Where is Jake's family originally from?", options: ["*Poland, Mexico and Ireland", "Germany and Italy", "England only"] },
-      { q: "How does Jake describe the effect of diversity in the USA?", options: ["*It has caused problems but also created much of its culture", "It has only caused problems", "It has made everyone the same"] },
+      { q: "Where is Tyler's family originally from?", options: ["*Poland, Mexico and Ireland", "Germany and Italy", "England only"] },
+      { q: "How does Tyler describe the effect of diversity in the USA?", options: ["*It has caused problems but also created much of its culture", "It has only caused problems", "It has made everyone the same"] },
       { q: "What did the USA create first in the world?", options: ["*A national park", "A skyscraper", "A federal republic"] },
       { q: "What happens to the Chicago River every year?", options: ["*It's coloured green", "It freezes", "It's closed"] }
     ],
@@ -10870,16 +10873,16 @@ Finally, the thing I find most remarkable is the people. Apart from Native Ameri
     level: "A1",
     topic: "Feelings",
     grammar: ["Present Simple", "Relative Clauses"],
-    intro: "Zara tells us four things she hates.",
+    intro: "Yasmin tells us four things she hates.",
     audio: "audio/uk/make-me-mad-a1.mp3",
     audioUS: "audio/us/make-me-mad-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.08 6.32 9.25 12.08 14.93 17.1 20.62 24.43 26.89 30.5 35.03 38.66 41.97",
-    audioCutsUS: "1.95 6.07 8.87 11.4 13.98 15.88 19.37 23.06 25.09 28.82 33.05 36.73 39.95",
-    text: `Hi, I'm Zara. I'm usually happy, but some things make me really mad.
+    audioCuts: "2.56 6.8 9.73 12.71 15.56 17.73 21.25 25.06 27.52 31.13 35.66 39.29 42.6",
+    audioCutsUS: "2.37 6.49 9.29 11.9 14.48 16.38 19.87 23.56 25.59 29.32 33.55 37.23 40.45",
+    text: `Hi, I'm Yasmin. I'm usually happy, but some things make me really mad.
 
-Number one: people who are late. My friend Kate is always late. I wait and wait at the bus stop. It's so boring!
+Number one: people who are late. My friend Robyn is always late. I wait and wait at the bus stop. It's so boring!
 
 Number two: people who don't give money back. Last month, I gave my friend five pounds for lunch. He didn't give it back.
 
@@ -10889,20 +10892,20 @@ Number four: people who talk behind your back. If you have a problem with me, pl
 
 What makes you mad?`,
     questions: [
-      { q: "How is Zara usually?", options: ["Angry", "*Happy", "Tired"] },
-      { q: "Who is always late?", options: ["*Her friend Kate", "Her brother", "Her teacher"] },
-      { q: "Where does Zara wait?", options: ["At school", "*At the bus stop", "At the cinema"] },
+      { q: "How is Yasmin usually?", options: ["Angry", "*Happy", "Tired"] },
+      { q: "Who is always late?", options: ["*Her friend Robyn", "Her brother", "Her teacher"] },
+      { q: "Where does Yasmin wait?", options: ["At school", "*At the bus stop", "At the cinema"] },
       { q: "How does she feel when she waits?", options: ["*Bored", "Happy", "Scared"] },
       { q: "How much money did she give her friend?", options: ["Two pounds", "*Five pounds", "Ten pounds"] },
       { q: "What was the money for?", options: ["A ticket", "*Lunch", "A book"] },
       { q: "Did he give it back?", options: ["Yes, he did", "*No, he didn't", "Yes, the next day"] },
       { q: "Where did a man shout at her?", options: ["On the bus", "*In a shop", "At school"] },
-      { q: "Did Zara do anything wrong?", options: ["Yes, she did", "*No, she didn't", "We don't know"] },
-      { q: "What does Zara want people with a problem to do?", options: ["*Tell her", "Write a message", "Talk to her mum"] }
+      { q: "Did Yasmin do anything wrong?", options: ["Yes, she did", "*No, she didn't", "We don't know"] },
+      { q: "What does Yasmin want people with a problem to do?", options: ["*Tell her", "Write a message", "Talk to her mum"] }
     ],
     finish: [
       "I'm usually happy, but | some things make me really mad.",
-      "My friend Kate is always late. | I wait and wait at the bus stop.",
+      "My friend Robyn is always late. | I wait and wait at the bus stop.",
       "Last month, I gave my friend five pounds for lunch. | He didn't give it back.",
       "A man in a shop shouted at me, but | I didn't do anything wrong!",
       "If you have a problem with me, | please tell me."
@@ -10915,15 +10918,15 @@ What makes you mad?`,
     level: "A2",
     topic: "Feelings",
     grammar: ["Present Simple", "Relative Clauses"],
-    intro: "Zara's top five annoying habits, from lateness to liars.",
+    intro: "Yasmin's top five annoying habits, from lateness to liars.",
     audio: "audio/uk/make-me-mad-a2.mp3",
     audioUS: "audio/us/make-me-mad-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.98 6.77 9.05 11.99 14.8 21.43 25.26 28.96 31.97 34.44 37.6 42.92 44.87 48.55 51.99 58.34 60.73 63.73",
-    audioCutsUS: "1.76 6.45 8.48 11.2 13.76 20.32 24.2 27.86 30.87 33.06 36.11 41.53 43.38 47.04 50.36 57.02 59.23 62.03",
-    text: `Hi, I'm Zara. I'm a pretty calm person, but there are a few things that really make me mad. Here's my top five.
+    audioCuts: "2.35 7.14 9.42 12.36 15.32 21.95 25.78 29.48 32.49 34.96 38.12 43.44 45.39 49.07 52.51 58.86 61.25 64.25",
+    audioCutsUS: "2.07 6.76 8.79 11.51 14.14 20.7 24.58 28.24 31.25 33.44 36.49 41.91 43.76 47.42 50.74 57.4 59.61 62.41",
+    text: `Hi, I'm Yasmin. I'm a pretty calm person, but there are a few things that really make me mad. Here's my top five.
 
-First, people who are always late. My friend Kate is never on time. Last Saturday, I waited forty minutes for her outside the shopping centre, and she didn't even say sorry.
+First, people who are always late. My friend Robyn is never on time. Last Saturday, I waited forty minutes for her outside the shopping centre, and she didn't even say sorry.
 
 Second, people who borrow money and forget to return it. I lent a classmate some money for a sandwich weeks ago. Every time I mention it, he says, "Tomorrow!" But tomorrow never comes.
 
@@ -10935,16 +10938,16 @@ And finally, people who talk behind your back. One girl in my class is friendly 
 
 I try not to get angry. I just tell people calmly how I feel. It usually works.`,
     questions: [
-      { q: "What kind of person is Zara?", options: ["*A pretty calm person", "A very angry person", "A shy person"] },
-      { q: "How long did Zara wait for Kate?", options: ["Ten minutes", "*Forty minutes", "Two hours"] },
+      { q: "What kind of person is Yasmin?", options: ["*A pretty calm person", "A very angry person", "A shy person"] },
+      { q: "How long did Yasmin wait for Robyn?", options: ["Ten minutes", "*Forty minutes", "Two hours"] },
       { q: "Where did she wait?", options: ["*Outside the shopping centre", "At the station", "At school"] },
-      { q: "What did Kate not do?", options: ["Call her", "*Say sorry", "Pay for lunch"] },
+      { q: "What did Robyn not do?", options: ["Call her", "*Say sorry", "Pay for lunch"] },
       { q: "What does the classmate always say?", options: ["Sorry!", "*Tomorrow!", "I forgot!"] },
-      { q: "When is rudeness OK, according to Zara?", options: ["When you're tired", "*Never, even on a bad day", "When people are slow"] },
+      { q: "When is rudeness OK, according to Yasmin?", options: ["When you're tired", "*Never, even on a bad day", "When people are slow"] },
       { q: "Who shouldn't you shout at?", options: ["Your friends", "*The person who's serving you", "Your teacher"] },
-      { q: "What would Zara prefer to hear?", options: ["A nice lie", "*A difficult truth", "Nothing"] },
+      { q: "What would Yasmin prefer to hear?", options: ["A nice lie", "*A difficult truth", "Nothing"] },
       { q: "What does one girl in her class do?", options: ["*She says horrible things when people aren't there", "She is always late", "She borrows money"] },
-      { q: "What does Zara do when she's angry?", options: ["She shouts", "*She tells people calmly how she feels", "She cries"] }
+      { q: "What does Yasmin do when she's angry?", options: ["She shouts", "*She tells people calmly how she feels", "She cries"] }
     ],
     finish: [
       "Last Saturday, I waited forty minutes for her outside the shopping centre, and | she didn't even say sorry.",
@@ -10961,16 +10964,16 @@ I try not to get angry. I just tell people calmly how I feel. It usually works.`
     level: "B1",
     topic: "Feelings",
     grammar: ["Present Simple", "Relative Clauses", "Present Perfect"],
-    intro: "Zara on the habits she can't stand and how she deals with them.",
+    intro: "Yasmin on the habits she can't stand and how she deals with them.",
     dictation: "1, 3-6, 8, 11-14, 16-17, 19-23",
     audio: "audio/uk/make-me-mad-b1.mp3",
     audioUS: "audio/us/make-me-mad-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.98 8.37 10.45 12.93 18.68 22.73 28.6 32.91 42.26 49.06 54.5 58.3 62.98 67.45 73.33 77.63 82.5 87.86 90.71 93.26 96.98 100.91",
-    audioCutsUS: "1.77 8.31 10.09 12.2 18.3 22.41 28.61 33.01 42.77 50.23 55.96 59.87 64.45 69.14 75.19 79.95 84.73 90.42 93.03 95.25 98.98 102.8",
-    text: `Hi, I'm Zara. Most people would describe me as easy-going, but there are a few things that drive me absolutely crazy. Here's my list.
+    audioCuts: "2.35 8.74 10.82 13.3 19.2 23.25 29.12 33.43 42.78 49.58 55.02 58.82 63.5 67.97 73.85 78.15 83.02 88.38 91.23 93.78 97.5 101.43",
+    audioCutsUS: "2.08 8.62 10.4 12.51 18.82 22.93 29.13 33.53 43.29 50.75 56.48 60.39 64.97 69.66 75.71 80.47 85.25 90.94 93.55 95.77 99.5 103.32",
+    text: `Hi, I'm Yasmin. Most people would describe me as easy-going, but there are a few things that drive me absolutely crazy. Here's my list.
 
-Lateness comes first. My friend Kate is never on time, and she always has an excuse: the bus, her mum, her phone. Last weekend, I waited forty-five minutes for her in the rain. Being late now and then is normal, but doing it all the time tells people you don't value their time.
+Lateness comes first. My friend Robyn is never on time, and she always has an excuse: the bus, her mum, her phone. Last weekend, I waited forty-five minutes for her in the rain. Being late now and then is normal, but doing it all the time tells people you don't value their time.
 
 Next, people who borrow money and conveniently forget about it. It's never a lot, just a few pounds here and there, but it adds up, and asking for it back always makes me feel awkward, as if I'm the one doing something wrong.
 
@@ -10982,17 +10985,17 @@ I've also noticed a few smaller things that annoy me more than they should. Peop
 
 So what do I do about it? I've learned that staying silent just makes me resent people. Now I try to say calmly and directly what bothers me. It isn't easy, but it's usually better than exploding later.`,
     questions: [
-      { q: "How does Zara usually behave?", options: ["*Calm and relaxed", "Angry", "Nervous"] },
-      { q: "What is the first thing on Zara's list?", options: ["*People who are late", "Liars", "Rude people"] },
-      { q: "What does Kate always do when she's late?", options: ["*Gives a reason", "Says sorry", "Brings a present"] },
-      { q: "What was the weather like when Zara waited for Kate?", options: ["Sunny", "*Rainy", "Snowy"] },
-      { q: "What does Zara think about being late?", options: ["*Being late sometimes is fine, but not always", "It's always rude", "It doesn't matter"] },
+      { q: "How does Yasmin usually behave?", options: ["*Calm and relaxed", "Angry", "Nervous"] },
+      { q: "What is the first thing on Yasmin's list?", options: ["*People who are late", "Liars", "Rude people"] },
+      { q: "What does Robyn always do when she's late?", options: ["*Gives a reason", "Says sorry", "Brings a present"] },
+      { q: "What was the weather like when Yasmin waited for Robyn?", options: ["Sunny", "*Rainy", "Snowy"] },
+      { q: "What does Yasmin think about being late?", options: ["*Being late sometimes is fine, but not always", "It's always rude", "It doesn't matter"] },
       { q: "What's the problem with people who borrow money?", options: ["*They don't pay it back", "They borrow too much", "They borrow from teachers"] },
-      { q: "Why doesn't Zara like asking for her money back?", options: ["*It makes her feel uncomfortable", "She doesn't need it", "They get angry"] },
-      { q: "Why is being rude to waiters so bad, according to Zara?", options: ["*They can't respond", "It's against the law", "They're always kind"] },
-      { q: "Which two things does Zara say often go together?", options: ["*Lying and gossiping", "Being late and being rude", "Borrowing and lying"] },
-      { q: "What happens when Zara says nothing?", options: ["*She starts to feel bitter", "She forgets about it", "The problem goes away"] },
-      { q: "What does Zara do now?", options: ["*She speaks honestly but calmly", "She shouts", "She walks away"] }
+      { q: "Why doesn't Yasmin like asking for her money back?", options: ["*It makes her feel uncomfortable", "She doesn't need it", "They get angry"] },
+      { q: "Why is being rude to waiters so bad, according to Yasmin?", options: ["*They can't respond", "It's against the law", "They're always kind"] },
+      { q: "Which two things does Yasmin say often go together?", options: ["*Lying and gossiping", "Being late and being rude", "Borrowing and lying"] },
+      { q: "What happens when Yasmin says nothing?", options: ["*She starts to feel bitter", "She forgets about it", "The problem goes away"] },
+      { q: "What does Yasmin do now?", options: ["*She speaks honestly but calmly", "She shouts", "She walks away"] }
     ],
     finish: [
       "Most people would describe me as easy-going, but | there are a few things that drive me absolutely crazy.",
@@ -11009,16 +11012,16 @@ So what do I do about it? I've learned that staying silent just makes me resent 
     level: "B2",
     topic: "Feelings",
     grammar: ["Present Simple", "Relative Clauses", "Present Perfect", "Past Perfect"],
-    intro: "Zara analyses the habits that annoy teenagers most and what's really behind her anger.",
+    intro: "Yasmin analyses the habits that annoy teenagers most and what's really behind her anger.",
     dictation: "1-2, 4-5, 7-11, 14, 17-18, 20-24, 26-27",
     audio: "audio/uk/make-me-mad-b2.mp3",
     audioUS: "audio/us/make-me-mad-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.98 4.66 11.19 18.48 21.21 24.28 29.07 36.85 39.74 44.31 49.38 55.03 63.38 66.15 76.48 85.05 90.5 96.94 100.39 105.85 108.91 112.25 117.61 122.47 126.86 134.9",
-    audioCutsUS: "1.77 4.12 10.77 18.53 21.09 23.88 28.59 37.02 39.6 44.11 49.3 55.3 64.06 66.63 77.28 86.34 92.16 99.02 102.12 107.5 110.42 113.51 118.75 123.89 128.47 137",
-    text: `Hi, I'm Zara. I'm generally a patient person. I don't mind slow internet, I can cope with Monday mornings, and I'll happily queue for ages if I have to. But there are a handful of behaviours that push all my buttons, and recently I've been thinking about why they bother me so much.
+    audioCuts: "2.35 5.03 11.56 18.85 21.58 24.65 29.44 37.36 40.25 44.82 49.89 55.54 63.89 66.66 76.99 85.56 91.01 97.45 100.9 106.36 109.42 112.76 118.12 122.98 127.37 135.41",
+    audioCutsUS: "2.08 4.43 11.08 18.84 21.4 24.19 28.9 37.49 40.07 44.58 49.77 55.77 64.53 67.1 77.75 86.81 92.63 99.49 102.59 107.97 110.89 113.98 119.22 124.36 128.94 137.47",
+    text: `Hi, I'm Yasmin. I'm generally a patient person. I don't mind slow internet, I can cope with Monday mornings, and I'll happily queue for ages if I have to. But there are a handful of behaviours that push all my buttons, and recently I've been thinking about why they bother me so much.
 
-Let's start with chronic lateness. I'm not talking about the occasional delay. I mean the friend who is late every single time, always with a new excuse. Mine is called Kate, and I love her, but last month I stood outside the station for nearly an hour, watching my phone battery die. What annoys me isn't the waiting itself. It's the message it sends: that her time is more valuable than mine.
+Let's start with chronic lateness. I'm not talking about the occasional delay. I mean the friend who is late every single time, always with a new excuse. Mine is called Robyn, and I love her, but last month I stood outside the station for nearly an hour, watching my phone battery die. What annoys me isn't the waiting itself. It's the message it sends: that her time is more valuable than mine.
 
 The second is people who borrow money and then seem to develop memory loss. It's rarely a large amount, a couple of pounds for a snack, a share of a pizza, but it adds up. And the worst part is that I end up feeling embarrassed for asking, as though I'm being petty, when really they're the ones who've broken an agreement.
 
@@ -11030,18 +11033,18 @@ When I look at my list, I notice something. Almost everything on it comes down t
 
 As for dealing with it, I've learned the hard way that bottling things up doesn't work. For a long time, I'd say nothing and then explode over something tiny. Now I try to deal with problems early, calmly and in private, using "I" sentences, like "I feel ignored when I'm left waiting." It doesn't always work, but people respond far better to honesty than to anger.`,
     questions: [
-      { q: "What does Zara think connects everything on her list?", options: ["*A lack of respect", "Money", "Dishonesty"] },
-      { q: "Why does lateness bother Zara so much?", options: ["*It suggests the other person values their own time more", "She hates waiting in the cold", "She's always early"] },
-      { q: "What is unfair about asking for borrowed money back, in Zara's view?", options: ["*She feels bad even though she's done nothing wrong", "People always refuse", "It's too much money"] },
-      { q: "What did Zara learn from her friend's betrayal?", options: ["*Trust is easily broken and slow to repair", "Friends always lie", "She shouldn't have friends"] },
-      { q: "What did Zara's friend do while sharing her secrets?", options: ["*She was nice to Zara's face", "She avoided Zara", "She apologised"] },
-      { q: "Who does Zara say rude people often target?", options: ["*People who can't easily answer back", "Their teachers", "Their bosses"] },
-      { q: "What does Zara's grandma believe?", options: ["*How you treat less powerful people shows your character", "Rude people should be ignored", "Everyone has bad days"] },
-      { q: "How does Zara describe herself generally?", options: ["*Patient", "Easily annoyed", "Very shy"] },
-      { q: "What mistake did Zara use to make?", options: ["*Keeping quiet and then losing her temper", "Shouting immediately", "Ending friendships"] },
-      { q: "How does Zara handle problems now?", options: ["*Early, calmly and privately", "By posting online", "By asking someone else to talk"] },
+      { q: "What does Yasmin think connects everything on her list?", options: ["*A lack of respect", "Money", "Dishonesty"] },
+      { q: "Why does lateness bother Yasmin so much?", options: ["*It suggests the other person values their own time more", "She hates waiting in the cold", "She's always early"] },
+      { q: "What is unfair about asking for borrowed money back, in Yasmin's view?", options: ["*She feels bad even though she's done nothing wrong", "People always refuse", "It's too much money"] },
+      { q: "What did Yasmin learn from her friend's betrayal?", options: ["*Trust is easily broken and slow to repair", "Friends always lie", "She shouldn't have friends"] },
+      { q: "What did Yasmin's friend do while sharing her secrets?", options: ["*She was nice to Yasmin's face", "She avoided Yasmin", "She apologised"] },
+      { q: "Who does Yasmin say rude people often target?", options: ["*People who can't easily answer back", "Their teachers", "Their bosses"] },
+      { q: "What does Yasmin's grandma believe?", options: ["*How you treat less powerful people shows your character", "Rude people should be ignored", "Everyone has bad days"] },
+      { q: "How does Yasmin describe herself generally?", options: ["*Patient", "Easily annoyed", "Very shy"] },
+      { q: "What mistake did Yasmin use to make?", options: ["*Keeping quiet and then losing her temper", "Shouting immediately", "Ending friendships"] },
+      { q: "How does Yasmin handle problems now?", options: ["*Early, calmly and privately", "By posting online", "By asking someone else to talk"] },
       { q: "What is an example of an \"I\" sentence?", options: ["*\"I feel ignored when I'm left waiting.\"", "\"You're always late.\"", "\"Why are you like this?\""] },
-      { q: "What does Zara say about her new approach?", options: ["*It doesn't always work, but it's better", "It always works", "It's too difficult"] }
+      { q: "What does Yasmin say about her new approach?", options: ["*It doesn't always work, but it's better", "It always works", "It's too difficult"] }
     ],
     finish: [
       "I'm not talking about the occasional delay. | I mean the friend who is late every single time, always with a new excuse.",
@@ -11065,9 +11068,9 @@ As for dealing with it, I've learned the hard way that bottling things up doesn'
     audioUS: "audio/us/time-zones-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "3.15 6.45 10.43 12.34 15.44 19.32 22.55 26.09 31.9 36.3 38.73",
-    audioCutsUS: "3.11 6.16 9.85 11.3 14.07 17.82 20.75 23.97 29.79 34.21 36.23",
-    text: `Hi, I'm Ruby, and I live in London. My aunt lives in Sydney, in Australia. When I call her after school, it's late at night there!
+    audioCuts: "3.05 6.35 10.33 12.24 15.34 19.22 22.45 25.99 31.8 36.2 38.63",
+    audioCutsUS: "3 6.05 9.74 11.19 13.96 17.71 20.64 23.86 29.68 34.1 36.12",
+    text: `Hi, I'm Orla, and I live in London. My aunt lives in Sydney, in Australia. When I call her after school, it's late at night there!
 
 Why? The Earth turns around once every day. When one side of the Earth is in the sun, it's day there. The other side is dark, so it's night.
 
@@ -11077,9 +11080,9 @@ Some countries are very big, so they have lots of time zones. Russia has eleven!
 
 So, before you call your friends in other countries, check the time!`,
     questions: [
-      { q: "Where does Ruby live?", options: ["In Sydney", "*In London", "In Moscow"] },
+      { q: "Where does Orla live?", options: ["In Sydney", "*In London", "In Moscow"] },
       { q: "Where does her aunt live?", options: ["In Russia", "*In Sydney", "In America"] },
-      { q: "When does Ruby call her aunt?", options: ["In the morning", "*After school", "At night"] },
+      { q: "When does Orla call her aunt?", options: ["In the morning", "*After school", "At night"] },
       { q: "What time is it in Sydney then?", options: ["Lunchtime", "*Late at night", "Early morning"] },
       { q: "How often does the Earth turn around?", options: ["Every week", "*Once every day", "Every hour"] },
       { q: "What happens on the side in the sun?", options: ["*It's day", "It's night", "It's cold"] },
@@ -11108,8 +11111,8 @@ So, before you call your friends in other countries, check the time!`,
     audioUS: "audio/us/time-zones-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "1.91 5.62 8.04 14.5 18.25 23.06 28.55 31.91 34.32 39.88 43.86 49.45 52.3 55.33 58.12 63.59 66.47",
-    audioCutsUS: "1.63 5.44 7.46 14.33 17.97 22.86 28.54 32.11 34.33 39.95 44.11 49.77 52.34 55.29 57.91 63.35 66.3",
-    text: `Hi, I'm Ruby. Have you ever wondered why the time is different around the world? It's because the Earth turns. It takes twenty-four hours to turn around once, so the sun rises at different times in different places.
+    audioCutsUS: "1.66 5.47 7.49 14.36 18 22.89 28.57 32.14 34.36 39.98 44.14 49.8 52.37 55.32 57.94 63.38 66.33",
+    text: `Hi, I'm Orla. Have you ever wondered why the time is different around the world? It's because the Earth turns. It takes twenty-four hours to turn around once, so the sun rises at different times in different places.
 
 Two hundred years ago, every town had its own time. People looked at the sun, and when it was highest in the sky, it was twelve o'clock. So clocks in Bristol, in the west of England, were about ten minutes behind clocks in London. Nobody cared, because people travelled slowly.
 
@@ -11146,14 +11149,14 @@ On the other side of the world, in the Pacific Ocean, there's the International 
     level: "B1",
     topic: "Geography",
     grammar: ["Past Simple", "Passive", "Present Simple"],
-    intro: "Ruby explains how time zones work, with some surprising exceptions.",
+    intro: "Orla explains how time zones work, with some surprising exceptions.",
     dictation: "1-7, 9-10, 12, 14-15, 18-21, 23",
     audio: "audio/uk/time-zones-b1.mp3",
     audioUS: "audio/us/time-zones-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "1.9 7.87 11.82 14.53 20.8 26.34 29.58 36.1 39.16 44.05 56.63 60.59 67.69 74.2 76.98 85.77 93.26 98.61 102.71 107.75 110.62 119.4",
-    audioCutsUS: "1.63 7.78 11.79 14.17 20.66 26.71 29.88 36.8 39.87 44.84 58.12 62.26 69.91 76.84 79.31 88.7 96.36 102.11 106.19 111.29 113.87 122.87",
-    text: `Hi, I'm Ruby. My aunt lives in Sydney, and arranging a video call with her is like solving a maths puzzle. That got me interested in how time zones actually work.
+    audioCutsUS: "1.66 7.81 11.82 14.2 20.69 26.74 29.91 36.83 39.9 44.87 58.15 62.29 69.94 76.87 79.34 88.73 96.39 102.14 106.22 111.32 113.9 122.9",
+    text: `Hi, I'm Orla. My aunt lives in Sydney, and arranging a video call with her is like solving a maths puzzle. That got me interested in how time zones actually work.
 
 The basic idea is simple. The Earth rotates once every twenty-four hours, turning through fifteen degrees of longitude each hour. So, in theory, the world can be divided into twenty-four zones, each one hour apart.
 
@@ -11165,7 +11168,7 @@ Then there's daylight saving time. In spring, many countries move their clocks f
 
 The strangest story is Samoa's. In two thousand and eleven, it moved to the other side of the International Date Line to match its trading partners, Australia and New Zealand. As a result, the thirtieth of December simply never happened there that year.`,
     questions: [
-      { q: "Why did Ruby become interested in time zones?", options: ["*It's hard to plan calls with her aunt", "She studied it at school", "She travelled abroad"] },
+      { q: "Why did Orla become interested in time zones?", options: ["*It's hard to plan calls with her aunt", "She studied it at school", "She travelled abroad"] },
       { q: "How long does it take the Earth to turn once?", options: ["Twelve hours", "*Twenty-four hours", "A week"] },
       { q: "How many zones could the world have, in theory?", options: ["Twelve", "*Twenty-four", "Thirty-six"] },
       { q: "How was time decided in towns long ago?", options: ["*Using the sun", "Using the railway", "Using radio"] },
@@ -11193,14 +11196,14 @@ The strangest story is Samoa's. In two thousand and eleven, it moved to the othe
     level: "B2",
     topic: "Geography",
     grammar: ["Past Simple", "Passive", "Past Perfect", "Relative Clauses"],
-    intro: "Ruby explores the history and strange politics of the world's clocks.",
+    intro: "Orla explores the history and strange politics of the world's clocks.",
     dictation: "1-7, 9-10, 12, 14, 18, 22-28",
     audio: "audio/uk/time-zones-b2.mp3",
     audioUS: "audio/us/time-zones-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioCuts: "1.9 9.02 15.15 22.05 24.57 34.09 40.59 46.3 49.94 55.88 64.02 66.86 78.75 87.03 95.5 109.58 117.33 121.76 124.83 138.03 148.6 153.12 162.97 167.4 173.53 176.47 181.83",
-    audioCutsUS: "1.63 9.11 15.56 22.98 25.3 35.62 42.26 48.2 51.82 57.88 66.52 69.22 81.78 90.44 99.6 114.52 122.63 127.21 129.81 143.97 155.37 159.84 170.21 174.59 180.81 183.5 188.95",
-    text: `Hi, I'm Ruby. My aunt emigrated to Sydney a few years ago, and ever since, our family video calls have required careful planning. When I'm finishing breakfast in London on a winter morning, she's already sitting down to dinner the following evening. Working out the difference made me curious, and it turns out the story of time zones is far stranger than I expected.
+    audioCutsUS: "1.66 9.14 15.59 23.01 25.33 35.65 42.29 48.23 51.85 57.91 66.55 69.25 81.81 90.47 99.63 114.55 122.66 127.24 129.84 144 155.4 159.87 170.24 174.62 180.84 183.53 188.98",
+    text: `Hi, I'm Orla. My aunt emigrated to Sydney a few years ago, and ever since, our family video calls have required careful planning. When I'm finishing breakfast in London on a winter morning, she's already sitting down to dinner the following evening. Working out the difference made me curious, and it turns out the story of time zones is far stranger than I expected.
 
 The science is straightforward. The Earth rotates once every twenty-four hours, so the sun appears to cross the sky from east to west, passing over each line of longitude at a different moment. Since there are three hundred and sixty degrees of longitude, the planet turns through fifteen degrees every hour. Divide the globe into twenty-four slices, and you have the basic framework of time zones.
 
@@ -11214,7 +11217,7 @@ The most dramatic decision was made by Samoa, in the Pacific. For over a century
 
 So the next time you check the time, remember that what you're reading isn't just a measurement. It's the result of centuries of science, engineering and negotiation.`,
     questions: [
-      { q: "What does Ruby want listeners to think about when they check the time?", options: ["*The history and agreements behind it", "How fast the Earth spins", "Their family abroad"] },
+      { q: "What does Orla want listeners to think about when they check the time?", options: ["*The history and agreements behind it", "How fast the Earth spins", "Their family abroad"] },
       { q: "Why did some old clocks have two minute hands?", options: ["*To show both local and railway time", "To show two countries' times", "For decoration"] },
       { q: "How did France react to the eighteen eighty-four decision?", options: ["*It kept using Paris for many years", "It refused to have clocks", "It agreed immediately"] },
       { q: "Why was a standard time needed for railways?", options: ["*Different clocks on the same line could cause accidents", "Trains were always late", "Passengers asked for it"] },
@@ -11222,9 +11225,9 @@ So the next time you check the time, remember that what you're reading isn't jus
       { q: "Why did Samoa change sides of the date line?", options: ["*To be on the same day as important trading partners", "To be first to see the new year", "To attract tourists"] },
       { q: "What happened in Samoa in December two thousand and eleven?", options: ["*People went from Thursday straight to Saturday", "They had two Fridays", "They cancelled Christmas"] },
       { q: "Which country has differences of a quarter of an hour?", options: ["*Nepal", "India", "China"] },
-      { q: "What does Ruby say about how time zones are decided?", options: ["*Politics matters as much as geography", "Only scientists decide", "They follow exact straight lines"] },
+      { q: "What does Orla say about how time zones are decided?", options: ["*Politics matters as much as geography", "Only scientists decide", "They follow exact straight lines"] },
       { q: "Why didn't people need time zones in the past?", options: ["*Travel between towns was slow", "There were no clocks", "Everyone used Greenwich time"] },
-      { q: "What makes planning calls with Ruby's aunt complicated?", options: ["*Sydney is almost a full day ahead", "The aunt works at night", "The internet is slow"] },
+      { q: "What makes planning calls with Orla's aunt complicated?", options: ["*Sydney is almost a full day ahead", "The aunt works at night", "The internet is slow"] },
       { q: "How many countries took part in the eighteen eighty-four meeting?", options: ["*About two dozen", "About a hundred", "Five"] }
     ],
     finish: [
@@ -11422,14 +11425,14 @@ Increasingly, though, Londoners are choosing to cycle or simply walk, helped by 
     level: "A1",
     topic: "History",
     grammar: ["Past Simple", "There is / There are"],
-    intro: "Leo visits a train museum with his grandad.",
+    intro: "Felix visits a train museum with his grandad.",
     audio: "audio/uk/transport-a1.mp3",
     audioUS: "audio/us/transport-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.56 7.38 9.5 14.16 17.66 20.41 23.86 27.69 31.27 34.94 39.02 42.31 46.36 49.84 52.31",
-    audioCutsUS: "1.71 5.86 7.58 11.53 14.21 16.26 18.91 22.16 25.02 27.57 30.87 33.27 36.61 39.2 40.87",
-    text: `Hi, I'm Leo. Last weekend, I went to a train museum with my grandad. It was great!
+    audioCuts: "3.03 7.85 9.97 14.63 18.13 20.88 24.33 28.16 31.74 35.41 39.49 42.78 46.83 50.31 52.78",
+    audioCutsUS: "1.83 5.98 7.7 11.65 14.33 16.38 19.03 22.28 25.14 27.69 30.99 33.39 36.73 39.32 40.99",
+    text: `Hi, I'm Felix. Last weekend, I went to a train museum with my grandad. It was great!
 
 A long time ago, there were no cars and no trains. People walked, or they rode horses. Travelling was slow.
 
@@ -11441,7 +11444,7 @@ Today we have planes, too. We can fly to another country in two hours.
 
 My grandad likes old trains. I like planes. What do you like?`,
     questions: [
-      { q: "Where did Leo go last weekend?", options: ["*To a train museum", "To the sea", "To the airport"] },
+      { q: "Where did Felix go last weekend?", options: ["*To a train museum", "To the sea", "To the airport"] },
       { q: "Who did he go with?", options: ["His dad", "*His grandad", "His friend"] },
       { q: "How did people travel a long time ago?", options: ["*They walked or rode horses", "By car", "By plane"] },
       { q: "How was travelling then?", options: ["Fast", "*Slow", "Cheap"] },
@@ -11450,7 +11453,7 @@ My grandad likes old trains. I like planes. What do you like?`,
       { q: "What colour was grandad's first car?", options: ["Blue", "*Red", "Black"] },
       { q: "How long does it take to fly to another country?", options: ["*Two hours", "Ten hours", "Two days"] },
       { q: "What does grandad like?", options: ["Planes", "*Old trains", "Cars"] },
-      { q: "What does Leo like?", options: ["Trains", "Buses", "*Planes"] }
+      { q: "What does Felix like?", options: ["Trains", "Buses", "*Planes"] }
     ],
     finish: [
       "Last weekend, I went to a train museum | with my grandad.",
@@ -11467,13 +11470,13 @@ My grandad likes old trains. I like planes. What do you like?`,
     level: "A2",
     topic: "History",
     grammar: ["Past Simple"],
-    intro: "At a railway museum, Leo learns how travel changed.",
+    intro: "At a railway museum, Felix learns how travel changed.",
     audio: "audio/uk/transport-a2.mp3",
     audioUS: "audio/us/transport-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.46 7.31 11.37 15.91 21.12 25.75 28.71 34.77 39.09 43.77 48.78 53.16 56.87 61.65 63.97",
-    audioCutsUS: "1.63 6.14 9.45 13.57 18.43 22.42 24.64 30.48 34.05 38.27 42.8 46.68 49.68 53.87 55.47",
-    text: `Hi, I'm Leo. Last weekend, my grandad took me to the railway museum in York. I didn't expect to enjoy it, but it was amazing.
+    audioCuts: "2.78 7.63 11.69 16.23 21.44 26.07 29.03 35.09 39.41 44.09 49.1 53.48 57.19 61.97 64.29",
+    audioCutsUS: "1.76 6.27 9.58 13.7 18.56 22.55 24.77 30.61 34.18 38.4 42.93 46.81 49.81 54 55.6",
+    text: `Hi, I'm Felix. Last weekend, my grandad took me to the railway museum in York. I didn't expect to enjoy it, but it was amazing.
 
 Before trains, most people never travelled far from home. They walked, or, if they had money, they rode horses or travelled in coaches. A journey from London to Scotland could take several days!
 
@@ -11485,8 +11488,8 @@ The first plane flew a little more than a hundred years ago. Now millions of peo
 
 I asked my grandad which invention was the most important. He said the train. I think it's the bicycle!`,
     questions: [
-      { q: "Where did Leo go with his grandad?", options: ["*To the railway museum in York", "To London", "To Scotland"] },
-      { q: "Did Leo expect to enjoy it?", options: ["Yes, he did", "*No, he didn't", "He doesn't say"] },
+      { q: "Where did Felix go with his grandad?", options: ["*To the railway museum in York", "To London", "To Scotland"] },
+      { q: "Did Felix expect to enjoy it?", options: ["Yes, he did", "*No, he didn't", "He doesn't say"] },
       { q: "How did people with money travel before trains?", options: ["*They rode horses or travelled in coaches", "They took the bus", "They flew"] },
       { q: "How long could a journey from London to Scotland take?", options: ["A few hours", "One day", "*Several days"] },
       { q: "Where did the first public steam railway open?", options: ["In Scotland", "*In the north of England", "In London"] },
@@ -11494,7 +11497,7 @@ I asked my grandad which invention was the most important. He said the train. I 
       { q: "Who had cars at first?", options: ["Everyone", "*Only rich people", "Only farmers"] },
       { q: "When did the first plane fly?", options: ["*A little more than a hundred years ago", "Two hundred years ago", "Fifty years ago"] },
       { q: "Which invention does grandad think is the most important?", options: ["The plane", "*The train", "The car"] },
-      { q: "Which invention does Leo think is the most important?", options: ["*The bicycle", "The train", "The plane"] }
+      { q: "Which invention does Felix think is the most important?", options: ["*The bicycle", "The train", "The plane"] }
     ],
     finish: [
       "I didn't expect to enjoy it, | but it was amazing.",
@@ -11511,14 +11514,14 @@ I asked my grandad which invention was the most important. He said the train. I 
     level: "B1",
     topic: "History",
     grammar: ["Past Simple", "Passive"],
-    intro: "A visit to a railway museum changes how Leo thinks about travel.",
+    intro: "A visit to a railway museum changes how Felix thinks about travel.",
     dictation: "1-4, 6-9, 11-12, 14, 16-21",
     audio: "audio/uk/transport-b1.mp3",
     audioUS: "audio/us/transport-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.46 8.81 14.37 19.8 28.14 34.13 38.54 44.08 49.8 57.66 61.93 66.41 73.54 77.48 85.31 92.39 96.05 101.49 107.86 111.56",
-    audioCutsUS: "1.63 8 13.14 18.41 27.37 33.39 37.02 42.43 48.05 56.61 60.41 64.37 71.59 74.78 82.99 89.98 93 98.27 104.54 107.51",
-    text: `Hi, I'm Leo. My grandad is obsessed with trains, so last weekend he took me to the railway museum in York. I expected to be bored, but it completely changed how I think about travel.
+    audioCuts: "2.78 9.13 14.69 20.12 28.46 34.45 38.86 44.4 50.12 57.98 62.25 66.73 73.86 77.8 85.63 92.71 96.37 101.81 108.18 111.88",
+    audioCutsUS: "1.76 8.13 13.27 18.54 27.5 33.52 37.15 42.56 48.18 56.74 60.54 64.5 71.72 74.91 83.12 90.11 93.13 98.4 104.67 107.64",
+    text: `Hi, I'm Felix. My grandad is obsessed with trains, so last weekend he took me to the railway museum in York. I expected to be bored, but it completely changed how I think about travel.
 
 Before the railways, most people spent their whole lives close to where they were born. Travelling by horse or coach was slow, uncomfortable and expensive, and a trip from London to Scotland could take several days.
 
@@ -11532,18 +11535,18 @@ Not everyone welcomed the railways at first. Some people worried that travelling
 
 Today we take fast travel for granted. But standing next to those huge old engines, I realised that every journey I make depends on people who tried something nobody had done before.`,
     questions: [
-      { q: "Who loves trains in Leo's family?", options: ["His dad", "*His grandad", "His mum"] },
-      { q: "How did Leo feel about the museum visit before he went?", options: ["*He thought it would be boring", "He was very excited", "He didn't want to go"] },
+      { q: "Who loves trains in Felix's family?", options: ["His dad", "*His grandad", "His mum"] },
+      { q: "How did Felix feel about the museum visit before he went?", options: ["*He thought it would be boring", "He was very excited", "He didn't want to go"] },
       { q: "What was life like for most people before trains?", options: ["*They rarely travelled far", "They travelled a lot by horse", "They lived by the sea"] },
       { q: "How long could it take to travel from London to Scotland?", options: ["*Several days", "A few hours", "A month"] },
       { q: "When did the first public steam railway open?", options: ["*About two hundred years ago", "About a hundred years ago", "About three hundred years ago"] },
       { q: "Which of these changes did railways bring?", options: ["*Days out at the seaside", "Cheaper horses", "Fewer cities"] },
       { q: "What is the Mallard?", options: ["*A famous steam train", "A museum", "A plane"] },
       { q: "How fast did the Mallard go?", options: ["*Over two hundred kilometres an hour", "One hundred kilometres an hour", "Fifty kilometres an hour"] },
-      { q: "What is special about Leo's grandad and the Mallard?", options: ["*He saw it running as a child", "He drove it", "He built it"] },
+      { q: "What is special about Felix's grandad and the Mallard?", options: ["*He saw it running as a child", "He drove it", "He built it"] },
       { q: "What was London the first city in the world to have?", options: ["*A railway under the ground", "A station", "A motorway"] },
       { q: "How long did the first plane flight last?", options: ["*A few seconds", "A few minutes", "A few hours"] },
-      { q: "What did Leo realise at the museum?", options: ["*Fast travel was made possible by brave inventors", "Old trains are better", "Planes are the future"] }
+      { q: "What did Felix realise at the museum?", options: ["*Fast travel was made possible by brave inventors", "Old trains are better", "Planes are the future"] }
     ],
     finish: [
       "Before the railways, most people spent their whole lives | close to where they were born.",
@@ -11560,14 +11563,14 @@ Today we take fast travel for granted. But standing next to those huge old engin
     level: "B2",
     topic: "History",
     grammar: ["Past Simple", "Passive", "Past Perfect", "Comparatives & Superlatives"],
-    intro: "Leo visits a railway museum and traces how transport transformed British life.",
+    intro: "Felix visits a railway museum and traces how transport transformed British life.",
     dictation: "1-2, 4-6, 9, 11-12, 14-17, 19, 21-23, 25-26, 30",
     audio: "audio/uk/transport-b2.mp3",
     audioUS: "audio/us/transport-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "2.46 7.79 13.46 19.89 23.48 30.14 39.43 43.42 51.11 60.9 65.39 74.81 82.71 86.03 93.88 97.2 103.86 108.99 115.22 118.3 126.87 133.35 139.14 147.43 152.52 159.13 164.81 176.21 182",
-    audioCutsUS: "1.63 6.78 12.33 19.11 21.96 28.6 38.6 41.83 49.67 60.31 64.12 74.06 82.16 84.59 92.93 95.46 102.25 106.92 113.01 115.14 124.29 130.75 136.37 145.22 149.88 156.65 162.22 174.56 180.24",
-    text: `Hi, I'm Leo. My grandad has been obsessed with trains for as long as anyone can remember. He has shelves of railway books and a model railway that takes up most of the garage. So when he suggested a trip to the National Railway Museum in York, I agreed mainly to make him happy. I was expecting a long, dull afternoon. Instead, I came away with a completely new understanding of how transport shaped the modern world.
+    audioCuts: "2.78 8.11 13.78 20.21 23.8 30.46 39.75 43.74 51.43 61.22 65.71 75.13 83.03 86.35 94.2 97.52 104.18 109.31 115.54 118.62 127.19 133.67 139.46 147.75 152.84 159.45 165.13 176.53 182.32",
+    audioCutsUS: "1.76 6.91 12.46 19.24 22.09 28.73 38.73 41.96 49.8 60.44 64.25 74.19 82.29 84.72 93.06 95.59 102.38 107.05 113.14 115.27 124.42 130.88 136.5 145.35 150.01 156.78 162.35 174.69 180.37",
+    text: `Hi, I'm Felix. My grandad has been obsessed with trains for as long as anyone can remember. He has shelves of railway books and a model railway that takes up most of the garage. So when he suggested a trip to the National Railway Museum in York, I agreed mainly to make him happy. I was expecting a long, dull afternoon. Instead, I came away with a completely new understanding of how transport shaped the modern world.
 
 It's hard to imagine now, but before the nineteenth century, most people in Britain lived their entire lives within a few miles of the village where they were born. Travel was slow, uncomfortable and expensive. Roads were often little more than muddy tracks, and the fastest way to cross the country was by horse-drawn stagecoach. A journey from London to Edinburgh could take well over a week in the seventeen hundreds, and travellers faced the risk of accidents, terrible weather and even highwaymen.
 
@@ -11583,8 +11586,8 @@ My favourite exhibit was Mallard, a streamlined blue locomotive that set a world
 
 Standing beside those enormous machines, I realised that every journey I make depends on people who were brave enough to try something nobody had attempted before.`,
     questions: [
-      { q: "What did Leo expect from the museum visit?", options: ["*A boring afternoon", "An exciting day", "A long train journey"] },
-      { q: "What does Leo say about his grandad's hobby?", options: ["*His model railway fills most of the garage", "He drives trains", "He collects train tickets"] },
+      { q: "What did Felix expect from the museum visit?", options: ["*A boring afternoon", "An exciting day", "A long train journey"] },
+      { q: "What does Felix say about his grandad's hobby?", options: ["*His model railway fills most of the garage", "He drives trains", "He collects train tickets"] },
       { q: "Why was long-distance travel dangerous in the seventeen hundreds?", options: ["*There were accidents, bad weather and robbers", "There were no roads at all", "Horses were wild"] },
       { q: "How did some people react to the first fast trains?", options: ["*They worried the speed would hurt people", "They loved them immediately", "They refused to pay"] },
       { q: "How did railways change people's free time?", options: ["*Workers could visit the coast for a day", "People worked longer hours", "People stopped travelling"] },
@@ -11594,7 +11597,7 @@ Standing beside those enormous machines, I realised that every journey I make de
       { q: "How far did the world change after the first plane flight?", options: ["*Within a lifetime people were flying on holiday", "Planes were forgotten", "Only soldiers flew"] },
       { q: "What made Mallard famous?", options: ["*Its speed record", "Its age", "Its size"] },
       { q: "How did Grandad react when talking about Mallard?", options: ["*He became visibly excited", "He became sad", "He was bored"] },
-      { q: "What does Leo now believe about modern travel?", options: ["*It depends on brave people who tried new things", "It's too fast", "It was better in the past"] }
+      { q: "What does Felix now believe about modern travel?", options: ["*It depends on brave people who tried new things", "It's too fast", "It was better in the past"] }
     ],
     finish: [
       "I was expecting a long, dull afternoon. | Instead, I came away with a completely new understanding of how transport shaped the modern world.",
@@ -11613,14 +11616,14 @@ Standing beside those enormous machines, I realised that every journey I make de
     level: "A1",
     topic: "The environment",
     grammar: ["Present Simple"],
-    intro: "Sofia makes new things from old things.",
+    intro: "Bonnie makes new things from old things.",
     audio: "audio/uk/upcycling-a1.mp3",
     audioUS: "audio/us/upcycling-a1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
     audioSpeed: "1",
-    audioCuts: "2.29 4.86 7.99 10.83 13.26 15.77 18.52 22 25.81 28.77 31.95 33.92 36.97 39.69",
-    audioCutsUS: "1.92 4.17 6.85 9.38 11.47 13.54 16.2 19.29 23.05 25.72 28.76 30.46 33.37 35.6",
-    text: `Hi, I'm Sofia. My hobby is upcycling. I make new things from old things.
+    audioCuts: "2.18 4.75 7.88 10.72 13.15 15.66 18.41 21.89 25.7 28.66 31.84 33.81 36.86 39.58",
+    audioCutsUS: "1.81 4.06 6.74 9.27 11.36 13.43 16.09 19.18 22.94 25.61 28.65 30.35 33.26 35.49",
+    text: `Hi, I'm Bonnie. My hobby is upcycling. I make new things from old things.
 
 I have an old pair of jeans. They are too small for me. So I make a bag from them! It's blue, and it's very nice.
 
@@ -11630,7 +11633,7 @@ My brother has an old T-shirt. I cut it, and I make a toy for our dog. He loves 
 
 Upcycling is fun, and it's cheap. And we don't throw things away. Try it!`,
     questions: [
-      { q: "What is Sofia's hobby?", options: ["Cooking", "*Upcycling", "Dancing"] },
+      { q: "What is Bonnie's hobby?", options: ["Cooking", "*Upcycling", "Dancing"] },
       { q: "What does she make?", options: ["*New things from old things", "Cakes", "Clothes from new material"] },
       { q: "What is wrong with her old jeans?", options: ["They're dirty", "*They're too small", "They're red"] },
       { q: "What does she make from the jeans?", options: ["A hat", "*A bag", "A skirt"] },
@@ -11639,7 +11642,7 @@ Upcycling is fun, and it's cheap. And we don't throw things away. Try it!`,
       { q: "What does she put in the jars?", options: ["Sweets", "*Flowers or pens", "Money"] },
       { q: "Whose T-shirt does she use?", options: ["Her mum's", "*Her brother's", "Her friend's"] },
       { q: "What does she make from the T-shirt?", options: ["A bag", "*A toy for the dog", "A pillow"] },
-      { q: "What does Sofia say about upcycling?", options: ["*It's fun and cheap", "It's difficult", "It's expensive"] }
+      { q: "What does Bonnie say about upcycling?", options: ["*It's fun and cheap", "It's difficult", "It's expensive"] }
     ],
     finish: [
       "My hobby is upcycling. | I make new things from old things.",
@@ -11656,13 +11659,13 @@ Upcycling is fun, and it's cheap. And we don't throw things away. Try it!`,
     level: "A2",
     topic: "The environment",
     grammar: ["Present Simple", "Past Simple"],
-    intro: "How Sofia turned her grandma's old chair into something special.",
+    intro: "How Bonnie turned her grandma's old chair into something special.",
     audio: "audio/uk/upcycling-a2.mp3",
     audioUS: "audio/us/upcycling-a2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.97 4.33 9.28 11.92 15.38 21.67 25.55 28.56 33.09 35.63 40.85 44.85 49.23 53.02",
-    audioCutsUS: "1.77 3.76 8.91 11.17 14.68 21.05 24.91 27.68 31.93 34.36 39.34 43.32 47.7 51.34",
-    text: `Hi, I'm Sofia. Have you heard of upcycling? It means taking something old that you don't need and turning it into something better.
+    audioCuts: "1.96 4.32 9.27 11.91 15.37 21.66 25.54 28.55 33.08 35.62 40.84 44.84 49.22 53.01",
+    audioCutsUS: "1.67 3.66 8.81 11.07 14.58 20.95 24.81 27.58 31.83 34.26 39.24 43.22 47.6 51.24",
+    text: `Hi, I'm Bonnie. Have you heard of upcycling? It means taking something old that you don't need and turning it into something better.
 
 It's different from recycling. When you recycle a bottle, a factory melts it down. When you upcycle it, you change it yourself and use it again, for example as a lamp or a bird feeder.
 
@@ -11674,11 +11677,11 @@ Upcycling saves money and keeps things out of the bin. And you get something nob
     questions: [
       { q: "What does upcycling mean?", options: ["*Turning something old into something better", "Buying new things", "Throwing things away"] },
       { q: "What happens when you recycle a bottle?", options: ["*A factory melts it down", "You paint it", "You give it to a friend"] },
-      { q: "What example of upcycling a bottle does Sofia give?", options: ["A cup", "*A lamp or a bird feeder", "A toy car"] },
-      { q: "What was Sofia's biggest project?", options: ["A table", "*Her grandma's old chair", "A bike"] },
+      { q: "What example of upcycling a bottle does Bonnie give?", options: ["A cup", "*A lamp or a bird feeder", "A toy car"] },
+      { q: "What was Bonnie's biggest project?", options: ["A table", "*Her grandma's old chair", "A bike"] },
       { q: "What was the chair like at first?", options: ["*Dirty, and the paint was coming off", "New and clean", "Broken into pieces"] },
       { q: "What did her grandma want to do?", options: ["Sell it", "*Throw it away", "Keep it"] },
-      { q: "What colour did Sofia paint it?", options: ["Blue", "*Bright yellow", "White"] },
+      { q: "What colour did Bonnie paint it?", options: ["Blue", "*Bright yellow", "White"] },
       { q: "What did she cover the seat with?", options: ["*Fabric from an old dress", "Paper", "Plastic"] },
       { q: "What do people ask about the chair?", options: ["*Where she bought it", "How old it is", "Why it's yellow"] },
       { q: "What has she made from tins?", options: ["Bags", "*Plant pots", "Lamps"] }
@@ -11698,14 +11701,14 @@ Upcycling saves money and keeps things out of the bin. And you get something nob
     level: "B1",
     topic: "The environment",
     grammar: ["Present Simple", "Present Perfect", "Passive"],
-    intro: "Sofia explains why upcycling beats recycling and fast fashion.",
+    intro: "Bonnie explains why upcycling beats recycling and fast fashion.",
     dictation: "1, 4, 6-7, 9-11, 14-16, 18-24",
     audio: "audio/uk/upcycling-b1.mp3",
     audioUS: "audio/us/upcycling-b1.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.97 8.54 15.21 17.83 25.05 29.73 32.24 40.3 43.88 50.36 53.84 59.77 66.5 71.83 77.42 80.75 88.05 92.45 96.42 101.47 106.89 110.38 114.94",
-    audioCutsUS: "1.76 8.4 15.54 17.85 25.14 29.63 31.86 40.56 44.16 50.83 54.02 60.12 67.23 72.59 78.29 81.49 89.26 93.89 97.82 102.96 108.66 111.77 116.25",
-    text: `Hi, I'm Sofia. A couple of years ago, I discovered upcycling, and it's completely changed how I look at the things I own.
+    audioCuts: "1.96 8.53 15.2 17.82 25.04 29.72 32.23 40.29 43.87 50.35 53.83 59.76 66.49 71.82 77.41 80.74 88.04 92.44 96.41 101.46 106.88 110.37 114.93",
+    audioCutsUS: "1.66 8.3 15.44 17.75 25.04 29.53 31.76 40.46 44.06 50.73 53.92 60.02 67.13 72.49 78.19 81.39 89.16 93.79 97.72 102.86 108.56 111.67 116.15",
+    text: `Hi, I'm Bonnie. A couple of years ago, I discovered upcycling, and it's completely changed how I look at the things I own.
 
 Upcycling means giving an unwanted object a new purpose, often making it more valuable than it was before. It isn't the same as recycling. Recycling breaks materials down in a factory, which uses energy and often produces something of lower quality. Upcycling keeps the object as it is and simply transforms it.
 
@@ -11719,17 +11722,17 @@ If you want to try it, start with something small. A plain T-shirt can become a 
 
 The best part is that upcycling is creative. You don't need expensive tools, just some patience and imagination. And every time you upcycle something, that's one less thing in a landfill.`,
     questions: [
-      { q: "When did Sofia start upcycling?", options: ["*About two years ago", "Last month", "When she was little"] },
+      { q: "When did Bonnie start upcycling?", options: ["*About two years ago", "Last month", "When she was little"] },
       { q: "What is the main difference between upcycling and recycling?", options: ["*Upcycling keeps the object and changes it", "Upcycling uses a factory", "Recycling makes things more valuable"] },
       { q: "What is a problem with recycling?", options: ["*It uses energy and the result can be worse", "It's too expensive", "It's not allowed"] },
       { q: "Why are so many clothes thrown away?", options: ["*They're made to be cheap and not last", "People get bored", "They're too big"] },
-      { q: "What has Sofia done with her jackets?", options: ["*Decorated them", "Cut them up", "Sold them"] },
-      { q: "How often does Sofia's club meet?", options: ["Every week", "*Every month", "Every term"] },
-      { q: "Who runs the club?", options: ["Her teacher", "*Sofia and two friends", "Her grandma"] },
+      { q: "What has Bonnie done with her jackets?", options: ["*Decorated them", "Cut them up", "Sold them"] },
+      { q: "How often does Bonnie's club meet?", options: ["Every week", "*Every month", "Every term"] },
+      { q: "Who runs the club?", options: ["Her teacher", "*Bonnie and two friends", "Her grandma"] },
       { q: "What did someone make for their pet?", options: ["*A bed from a suitcase", "A house from a box", "A toy from socks"] },
-      { q: "What was going to happen to Sofia's grandma's chair?", options: ["*It was going to be thrown away", "It was going to be sold", "It was going to be painted"] },
+      { q: "What was going to happen to Bonnie's grandma's chair?", options: ["*It was going to be thrown away", "It was going to be sold", "It was going to be painted"] },
       { q: "What does the chair look like now?", options: ["*Like it came from an expensive shop", "Old and used", "Broken"] },
-      { q: "What do you need to upcycle, according to Sofia?", options: ["*Patience and ideas", "A lot of money", "Special training"] },
+      { q: "What do you need to upcycle, according to Bonnie?", options: ["*Patience and ideas", "A lot of money", "Special training"] },
       { q: "What is the environmental benefit of upcycling?", options: ["*Less rubbish goes into the ground", "It saves electricity", "It saves water"] }
     ],
     finish: [
@@ -11747,14 +11750,14 @@ The best part is that upcycling is creative. You don't need expensive tools, jus
     level: "B2",
     topic: "The environment",
     grammar: ["Present Simple", "Passive", "Present Perfect", "Comparatives & Superlatives"],
-    intro: "Sofia explains the difference between recycling and upcycling, and the problem with fast fashion.",
+    intro: "Bonnie explains the difference between recycling and upcycling, and the problem with fast fashion.",
     dictation: "1-5, 7, 9, 12, 14-15, 18, 20, 22, 24-28, 30",
     audio: "audio/uk/upcycling-b2.mp3",
     audioUS: "audio/us/upcycling-b2.mp3",
     audioCredit: "Computer voice made with Kokoro (open source)",
-    audioCuts: "1.96 10.02 14.4 21.34 27.73 38.65 45.65 55.41 57.98 60.92 64.01 68.95 76.79 83.55 91.84 101.06 110.23 113.12 117.67 125.01 128.28 133.14 138 141.34 147.42 154.72 161.78 166.84 170.34",
-    audioCutsUS: "1.76 9.79 14.38 21.7 28.34 39.81 46.83 57.56 59.97 62.61 65.44 70.58 78.81 85.92 95.25 105.08 114.47 117.12 121.45 129.25 132.53 137.5 142.29 145.66 151.83 159.58 166.69 172.06 175.38",
-    text: `Hi, I'm Sofia. A couple of years ago, I watched a short documentary about what happens to clothes after we throw them away, and I couldn't sleep that night. The next morning, I decided to change the way I treated the things I own. That's how I discovered upcycling, which has since become my favourite hobby and, in a small way, a kind of protest.
+    audioCuts: "1.95 10.01 14.39 21.33 27.72 38.64 45.64 55.4 57.97 60.91 64 68.94 76.78 83.54 91.83 101.05 110.22 113.11 117.66 125 128.27 133.13 137.99 141.33 147.41 154.71 161.77 166.83 170.33",
+    audioCutsUS: "1.66 9.69 14.28 21.6 28.24 39.71 46.73 57.46 59.87 62.51 65.34 70.48 78.71 85.82 95.15 104.98 114.37 117.02 121.35 129.15 132.43 137.4 142.19 145.56 151.73 159.48 166.59 171.96 175.28",
+    text: `Hi, I'm Bonnie. A couple of years ago, I watched a short documentary about what happens to clothes after we throw them away, and I couldn't sleep that night. The next morning, I decided to change the way I treated the things I own. That's how I discovered upcycling, which has since become my favourite hobby and, in a small way, a kind of protest.
 
 First, let me explain what upcycling actually is, because people often confuse it with recycling. When something is recycled, it's collected, taken to a facility and broken down into raw materials, such as plastic pellets or paper pulp, which are then used to make new products. That process is useful, but it consumes energy, and the quality of the material often declines each time. Upcycling, by contrast, keeps an object largely intact and gives it a new purpose or a new look, ideally making it more valuable or more beautiful than before. An old ladder becomes a bookshelf. A chipped teacup becomes a plant pot. A worn-out shirt becomes a tote bag.
 
@@ -11766,18 +11769,18 @@ My proudest project, however, wasn't clothing. My grandma was about to throw out
 
 Upcycling has taught me patience, practical skills and a different way of seeing. I've also started an upcycling club with two friends. Every time you rescue something, it's one fewer thing in landfill, and one more thing with a story.`,
     questions: [
-      { q: "What started Sofia's interest in upcycling?", options: ["*A film about clothing waste", "Her grandma", "A school project"] },
+      { q: "What started Bonnie's interest in upcycling?", options: ["*A film about clothing waste", "Her grandma", "A school project"] },
       { q: "Which of these is an example of upcycling, not recycling?", options: ["*Turning a teacup into a plant pot", "Melting plastic into pellets", "Turning paper into pulp"] },
-      { q: "What is a problem with recycling, according to Sofia?", options: ["*It uses energy and the material gets worse", "It doesn't work", "It's too slow"] },
-      { q: "What did Sofia's family member want after the armchair project?", options: ["*To have the chair returned", "A new chair", "A lesson in upcycling"] },
-      { q: "What shocked Sofia about fast fashion?", options: ["*Clothes are made to be worn for only a short time", "Clothes are too expensive", "Clothes come from far away"] },
+      { q: "What is a problem with recycling, according to Bonnie?", options: ["*It uses energy and the material gets worse", "It doesn't work", "It's too slow"] },
+      { q: "What did Bonnie's family member want after the armchair project?", options: ["*To have the chair returned", "A new chair", "A lesson in upcycling"] },
+      { q: "What shocked Bonnie about fast fashion?", options: ["*Clothes are made to be worn for only a short time", "Clothes are too expensive", "Clothes come from far away"] },
       { q: "What happens to some clothes donated in rich countries?", options: ["*They end up dumped in other countries", "They're all worn again", "They're used in schools"] },
       { q: "How long did the armchair project take?", options: ["*About a month of weekends", "One afternoon", "A whole year"] },
-      { q: "What went wrong with one of Sofia's early projects?", options: ["*Dye stained her hands", "She cut her finger", "She ruined her favourite jeans"] },
-      { q: "How do people react to Sofia's clothes now?", options: ["*They ask where she bought them", "They laugh", "They don't notice"] },
-      { q: "What does Sofia mean when she says upcycling is \"a kind of protest\"?", options: ["*It's a way of rejecting throwaway culture", "She takes part in marches", "She refuses to buy anything"] },
-      { q: "What does Sofia say each rescued object has?", options: ["*A story", "A price", "A new owner"] },
-      { q: "Which skill has upcycling NOT given Sofia, according to her talk?", options: ["Patience", "Practical skills", "*Speaking a new language"] }
+      { q: "What went wrong with one of Bonnie's early projects?", options: ["*Dye stained her hands", "She cut her finger", "She ruined her favourite jeans"] },
+      { q: "How do people react to Bonnie's clothes now?", options: ["*They ask where she bought them", "They laugh", "They don't notice"] },
+      { q: "What does Bonnie mean when she says upcycling is \"a kind of protest\"?", options: ["*It's a way of rejecting throwaway culture", "She takes part in marches", "She refuses to buy anything"] },
+      { q: "What does Bonnie say each rescued object has?", options: ["*A story", "A price", "A new owner"] },
+      { q: "Which skill has upcycling NOT given Bonnie, according to her talk?", options: ["Patience", "Practical skills", "*Speaking a new language"] }
     ],
     finish: [
       "The next morning, I decided to change | the way I treated the things I own.",
