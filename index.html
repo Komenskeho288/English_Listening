@@ -798,7 +798,8 @@ function renderLesson(L) {
           <span class="status" id="fd-status"></span>
         </div>` : ""}
         <textarea class="full" id="full-${esc(L.id)}" ${NOHELP} aria-label="Type the dictation here" placeholder="Start typing here…"></textarea>
-        <div class="dictbar" style="margin-top:12px"><button class="btn primary" id="fd-check">Check my dictation</button></div>
+        <div class="dictbar" style="margin-top:12px"><button class="btn primary" id="fd-check">Check my dictation</button><button class="btn" id="fd-copy">Copy my text</button><span class="small" id="fd-copymsg" aria-live="polite"></span></div>
+        <p class="small">No teacher code? Press Copy my text, then paste it where your teacher asks (for example Google Classroom).</p>
         <div class="result" id="fd-result" aria-live="polite"></div>
       </section>` : ""}
 
@@ -922,6 +923,12 @@ function renderLesson(L) {
     try { taFull.value = sessionStorage.getItem(key) || ""; } catch (e) {}
     taFull.addEventListener("input", () => { try { sessionStorage.setItem(key, taFull.value); } catch (e) {} });
     noPaste(taFull, m => { $("#fd-result").innerHTML = `<p class="small">${m}</p>`; });
+    $("#fd-copy").onclick = async () => {
+      const msg = $("#fd-copymsg");
+      if (!taFull.value.trim()) { msg.textContent = "Type your dictation first."; taFull.focus(); return; }
+      try { await navigator.clipboard.writeText(taFull.value); msg.textContent = "Copied. Now paste it where your teacher asked."; }
+      catch (e) { taFull.focus(); taFull.select(); msg.textContent = "Press Ctrl+C (or Copy) to copy the selected text."; }
+    };
   }
   if (fdCheck) fdCheck.onclick = () => {
     const ta = $("textarea.full"), out = $("#fd-result");
