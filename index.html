@@ -238,6 +238,12 @@ footer { margin-top: 40px; color: var(--muted); font-size: 0.8rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
+/* Talks / Picture tasks switch */
+.subtabs { display: flex; gap: 6px; margin: 0 0 22px; flex-wrap: wrap; }
+.subtabs a { font-family: var(--font-display); font-weight: 800; font-size: 1.05rem; text-decoration: none; padding: 8px 18px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); }
+.subtabs a:hover { border-color: var(--accent); }
+.subtabs a[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+
 /* Coloured top band (the shared tab bar keeps it in the puzzle colour). Set here too so the page
    opens with the band already in place, without a jump. */
 @media (min-width:700px){body{background-image:linear-gradient(#1E88FF,#1E88FF);background-size:100% 250px;background-repeat:no-repeat}
@@ -573,6 +579,7 @@ function renderLibrary(keepScroll) {
   const wouldMatch = t => LESSONS_.some(l => levelOk(l) && hasAll(l, [...grammarPicked, t]) && matchesSearch(l, terms));
   const all = groups(), list = all.filter(g => g.some(fits));
   app.innerHTML = `
+    <nav class="subtabs" aria-label="Kind of listening"><a href="./" aria-current="page">Talks</a><a href="tasks.html">Picture tasks</a></nav>
     <div class="search-row">
       <label for="search" class="label">Search</label>
       <input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="Find a topic or word inside the talks, e.g. London, dog, sleep" value="${esc(searchQ)}">

@@ -144,3 +144,13 @@ That almost always means a missing comma or quote. In the repository, click **le
 - **Space:** the recordings take about 280 MB. GitHub Pages allows 1 GB, so there's plenty of room for more.
 - **ElevenLabs free plan:** the free plan asks you to credit ElevenLabs, so keep the `audioCredit` line. Check ElevenLabs' current terms for school use.
 - **Students don't need accounts.** Their scores are remembered only on their own device. You don't see their results. (If you want results later, the simplest add-on is a Google Form link per lesson.)
+
+## Picture tasks (A1)
+
+The **Picture tasks** page (`tasks.html`, the second button next to **Talks**) has short A1 listening tasks with pictures: *Who's who in the park?* (draw lines from names to people), *The new student* (fill in a card), *Reggie's week* (match pictures to days) and *Listen and Choose 1* (tap the right picture).
+
+- All texts, questions and answers are in `tasks.js`. You can change a title, the instruction (`task`) or an answer there.
+- If you change what someone says (`lines`), the recording no longer matches. It has to be recorded again (ask Claude).
+- Recordings: `audio/uk/<id>.mp3` (British) and `audio/us/<id>.mp3` (American). Each one starts with an announcer who reads the title and the instruction. A short chime separates the example from the task and each talk in *Listen and Choose*.
+- Pictures: the park is our own drawing (inside `tasks.js`). The small pictures in `tasks/img` are Twemoji (free to use with credit, CC BY 4.0). The credit is at the bottom of the page.
+- Scores are saved only on the student's device, the same as for the talks.
